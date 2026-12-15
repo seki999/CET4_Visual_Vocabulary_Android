@@ -88,12 +88,16 @@ function PictureView({
       style={
         fit
           ? {
-              width: "100%",
-              height: "100%",
+              display: "block",
+              width: "auto",
+              height: "auto",
+              maxWidth: "100vw",
+              maxHeight: "100dvh",
               objectFit: "contain",
               objectPosition: "center",
             }
           : {
+              display: "block",
               width: `${picture.widthPercent}%`,
               height:
                 picture.heightMode === "fixed"
@@ -181,7 +185,8 @@ function Reader() {
   const [error, setError] = useState("");
   const [revealed, setRevealed] = useState<Set<string>>(new Set());
   const [following, setFollowing] = useState(true);
-  const [lightbox, setLightbox] = useState<Picture>();
+  const [lightbox, setLightbox] = useState<{ pic: Picture; word: Word }>();
+  const [lightboxOverlay, setLightboxOverlay] = useState(true);
   const [imageZoomed, setImageZoomed] = useState(false);
   const [compactScreen, setCompactScreen] = useState(
     () => matchMedia("(max-width:1366px)").matches,
@@ -1337,52 +1342,79 @@ function Reader() {
                   >
                     {w.images.length > 0 ? (
                       w.images.map((pic) => (
-                        <PictureView
-                          key={pic.id}
-                          picture={pic}
-                          eager={active}
-                          fit={active && (imageFullscreen || imageFocus)}
-                          onOpen={() => {
-                            if (c.reveal && !isRevealed) {
-                              setRevealed((prev) => new Set(prev).add(w.id));
-                            } else {
-                              setLightbox(pic);
-                            }
-                          }}
-                        />
+                        <div className="picture-box" key={pic.id}>
+                          <PictureView
+                            picture={pic}
+                            eager={active}
+                            fit={active && (imageFullscreen || imageFocus)}
+                            onOpen={() => {
+                              if (active && (imageFullscreen || imageFocus)) {
+                                if (c.reveal && !isRevealed) {
+                                  setRevealed((prev) =>
+                                    new Set(prev).add(w.id),
+                                  );
+                                } else {
+                                  setControlsVisible((v) => !v);
+                                }
+                                return;
+                              }
+                              if (c.reveal && !isRevealed) {
+                                setRevealed((prev) => new Set(prev).add(w.id));
+                              } else {
+                                setLightbox({ pic, word: w });
+                              }
+                            }}
+                          />
+                          {c.mode === "image" && isRevealed && (
+                            <div
+                              className={`image-overlay pos-${c.overlayPosition}`}
+                              style={{
+                                color: c.overlayColor,
+                                fontSize: `${c.overlaySize}px`,
+                                background: `rgba(0, 0, 0, ${c.overlayBackground})`,
+                              }}
+                            >
+                              <ImageOverlayContent
+                                word={w}
+                                selected={c.overlay}
+                                showIpa={c.imageIpa}
+                              />
+                            </div>
+                          )}
+                          {c.mode === "image" && c.reveal && !isRevealed && (
+                            <button
+                              type="button"
+                              className="reveal-button"
+                              onClick={(e) => {
+                                e.stopPropagation();
+                                setRevealed((prev) => new Set(prev).add(w.id));
+                              }}
+                            >
+                              点击显示单词与释义
+                            </button>
+                          )}
+                        </div>
                       ))
                     ) : (
                       <div className="empty-picture">
                         此词暂无图片 · 仍可正常朗读
+                        {c.mode === "image" && isRevealed && (
+                          <div
+                            className={`image-overlay pos-${c.overlayPosition}`}
+                            style={{
+                              color: c.overlayColor,
+                              fontSize: `${c.overlaySize}px`,
+                              background: `rgba(0, 0, 0, ${c.overlayBackground})`,
+                            }}
+                          >
+                            <ImageOverlayContent
+                              word={w}
+                              selected={c.overlay}
+                              showIpa={c.imageIpa}
+                            />
+                          </div>
+                        )}
                       </div>
-                    )}
-                    {c.mode === "image" && isRevealed && (
-                      <div
-                        className={`image-overlay pos-${c.overlayPosition}`}
-                        style={{
-                          color: c.overlayColor,
-                          fontSize: `${c.overlaySize}px`,
-                          background: `rgba(0, 0, 0, ${c.overlayBackground})`,
-                        }}
-                      >
-                        <ImageOverlayContent
-                          word={w}
-                          selected={c.overlay}
-                          showIpa={c.imageIpa}
-                        />
-                      </div>
-                    )}
-                    {c.mode === "image" && c.reveal && !isRevealed && (
-                      <button
-                        type="button"
-                        className="reveal-button"
-                        onClick={(e) => {
-                          e.stopPropagation();
-                          setRevealed((prev) => new Set(prev).add(w.id));
-                        }}
-                      >
-                        点击显示单词与释义
-                      </button>
                     )}
                   </div>
                 )}
@@ -1483,7 +1515,10 @@ function Reader() {
             className="lightbox-toolbar"
             onClick={(e) => e.stopPropagation()}
           >
-            <span>查看原图</span>
+            <span>{lightbox.word.word}</span>
+            <button onClick={() => setLightboxOverlay((v) => !v)}>
+              {lightboxOverlay ? "隐藏文字" : "显示文字"}
+            </button>
             <button onClick={() => setImageZoomed(!imageZoomed)}>
               {imageZoomed ? "适应屏幕" : "放大细节"}
             </button>
@@ -1498,20 +1533,38 @@ function Reader() {
             className={imageZoomed ? "lightbox-stage zoomed" : "lightbox-stage"}
             onClick={(e) => e.stopPropagation()}
           >
-            <PictureView
-              picture={{
-                ...lightbox,
-                heightMode: "auto",
-                aspectRatio: "original",
-                widthPercent: 100,
-                objectFit: "contain",
-                zoom: 1,
-                rotation: 0,
-              }}
-              eager
-              fit={!imageZoomed}
-              onOpen={() => setImageZoomed((z) => !z)}
-            />
+            <div className="picture-box">
+              <PictureView
+                picture={{
+                  ...lightbox.pic,
+                  heightMode: "auto",
+                  aspectRatio: "original",
+                  widthPercent: 100,
+                  objectFit: "contain",
+                  zoom: 1,
+                  rotation: 0,
+                }}
+                eager
+                fit={!imageZoomed}
+                onOpen={() => setImageZoomed((z) => !z)}
+              />
+              {lightboxOverlay && !imageZoomed && (
+                <div
+                  className={`image-overlay pos-${c.overlayPosition}`}
+                  style={{
+                    color: c.overlayColor,
+                    fontSize: `${c.overlaySize}px`,
+                    background: `rgba(0, 0, 0, ${c.overlayBackground})`,
+                  }}
+                >
+                  <ImageOverlayContent
+                    word={lightbox.word}
+                    selected={c.overlay}
+                    showIpa={c.imageIpa}
+                  />
+                </div>
+              )}
+            </div>
           </div>
           <div className="lightbox-caption">
             {imageZoomed ? "滑动查看画面细节" : "完整显示原图 · 点击或按钮放大"}

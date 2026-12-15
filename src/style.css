@@ -735,7 +735,7 @@ details label {
 .lightbox {
   position: fixed;
   inset: 0;
-  z-index: 60;
+  z-index: 130;
   background: #111a17;
   display: flex;
   align-items: center;
@@ -772,9 +772,13 @@ details label {
   justify-content: center;
   overscroll-behavior: contain;
 }
-.lightbox-stage img {
+.lightbox-stage .picture-box {
   max-width: 100%;
   max-height: 100%;
+}
+.lightbox-stage img {
+  max-width: 100%;
+  max-height: calc(100dvh - 110px);
   object-fit: contain;
   touch-action: pan-x pan-y pinch-zoom;
 }
@@ -1308,19 +1312,29 @@ header .breadcrumb button {
     scroll-margin: 0;
   }
   .app.image-focus .card-image {
-    width: 100%;
-    height: 100%;
+    position: fixed;
+    inset: 0;
+    z-index: 45;
+    width: 100vw;
+    height: 100dvh;
     min-height: 0;
-    padding: 6px;
-    background: #121c19;
+    padding: 0;
+    background: #0e1714;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .app.image-focus .picture-box {
+    width: auto;
+    height: auto;
+    max-width: 100vw;
+    max-height: 100dvh;
   }
   .app.image-focus .card-image img {
-    width: 100% !important;
-    height: 100% !important;
-    max-width: 100%;
-    max-height: calc(
-      100dvh - var(--player-space) - 12px - env(safe-area-inset-bottom)
-    );
+    width: auto !important;
+    height: auto !important;
+    max-width: 100vw;
+    max-height: 100dvh;
     object-fit: contain !important;
   }
 }
@@ -1518,6 +1532,16 @@ header .breadcrumb button {
   color: #143b35;
 }
 
+.picture-box {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+}
+
 .card-image {
   position: relative;
   flex: 1 1 calc(100% - var(--text-ratio, 55%));
@@ -1535,7 +1559,7 @@ header .breadcrumb button {
   width: 100%;
   min-height: 0;
   padding: 0;
-  background: #141f1c;
+  background: #eff2e9;
 }
 
 .card-image img {
@@ -1556,23 +1580,29 @@ header .breadcrumb button {
 }
 
 .empty-picture {
+  position: relative;
+  width: 100%;
+  min-height: 220px;
   color: #6e7d75;
   font-size: 14px;
   padding: 32px 16px;
   text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .image-overlay {
   position: absolute;
   left: 0;
   right: 0;
-  padding: 10px 16px;
+  padding: 8px 14px;
   text-align: center;
-  line-height: 1.4;
+  line-height: 1.35;
   pointer-events: none;
   max-height: 100%;
   overflow: hidden;
-  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.78);
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.85);
 }
 
 .image-overlay.pos-top {
@@ -1588,18 +1618,16 @@ header .breadcrumb button {
   bottom: 0;
 }
 
-/* On portrait phones (non-fullscreen), place overlay neatly below the 21:9 image so artwork is never obstructed */
-@media (max-width: 760px) and (orientation: portrait) {
-  .app:not(.immersive-fullscreen) .mode-image .image-overlay {
-    position: static;
-    transform: none;
-    width: 100%;
-    padding: 10px 14px;
-    font-size: clamp(14px, 4vw, 20px) !important;
+/* Keep overlay text directly ON TOP of the image on narrow portrait screens, scaled cleanly to fit */
+@media (max-width: 600px) and (orientation: portrait) {
+  .image-overlay {
+    padding: 5px 8px;
+    line-height: 1.25;
+    font-size: clamp(11px, 3.1vw, 15px) !important;
   }
 }
 
-/* On compact landscape screens (e.g. phone landscape), scale overlay compactly so 21:9 image stays clear */
+/* On compact landscape screens (e.g. phone landscape), scale overlay compactly on top of the 21:9 image */
 @media (max-height: 520px) and (orientation: landscape) {
   .image-overlay {
     padding: 6px 12px;
@@ -1749,7 +1777,7 @@ header .breadcrumb button {
   bottom: 12px;
   left: 280px;
   right: 24px;
-  z-index: 40;
+  z-index: 60;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -1858,18 +1886,33 @@ header .breadcrumb button {
 
 .app.immersive-fullscreen.image-fullscreen .card-image,
 .app.immersive-fullscreen.image-focus .card-image {
-  width: 100%;
+  position: fixed;
+  inset: 0;
+  z-index: 45;
+  width: 100vw;
   height: 100dvh;
   min-height: 0;
   padding: 0;
-  background: #121c19;
+  background: #0e1714;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.app.immersive-fullscreen.image-fullscreen .picture-box,
+.app.immersive-fullscreen.image-focus .picture-box,
+.lightbox-stage .picture-box {
+  width: auto;
+  height: auto;
+  max-width: 100vw;
+  max-height: 100dvh;
 }
 
 .app.immersive-fullscreen.image-fullscreen .card-image img,
 .app.immersive-fullscreen.image-focus .card-image img {
-  width: 100% !important;
-  height: 100% !important;
-  max-width: 100%;
+  width: auto !important;
+  height: auto !important;
+  max-width: 100vw;
   max-height: 100dvh;
   object-fit: contain !important;
   object-position: center !important;

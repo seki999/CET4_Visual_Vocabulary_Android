@@ -21,9 +21,9 @@
 
 ### 构建产物信息
 
-- **最新版本**：`1.0.3`（`versionCode=4`）— 修复纯图片全屏及横屏播放时图片隐藏问题，并针对 CET-4 `2100×900`（`21:9`）画幅优化竖屏/横屏/全屏图片容器与覆盖文字布局。
+- **最新版本**：`1.0.4`（`versionCode=5`）— 引入紧贴图片边界的 `.picture-box` 容器，保证竖屏、横屏、纯图片全屏及大图弹窗下覆盖文字均直接叠加显示在图片画面上。
 - **Debug APK 路径**：`release/cet4-visual-vocabulary-Android-debug.apk`
-- **APK SHA-256**：`4CCDCF8E5F67BC452161CE3F4BC8490805501630647459A67C88D82E485263E9`（同步记录于 `release/SHA256.txt`）
+- **APK SHA-256**：`BA5C8A51395D9E7F64ED8C1DC54D8C30879FC66A772B04895BEB6BFF1030FC34`（同步记录于 `release/SHA256.txt`）
 - **调试签名证书 SHA-256**：`3da6d225c23c9f41ea2ca5dc4a18e41a07fc8142e872db07b69edfdbaa3dce49`
 
 ## 2. 未执行的真机验证（明确列为未验证）
