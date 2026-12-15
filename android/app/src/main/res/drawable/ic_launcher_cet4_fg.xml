@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Open book silhouette -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M26,38 C26,34.5 29,32 32.5,32 L49,32 C51.8,32 54,34 54,36.8 L54,73 C52,70.8 49,69.5 45.5,69.5 L31,69.5 C28.2,69.5 26,67.3 26,64.5 Z" />
+    <path
+        android:fillColor="#E9F5F2"
+        android:pathData="M82,38 C82,34.5 79,32 75.5,32 L59,32 C56.2,32 54,34 54,36.8 L54,73 C56,70.8 59,69.5 62.5,69.5 L77,69.5 C79.8,69.5 82,67.3 82,64.5 Z" />
+    <!-- Warm gold badge circle for CET-4 "4" -->
+    <path
+        android:fillColor="#F4C95D"
+        android:pathData="M54,43 m-13,0 a13,13 0 1,0 26,0 a13,13 0 1,0 -26,0" />
+    <!-- Crisp "4" inside badge -->
+    <path
+        android:fillColor="#143B35"
+        android:pathData="M55.2,36 L47.2,46.2 L47.2,48.6 L55.4,48.6 L55.4,52.2 L58.4,52.2 L58.4,48.6 L60.8,48.6 L60.8,46 L58.4,46 L58.4,36 Z M55.4,40.4 L55.4,46 L50.9,46 Z" />
+    <!-- Audio wave accents beneath book -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M41,77 Q54,83 67,77"
+        android:strokeColor="#F4C95D"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.8" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M46,82.5 Q54,86.5 62,82.5"
+        android:strokeColor="#8DE0C8"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.2" />
+</vector>

@@ -1,0 +1,690 @@
+Speaker 1: "orchestra"
+Speaker 2: 管弦乐队。
+Speaker 2: 场景1：TOEIC 商务应用，管弦乐队签下了三场企业音乐会的合同。
+Speaker 1: The orchestra signed a contract for three corporate concerts.
+Speaker 2: 管弦乐队签下了三场企业音乐会的合同。
+Speaker 1: The orchestra signed a contract for three corporate concerts.
+Speaker 2: 场景2：日常生活，我们的邻居在社区管弦乐队拉小提琴。
+Speaker 1: Our neighbour plays violin in a community orchestra.
+Speaker 2: 我们的邻居在社区管弦乐队拉小提琴。
+Speaker 1: Our neighbour plays violin in a community orchestra.
+Speaker 2: 场景3：旅行见闻，周末游览时，我们听了这座城市的管弦乐队演奏。
+Speaker 1: We heard the city's orchestra during our weekend visit.
+Speaker 2: 周末游览时，我们听了这座城市的管弦乐队演奏。
+Speaker 1: We heard the city's orchestra during our weekend visit.
+Speaker 2: 场景4：学校教育，学校管弦乐队每周三下午排练。
+Speaker 1: The school orchestra rehearses every Wednesday afternoon.
+Speaker 2: 学校管弦乐队每周三下午排练。
+Speaker 1: The school orchestra rehearses every Wednesday afternoon.
+Speaker 2: 场景5：科技与研究，工程师测量了大厅如何影响管弦乐队的声音。
+Speaker 1: Engineers measured how the hall changed the sound of the orchestra.
+Speaker 2: 工程师测量了大厅如何影响管弦乐队的声音。
+Speaker 1: Engineers measured how the hall changed the sound of the orchestra.
+Speaker 2: 场景6：文化与故事，指挥带领管弦乐队演奏了最后一个乐章。
+Speaker 1: The conductor led the orchestra through the final movement.
+Speaker 2: 指挥带领管弦乐队演奏了最后一个乐章。
+Speaker 1: The conductor led the orchestra through the final movement.
+Speaker 2: 场景7：安全与应对，一位观众需要帮助时，管弦乐队停止了演奏。
+Speaker 1: The orchestra stopped when an audience member needed help.
+Speaker 2: 一位观众需要帮助时，管弦乐队停止了演奏。
+Speaker 1: The orchestra stopped when an audience member needed help.
+Speaker 1: "trumpet"
+Speaker 2: 小号；喇叭。
+Speaker 2: 场景1：TOEIC 商务应用，乐器店订了新的小号吹嘴。
+Speaker 1: The music shop ordered new trumpet mouthpieces.
+Speaker 2: 乐器店订了新的小号吹嘴。
+Speaker 1: The music shop ordered new trumpet mouthpieces.
+Speaker 2: 场景2：日常生活，他在家里安静的房间练习小号。
+Speaker 1: He practises the trumpet in a quiet room at home.
+Speaker 2: 他在家里安静的房间练习小号。
+Speaker 1: He practises the trumpet in a quiet room at home.
+Speaker 2: 场景3：旅行见闻，一位小号手在火车站外演奏。
+Speaker 1: A trumpet player performed outside the railway station.
+Speaker 2: 一位小号手在火车站外演奏。
+Speaker 1: A trumpet player performed outside the railway station.
+Speaker 2: 场景4：学校教育，老师向我们演示了怎样正确握持小号。
+Speaker 1: The teacher showed us how to hold a trumpet correctly.
+Speaker 2: 老师向我们演示了怎样正确握持小号。
+Speaker 1: The teacher showed us how to hold a trumpet correctly.
+Speaker 2: 场景5：科技与研究，工程师录下小号声来测试麦克风。
+Speaker 1: The engineer recorded a trumpet to test the microphone.
+Speaker 2: 工程师录下小号声来测试麦克风。
+Speaker 1: The engineer recorded a trumpet to test the microphone.
+Speaker 2: 场景6：文化与故事，音乐会上，独奏小号引出了旋律。
+Speaker 1: A solo trumpet introduced the melody at the concert.
+Speaker 2: 音乐会上，独奏小号引出了旋律。
+Speaker 1: A solo trumpet introduced the melody at the concert.
+Speaker 2: 场景7：安全与应对，下雨时，那位乐手收起了小号。
+Speaker 1: The musician put her trumpet away when the rain started.
+Speaker 2: 下雨时，那位乐手收起了小号。
+Speaker 1: The musician put her trumpet away when the rain started.
+Speaker 1: "preach"
+Speaker 2: 布道；宣讲；鼓吹；劝诫。
+Speaker 2: 场景1：TOEIC 商务应用，经理宣扬守时，自己却经常迟到。
+Speaker 1: The manager preaches punctuality but often arrives late.
+Speaker 2: 经理宣扬守时，自己却经常迟到。
+Speaker 1: The manager preaches punctuality but often arrives late.
+Speaker 2: 场景2：日常生活，请不要每晚都对我的花销说教。
+Speaker 1: Please do not preach at me about spending every evening.
+Speaker 2: 请不要每晚都对我的花销说教。
+Speaker 1: Please do not preach at me about spending every evening.
+Speaker 2: 场景3：旅行见闻，我们参观时，一位牧师正在小礼拜堂布道。
+Speaker 1: During our visit, a minister preached in the small chapel.
+Speaker 2: 我们参观时，一位牧师正在小礼拜堂布道。
+Speaker 1: During our visit, a minister preached in the small chapel.
+Speaker 2: 场景4：学校教育，老师提醒我们要言行一致。
+Speaker 1: The teacher reminded us to practise what we preach.
+Speaker 2: 老师提醒我们要言行一致。
+Speaker 1: The teacher reminded us to practise what we preach.
+Speaker 2: 场景5：科技与研究，宣传活动通过短视频宣讲网络安全。
+Speaker 1: The campaign preaches online safety through short videos.
+Speaker 2: 宣传活动通过短视频宣讲网络安全。
+Speaker 1: The campaign preaches online safety through short videos.
+Speaker 2: 场景6：文化与故事，历史学家描述了那位牧师如何向大批民众布道。
+Speaker 1: The historian described how the priest preached to large crowds.
+Speaker 2: 历史学家描述了那位牧师如何向大批民众布道。
+Speaker 1: The historian described how the priest preached to large crowds.
+Speaker 2: 场景7：安全与应对，志愿者劝大家保持耐心，而不是争吵。
+Speaker 1: The volunteer preached patience instead of encouraging an argument.
+Speaker 2: 志愿者劝大家保持耐心，而不是争吵。
+Speaker 1: The volunteer preached patience instead of encouraging an argument.
+Speaker 1: "prose"
+Speaker 2: 散文。
+Speaker 2: 场景1：TOEIC 商务应用，编辑要求公司手册使用清楚的散文式文字。
+Speaker 1: The editor requested clear prose for the company handbook.
+Speaker 2: 编辑要求公司手册使用清楚的散文式文字。
+Speaker 1: The editor requested clear prose for the company handbook.
+Speaker 2: 场景2：日常生活，睡前我更喜欢读散文而不是诗歌。
+Speaker 1: I prefer reading prose before bed rather than poetry.
+Speaker 2: 睡前我更喜欢读散文而不是诗歌。
+Speaker 1: I prefer reading prose before bed rather than poetry.
+Speaker 2: 场景3：旅行见闻，这本游记把照片和生动的散文结合起来。
+Speaker 1: The travel diary combines photographs with lively prose.
+Speaker 2: 这本游记把照片和生动的散文结合起来。
+Speaker 1: The travel diary combines photographs with lively prose.
+Speaker 2: 场景4：学校教育，学生们把诗中的事件改写成了散文。
+Speaker 1: Students rewrote the poem's events in prose.
+Speaker 2: 学生们把诗中的事件改写成了散文。
+Speaker 1: Students rewrote the poem's events in prose.
+Speaker 2: 场景5：科技与研究，程序比较了几位作者的散文风格。
+Speaker 1: The program compares prose styles across several authors.
+Speaker 2: 程序比较了几位作者的散文风格。
+Speaker 1: The program compares prose styles across several authors.
+Speaker 2: 场景6：文化与故事，展览纪念了现代散文发展的一百年。
+Speaker 1: The exhibition celebrates a century of modern prose.
+Speaker 2: 展览纪念了现代散文发展的一百年。
+Speaker 1: The exhibition celebrates a century of modern prose.
+Speaker 2: 场景7：安全与应对，安全传单用平实的文字解释疏散路线。
+Speaker 1: The safety leaflet uses plain prose to explain the evacuation route.
+Speaker 2: 安全传单用平实的文字解释疏散路线。
+Speaker 1: The safety leaflet uses plain prose to explain the evacuation route.
+Speaker 1: "stake"
+Speaker 2: 股份；利益关系；桩；木桩；押上；拿……冒险。
+Speaker 2: 场景1：TOEIC 商务应用，公司购入了一家回收初创企业的少数股份。
+Speaker 1: The firm bought a minority stake in a recycling startup.
+Speaker 2: 公司购入了一家回收初创企业的少数股份。
+Speaker 1: The firm bought a minority stake in a recycling startup.
+Speaker 2: 场景2：日常生活，我们在树苗旁的地上打了一根木桩。
+Speaker 1: We drove a wooden stake into the ground beside the young tree.
+Speaker 2: 我们在树苗旁的地上打了一根木桩。
+Speaker 1: We drove a wooden stake into the ground beside the young tree.
+Speaker 2: 场景3：旅行见闻，我们离开营地前，向导检查了每一根帐篷桩。
+Speaker 1: The guide checked every tent stake before we left camp.
+Speaker 2: 我们离开营地前，向导检查了每一根帐篷桩。
+Speaker 1: The guide checked every tent stake before we left camp.
+Speaker 2: 场景4：学校教育，全班讨论了这场辩论涉及哪些重要利益。
+Speaker 1: The class discussed what was at stake in the debate.
+Speaker 2: 全班讨论了这场辩论涉及哪些重要利益。
+Speaker 1: The class discussed what was at stake in the debate.
+Speaker 2: 场景5：科技与研究，创始人把积蓄押在了新的净水器上。
+Speaker 1: The founder staked her savings on a new water filter.
+Speaker 2: 创始人把积蓄押在了新的净水器上。
+Speaker 1: The founder staked her savings on a new water filter.
+Speaker 2: 场景6：文化与故事，这个人物冒着声誉受损的风险寻找失踪的画作。
+Speaker 1: The character stakes his reputation on finding the missing painting.
+Speaker 2: 这个人物冒着声誉受损的风险寻找失踪的画作。
+Speaker 1: The character stakes his reputation on finding the missing painting.
+Speaker 2: 场景7：安全与应对，一根松动的桩使护栏不安全，所以工人更换了它。
+Speaker 1: A loose stake made the barrier unsafe, so workers replaced it.
+Speaker 2: 一根松动的桩使护栏不安全，所以工人更换了它。
+Speaker 1: A loose stake made the barrier unsafe, so workers replaced it.
+Speaker 1: "exert"
+Speaker 2: 施加；运用。
+Speaker 2: 场景1：TOEIC 商务应用，供应商向我们施压，要求签合同。
+Speaker 1: The supplier exerted pressure on us to sign the contract.
+Speaker 2: 供应商向我们施压，要求签合同。
+Speaker 1: The supplier exerted pressure on us to sign the contract.
+Speaker 2: 场景2：日常生活，开盖子时不要用太大的力。
+Speaker 1: Do not exert too much force when opening the lid.
+Speaker 2: 开盖子时不要用太大的力。
+Speaker 1: Do not exert too much force when opening the lid.
+Speaker 2: 场景3：旅行见闻，向导让我们不要在正午的炎热中太费力。
+Speaker 1: The guide asked us not to exert ourselves in the midday heat.
+Speaker 2: 向导让我们不要在正午的炎热中太费力。
+Speaker 1: The guide asked us not to exert ourselves in the midday heat.
+Speaker 2: 场景4：学校教育，学生们测量了弹簧施加的力。
+Speaker 1: The students measured the force exerted by a spring.
+Speaker 2: 学生们测量了弹簧施加的力。
+Speaker 1: The students measured the force exerted by a spring.
+Speaker 2: 场景5：科技与研究，机械臂能够施加稳定且可控的压力。
+Speaker 1: The robotic arm can exert a steady, controlled pressure.
+Speaker 2: 机械臂能够施加稳定且可控的压力。
+Speaker 1: The robotic arm can exert a steady, controlled pressure.
+Speaker 2: 场景6：文化与故事，文章解释了报纸如何影响公众讨论。
+Speaker 1: The article explains how newspapers exert influence on public debate.
+Speaker 2: 文章解释了报纸如何影响公众讨论。
+Speaker 1: The article explains how newspapers exert influence on public debate.
+Speaker 2: 场景7：安全与应对，救援人员竭尽全力接近被困的徒步者。
+Speaker 1: Rescuers exerted every effort to reach the stranded walkers.
+Speaker 2: 救援人员竭尽全力接近被困的徒步者。
+Speaker 1: Rescuers exerted every effort to reach the stranded walkers.
+Speaker 1: "radar"
+Speaker 2: 雷达。
+Speaker 2: 场景1：TOEIC 商务应用，机场为新雷达系统招标。
+Speaker 1: The airport invited bids for a new radar system.
+Speaker 2: 机场为新雷达系统招标。
+Speaker 1: The airport invited bids for a new radar system.
+Speaker 2: 场景2：日常生活，气象雷达显示雨正接近我们的小镇。
+Speaker 1: The weather radar showed rain approaching our town.
+Speaker 2: 气象雷达显示雨正接近我们的小镇。
+Speaker 1: The weather radar showed rain approaching our town.
+Speaker 2: 场景3：旅行见闻，渡轮的雷达帮助船长穿过浓雾。
+Speaker 1: The ferry's radar helped the captain navigate through fog.
+Speaker 2: 渡轮的雷达帮助船长穿过浓雾。
+Speaker 1: The ferry's radar helped the captain navigate through fog.
+Speaker 2: 场景4：学校教育，学生们搭了模型来解释雷达如何探测物体。
+Speaker 1: Students built a model to explain how radar detects objects.
+Speaker 2: 学生们搭了模型来解释雷达如何探测物体。
+Speaker 1: Students built a model to explain how radar detects objects.
+Speaker 2: 场景5：科技与研究，测试车用雷达测量与前方车辆的距离。
+Speaker 1: The test car uses radar to measure the distance to vehicles ahead.
+Speaker 2: 测试车用雷达测量与前方车辆的距离。
+Speaker 1: The test car uses radar to measure the distance to vehicles ahead.
+Speaker 2: 场景6：文化与故事，博物馆展出了一块早期雷达显示屏。
+Speaker 1: The museum displays an early radar screen.
+Speaker 2: 博物馆展出了一块早期雷达显示屏。
+Speaker 1: The museum displays an early radar screen.
+Speaker 2: 场景7：安全与应对，雷达帮助救援队在能见度差时找到了船。
+Speaker 1: Radar helped the rescue team locate a boat in poor visibility.
+Speaker 2: 雷达帮助救援队在能见度差时找到了船。
+Speaker 1: Radar helped the rescue team locate a boat in poor visibility.
+Speaker 1: "stigma"
+Speaker 2: 污名；耻辱。
+Speaker 2: 场景1：TOEIC 商务应用，雇主发起活动，减少求助所带来的污名。
+Speaker 1: The employer launched a campaign to reduce the stigma of asking for help.
+Speaker 2: 雇主发起活动，减少求助所带来的污名。
+Speaker 1: The employer launched a campaign to reduce the stigma of asking for help.
+Speaker 2: 场景2：日常生活，她公开谈论心理治疗，以挑战相关污名。
+Speaker 1: She talked openly about therapy to challenge the stigma around it.
+Speaker 2: 她公开谈论心理治疗，以挑战相关污名。
+Speaker 1: She talked openly about therapy to challenge the stigma around it.
+Speaker 2: 场景3：旅行见闻，游客中心培训员工，避免强化社会污名。
+Speaker 1: The visitor centre trains staff to avoid reinforcing social stigma.
+Speaker 2: 游客中心培训员工，避免强化社会污名。
+Speaker 1: The visitor centre trains staff to avoid reinforcing social stigma.
+Speaker 2: 场景4：学校教育，学生们讨论了污名如何让同学孤立。
+Speaker 1: Students discussed how stigma can isolate classmates.
+Speaker 2: 学生们讨论了污名如何让同学孤立。
+Speaker 1: Students discussed how stigma can isolate classmates.
+Speaker 2: 场景5：科技与研究，研究人员研究匿名支持能否减少污名。
+Speaker 1: Researchers studied whether anonymous support could reduce stigma.
+Speaker 2: 研究人员研究匿名支持能否减少污名。
+Speaker 1: Researchers studied whether anonymous support could reduce stigma.
+Speaker 2: 场景6：文化与故事，纪录片探讨了过去附着在某种疾病上的污名。
+Speaker 1: The documentary explores the stigma once attached to a particular illness.
+Speaker 2: 纪录片探讨了过去附着在某种疾病上的污名。
+Speaker 1: The documentary explores the stigma once attached to a particular illness.
+Speaker 2: 场景7：安全与应对，诊所向患者保证，寻求治疗不应蒙受污名。
+Speaker 1: The clinic assured patients that seeking treatment should carry no stigma.
+Speaker 2: 诊所向患者保证，寻求治疗不应蒙受污名。
+Speaker 1: The clinic assured patients that seeking treatment should carry no stigma.
+Speaker 1: "grave"
+Speaker 2: 坟墓；严重的；严肃的。
+Speaker 2: 场景1：TOEIC 商务应用，安全员警告，延迟维修会造成严重风险。
+Speaker 1: The safety officer warned of a grave risk if repairs were delayed.
+Speaker 2: 安全员警告，延迟维修会造成严重风险。
+Speaker 1: The safety officer warned of a grave risk if repairs were delayed.
+Speaker 2: 场景2：日常生活，我们在祖父墓旁放了鲜花。
+Speaker 1: We placed flowers beside our grandfather's grave.
+Speaker 2: 我们在祖父墓旁放了鲜花。
+Speaker 1: We placed flowers beside our grandfather's grave.
+Speaker 2: 场景3：旅行见闻，向导指出了旧教堂旁的一座无名墓。
+Speaker 1: The guide pointed out an unmarked grave near the old church.
+Speaker 2: 向导指出了旧教堂旁的一座无名墓。
+Speaker 1: The guide pointed out an unmarked grave near the old church.
+Speaker 2: 场景4：学校教育，学生们思考了传播私人信息的严重后果。
+Speaker 1: Students considered the grave consequences of spreading private information.
+Speaker 2: 学生们思考了传播私人信息的严重后果。
+Speaker 1: Students considered the grave consequences of spreading private information.
+Speaker 2: 场景5：科技与研究，工程师发现了备用系统的一个严重故障。
+Speaker 1: The engineer found a grave fault in the backup system.
+Speaker 2: 工程师发现了备用系统的一个严重故障。
+Speaker 1: The engineer found a grave fault in the backup system.
+Speaker 2: 场景6：文化与故事，历史学家根据旧记录确认了一位士兵的墓。
+Speaker 1: The historian identified a soldier's grave from old records.
+Speaker 2: 历史学家根据旧记录确认了一位士兵的墓。
+Speaker 1: The historian identified a soldier's grave from old records.
+Speaker 2: 场景7：安全与应对，缺失的安全护栏让游客处于严重危险之中。
+Speaker 1: The missing safety barrier put visitors in grave danger.
+Speaker 2: 缺失的安全护栏让游客处于严重危险之中。
+Speaker 1: The missing safety barrier put visitors in grave danger.
+Speaker 1: "curse"
+Speaker 2: 诅咒；祸害；诅咒；咒骂。
+Speaker 2: 场景1：TOEIC 商务应用，出版社买下了一部关于古老诅咒的小说的版权。
+Speaker 1: The publisher bought the rights to a novel about an ancient curse.
+Speaker 2: 出版社买下了一部关于古老诅咒的小说的版权。
+Speaker 1: The publisher bought the rights to a novel about an ancient curse.
+Speaker 2: 场景2：日常生活，他把锅掉地上时开始咒骂。
+Speaker 1: He began to curse when he dropped the saucepan.
+Speaker 2: 他把锅掉地上时开始咒骂。
+Speaker 1: He began to curse when he dropped the saucepan.
+Speaker 2: 场景3：旅行见闻，向导讲了一个关于废弃城堡诅咒的传说。
+Speaker 1: Our guide told a legend about a curse on the ruined castle.
+Speaker 2: 向导讲了一个关于废弃城堡诅咒的传说。
+Speaker 1: Our guide told a legend about a curse on the ruined castle.
+Speaker 2: 场景4：学校教育，老师要求学生在文章里避免脏话。
+Speaker 1: The teacher asked students to avoid curse words in their essays.
+Speaker 2: 老师要求学生在文章里避免脏话。
+Speaker 1: The teacher asked students to avoid curse words in their essays.
+Speaker 2: 场景5：科技与研究，游戏中，玩家必须通过解谜打破诅咒。
+Speaker 1: In the game, players must break a curse by solving puzzles.
+Speaker 2: 游戏中，玩家必须通过解谜打破诅咒。
+Speaker 1: In the game, players must break a curse by solving puzzles.
+Speaker 2: 场景6：文化与故事，演员在最后一场戏中低声说出诅咒。
+Speaker 1: The actor whispered a curse during the final scene.
+Speaker 2: 演员在最后一场戏中低声说出诅咒。
+Speaker 1: The actor whispered a curse during the final scene.
+Speaker 2: 场景7：安全与应对，司机因延误咒骂了几句，但随后安全地等待着。
+Speaker 1: The driver cursed at the delay but then waited safely.
+Speaker 2: 司机因延误咒骂了几句，但随后安全地等待着。
+Speaker 1: The driver cursed at the delay but then waited safely.
+Speaker 1: "scold"
+Speaker 2: 责骂；训斥。
+Speaker 2: 场景1：TOEIC 商务应用，主管解释了错误，而不是训斥新员工。
+Speaker 1: The supervisor explained the mistake instead of scolding the new employee.
+Speaker 2: 主管解释了错误，而不是训斥新员工。
+Speaker 1: The supervisor explained the mistake instead of scolding the new employee.
+Speaker 2: 场景2：日常生活，她因为儿子没关门而训斥了他。
+Speaker 1: She scolded her son for leaving the gate open.
+Speaker 2: 她因为儿子没关门而训斥了他。
+Speaker 1: She scolded her son for leaving the gate open.
+Speaker 2: 场景3：旅行见闻，向导训斥了跨过护栏的游客。
+Speaker 1: The guide scolded visitors who stepped over the barrier.
+Speaker 2: 向导训斥了跨过护栏的游客。
+Speaker 1: The guide scolded visitors who stepped over the barrier.
+Speaker 2: 场景4：学校教育，我们承认错误时，老师没有责骂我们。
+Speaker 1: The teacher did not scold us when we admitted the error.
+Speaker 2: 我们承认错误时，老师没有责骂我们。
+Speaker 1: The teacher did not scold us when we admitted the error.
+Speaker 2: 场景5：科技与研究，团队复盘了失败的测试，没有责骂个别工程师。
+Speaker 1: The team reviewed the failed test without scolding individual engineers.
+Speaker 2: 团队复盘了失败的测试，没有责骂个别工程师。
+Speaker 1: The team reviewed the failed test without scolding individual engineers.
+Speaker 2: 场景6：文化与故事，戏剧中，姑妈责骂所有迟到的人。
+Speaker 1: In the play, the aunt scolds everyone for being late.
+Speaker 2: 戏剧中，姑妈责骂所有迟到的人。
+Speaker 1: In the play, the aunt scolds everyone for being late.
+Speaker 2: 场景7：安全与应对，教练因队员无视安全信号而训斥他们。
+Speaker 1: The coach scolded the players for ignoring the safety signal.
+Speaker 2: 教练因队员无视安全信号而训斥他们。
+Speaker 1: The coach scolded the players for ignoring the safety signal.
+Speaker 1: "torture"
+Speaker 2: 酷刑；折磨；拷打；折磨。
+Speaker 2: 场景1：TOEIC 商务应用，公司禁止供应商使用强迫劳动或酷刑。
+Speaker 1: The company prohibits suppliers from using forced labour or torture.
+Speaker 2: 公司禁止供应商使用强迫劳动或酷刑。
+Speaker 1: The company prohibits suppliers from using forced labour or torture.
+Speaker 2: 场景2：日常生活，等待走失的猫回来让人觉得很煎熬。
+Speaker 1: Waiting for the missing cat's return felt like torture.
+Speaker 2: 等待走失的猫回来让人觉得很煎熬。
+Speaker 1: Waiting for the missing cat's return felt like torture.
+Speaker 2: 场景3：旅行见闻，纪念馆解释了为什么绝不能接受酷刑。
+Speaker 1: The memorial explains why torture must never be accepted.
+Speaker 2: 纪念馆解释了为什么绝不能接受酷刑。
+Speaker 1: The memorial explains why torture must never be accepted.
+Speaker 2: 场景4：学校教育，学生们学习了国际社会禁止酷刑的努力。
+Speaker 1: Students learned about international efforts to prohibit torture.
+Speaker 2: 学生们学习了国际社会禁止酷刑的努力。
+Speaker 1: Students learned about international efforts to prohibit torture.
+Speaker 2: 场景5：科技与研究，丢失原始数据后，那位研究人员被疑虑折磨。
+Speaker 1: The researcher was tortured by doubt after losing the original data.
+Speaker 2: 丢失原始数据后，那位研究人员被疑虑折磨。
+Speaker 1: The researcher was tortured by doubt after losing the original data.
+Speaker 2: 场景6：文化与故事，小说讲述了一位酷刑幸存囚犯后来寻求正义的故事。
+Speaker 1: The novel follows a prisoner who survives torture and later seeks justice.
+Speaker 2: 小说讲述了一位酷刑幸存囚犯后来寻求正义的故事。
+Speaker 1: The novel follows a prisoner who survives torture and later seeks justice.
+Speaker 2: 场景7：安全与应对，医生听取了一位饱受持续失眠折磨的患者的情况。
+Speaker 1: The doctor listened to a patient tortured by persistent insomnia.
+Speaker 2: 医生听取了一位饱受持续失眠折磨的患者的情况。
+Speaker 1: The doctor listened to a patient tortured by persistent insomnia.
+Speaker 1: "gigantic"
+Speaker 2: 巨大的；庞大的。
+Speaker 2: 场景1：TOEIC 商务应用，承包商为庞大的仓库项目投了标。
+Speaker 1: The contractor submitted a bid for the gigantic warehouse project.
+Speaker 2: 承包商为庞大的仓库项目投了标。
+Speaker 1: The contractor submitted a bid for the gigantic warehouse project.
+Speaker 2: 场景2：日常生活，搬走所有那些箱子看起来是项庞大的任务。
+Speaker 1: Removing all those boxes seemed like a gigantic task.
+Speaker 2: 搬走所有那些箱子看起来是项庞大的任务。
+Speaker 1: Removing all those boxes seemed like a gigantic task.
+Speaker 2: 场景3：旅行见闻，我们从渡轮上看见了一座巨大的雕像。
+Speaker 1: We saw a gigantic statue from the ferry.
+Speaker 2: 我们从渡轮上看见了一座巨大的雕像。
+Speaker 1: We saw a gigantic statue from the ferry.
+Speaker 2: 场景4：学校教育，孩子们搭了一个巨大的纸板鲸鱼模型。
+Speaker 1: The children built a gigantic cardboard model of a whale.
+Speaker 2: 孩子们搭了一个巨大的纸板鲸鱼模型。
+Speaker 1: The children built a gigantic cardboard model of a whale.
+Speaker 2: 场景5：科技与研究，望远镜揭示了一片巨大的气体云。
+Speaker 1: The telescope revealed a gigantic cloud of gas.
+Speaker 2: 望远镜揭示了一片巨大的气体云。
+Speaker 1: The telescope revealed a gigantic cloud of gas.
+Speaker 2: 场景6：文化与故事，影片以一艘巨轮进入港口的画面开场。
+Speaker 1: The film opens with a gigantic ship entering the harbour.
+Speaker 2: 影片以一艘巨轮进入港口的画面开场。
+Speaker 1: The film opens with a gigantic ship entering the harbour.
+Speaker 2: 场景7：安全与应对，工人让围观者远离正在倒下的巨树。
+Speaker 1: Workers kept spectators away from the gigantic falling tree.
+Speaker 2: 工人让围观者远离正在倒下的巨树。
+Speaker 1: Workers kept spectators away from the gigantic falling tree.
+Speaker 1: "fruitful"
+Speaker 2: 富有成果的；有成效的。
+Speaker 2: 场景1：TOEIC 商务应用，供应商称谈判富有成果。
+Speaker 1: The suppliers described the negotiations as fruitful.
+Speaker 2: 供应商称谈判富有成果。
+Speaker 1: The suppliers described the negotiations as fruitful.
+Speaker 2: 场景2：日常生活，我们就分担家务进行了一次有成效的谈话。
+Speaker 1: We had a fruitful conversation about sharing household tasks.
+Speaker 2: 我们就分担家务进行了一次有成效的谈话。
+Speaker 1: We had a fruitful conversation about sharing household tasks.
+Speaker 2: 场景3：旅行见闻，我们对当地档案馆的参访出乎意料地收获颇丰。
+Speaker 1: Our visit to the local archive proved surprisingly fruitful.
+Speaker 2: 我们对当地档案馆的参访出乎意料地收获颇丰。
+Speaker 1: Our visit to the local archive proved surprisingly fruitful.
+Speaker 2: 场景4：学校教育，老师建议用更有成效的方法处理这个问题。
+Speaker 1: The teacher suggested a more fruitful approach to the problem.
+Speaker 2: 老师建议用更有成效的方法处理这个问题。
+Speaker 1: The teacher suggested a more fruitful approach to the problem.
+Speaker 2: 场景5：科技与研究，这次合作催生了几个富有成果的研究方向。
+Speaker 1: The collaboration produced several fruitful lines of research.
+Speaker 2: 这次合作催生了几个富有成果的研究方向。
+Speaker 1: The collaboration produced several fruitful lines of research.
+Speaker 2: 场景6：文化与故事，作家称那些年是她创作最丰硕的时期。
+Speaker 1: The writer called those years her most fruitful period.
+Speaker 2: 作家称那些年是她创作最丰硕的时期。
+Speaker 1: The writer called those years her most fruitful period.
+Speaker 2: 场景7：安全与应对，冷静讨论比互相指责更有成效。
+Speaker 1: A calm discussion was more fruitful than assigning blame.
+Speaker 2: 冷静讨论比互相指责更有成效。
+Speaker 1: A calm discussion was more fruitful than assigning blame.
+Speaker 1: "heap"
+Speaker 2: 一堆；大量；堆积；大量给予。
+Speaker 2: 场景1：TOEIC 商务应用，有一堆发票正等着审批。
+Speaker 1: There was a heap of invoices waiting for approval.
+Speaker 2: 有一堆发票正等着审批。
+Speaker 1: There was a heap of invoices waiting for approval.
+Speaker 2: 场景2：日常生活，他把干净衣服堆在床上。
+Speaker 1: He heaped the clean clothes on the bed.
+Speaker 2: 他把干净衣服堆在床上。
+Speaker 1: He heaped the clean clothes on the bed.
+Speaker 2: 场景3：旅行见闻，我们在港口旁发现了一堆旧渔网。
+Speaker 1: We found a heap of old fishing nets beside the harbour.
+Speaker 2: 我们在港口旁发现了一堆旧渔网。
+Speaker 1: We found a heap of old fishing nets beside the harbour.
+Speaker 2: 场景4：学校教育，学生们整理了一堆捐赠的书。
+Speaker 1: The students sorted a heap of donated books.
+Speaker 2: 学生们整理了一堆捐赠的书。
+Speaker 1: The students sorted a heap of donated books.
+Speaker 2: 场景5：科技与研究，机器把废金属聚成一堆。
+Speaker 1: The machine gathered scrap metal into a heap.
+Speaker 2: 机器把废金属聚成一堆。
+Speaker 1: The machine gathered scrap metal into a heap.
+Speaker 2: 场景6：文化与故事，评论者对年轻演员的表演大加赞赏。
+Speaker 1: Reviewers heaped praise on the young actor's performance.
+Speaker 2: 评论者对年轻演员的表演大加赞赏。
+Speaker 1: Reviewers heaped praise on the young actor's performance.
+Speaker 2: 场景7：安全与应对，志愿者清除了路上的一堆树枝。
+Speaker 1: Volunteers cleared a heap of branches from the road.
+Speaker 2: 志愿者清除了路上的一堆树枝。
+Speaker 1: Volunteers cleared a heap of branches from the road.
+Speaker 1: "blur"
+Speaker 2: 模糊；模糊的影像；使模糊；混淆。
+Speaker 2: 场景1：TOEIC 商务应用，远程会议可能模糊工作和家庭的界限。
+Speaker 1: Remote meetings can blur the boundary between work and home.
+Speaker 2: 远程会议可能模糊工作和家庭的界限。
+Speaker 1: Remote meetings can blur the boundary between work and home.
+Speaker 2: 场景2：日常生活，我的眼镜起雾了，一切都变得模糊。
+Speaker 1: My glasses fogged up and turned everything into a blur.
+Speaker 2: 我的眼镜起雾了，一切都变得模糊。
+Speaker 1: My glasses fogged up and turned everything into a blur.
+Speaker 2: 场景3：旅行见闻，驶过的火车在我的照片里是一片模糊的影像。
+Speaker 1: The passing train was a blur in my photograph.
+Speaker 2: 驶过的火车在我的照片里是一片模糊的影像。
+Speaker 1: The passing train was a blur in my photograph.
+Speaker 2: 场景4：学校教育，老师提醒，措辞不慎会模糊这种区别。
+Speaker 1: The teacher warned that careless wording could blur the distinction.
+Speaker 2: 老师提醒，措辞不慎会模糊这种区别。
+Speaker 1: The teacher warned that careless wording could blur the distinction.
+Speaker 2: 场景5：科技与研究，软件可以模糊人脸来保护隐私。
+Speaker 1: The software can blur faces to protect privacy.
+Speaker 2: 软件可以模糊人脸来保护隐私。
+Speaker 1: The software can blur faces to protect privacy.
+Speaker 2: 场景6：文化与故事，画家模糊了地平线，以营造雾气氛围。
+Speaker 1: The painter blurred the horizon to create a misty atmosphere.
+Speaker 2: 画家模糊了地平线，以营造雾气氛围。
+Speaker 1: The painter blurred the horizon to create a misty atmosphere.
+Speaker 2: 场景7：安全与应对，大雨使司机看不清道路。
+Speaker 1: Heavy rain blurred the driver's view of the road.
+Speaker 2: 大雨使司机看不清道路。
+Speaker 1: Heavy rain blurred the driver's view of the road.
+Speaker 1: "dim"
+Speaker 2: 昏暗的；微弱的；变暗；使黯淡。
+Speaker 2: 场景1：TOEIC 商务应用，技术员在演示前调暗了会议室灯光。
+Speaker 1: The technician dimmed the conference-room lights before the presentation.
+Speaker 2: 技术员在演示前调暗了会议室灯光。
+Speaker 1: The technician dimmed the conference-room lights before the presentation.
+Speaker 2: 场景2：日常生活，走廊里只有一盏昏暗的灯。
+Speaker 1: Only a dim lamp lit the hallway.
+Speaker 2: 走廊里只有一盏昏暗的灯。
+Speaker 1: Only a dim lamp lit the hallway.
+Speaker 2: 场景3：旅行见闻，我们在昏暗的车厢里找到了座位。
+Speaker 1: We found our seats in the dim carriage.
+Speaker 2: 我们在昏暗的车厢里找到了座位。
+Speaker 1: We found our seats in the dim carriage.
+Speaker 2: 场景4：学校教育，老师调暗灯光来展示投影图像。
+Speaker 1: The teacher dimmed the lights to show the projected image.
+Speaker 2: 老师调暗灯光来展示投影图像。
+Speaker 1: The teacher dimmed the lights to show the projected image.
+Speaker 2: 场景5：科技与研究，电量低时，屏幕会自动变暗。
+Speaker 1: The screen automatically dims when the battery is low.
+Speaker 2: 电量低时，屏幕会自动变暗。
+Speaker 1: The screen automatically dims when the battery is low.
+Speaker 2: 场景6：文化与故事，最后一场开始时，舞台变暗了。
+Speaker 1: The stage grew dim as the final scene began.
+Speaker 2: 最后一场开始时，舞台变暗了。
+Speaker 1: The stage grew dim as the final scene began.
+Speaker 2: 场景7：安全与应对，我们循着微弱的应急灯光走向出口。
+Speaker 1: We followed a dim emergency light toward the exit.
+Speaker 2: 我们循着微弱的应急灯光走向出口。
+Speaker 1: We followed a dim emergency light toward the exit.
+Speaker 1: "utter"
+Speaker 2: 说；发出（声音）；完全的；十足的。
+Speaker 2: 场景1：TOEIC 商务应用，由于产品从未正常工作，这次发布彻底失败了。
+Speaker 1: The launch was an utter failure because the product never worked.
+Speaker 2: 由于产品从未正常工作，这次发布彻底失败了。
+Speaker 1: The launch was an utter failure because the product never worked.
+Speaker 2: 场景2：日常生活，她惊讶得一句话也说不出来。
+Speaker 1: She was too surprised to utter a word.
+Speaker 2: 她惊讶得一句话也说不出来。
+Speaker 1: She was too surprised to utter a word.
+Speaker 2: 场景3：旅行见闻，丢失的行李箱在车站引发了完全的混乱。
+Speaker 1: The lost suitcase caused utter confusion at the station.
+Speaker 2: 丢失的行李箱在车站引发了完全的混乱。
+Speaker 1: The lost suitcase caused utter confusion at the station.
+Speaker 2: 场景4：学校教育，老师要求我们倾听演讲者说出的每一个字。
+Speaker 1: The teacher asked us to listen to every word the speaker uttered.
+Speaker 2: 老师要求我们倾听演讲者说出的每一个字。
+Speaker 1: The teacher asked us to listen to every word the speaker uttered.
+Speaker 2: 场景5：科技与研究，科学家称第一次测试是场彻底的灾难。
+Speaker 1: The scientist described the first test as an utter disaster.
+Speaker 2: 科学家称第一次测试是场彻底的灾难。
+Speaker 1: The scientist described the first test as an utter disaster.
+Speaker 2: 场景6：文化与故事，演员低声说出了最后一句台词。
+Speaker 1: The actor uttered the final line in a whisper.
+Speaker 2: 演员低声说出了最后一句台词。
+Speaker 1: The actor uttered the final line in a whisper.
+Speaker 2: 场景7：安全与应对，警报停止后，四周完全寂静。
+Speaker 1: After the alarm stopped, there was utter silence.
+Speaker 2: 警报停止后，四周完全寂静。
+Speaker 1: After the alarm stopped, there was utter silence.
+Speaker 1: "harsh"
+Speaker 2: 严厉的；恶劣的；刺耳的；粗糙刺激的。
+Speaker 2: 场景1：TOEIC 商务应用，经理缓和了拒绝信中的严厉措辞。
+Speaker 1: The manager softened the harsh wording in the rejection letter.
+Speaker 2: 经理缓和了拒绝信中的严厉措辞。
+Speaker 1: The manager softened the harsh wording in the rejection letter.
+Speaker 2: 场景2：日常生活，镜子上方刺眼的灯光让我的眼睛不舒服。
+Speaker 1: The harsh light above the mirror hurt my eyes.
+Speaker 2: 镜子上方刺眼的灯光让我的眼睛不舒服。
+Speaker 1: The harsh light above the mirror hurt my eyes.
+Speaker 2: 场景3：旅行见闻，向导提醒我们山里天气恶劣。
+Speaker 1: The guide warned us about the harsh weather in the mountains.
+Speaker 2: 向导提醒我们山里天气恶劣。
+Speaker 1: The guide warned us about the harsh weather in the mountains.
+Speaker 2: 场景4：学校教育，老师提出了有用的建议，而非严厉批评。
+Speaker 1: The teacher offered useful suggestions rather than harsh criticism.
+Speaker 2: 老师提出了有用的建议，而非严厉批评。
+Speaker 1: The teacher offered useful suggestions rather than harsh criticism.
+Speaker 2: 场景5：科技与研究，这种材料在恶劣条件下测试时开裂了。
+Speaker 1: The material cracked during tests under harsh conditions.
+Speaker 2: 这种材料在恶劣条件下测试时开裂了。
+Speaker 1: The material cracked during tests under harsh conditions.
+Speaker 2: 场景6：文化与故事，评论称那位歌手的声音刺耳。
+Speaker 1: The review described the singer's voice as harsh.
+Speaker 2: 评论称那位歌手的声音刺耳。
+Speaker 1: The review described the singer's voice as harsh.
+Speaker 2: 场景7：安全与应对，我们把幼苗移进室内，以免受到强风伤害。
+Speaker 1: We moved the seedlings indoors to protect them from the harsh wind.
+Speaker 2: 我们把幼苗移进室内，以免受到强风伤害。
+Speaker 1: We moved the seedlings indoors to protect them from the harsh wind.
+Speaker 1: "triumph"
+Speaker 2: 胜利；巨大成功；获胜；成功。
+Speaker 2: 场景1：TOEIC 商务应用，赢得合同是这家小企业的一次巨大成功。
+Speaker 1: Winning the contract was a triumph for the small business.
+Speaker 2: 赢得合同是这家小企业的一次巨大成功。
+Speaker 1: Winning the contract was a triumph for the small business.
+Speaker 2: 场景2：日常生活，完成漫长的维修让人感觉是一次个人胜利。
+Speaker 1: Finishing the long repair felt like a personal triumph.
+Speaker 2: 完成漫长的维修让人感觉是一次个人胜利。
+Speaker 1: Finishing the long repair felt like a personal triumph.
+Speaker 2: 场景3：旅行见闻，登山者战胜疲惫，到达了避难所。
+Speaker 1: The climbers triumphed over exhaustion and reached the shelter.
+Speaker 2: 登山者战胜疲惫，到达了避难所。
+Speaker 1: The climbers triumphed over exhaustion and reached the shelter.
+Speaker 2: 场景4：学校教育，学生们庆祝了科学比赛的胜利。
+Speaker 1: The pupils celebrated their triumph in the science competition.
+Speaker 2: 学生们庆祝了科学比赛的胜利。
+Speaker 1: The pupils celebrated their triumph in the science competition.
+Speaker 2: 场景5：科技与研究，团队在测试中战胜了技术难题。
+Speaker 1: The team triumphed over the technical problems during testing.
+Speaker 2: 团队在测试中战胜了技术难题。
+Speaker 1: The team triumphed over the technical problems during testing.
+Speaker 2: 场景6：文化与故事，纪录片把救援描述为合作的一次胜利。
+Speaker 1: The documentary presents the rescue as a triumph of cooperation.
+Speaker 2: 纪录片把救援描述为合作的一次胜利。
+Speaker 1: The documentary presents the rescue as a triumph of cooperation.
+Speaker 2: 场景7：安全与应对，这次恢复是战胜严重困境的一次胜利。
+Speaker 1: The recovery was a triumph over severe hardship.
+Speaker 2: 这次恢复是战胜严重困境的一次胜利。
+Speaker 1: The recovery was a triumph over severe hardship.
+Speaker 1: "miserable"
+Speaker 2: 痛苦的；悲惨的；糟糕的；少得可怜的。
+Speaker 2: 场景1：TOEIC 商务应用，公司给出的补偿少得可怜。
+Speaker 1: The firm offered a miserable amount of compensation.
+Speaker 2: 公司给出的补偿少得可怜。
+Speaker 1: The firm offered a miserable amount of compensation.
+Speaker 2: 场景2：日常生活，重感冒让我整个周末都很难受。
+Speaker 1: A bad cold made me feel miserable all weekend.
+Speaker 2: 重感冒让我整个周末都很难受。
+Speaker 1: A bad cold made me feel miserable all weekend.
+Speaker 2: 场景3：旅行见闻，我们在又冷又湿的帐篷里度过了糟糕的一夜。
+Speaker 1: We spent a miserable night in a cold, wet tent.
+Speaker 2: 我们在又冷又湿的帐篷里度过了糟糕的一夜。
+Speaker 1: We spent a miserable night in a cold, wet tent.
+Speaker 2: 场景4：学校教育，那位学生丢了笔记本后很难过。
+Speaker 1: The student felt miserable after losing her notebook.
+Speaker 2: 那位学生丢了笔记本后很难过。
+Speaker 1: The student felt miserable after losing her notebook.
+Speaker 2: 场景5：科技与研究，数月的数据消失后，那位研究人员非常痛苦。
+Speaker 1: The researcher was miserable when months of data disappeared.
+Speaker 2: 数月的数据消失后，那位研究人员非常痛苦。
+Speaker 1: The researcher was miserable when months of data disappeared.
+Speaker 2: 场景6：文化与故事，小说描述了旧城区悲惨的生活条件。
+Speaker 1: The novel describes the miserable living conditions in the old district.
+Speaker 2: 小说描述了旧城区悲惨的生活条件。
+Speaker 1: The novel describes the miserable living conditions in the old district.
+Speaker 2: 场景7：安全与应对，志愿者给因风暴而受苦的人送来了热饭。
+Speaker 1: Volunteers brought warm food to people made miserable by the storm.
+Speaker 2: 志愿者给因风暴而受苦的人送来了热饭。
+Speaker 1: Volunteers brought warm food to people made miserable by the storm.
+Speaker 1: "rack"
+Speaker 2: 架子；搁架；使痛苦；折磨。
+Speaker 2: 场景1：TOEIC 商务应用，仓库在装卸区旁安装了新的储物架。
+Speaker 1: The warehouse installed new storage racks beside the loading area.
+Speaker 2: 仓库在装卸区旁安装了新的储物架。
+Speaker 1: The warehouse installed new storage racks beside the loading area.
+Speaker 2: 场景2：日常生活，我把湿盘子放到了沥水架上。
+Speaker 1: I put the wet plates on the drying rack.
+Speaker 2: 我把湿盘子放到了沥水架上。
+Speaker 1: I put the wet plates on the drying rack.
+Speaker 2: 场景3：旅行见闻，酒店每个房间都有一个行李架。
+Speaker 1: The hotel has a luggage rack in every room.
+Speaker 2: 酒店每个房间都有一个行李架。
+Speaker 1: The hotel has a luggage rack in every room.
+Speaker 2: 场景4：学校教育，学生们把自行车停在教室外的车架里。
+Speaker 1: Students left their bicycles in the rack outside the classroom.
+Speaker 2: 学生们把自行车停在教室外的车架里。
+Speaker 1: Students left their bicycles in the rack outside the classroom.
+Speaker 2: 场景5：科技与研究，技术员把服务器装进了金属机架。
+Speaker 1: The technician mounted the server in a metal rack.
+Speaker 2: 技术员把服务器装进了金属机架。
+Speaker 1: The technician mounted the server in a metal rack.
+Speaker 2: 场景6：文化与故事，小说中，那位目击者饱受内疚折磨。
+Speaker 1: In the novel, the witness is racked with guilt.
+Speaker 2: 小说中，那位目击者饱受内疚折磨。
+Speaker 1: In the novel, the witness is racked with guilt.
+Speaker 2: 场景7：安全与应对，她绞尽脑汁回忆紧急联系人的号码。
+Speaker 1: She racked her brains to remember the emergency contact number.
+Speaker 2: 她绞尽脑汁回忆紧急联系人的号码。
+Speaker 1: She racked her brains to remember the emergency contact number.
+Speaker 1: "tragedy"
+Speaker 2: 悲剧；惨剧。
+Speaker 2: 场景1：TOEIC 商务应用，保险公司审查了公司在悲剧后如何支持员工。
+Speaker 1: The insurer reviewed how the company supported workers after the tragedy.
+Speaker 2: 保险公司审查了公司在悲剧后如何支持员工。
+Speaker 1: The insurer reviewed how the company supported workers after the tragedy.
+Speaker 2: 场景2：日常生活，发生个人悲剧后，邻居给那家人送饭。
+Speaker 1: Neighbours brought meals to the family after the personal tragedy.
+Speaker 2: 发生个人悲剧后，邻居给那家人送饭。
+Speaker 1: Neighbours brought meals to the family after the personal tragedy.
+Speaker 2: 场景3：旅行见闻，纪念碑记录了一场改变沿海小镇的惨剧。
+Speaker 1: The memorial records a tragedy that changed the coastal town.
+Speaker 2: 纪念碑记录了一场改变沿海小镇的惨剧。
+Speaker 1: The memorial records a tragedy that changed the coastal town.
+Speaker 2: 场景4：学校教育，学生们讨论了喜剧和悲剧的区别。
+Speaker 1: Students discussed the difference between comedy and tragedy.
+Speaker 2: 学生们讨论了喜剧和悲剧的区别。
+Speaker 1: Students discussed the difference between comedy and tragedy.
+Speaker 2: 场景5：科技与研究，工程师研究了故障，以帮助防止另一场惨剧。
+Speaker 1: Engineers studied the failure to help prevent another tragedy.
+Speaker 2: 工程师研究了故障，以帮助防止另一场惨剧。
+Speaker 1: Engineers studied the failure to help prevent another tragedy.
+Speaker 2: 场景6：文化与故事，这是一部关于野心与背叛的悲剧。
+Speaker 1: The play is a tragedy about ambition and betrayal.
+Speaker 2: 这是一部关于野心与背叛的悲剧。
+Speaker 1: The play is a tragedy about ambition and betrayal.
+Speaker 2: 场景7：安全与应对，安装新的安全护栏是为了防止类似的惨剧。
+Speaker 1: The new safety barrier was installed to prevent a similar tragedy.
+Speaker 2: 安装新的安全护栏是为了防止类似的惨剧。
+Speaker 1: The new safety barrier was installed to prevent a similar tragedy.

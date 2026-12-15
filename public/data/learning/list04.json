@@ -1,0 +1,3295 @@
+{
+  "schemaVersion": 1,
+  "listId": "list04",
+  "reviewed": true,
+  "roots": [
+    {
+      "wordId": "v000151",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "infant",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，婴儿；幼儿。整词与 infancy 婴儿期并记。相关词 newborn 是新生儿，toddler 是刚学走路的幼儿。把婴儿期与更细的年龄称呼区分，也能理解 in its infancy 指事物还在起步阶段。 常用搭配：infant mortality（婴儿死亡率）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000152",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "ancestor",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，祖先；祖宗。整体跟 ancestry 血统或祖先谱系、ancestral 祖先的联记。descendant 是后代，方向正好相反。想象家谱往上找祖辈、往下找子孙来记。 常用搭配：common ancestor（共同祖先）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000153",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "extinguish",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "动词，扑灭；熄灭。表示灭掉火、灯或光，extinguisher 是灭火器或熄灭装置，extinguished 是已经熄灭的。联想把燃烧的蜡烛罩住，火苗没了，只剩一点烟。 常用搭配：extinguish a fire（扑灭火灾）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000154",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "heir",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，继承人；后嗣。字母 h 在常见发音里不读，与 air 同音。相关词 heiress 是女继承人，inherit 是继承。想象有人被指定接手家族遗产，注意 heir 是接受者。 常用搭配：heir to（……的继承人）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000155",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "vanish",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "动词，消失；突然不见。指突然或完全不见，vanishing point 是消失点，disappear 是一般的消失。想象远处的小船逐渐被雾吞没，回头再看已经没有踪影。 常用搭配：vanish without a trace（消失得无影无踪）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000156",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "scout",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，侦察员；童子军；物色人才者。指先去观察寻找。名词是先遣侦察者或物色人才的人，动词是实际出去查看、物色。相关词 scouting 是侦察或童军活动，scout out 是勘察找到。 常用搭配：talent scout（星探；人才物色者）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000157",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "scout",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "侦察；物色。scout for talent 表示物色人才。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000158",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "boredom",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，无聊；厌倦。构词为 bore + -dom，bore 在这里表示使人厌烦，-dom 构成表示状态的名词。bored 是感到无聊的，boring 是令人无聊的。out of boredom 表示因为无聊。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000159",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "tame",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "形容词，驯服的；温顺的。核心是使野性或强烈势头受控制。形容词描述已温顺的结果，动词描述驯服或抑制的过程。untamed 表示未驯服，tamer 可指驯兽者。把野生动物与通胀比喻分开记。 常用搭配：tame animal（驯养动物）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000160",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "tame",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "驯服；控制。tame inflation 表示控制通货膨胀。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000161",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "tedious",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "形容词，冗长乏味的；繁琐的。tedium 是无聊乏味，tedious 用来形容冗长乏味的事。相关词 repetitive 是重复的，monotonous 是单调的。想象一遍遍核对表格，时间被拉得很长。 常用搭配：tedious task（繁琐任务）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000162",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "supreme",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "形容词，最高的；至高无上的。整词与 supremacy 至高地位并记。superior 是较优越的，不必是最高一级；supreme 强调最上层。想象位于各级法院最上面的最高法院。 常用搭配：supreme authority（最高权力）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000163",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "coronary",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "形容词，冠状动脉的。与拉丁语 corona（冠）有关，可联想环绕心脏的冠状血管。coronary artery 是冠状动脉，coronary heart disease 是冠心病。a coronary 在非正式英语中可指心脏病发作。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000164",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "coronary",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "冠状动脉疾病；心脏病发作（非正式）。suffer a coronary 表示突发心脏病。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000165",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "decisive",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "形容词，决定性的；果断的。和 decide 决定、decision 决定或决心一起学。decisive 可表示足以决定结果，也可形容处事果断。想象比赛关键一球改变结果和负责人立即做决定，两者都与“决定”相连。 常用搭配：decisive action（果断行动）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000166",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "ash",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，灰；灰烬。按两个同形的整词义项区分：一种是剩下的灰或火山灰，另一种是白蜡树。相关表达 ashes 常指灰烬或骨灰，ash wood 是白蜡木。画面一个偏粉末，一个是活树。 常用搭配：volcanic ash（火山灰）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000167",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "ash",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "白蜡树。ash tree 表示白蜡树。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000168",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "mop",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，拖把。整词的名词指拖把，动词指拖地或擦去液体。mop up 表示擦干、收拾残局，mopping 是清洁动作。想象先拿起工具，再动手拖地。 常用搭配：floor mop（拖把）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000169",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "mop",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "拖地；擦拭。mop the floor 表示拖地。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000170",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "petty",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "形容词，琐碎的；小气的。整词可用“盯着不值一提的小事”联想，引申为小气或琐碎。pettiness 是小气或琐碎，trivial 是不重要。注意 petty cash 指零用现金，不带人物评价。 常用搭配：petty argument（琐碎争吵）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000171",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "trifle",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，小事；琐事。名词指不值一提的小东西，动词搭配 with 可指不认真对待或戏弄。trifling 是微不足道的，trivial 是接近的意思。用“只把它当成一件小事”串起名词和动词。 常用搭配：a mere trifle（区区小事）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000172",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "trifle",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "轻视；戏弄。trifle with 表示轻视；玩弄……。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000173",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "vacuum",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，真空。核心是缺少物质的空间；日常 vacuum cleaner 利用压差吸尘，口语可省为 vacuum，动词则表示操作吸尘器。相关表达 vacuum-packed 指真空包装的。语境区分物理状态和家务动作。 常用搭配：in a vacuum（在真空中；脱离实际地）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000174",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "vacuum",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "真空吸尘器。vacuum cleaner 表示吸尘器。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000175",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "vacuum",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "用吸尘器清扫。vacuum the carpet 表示用吸尘器清理地毯。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000176",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "soak",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "动词，浸泡；浸湿。整词抓住液体长时间接触、渗进去的画面。soaked 是湿透的，soaking 是浸泡或很湿的。想象把毛巾放入水盆或人坐进浴缸，区分动作与一次浸泡。 常用搭配：soak in water（浸泡在水中）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000177",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "soak",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "浸泡。have a soak 表示泡澡。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000178",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "chew",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "动词，咀嚼。先指用牙齿把食物嚼碎。chewing gum 是口香糖，chewy 是有嚼劲的。chew over 还可以形容反复思考，用咀嚼的反复动作当联想。 常用搭配：chew thoroughly（充分咀嚼）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000179",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "axe",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，斧头。名词是砍东西的斧头，美式也可写 ax；动词可指砍掉项目或岗位。相关词 axeman 是持斧者，chop 是砍切动作。把预算项目被划掉当作比喻联想。 常用搭配：chop with an axe（用斧头砍）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000180",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "axe",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "取消；裁减（非正式）。axe a project 表示取消项目。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000181",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "barrel",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，桶；大木桶。名词用圆筒容器的画面记，也可作石油计量单位；动词指以很大势头快速前进。barrel-shaped 是桶形的，cask 是类似的桶。不要用容器义直译动作。 常用搭配：a barrel of oil（一桶石油）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000182",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "barrel",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "高速冲；飞奔。barrel down 表示高速冲下……。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000183",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "blade",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，刀刃；叶片。用薄而突出的形状记，刀刃、机器叶片和一片草叶都可称 blade。相关词 razor blade 是刀片，fan blade 是风扇叶片。刀刃和叶片不是每次都必须锋利。 常用搭配：sharp blade（锋利刀刃）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000184",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "bolt",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，螺栓。nuts and bolts 是螺母和螺栓，tighten a bolt 是拧紧螺栓。bolt 作动词还可表示突然冲出去。bolt upright 表示笔直地、直挺挺地，sit bolt upright 是坐得笔直。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000185",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "bolt",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "突然逃跑；猛冲。bolt from 表示从……突然逃走。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000186",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "glue",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，胶水；粘合剂。名词是胶，动词是用胶粘在一起。glued 是粘住的，也可比喻目不转睛，如 glued to the screen；adhesive 是粘合剂。想象一边是瓶装胶水，一边是动作。 常用搭配：strong glue（强力胶）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000187",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "glue",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "粘合。glue together 表示粘在一起。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000188",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "grind",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "动词，磨碎；研磨。整词先记压着反复磨，过去式和过去分词通常是 ground。grinder 是研磨机，grinding 是研磨；daily grind 比喻日复一日的辛苦。用咖啡磨的声音串联实义和比喻。 常用搭配：grind coffee beans（研磨咖啡豆）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000189",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "grind",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "磨损；摩擦。grind against 表示与……摩擦。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000190",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "grind",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "苦差事；单调繁重的工作。daily grind 表示日常苦差事。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000191",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "harness",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，挽具；安全带。先想使拉力受控的挽具或让人安全固定的带具；动词 harness 表示控制并利用力量。相关词 safety harness 是安全带，utilize 是利用。把牵引和利用能源当成记忆桥梁。 常用搭配：safety harness（安全带）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000192",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "harness",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "利用；驾驭。harness energy 表示利用能源。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000193",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "spade",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，铁锹；铲子。spade 常指挖土或翻土用的铲；shovel 可偏向搬运散料的铲，日常有重叠。相关词 spadeful 是一铲的量，也可注意扑克牌的 spades 是黑桃。 常用搭配：dig with a spade（用铁锹挖）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000194",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "mould",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，霉；霉菌（英式拼写）。英式拼写 mould，美式常写 mold。霉菌和模具要按搭配区分；动词 mould 指像使用模具一样赋形。相关词 mouldy 是发霉的，moulding 是成型或装饰线条。 常用搭配：mould growth（霉菌生长）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000195",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "mould",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "模具（英式拼写）。pour into a mould 表示倒入模具。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000196",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "mould",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "塑造；使成形。mould into shape 表示塑造成形。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000197",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "render",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "动词，使成为；致使。render + 宾语 + 形容词表示使某人或某物处于某种状态，如 render useless，使变得无用。render assistance 表示提供帮助；图形处理中的 rendering 表示渲染。通过句型和搭配区分这些用法。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000198",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "render",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "提供；给予。render assistance 表示提供帮助。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000199",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "render",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "渲染（计算机图形）。render an image 表示渲染图像。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000200",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "loophole",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，漏洞；法律空子。历史上指供射箭等使用的狭窄孔口，来自表示狭孔的中古英语 loupe 与 hole。后来比喻规则中可供规避的漏洞。exploit a loophole 是钻漏洞，close a loophole 是堵住漏洞。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "list04-dialogue",
+      "title": "The Science Hall Rescue / 科学展厅抢修",
+      "setting": "Alex 是展厅工程师，Sara 是社区科学展策展人。开幕前一场小火和设备故障打乱了计划，他们要保护展品、修复设备并守住安全底线。",
+      "characters": [
+        {
+          "speaker": "1",
+          "name": "Alex",
+          "role": "展厅工程师"
+        },
+        {
+          "speaker": "2",
+          "name": "Sara",
+          "role": "科学展策展人"
+        }
+      ],
+      "lines": [
+        {
+          "id": "list04-scene01-line00",
+          "speaker": "1",
+          "en": "Our first display compares two species that share an ancestor. The next explains how medical advances help an infant survive.",
+          "zh": "第一个展项比较拥有共同祖先的两个物种，下一个则解释医疗进步如何帮助婴儿存活。",
+          "wordIds": [
+            "v000151",
+            "v000152"
+          ],
+          "scene": "From ancestors to modern care / 从祖先到现代医疗"
+        },
+        {
+          "id": "list04-scene01-line01",
+          "speaker": "2",
+          "en": "The coronary exhibit shows the arteries around the heart. Yesterday a visitor suffering a coronary needed help at the entrance.",
+          "zh": "冠状动脉展项展示心脏周围的血管。昨天入口处还有一位心脏病发作的来访者需要帮助。",
+          "wordIds": [
+            "v000163",
+            "v000164"
+          ],
+          "scene": "From ancestors to modern care / 从祖先到现代医疗"
+        },
+        {
+          "id": "list04-scene01-line02",
+          "speaker": "1",
+          "en": "Then our decisive action today should be to check the emergency equipment before any visitors arrive.",
+          "zh": "那我们今天应该果断采取行动，在来访者抵达前检查应急设备。",
+          "wordIds": [
+            "v000165"
+          ],
+          "scene": "From ancestors to modern care / 从祖先到现代医疗"
+        },
+        {
+          "id": "list04-scene02-line00",
+          "speaker": "1",
+          "en": "The firefighters managed to extinguish the small fire, but the sponsor's heir has just arrived and looks worried.",
+          "zh": "消防员已经扑灭小火，但赞助人的继承人刚到，看起来很担心。",
+          "wordIds": [
+            "v000153",
+            "v000154"
+          ],
+          "scene": "Smoke in the loading room / 装卸间的烟"
+        },
+        {
+          "id": "list04-scene02-line01",
+          "speaker": "2",
+          "en": "The smoke will vanish once the room is ventilated. Our scout should inspect the route before we move the exhibits.",
+          "zh": "房间通风后烟会散去。我们派去查看情况的人应该先检查路线，再搬展品。",
+          "wordIds": [
+            "v000155",
+            "v000156"
+          ],
+          "scene": "Smoke in the loading room / 装卸间的烟"
+        },
+        {
+          "id": "list04-scene02-line02",
+          "speaker": "1",
+          "en": "I will scout for another entrance and keep the team away from the closed corridor.",
+          "zh": "我会寻找另一个入口，并让团队远离封闭的走廊。",
+          "wordIds": [
+            "v000157"
+          ],
+          "scene": "Smoke in the loading room / 装卸间的烟"
+        },
+        {
+          "id": "list04-scene03-line00",
+          "speaker": "1",
+          "en": "The repeated inventory checks are tedious, and the waiting volunteers are close to boredom.",
+          "zh": "反复盘点很繁琐，等待的志愿者们已经快无聊透了。",
+          "wordIds": [
+            "v000158",
+            "v000161"
+          ],
+          "scene": "A patient afternoon / 耐心的下午"
+        },
+        {
+          "id": "list04-scene03-line01",
+          "speaker": "2",
+          "en": "Let them meet the tame bird in the education room. A calm activity may help tame their frustration.",
+          "zh": "让他们去教育室看看那只温顺的鸟吧。平静的活动也许能抑制他们的烦躁。",
+          "wordIds": [
+            "v000159",
+            "v000160"
+          ],
+          "scene": "A patient afternoon / 耐心的下午"
+        },
+        {
+          "id": "list04-scene03-line02",
+          "speaker": "1",
+          "en": "We must avoid petty arguments. Moving one sign is a trifle, but we cannot trifle with fire safety.",
+          "zh": "我们必须避免为小事争执。挪一块标牌只是小事，但消防安全不能儿戏。",
+          "wordIds": [
+            "v000170",
+            "v000171",
+            "v000172"
+          ],
+          "scene": "A patient afternoon / 耐心的下午"
+        },
+        {
+          "id": "list04-scene03-line03",
+          "speaker": "2",
+          "en": "The safety officer has supreme authority over reopening the room, even if that delays our schedule.",
+          "zh": "安全官对房间能否重新开放拥有最终权威，即使这会耽误日程。",
+          "wordIds": [
+            "v000162"
+          ],
+          "scene": "A patient afternoon / 耐心的下午"
+        },
+        {
+          "id": "list04-scene04-line00",
+          "speaker": "1",
+          "en": "The volcano display is covered in ash, and an ash branch from the park has fallen across its label.",
+          "zh": "火山展项上落满了灰，公园里一根白蜡树枝还压住了标签。",
+          "wordIds": [
+            "v000166",
+            "v000167"
+          ],
+          "scene": "Cleaning the exhibits / 清洁展项"
+        },
+        {
+          "id": "list04-scene04-line01",
+          "speaker": "2",
+          "en": "I have a mop for the floor. Please mop the wet patch before we test the vacuum experiment.",
+          "zh": "我拿了拖把。测试真空实验前，请先把湿的那一块拖干。",
+          "wordIds": [
+            "v000168",
+            "v000169"
+          ],
+          "scene": "Cleaning the exhibits / 清洁展项"
+        },
+        {
+          "id": "list04-scene04-line02",
+          "speaker": "1",
+          "en": "The vacuum cleaner is ready. I will vacuum the carpet while you check the bell inside the glass chamber.",
+          "zh": "吸尘器准备好了。你检查玻璃罩里的铃时，我来吸地毯。",
+          "wordIds": [
+            "v000173",
+            "v000174",
+            "v000175"
+          ],
+          "scene": "Cleaning the exhibits / 清洁展项"
+        },
+        {
+          "id": "list04-scene04-line03",
+          "speaker": "2",
+          "en": "Soak the stained cloths in water. After this long day, a hot soak will sound wonderful.",
+          "zh": "把脏布浸在水里。忙完这么长的一天，泡个热水澡一定很舒服。",
+          "wordIds": [
+            "v000176",
+            "v000177"
+          ],
+          "scene": "Cleaning the exhibits / 清洁展项"
+        },
+        {
+          "id": "list04-scene05-line00",
+          "speaker": "1",
+          "en": "Take time to chew your lunch. We still need the axe demonstration, unless the director decides to axe that activity.",
+          "zh": "午饭要慢慢咀嚼。我们还要做斧头演示，除非主任决定取消那个环节。",
+          "wordIds": [
+            "v000178",
+            "v000179",
+            "v000180"
+          ],
+          "scene": "Materials and moving parts / 材料与零件"
+        },
+        {
+          "id": "list04-scene05-line01",
+          "speaker": "2",
+          "en": "The barrel exhibit is safely tied down. No one should barrel through this narrow work area with a trolley.",
+          "zh": "桶的展项已经牢牢固定。在这狭窄的作业区里，任何人都不该推着小车猛冲。",
+          "wordIds": [
+            "v000181",
+            "v000182"
+          ],
+          "scene": "Materials and moving parts / 材料与零件"
+        },
+        {
+          "id": "list04-scene05-line02",
+          "speaker": "1",
+          "en": "I will cover the blade and tighten the bolt. The museum's horse outside may bolt if it hears another crash.",
+          "zh": "我来套住刀刃并拧紧螺栓。外面博物馆养的马要是再听见撞击声，可能会突然跑开。",
+          "wordIds": [
+            "v000183",
+            "v000184",
+            "v000185"
+          ],
+          "scene": "Materials and moving parts / 材料与零件"
+        },
+        {
+          "id": "list04-scene05-line03",
+          "speaker": "2",
+          "en": "The glue is on the bench. Glue those two wooden parts together after the surfaces are dry.",
+          "zh": "胶水在工作台上。表面干燥后，把那两块木件粘起来。",
+          "wordIds": [
+            "v000186",
+            "v000187"
+          ],
+          "scene": "Materials and moving parts / 材料与零件"
+        },
+        {
+          "id": "list04-scene06-line00",
+          "speaker": "1",
+          "en": "The café can grind coffee again, but two metal parts in its old machine still grind against each other.",
+          "zh": "咖啡馆又能磨咖啡了，不过旧机器里两个金属件还在互相摩擦。",
+          "wordIds": [
+            "v000188",
+            "v000189"
+          ],
+          "scene": "Power for the opening / 开幕所需能源"
+        },
+        {
+          "id": "list04-scene06-line01",
+          "speaker": "2",
+          "en": "This repair work feels like the daily grind. Still, the new panels can harness enough sunlight for the small display.",
+          "zh": "修理工作真像没完没了的日常苦差事。不过新面板可以利用足够的阳光，供小展项用电。",
+          "wordIds": [
+            "v000190",
+            "v000192"
+          ],
+          "scene": "Power for the opening / 开幕所需能源"
+        },
+        {
+          "id": "list04-scene06-line02",
+          "speaker": "1",
+          "en": "Wear a safety harness on the platform. I will use the spade to clear the cable trench at ground level.",
+          "zh": "上平台时要穿安全带。我会在地面用铁锹清理电缆沟。",
+          "wordIds": [
+            "v000191",
+            "v000193"
+          ],
+          "scene": "Power for the opening / 开幕所需能源"
+        },
+        {
+          "id": "list04-scene07-line00",
+          "speaker": "1",
+          "en": "Damp storage has caused mould, but the casting mould is clean. The artist can still mould the clay into a bowl.",
+          "zh": "潮湿储存环境滋生了霉菌，但铸造模具是干净的。艺术家仍可把黏土塑成碗。",
+          "wordIds": [
+            "v000194",
+            "v000195",
+            "v000196"
+          ],
+          "scene": "The final inspection / 最后检查"
+        },
+        {
+          "id": "list04-scene07-line01",
+          "speaker": "2",
+          "en": "The failure may render the old projector useless. Can you render the new images on the graphics workstation instead?",
+          "zh": "故障可能会使旧投影仪无法使用。你能改用图形工作站渲染新图像吗？",
+          "wordIds": [
+            "v000197",
+            "v000199"
+          ],
+          "scene": "The final inspection / 最后检查"
+        },
+        {
+          "id": "list04-scene07-line02",
+          "speaker": "1",
+          "en": "Yes, and the support crew will render assistance immediately. We will not use a contractual loophole to avoid the safety checks.",
+          "zh": "可以，而且支持团队会立刻提供帮助。我们不会钻合同漏洞来逃避安全检查。",
+          "wordIds": [
+            "v000198",
+            "v000200"
+          ],
+          "scene": "The final inspection / 最后检查"
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "list04-scene01",
+      "title": "From ancestors to modern care / 从祖先到现代医疗",
+      "kind": "科学与医学",
+      "image": "images/list04/v000151.webp",
+      "lines": [
+        {
+          "id": "list04-scene01-line00",
+          "speaker": "1",
+          "en": "Our first display compares two species that share an ancestor. The next explains how medical advances help an infant survive.",
+          "zh": "第一个展项比较拥有共同祖先的两个物种，下一个则解释医疗进步如何帮助婴儿存活。",
+          "wordIds": [
+            "v000151",
+            "v000152"
+          ],
+          "scene": "From ancestors to modern care / 从祖先到现代医疗"
+        },
+        {
+          "id": "list04-scene01-line01",
+          "speaker": "2",
+          "en": "The coronary exhibit shows the arteries around the heart. Yesterday a visitor suffering a coronary needed help at the entrance.",
+          "zh": "冠状动脉展项展示心脏周围的血管。昨天入口处还有一位心脏病发作的来访者需要帮助。",
+          "wordIds": [
+            "v000163",
+            "v000164"
+          ],
+          "scene": "From ancestors to modern care / 从祖先到现代医疗"
+        },
+        {
+          "id": "list04-scene01-line02",
+          "speaker": "1",
+          "en": "Then our decisive action today should be to check the emergency equipment before any visitors arrive.",
+          "zh": "那我们今天应该果断采取行动，在来访者抵达前检查应急设备。",
+          "wordIds": [
+            "v000165"
+          ],
+          "scene": "From ancestors to modern care / 从祖先到现代医疗"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000151",
+          "text": "婴儿；幼儿。常用搭配 infant mortality，对应 婴儿死亡率。"
+        },
+        {
+          "wordId": "v000152",
+          "text": "祖先；祖宗。常用搭配 common ancestor，对应 共同祖先。"
+        },
+        {
+          "wordId": "v000163",
+          "text": "冠状动脉的。常用搭配 coronary artery，对应 冠状动脉。"
+        },
+        {
+          "wordId": "v000164",
+          "text": "冠状动脉疾病；心脏病发作（非正式）。常用搭配 suffer a coronary，对应 突发心脏病。"
+        },
+        {
+          "wordId": "v000165",
+          "text": "决定性的；果断的。常用搭配 decisive action，对应 果断行动。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What will they check before opening?",
+          "options": [
+            "Emergency equipment.",
+            "Ticket colours only.",
+            "The café's music."
+          ],
+          "answer": 0,
+          "explanation": "昨天的事件让两人意识到应急设备检查的重要性。"
+        }
+      ]
+    },
+    {
+      "id": "list04-scene02",
+      "title": "Smoke in the loading room / 装卸间的烟",
+      "kind": "紧急情况与协作",
+      "image": "images/list04/v000153.webp",
+      "lines": [
+        {
+          "id": "list04-scene02-line00",
+          "speaker": "1",
+          "en": "The firefighters managed to extinguish the small fire, but the sponsor's heir has just arrived and looks worried.",
+          "zh": "消防员已经扑灭小火，但赞助人的继承人刚到，看起来很担心。",
+          "wordIds": [
+            "v000153",
+            "v000154"
+          ],
+          "scene": "Smoke in the loading room / 装卸间的烟"
+        },
+        {
+          "id": "list04-scene02-line01",
+          "speaker": "2",
+          "en": "The smoke will vanish once the room is ventilated. Our scout should inspect the route before we move the exhibits.",
+          "zh": "房间通风后烟会散去。我们派去查看情况的人应该先检查路线，再搬展品。",
+          "wordIds": [
+            "v000155",
+            "v000156"
+          ],
+          "scene": "Smoke in the loading room / 装卸间的烟"
+        },
+        {
+          "id": "list04-scene02-line02",
+          "speaker": "1",
+          "en": "I will scout for another entrance and keep the team away from the closed corridor.",
+          "zh": "我会寻找另一个入口，并让团队远离封闭的走廊。",
+          "wordIds": [
+            "v000157"
+          ],
+          "scene": "Smoke in the loading room / 装卸间的烟"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000153",
+          "text": "扑灭；熄灭。常用搭配 extinguish a fire，对应 扑灭火灾。"
+        },
+        {
+          "wordId": "v000154",
+          "text": "继承人；后嗣。常用搭配 heir to，对应 ……的继承人。"
+        },
+        {
+          "wordId": "v000155",
+          "text": "消失；突然不见。常用搭配 vanish without a trace，对应 消失得无影无踪。"
+        },
+        {
+          "wordId": "v000156",
+          "text": "侦察员；童子军；物色人才者。常用搭配 talent scout，对应 星探；人才物色者。"
+        },
+        {
+          "wordId": "v000157",
+          "text": "侦察；物色。常用搭配 scout for talent，对应 物色人才。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why is another entrance needed?",
+          "options": [
+            "The closed corridor is unsafe.",
+            "The exhibits are too small.",
+            "The sponsor has cancelled."
+          ],
+          "answer": 0,
+          "explanation": "火情之后，原通道被封闭，需要先确认安全路线。"
+        }
+      ]
+    },
+    {
+      "id": "list04-scene03",
+      "title": "A patient afternoon / 耐心的下午",
+      "kind": "工作与情绪",
+      "image": "images/list04/v000161.webp",
+      "lines": [
+        {
+          "id": "list04-scene03-line00",
+          "speaker": "1",
+          "en": "The repeated inventory checks are tedious, and the waiting volunteers are close to boredom.",
+          "zh": "反复盘点很繁琐，等待的志愿者们已经快无聊透了。",
+          "wordIds": [
+            "v000158",
+            "v000161"
+          ],
+          "scene": "A patient afternoon / 耐心的下午"
+        },
+        {
+          "id": "list04-scene03-line01",
+          "speaker": "2",
+          "en": "Let them meet the tame bird in the education room. A calm activity may help tame their frustration.",
+          "zh": "让他们去教育室看看那只温顺的鸟吧。平静的活动也许能抑制他们的烦躁。",
+          "wordIds": [
+            "v000159",
+            "v000160"
+          ],
+          "scene": "A patient afternoon / 耐心的下午"
+        },
+        {
+          "id": "list04-scene03-line02",
+          "speaker": "1",
+          "en": "We must avoid petty arguments. Moving one sign is a trifle, but we cannot trifle with fire safety.",
+          "zh": "我们必须避免为小事争执。挪一块标牌只是小事，但消防安全不能儿戏。",
+          "wordIds": [
+            "v000170",
+            "v000171",
+            "v000172"
+          ],
+          "scene": "A patient afternoon / 耐心的下午"
+        },
+        {
+          "id": "list04-scene03-line03",
+          "speaker": "2",
+          "en": "The safety officer has supreme authority over reopening the room, even if that delays our schedule.",
+          "zh": "安全官对房间能否重新开放拥有最终权威，即使这会耽误日程。",
+          "wordIds": [
+            "v000162"
+          ],
+          "scene": "A patient afternoon / 耐心的下午"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000158",
+          "text": "无聊；厌倦。常用搭配 out of boredom，对应 因为无聊。"
+        },
+        {
+          "wordId": "v000161",
+          "text": "冗长乏味的；繁琐的。常用搭配 tedious task，对应 繁琐任务。"
+        },
+        {
+          "wordId": "v000159",
+          "text": "驯服的；温顺的。常用搭配 tame animal，对应 驯养动物。"
+        },
+        {
+          "wordId": "v000160",
+          "text": "驯服；控制。常用搭配 tame inflation，对应 控制通货膨胀。"
+        },
+        {
+          "wordId": "v000170",
+          "text": "琐碎的；小气的。常用搭配 petty argument，对应 琐碎争吵。"
+        },
+        {
+          "wordId": "v000171",
+          "text": "小事；琐事。常用搭配 a mere trifle，对应 区区小事。"
+        },
+        {
+          "wordId": "v000172",
+          "text": "轻视；戏弄。常用搭配 trifle with，对应 轻视；玩弄……。"
+        },
+        {
+          "wordId": "v000162",
+          "text": "最高的；至高无上的。常用搭配 supreme authority，对应 最高权力。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Who decides whether the room reopens?",
+          "options": [
+            "The sponsor's driver.",
+            "The safety officer.",
+            "The visitors."
+          ],
+          "answer": 1,
+          "explanation": "安全官对重新开放具有最终决定权。"
+        }
+      ]
+    },
+    {
+      "id": "list04-scene04",
+      "title": "Cleaning the exhibits / 清洁展项",
+      "kind": "生活与实验",
+      "image": "images/list04/v000173.webp",
+      "lines": [
+        {
+          "id": "list04-scene04-line00",
+          "speaker": "1",
+          "en": "The volcano display is covered in ash, and an ash branch from the park has fallen across its label.",
+          "zh": "火山展项上落满了灰，公园里一根白蜡树枝还压住了标签。",
+          "wordIds": [
+            "v000166",
+            "v000167"
+          ],
+          "scene": "Cleaning the exhibits / 清洁展项"
+        },
+        {
+          "id": "list04-scene04-line01",
+          "speaker": "2",
+          "en": "I have a mop for the floor. Please mop the wet patch before we test the vacuum experiment.",
+          "zh": "我拿了拖把。测试真空实验前，请先把湿的那一块拖干。",
+          "wordIds": [
+            "v000168",
+            "v000169"
+          ],
+          "scene": "Cleaning the exhibits / 清洁展项"
+        },
+        {
+          "id": "list04-scene04-line02",
+          "speaker": "1",
+          "en": "The vacuum cleaner is ready. I will vacuum the carpet while you check the bell inside the glass chamber.",
+          "zh": "吸尘器准备好了。你检查玻璃罩里的铃时，我来吸地毯。",
+          "wordIds": [
+            "v000173",
+            "v000174",
+            "v000175"
+          ],
+          "scene": "Cleaning the exhibits / 清洁展项"
+        },
+        {
+          "id": "list04-scene04-line03",
+          "speaker": "2",
+          "en": "Soak the stained cloths in water. After this long day, a hot soak will sound wonderful.",
+          "zh": "把脏布浸在水里。忙完这么长的一天，泡个热水澡一定很舒服。",
+          "wordIds": [
+            "v000176",
+            "v000177"
+          ],
+          "scene": "Cleaning the exhibits / 清洁展项"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000166",
+          "text": "灰；灰烬。常用搭配 volcanic ash，对应 火山灰。"
+        },
+        {
+          "wordId": "v000167",
+          "text": "白蜡树。常用搭配 ash tree，对应 白蜡树。"
+        },
+        {
+          "wordId": "v000168",
+          "text": "拖把。常用搭配 floor mop，对应 拖把。"
+        },
+        {
+          "wordId": "v000169",
+          "text": "拖地；擦拭。常用搭配 mop the floor，对应 拖地。"
+        },
+        {
+          "wordId": "v000173",
+          "text": "真空。常用搭配 in a vacuum，对应 在真空中；脱离实际地。"
+        },
+        {
+          "wordId": "v000174",
+          "text": "真空吸尘器。常用搭配 vacuum cleaner，对应 吸尘器。"
+        },
+        {
+          "wordId": "v000175",
+          "text": "用吸尘器清扫。常用搭配 vacuum the carpet，对应 用吸尘器清理地毯。"
+        },
+        {
+          "wordId": "v000176",
+          "text": "浸泡；浸湿。常用搭配 soak in water，对应 浸泡在水中。"
+        },
+        {
+          "wordId": "v000177",
+          "text": "浸泡。常用搭配 have a soak，对应 泡澡。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What is inside the glass chamber?",
+          "options": [
+            "A branch.",
+            "A bell.",
+            "A mop."
+          ],
+          "answer": 1,
+          "explanation": "玻璃罩里的铃用于真空与声音传播实验。"
+        }
+      ]
+    },
+    {
+      "id": "list04-scene05",
+      "title": "Materials and moving parts / 材料与零件",
+      "kind": "工程与手工",
+      "image": "images/list04/v000184.webp",
+      "lines": [
+        {
+          "id": "list04-scene05-line00",
+          "speaker": "1",
+          "en": "Take time to chew your lunch. We still need the axe demonstration, unless the director decides to axe that activity.",
+          "zh": "午饭要慢慢咀嚼。我们还要做斧头演示，除非主任决定取消那个环节。",
+          "wordIds": [
+            "v000178",
+            "v000179",
+            "v000180"
+          ],
+          "scene": "Materials and moving parts / 材料与零件"
+        },
+        {
+          "id": "list04-scene05-line01",
+          "speaker": "2",
+          "en": "The barrel exhibit is safely tied down. No one should barrel through this narrow work area with a trolley.",
+          "zh": "桶的展项已经牢牢固定。在这狭窄的作业区里，任何人都不该推着小车猛冲。",
+          "wordIds": [
+            "v000181",
+            "v000182"
+          ],
+          "scene": "Materials and moving parts / 材料与零件"
+        },
+        {
+          "id": "list04-scene05-line02",
+          "speaker": "1",
+          "en": "I will cover the blade and tighten the bolt. The museum's horse outside may bolt if it hears another crash.",
+          "zh": "我来套住刀刃并拧紧螺栓。外面博物馆养的马要是再听见撞击声，可能会突然跑开。",
+          "wordIds": [
+            "v000183",
+            "v000184",
+            "v000185"
+          ],
+          "scene": "Materials and moving parts / 材料与零件"
+        },
+        {
+          "id": "list04-scene05-line03",
+          "speaker": "2",
+          "en": "The glue is on the bench. Glue those two wooden parts together after the surfaces are dry.",
+          "zh": "胶水在工作台上。表面干燥后，把那两块木件粘起来。",
+          "wordIds": [
+            "v000186",
+            "v000187"
+          ],
+          "scene": "Materials and moving parts / 材料与零件"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000178",
+          "text": "咀嚼。常用搭配 chew thoroughly，对应 充分咀嚼。"
+        },
+        {
+          "wordId": "v000179",
+          "text": "斧头。常用搭配 chop with an axe，对应 用斧头砍。"
+        },
+        {
+          "wordId": "v000180",
+          "text": "取消；裁减（非正式）。常用搭配 axe a project，对应 取消项目。"
+        },
+        {
+          "wordId": "v000181",
+          "text": "桶；大木桶。常用搭配 a barrel of oil，对应 一桶石油。"
+        },
+        {
+          "wordId": "v000182",
+          "text": "高速冲；飞奔。常用搭配 barrel down，对应 高速冲下……。"
+        },
+        {
+          "wordId": "v000183",
+          "text": "刀刃；叶片。常用搭配 sharp blade，对应 锋利刀刃。"
+        },
+        {
+          "wordId": "v000184",
+          "text": "螺栓。常用搭配 tighten a bolt，对应 拧紧螺栓。"
+        },
+        {
+          "wordId": "v000185",
+          "text": "突然逃跑；猛冲。常用搭配 bolt from，对应 从……突然逃走。"
+        },
+        {
+          "wordId": "v000186",
+          "text": "胶水；粘合剂。常用搭配 strong glue，对应 强力胶。"
+        },
+        {
+          "wordId": "v000187",
+          "text": "粘合。常用搭配 glue together，对应 粘在一起。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "When should the wooden parts be glued?",
+          "options": [
+            "Before the surfaces dry.",
+            "After the surfaces dry.",
+            "While they are submerged."
+          ],
+          "answer": 1,
+          "explanation": "必须等木件表面干燥后再粘合。"
+        }
+      ]
+    },
+    {
+      "id": "list04-scene06",
+      "title": "Power for the opening / 开幕所需能源",
+      "kind": "科技与环境",
+      "image": "images/list04/v000192.webp",
+      "lines": [
+        {
+          "id": "list04-scene06-line00",
+          "speaker": "1",
+          "en": "The café can grind coffee again, but two metal parts in its old machine still grind against each other.",
+          "zh": "咖啡馆又能磨咖啡了，不过旧机器里两个金属件还在互相摩擦。",
+          "wordIds": [
+            "v000188",
+            "v000189"
+          ],
+          "scene": "Power for the opening / 开幕所需能源"
+        },
+        {
+          "id": "list04-scene06-line01",
+          "speaker": "2",
+          "en": "This repair work feels like the daily grind. Still, the new panels can harness enough sunlight for the small display.",
+          "zh": "修理工作真像没完没了的日常苦差事。不过新面板可以利用足够的阳光，供小展项用电。",
+          "wordIds": [
+            "v000190",
+            "v000192"
+          ],
+          "scene": "Power for the opening / 开幕所需能源"
+        },
+        {
+          "id": "list04-scene06-line02",
+          "speaker": "1",
+          "en": "Wear a safety harness on the platform. I will use the spade to clear the cable trench at ground level.",
+          "zh": "上平台时要穿安全带。我会在地面用铁锹清理电缆沟。",
+          "wordIds": [
+            "v000191",
+            "v000193"
+          ],
+          "scene": "Power for the opening / 开幕所需能源"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000188",
+          "text": "磨碎；研磨。常用搭配 grind coffee beans，对应 研磨咖啡豆。"
+        },
+        {
+          "wordId": "v000189",
+          "text": "磨损；摩擦。常用搭配 grind against，对应 与……摩擦。"
+        },
+        {
+          "wordId": "v000190",
+          "text": "苦差事；单调繁重的工作。常用搭配 daily grind，对应 日常苦差事。"
+        },
+        {
+          "wordId": "v000192",
+          "text": "利用；驾驭。常用搭配 harness energy，对应 利用能源。"
+        },
+        {
+          "wordId": "v000191",
+          "text": "挽具；安全带。常用搭配 safety harness，对应 安全带。"
+        },
+        {
+          "wordId": "v000193",
+          "text": "铁锹；铲子。常用搭配 dig with a spade，对应 用铁锹挖。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What protects the worker on the platform?",
+          "options": [
+            "A safety harness.",
+            "A coffee grinder.",
+            "A paper map."
+          ],
+          "answer": 0,
+          "explanation": "高处作业需要安全带。"
+        }
+      ]
+    },
+    {
+      "id": "list04-scene07",
+      "title": "The final inspection / 最后检查",
+      "kind": "TOEIC 商务与质量控制",
+      "image": "images/list04/v000196.webp",
+      "lines": [
+        {
+          "id": "list04-scene07-line00",
+          "speaker": "1",
+          "en": "Damp storage has caused mould, but the casting mould is clean. The artist can still mould the clay into a bowl.",
+          "zh": "潮湿储存环境滋生了霉菌，但铸造模具是干净的。艺术家仍可把黏土塑成碗。",
+          "wordIds": [
+            "v000194",
+            "v000195",
+            "v000196"
+          ],
+          "scene": "The final inspection / 最后检查"
+        },
+        {
+          "id": "list04-scene07-line01",
+          "speaker": "2",
+          "en": "The failure may render the old projector useless. Can you render the new images on the graphics workstation instead?",
+          "zh": "故障可能会使旧投影仪无法使用。你能改用图形工作站渲染新图像吗？",
+          "wordIds": [
+            "v000197",
+            "v000199"
+          ],
+          "scene": "The final inspection / 最后检查"
+        },
+        {
+          "id": "list04-scene07-line02",
+          "speaker": "1",
+          "en": "Yes, and the support crew will render assistance immediately. We will not use a contractual loophole to avoid the safety checks.",
+          "zh": "可以，而且支持团队会立刻提供帮助。我们不会钻合同漏洞来逃避安全检查。",
+          "wordIds": [
+            "v000198",
+            "v000200"
+          ],
+          "scene": "The final inspection / 最后检查"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000194",
+          "text": "霉；霉菌（英式拼写）。常用搭配 mould growth，对应 霉菌生长。"
+        },
+        {
+          "wordId": "v000195",
+          "text": "模具（英式拼写）。常用搭配 pour into a mould，对应 倒入模具。"
+        },
+        {
+          "wordId": "v000196",
+          "text": "塑造；使成形。常用搭配 mould into shape，对应 塑造成形。"
+        },
+        {
+          "wordId": "v000197",
+          "text": "使成为；致使。常用搭配 render useless，对应 使变得无用。"
+        },
+        {
+          "wordId": "v000199",
+          "text": "渲染（计算机图形）。常用搭配 render an image，对应 渲染图像。"
+        },
+        {
+          "wordId": "v000198",
+          "text": "提供；给予。常用搭配 render assistance，对应 提供帮助。"
+        },
+        {
+          "wordId": "v000200",
+          "text": "漏洞；法律空子。常用搭配 exploit a loophole，对应 钻漏洞。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What will they refuse to do?",
+          "options": [
+            "Use the graphics workstation.",
+            "Seek help.",
+            "Exploit a loophole to avoid safety checks."
+          ],
+          "answer": 2,
+          "explanation": "他们坚持安全检查，不以合同漏洞逃避责任。"
+        }
+      ]
+    }
+  ],
+  "toeic": [
+    {
+      "id": "v000151-p5",
+      "part": 5,
+      "prompt": "Medical advances have reduced ____ mortality.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "infant",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "医疗进步降低了婴儿死亡率。",
+      "explanation": "原句中的 infant 对应 infant（n.，婴儿；幼儿）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000151"
+      ],
+      "testedWordIds": [
+        "v000151"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 infant 对应 infant（n.，婴儿；幼儿）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000152-p5",
+      "part": 5,
+      "prompt": "The two species may share a common ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "ancestor",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "这两个物种可能拥有共同祖先。",
+      "explanation": "原句中的 ancestor 对应 ancestor（n.，祖先；祖宗）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000152"
+      ],
+      "testedWordIds": [
+        "v000152"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 ancestor 对应 ancestor（n.，祖先；祖宗）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000153-p5",
+      "part": 5,
+      "prompt": "Firefighters quickly ____ the fire.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "annual",
+        "carefully",
+        "extinguished"
+      ],
+      "answer": 3,
+      "translation": "消防员很快扑灭了火灾。",
+      "explanation": "原句中的 extinguished 对应 extinguish（v.，扑灭；熄灭）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000153"
+      ],
+      "testedWordIds": [
+        "v000153"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 extinguished 对应 extinguish（v.，扑灭；熄灭）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000154-p5",
+      "part": 5,
+      "prompt": "He is regarded as the ____ to the family business.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "heir",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "他被认为是家族企业的继承人。",
+      "explanation": "原句中的 heir 对应 heir（n.，继承人；后嗣）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000154"
+      ],
+      "testedWordIds": [
+        "v000154"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 heir 对应 heir（n.，继承人；后嗣）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000155-p5",
+      "part": 5,
+      "prompt": "The small boat soon ____ into the fog.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "vanished",
+        "appointment",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "那艘小船很快消失在雾中。",
+      "explanation": "原句中的 vanished 对应 vanish（v.，消失；突然不见）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000155"
+      ],
+      "testedWordIds": [
+        "v000155"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 vanished 对应 vanish（v.，消失；突然不见）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000156-p5",
+      "part": 5,
+      "prompt": "A talent ____ spotted him during the match.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "scout",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "一名星探在比赛中发现了他。",
+      "explanation": "原句中的 scout 对应 scout（n.，侦察员；童子军；物色人才者）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000156"
+      ],
+      "testedWordIds": [
+        "v000156"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 scout 对应 scout（n.，侦察员；童子军；物色人才者）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000157-p5",
+      "part": 5,
+      "prompt": "The company is ____ for engineers nationwide.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "annual",
+        "carefully",
+        "scouting"
+      ],
+      "answer": 3,
+      "translation": "公司正在全国范围内物色工程师。",
+      "explanation": "原句中的 scouting 对应 scout（v.，侦察；物色）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000157"
+      ],
+      "testedWordIds": [
+        "v000157"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 scouting 对应 scout（v.，侦察；物色）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000158-p5",
+      "part": 5,
+      "prompt": "He started sorting old photos out of ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "boredom",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "他因为无聊开始整理旧照片。",
+      "explanation": "原句中的 boredom 对应 boredom（n.，无聊；厌倦）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000158"
+      ],
+      "testedWordIds": [
+        "v000158"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 boredom 对应 boredom（n.，无聊；厌倦）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000159-p5",
+      "part": 5,
+      "prompt": "The bird has become very ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "tame",
+        "appointment",
+        "negotiate"
+      ],
+      "answer": 1,
+      "translation": "这只鸟已经非常温顺了。",
+      "explanation": "原句中的 tame 对应 tame（adj.，驯服的；温顺的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000159"
+      ],
+      "testedWordIds": [
+        "v000159"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 tame 对应 tame（adj.，驯服的；温顺的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000160-p5",
+      "part": 5,
+      "prompt": "The government hopes to ____ inflation with new policies.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "tame",
+        "appointment",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "政府希望通过新政策抑制通货膨胀。",
+      "explanation": "原句中的 tame 对应 tame（v.，驯服；控制）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000160"
+      ],
+      "testedWordIds": [
+        "v000160"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 tame 对应 tame（v.，驯服；控制）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000161-p5",
+      "part": 5,
+      "prompt": "Entering all the data manually is a ____ task.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "negotiate",
+        "carefully",
+        "tedious"
+      ],
+      "answer": 3,
+      "translation": "手工录入这些数据是一项繁琐的工作。",
+      "explanation": "原句中的 tedious 对应 tedious（adj.，冗长乏味的；繁琐的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000161"
+      ],
+      "testedWordIds": [
+        "v000161"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 tedious 对应 tedious（adj.，冗长乏味的；繁琐的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000162-p5",
+      "part": 5,
+      "prompt": "The ____ Court has supreme authority on the legal issue.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "carefully",
+        "Supreme",
+        "appointment"
+      ],
+      "answer": 2,
+      "translation": "最高法院在该法律问题上拥有最终权威。",
+      "explanation": "原句中的 Supreme 对应 supreme（adj.，最高的；至高无上的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000162"
+      ],
+      "testedWordIds": [
+        "v000162"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 Supreme 对应 supreme（adj.，最高的；至高无上的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000163-p5",
+      "part": 5,
+      "prompt": "The doctor examined his ____ arteries.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "coronary",
+        "appointment",
+        "negotiate"
+      ],
+      "answer": 1,
+      "translation": "医生检查了他的冠状动脉。",
+      "explanation": "原句中的 coronary 对应 coronary（adj.，冠状动脉的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000163"
+      ],
+      "testedWordIds": [
+        "v000163"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 coronary 对应 coronary（adj.，冠状动脉的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000164-p5",
+      "part": 5,
+      "prompt": "He was taken to hospital after suffering a ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "coronary",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "他因突发心脏病被送往医院。",
+      "explanation": "原句中的 coronary 对应 coronary（n.，冠状动脉疾病；心脏病发作（非正式））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000164"
+      ],
+      "testedWordIds": [
+        "v000164"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 coronary 对应 coronary（n.，冠状动脉疾病；心脏病发作（非正式））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000165-p5",
+      "part": 5,
+      "prompt": "Management took ____ action to solve the problem.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "negotiate",
+        "carefully",
+        "decisive"
+      ],
+      "answer": 3,
+      "translation": "管理层采取了果断行动解决问题。",
+      "explanation": "原句中的 decisive 对应 decisive（adj.，决定性的；果断的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000165"
+      ],
+      "testedWordIds": [
+        "v000165"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 decisive 对应 decisive（adj.，决定性的；果断的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000166-p5",
+      "part": 5,
+      "prompt": "Volcanic ____ covered the nearby villages.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "ash",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "火山灰覆盖了附近的村庄。",
+      "explanation": "原句中的 ash 对应 ash（n.，灰；灰烬）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000166"
+      ],
+      "testedWordIds": [
+        "v000166"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 ash 对应 ash（n.，灰；灰烬）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000167-p5",
+      "part": 5,
+      "prompt": "Several ____ trees grow in the park.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "ash",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "公园里种着几棵白蜡树。",
+      "explanation": "原句中的 ash 对应 ash（n.，白蜡树）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000167"
+      ],
+      "testedWordIds": [
+        "v000167"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 ash 对应 ash（n.，白蜡树）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000168-p5",
+      "part": 5,
+      "prompt": "I cleaned the kitchen floor with a ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "mop",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "我用拖把清理了厨房地板。",
+      "explanation": "原句中的 mop 对应 mop（n.，拖把）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000168"
+      ],
+      "testedWordIds": [
+        "v000168"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 mop 对应 mop（n.，拖把）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000169-p5",
+      "part": 5,
+      "prompt": "Please ____ the corridor floor.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "annual",
+        "carefully",
+        "mop"
+      ],
+      "answer": 3,
+      "translation": "请把走廊的地拖一下。",
+      "explanation": "原句中的 mop 对应 mop（v.，拖地；擦拭）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000169"
+      ],
+      "testedWordIds": [
+        "v000169"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 mop 对应 mop（v.，拖地；擦拭）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000170-p5",
+      "part": 5,
+      "prompt": "Do not get into ____ arguments over small matters.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "carefully",
+        "petty",
+        "appointment"
+      ],
+      "answer": 2,
+      "translation": "不要因为小事争吵。",
+      "explanation": "原句中的 petty 对应 petty（adj.，琐碎的；小气的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000170"
+      ],
+      "testedWordIds": [
+        "v000170"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 petty 对应 petty（adj.，琐碎的；小气的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000171-p5",
+      "part": 5,
+      "prompt": "For him, it was a mere ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "trifle",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "对他来说这只是件小事。",
+      "explanation": "原句中的 trifle 对应 trifle（n.，小事；琐事）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000171"
+      ],
+      "testedWordIds": [
+        "v000171"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 trifle 对应 trifle（n.，小事；琐事）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000172-p5",
+      "part": 5,
+      "prompt": "Do not ____ with safety issues.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "trifle",
+        "appointment",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "不要拿安全问题当儿戏。",
+      "explanation": "原句中的 trifle 对应 trifle（v.，轻视；戏弄）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000172"
+      ],
+      "testedWordIds": [
+        "v000172"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 trifle 对应 trifle（v.，轻视；戏弄）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000173-p5",
+      "part": 5,
+      "prompt": "Sound cannot travel in a ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "vacuum"
+      ],
+      "answer": 3,
+      "translation": "声音不能在真空中传播。",
+      "explanation": "原句中的 vacuum 对应 vacuum（n.，真空）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000173"
+      ],
+      "testedWordIds": [
+        "v000173"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 vacuum 对应 vacuum（n.，真空）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000174-p5",
+      "part": 5,
+      "prompt": "This ____ cleaner has strong suction.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "vacuum",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "这台吸尘器吸力很强。",
+      "explanation": "原句中的 vacuum 对应 vacuum（n.，真空吸尘器）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000174"
+      ],
+      "testedWordIds": [
+        "v000174"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 vacuum 对应 vacuum（n.，真空吸尘器）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000175-p5",
+      "part": 5,
+      "prompt": "I ____ the carpet every week.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "vacuum",
+        "appointment",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "我每周都会用吸尘器清理地毯。",
+      "explanation": "原句中的 vacuum 对应 vacuum（v.，用吸尘器清扫）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000175"
+      ],
+      "testedWordIds": [
+        "v000175"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 vacuum 对应 vacuum（v.，用吸尘器清扫）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000176-p5",
+      "part": 5,
+      "prompt": "____ the beans in water overnight.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "Soak",
+        "appointment",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "把豆子在水里泡一夜。",
+      "explanation": "原句中的 Soak 对应 soak（v.，浸泡；浸湿）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000176"
+      ],
+      "testedWordIds": [
+        "v000176"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 Soak 对应 soak（v.，浸泡；浸湿）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000177-p5",
+      "part": 5,
+      "prompt": "He had a long ____ after a busy day.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "soak"
+      ],
+      "answer": 3,
+      "translation": "忙了一天后他泡了个热水澡。",
+      "explanation": "原句中的 soak 对应 soak（n.，浸泡）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000177"
+      ],
+      "testedWordIds": [
+        "v000177"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 soak 对应 soak（n.，浸泡）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000178-p5",
+      "part": 5,
+      "prompt": "____ your food thoroughly when eating.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "Chew",
+        "appointment"
+      ],
+      "answer": 2,
+      "translation": "吃饭时要把食物充分咀嚼。",
+      "explanation": "原句中的 Chew 对应 chew（v.，咀嚼）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000178"
+      ],
+      "testedWordIds": [
+        "v000178"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 Chew 对应 chew（v.，咀嚼）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000179-p5",
+      "part": 5,
+      "prompt": "He chopped the wood with an ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "axe",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "他用斧头劈木头。",
+      "explanation": "原句中的 axe 对应 axe（n.，斧头）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000179"
+      ],
+      "testedWordIds": [
+        "v000179"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 axe 对应 axe（n.，斧头）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000180-p5",
+      "part": 5,
+      "prompt": "The company ____ the project because of budget constraints.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "axed",
+        "appointment",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "公司因预算问题取消了这个项目。",
+      "explanation": "原句中的 axed 对应 axe（v.，取消；裁减（非正式））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000180"
+      ],
+      "testedWordIds": [
+        "v000180"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 axed 对应 axe（v.，取消；裁减（非正式））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000181-p5",
+      "part": 5,
+      "prompt": "Oil prices are quoted per ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "barrel"
+      ],
+      "answer": 3,
+      "translation": "油价按每桶计算。",
+      "explanation": "原句中的 barrel 对应 barrel（n.，桶；大木桶）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000181"
+      ],
+      "testedWordIds": [
+        "v000181"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 barrel 对应 barrel（n.，桶；大木桶）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000182-p5",
+      "part": 5,
+      "prompt": "The truck came ____ down the highway.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "barreling",
+        "appointment"
+      ],
+      "answer": 2,
+      "translation": "卡车沿公路高速驶来。",
+      "explanation": "原句中的 barreling 对应 barrel（v.，高速冲；飞奔）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000182"
+      ],
+      "testedWordIds": [
+        "v000182"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 barreling 对应 barrel（v.，高速冲；飞奔）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000183-p5",
+      "part": 5,
+      "prompt": "Be extra careful when using a sharp ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "blade",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "使用锋利刀刃时要格外小心。",
+      "explanation": "原句中的 blade 对应 blade（n.，刀刃；叶片）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000183"
+      ],
+      "testedWordIds": [
+        "v000183"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 blade 对应 blade（n.，刀刃；叶片）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000184-p5",
+      "part": 5,
+      "prompt": "Please tighten this ____ a little more.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "bolt",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "请把这个螺栓再拧紧一点。",
+      "explanation": "原句中的 bolt 对应 bolt（n.，螺栓）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000184"
+      ],
+      "testedWordIds": [
+        "v000184"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 bolt 对应 bolt（n.，螺栓）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000185-p5",
+      "part": 5,
+      "prompt": "The horse ____ after being startled.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "annual",
+        "carefully",
+        "bolted"
+      ],
+      "answer": 3,
+      "translation": "那匹马受惊后突然跑开了。",
+      "explanation": "原句中的 bolted 对应 bolt（v.，突然逃跑；猛冲）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000185"
+      ],
+      "testedWordIds": [
+        "v000185"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 bolted 对应 bolt（v.，突然逃跑；猛冲）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000186-p5",
+      "part": 5,
+      "prompt": "This strong ____ is suitable for bonding wood.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "glue",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "这种强力胶适合粘木头。",
+      "explanation": "原句中的 glue 对应 glue（n.，胶水；粘合剂）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000186"
+      ],
+      "testedWordIds": [
+        "v000186"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 glue 对应 glue（n.，胶水；粘合剂）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000187-p5",
+      "part": 5,
+      "prompt": "____ the two parts together.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "Glue",
+        "appointment",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "把这两个部件粘在一起。",
+      "explanation": "原句中的 Glue 对应 glue（v.，粘合）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000187"
+      ],
+      "testedWordIds": [
+        "v000187"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 Glue 对应 glue（v.，粘合）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000188-p5",
+      "part": 5,
+      "prompt": "I ____ coffee beans fresh every morning.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "grind",
+        "appointment",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "我每天早晨现磨咖啡豆。",
+      "explanation": "原句中的 grind 对应 grind（v.，磨碎；研磨）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000188"
+      ],
+      "testedWordIds": [
+        "v000188"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 grind 对应 grind（v.，磨碎；研磨）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000189-p5",
+      "part": 5,
+      "prompt": "The metal parts are ____ against each other.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "annual",
+        "carefully",
+        "grinding"
+      ],
+      "answer": 3,
+      "translation": "金属零件正在相互摩擦。",
+      "explanation": "原句中的 grinding 对应 grind（v.，磨损；摩擦）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000189"
+      ],
+      "testedWordIds": [
+        "v000189"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 grinding 对应 grind（v.，磨损；摩擦）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000190-p5",
+      "part": 5,
+      "prompt": "He is tired of the daily ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "grind",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "他厌倦了每天单调繁重的工作。",
+      "explanation": "原句中的 grind 对应 grind（n.，苦差事；单调繁重的工作）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000190"
+      ],
+      "testedWordIds": [
+        "v000190"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 grind 对应 grind（n.，苦差事；单调繁重的工作）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000191-p5",
+      "part": 5,
+      "prompt": "You must wear a safety ____ when working at height.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "harness",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "高空作业时必须佩戴安全带。",
+      "explanation": "原句中的 harness 对应 harness（n.，挽具；安全带）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000191"
+      ],
+      "testedWordIds": [
+        "v000191"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 harness 对应 harness（n.，挽具；安全带）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000192-p5",
+      "part": 5,
+      "prompt": "The technology can ____ solar energy to generate electricity.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "harness",
+        "appointment",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "这项技术可以利用太阳能发电。",
+      "explanation": "原句中的 harness 对应 harness（v.，利用；驾驭）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000192"
+      ],
+      "testedWordIds": [
+        "v000192"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 harness 对应 harness（v.，利用；驾驭）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000193-p5",
+      "part": 5,
+      "prompt": "He dug the soil in the garden with a ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "spade"
+      ],
+      "answer": 3,
+      "translation": "他用铁锹在花园里挖土。",
+      "explanation": "原句中的 spade 对应 spade（n.，铁锹；铲子）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000193"
+      ],
+      "testedWordIds": [
+        "v000193"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 spade 对应 spade（n.，铁锹；铲子）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000194-p5",
+      "part": 5,
+      "prompt": "Damp conditions encourage ____ growth.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "mould",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "潮湿环境容易导致霉菌滋生。",
+      "explanation": "原句中的 mould 对应 mould（n.，霉；霉菌（英式拼写））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000194"
+      ],
+      "testedWordIds": [
+        "v000194"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 mould 对应 mould（n.，霉；霉菌（英式拼写））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000195-p5",
+      "part": 5,
+      "prompt": "Pour the melted material into a ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "mould",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "把融化的材料倒入模具。",
+      "explanation": "原句中的 mould 对应 mould（n.，模具（英式拼写））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000195"
+      ],
+      "testedWordIds": [
+        "v000195"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 mould 对应 mould（n.，模具（英式拼写））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000196-p5",
+      "part": 5,
+      "prompt": "The craftsman ____ the clay into a bowl.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "moulded",
+        "appointment",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "工匠把黏土塑造成碗。",
+      "explanation": "原句中的 moulded 对应 mould（v.，塑造；使成形）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000196"
+      ],
+      "testedWordIds": [
+        "v000196"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 moulded 对应 mould（v.，塑造；使成形）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000197-p5",
+      "part": 5,
+      "prompt": "The failure ____ the equipment useless.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "annual",
+        "carefully",
+        "rendered"
+      ],
+      "answer": 3,
+      "translation": "这次故障使设备无法使用。",
+      "explanation": "原句中的 rendered 对应 render（v.，使成为；致使）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000197"
+      ],
+      "testedWordIds": [
+        "v000197"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 rendered 对应 render（v.，使成为；致使）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000198-p5",
+      "part": 5,
+      "prompt": "The rescue workers ____ assistance immediately.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "rendered",
+        "appointment"
+      ],
+      "answer": 2,
+      "translation": "救援人员立即提供了帮助。",
+      "explanation": "原句中的 rendered 对应 render（v.，提供；给予）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000198"
+      ],
+      "testedWordIds": [
+        "v000198"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 rendered 对应 render（v.，提供；给予）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000199-p5",
+      "part": 5,
+      "prompt": "The graphics card can ____ complex images in real time.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "render",
+        "appointment",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "显卡可以实时渲染复杂图像。",
+      "explanation": "原句中的 render 对应 render（v.，渲染（计算机图形））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000199"
+      ],
+      "testedWordIds": [
+        "v000199"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 render 对应 render（v.，渲染（计算机图形））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000200-p5",
+      "part": 5,
+      "prompt": "Some companies exploit legal ____ to reduce taxes.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "loopholes",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "一些公司利用法律漏洞避税。",
+      "explanation": "原句中的 loopholes 对应 loophole（n.，漏洞；法律空子）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000200"
+      ],
+      "testedWordIds": [
+        "v000200"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 loopholes 对应 loophole（n.，漏洞；法律空子）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "list04-p1",
+      "part": 1,
+      "prompt": "Which statement best describes the photograph?",
+      "transcript": [
+        {
+          "id": "list04-photo-audio-0",
+          "speaker": "1",
+          "en": "A. The technician is tightening a bolt.",
+          "zh": "",
+          "wordIds": [
+            "v000184"
+          ]
+        },
+        {
+          "id": "list04-photo-audio-1",
+          "speaker": "1",
+          "en": "B. A person is watering flowers.",
+          "zh": "",
+          "wordIds": []
+        },
+        {
+          "id": "list04-photo-audio-2",
+          "speaker": "1",
+          "en": "C. A crowd is crossing a bridge.",
+          "zh": "",
+          "wordIds": []
+        },
+        {
+          "id": "list04-photo-audio-3",
+          "speaker": "1",
+          "en": "D. A waiter is serving soup.",
+          "zh": "",
+          "wordIds": []
+        }
+      ],
+      "passage": "",
+      "options": [
+        "The technician is tightening a bolt.",
+        "A person is watering flowers.",
+        "A crowd is crossing a bridge.",
+        "A waiter is serving soup."
+      ],
+      "answer": 0,
+      "translation": "选择最符合照片的陈述。",
+      "explanation": "照片中的活动与 bolt（螺栓）相符。其他选项描述了画面中没有的主要活动。",
+      "wordIds": [
+        "v000184"
+      ],
+      "testedWordIds": [
+        "v000184"
+      ],
+      "difficulty": "B1",
+      "application": "照片中的活动与 bolt（螺栓）相符。其他选项描述了画面中没有的主要活动。",
+      "reviewed": true,
+      "image": "images/list04/v000184.webp"
+    },
+    {
+      "id": "list04-p2",
+      "part": 2,
+      "prompt": "Choose the best response to the spoken question.",
+      "transcript": [
+        {
+          "id": "list04-response-question",
+          "speaker": "1",
+          "en": "Where is the spade for the garden work?",
+          "zh": "园艺工作要用的铁锹在哪里？",
+          "wordIds": [
+            "v000193"
+          ]
+        },
+        {
+          "id": "list04-response-0",
+          "speaker": "2",
+          "en": "A. Beside the wheelbarrow.",
+          "zh": "",
+          "wordIds": []
+        },
+        {
+          "id": "list04-response-1",
+          "speaker": "2",
+          "en": "B. At half past two.",
+          "zh": "",
+          "wordIds": []
+        },
+        {
+          "id": "list04-response-2",
+          "speaker": "2",
+          "en": "C. It tastes sweet.",
+          "zh": "",
+          "wordIds": []
+        }
+      ],
+      "passage": "",
+      "options": [
+        "Beside the wheelbarrow.",
+        "At half past two.",
+        "It tastes sweet."
+      ],
+      "answer": 0,
+      "translation": "园艺工作要用的铁锹在哪里？",
+      "explanation": "spade 是铁锹，where 要求地点回答。",
+      "wordIds": [
+        "v000193"
+      ],
+      "testedWordIds": [
+        "v000193"
+      ],
+      "difficulty": "B1",
+      "application": "spade 是铁锹，where 要求地点回答。",
+      "reviewed": true
+    },
+    {
+      "id": "list04-p3",
+      "part": 3,
+      "prompt": "What will they refuse to do?",
+      "transcript": [
+        {
+          "id": "list04-scene07-line00",
+          "speaker": "1",
+          "en": "Damp storage has caused mould, but the casting mould is clean. The artist can still mould the clay into a bowl.",
+          "zh": "潮湿储存环境滋生了霉菌，但铸造模具是干净的。艺术家仍可把黏土塑成碗。",
+          "wordIds": [
+            "v000194",
+            "v000195",
+            "v000196"
+          ],
+          "scene": "The final inspection / 最后检查"
+        },
+        {
+          "id": "list04-scene07-line01",
+          "speaker": "2",
+          "en": "The failure may render the old projector useless. Can you render the new images on the graphics workstation instead?",
+          "zh": "故障可能会使旧投影仪无法使用。你能改用图形工作站渲染新图像吗？",
+          "wordIds": [
+            "v000197",
+            "v000199"
+          ],
+          "scene": "The final inspection / 最后检查"
+        },
+        {
+          "id": "list04-scene07-line02",
+          "speaker": "1",
+          "en": "Yes, and the support crew will render assistance immediately. We will not use a contractual loophole to avoid the safety checks.",
+          "zh": "可以，而且支持团队会立刻提供帮助。我们不会钻合同漏洞来逃避安全检查。",
+          "wordIds": [
+            "v000198",
+            "v000200"
+          ],
+          "scene": "The final inspection / 最后检查"
+        }
+      ],
+      "passage": "",
+      "options": [
+        "Use the graphics workstation.",
+        "Seek help.",
+        "Exploit a loophole to avoid safety checks.",
+        "None of these arrangements is mentioned."
+      ],
+      "answer": 2,
+      "translation": "潮湿储存环境滋生了霉菌，但铸造模具是干净的。艺术家仍可把黏土塑成碗。 故障可能会使旧投影仪无法使用。你能改用图形工作站渲染新图像吗？ 可以，而且支持团队会立刻提供帮助。我们不会钻合同漏洞来逃避安全检查。",
+      "explanation": "他们坚持安全检查，不以合同漏洞逃避责任。",
+      "wordIds": [
+        "v000194",
+        "v000195",
+        "v000196",
+        "v000197",
+        "v000199",
+        "v000198",
+        "v000200"
+      ],
+      "testedWordIds": [],
+      "difficulty": "B1",
+      "application": "他们坚持安全检查，不以合同漏洞逃避责任。",
+      "reviewed": true
+    },
+    {
+      "id": "list04-p4",
+      "part": 4,
+      "prompt": "What must platform workers wear?",
+      "transcript": [
+        {
+          "id": "list04-announcement",
+          "speaker": "1",
+          "en": "Safety notice. Everyone working on the raised platform must wear a safety harness. Ground-level visitors should remain behind the marked line until installation is complete.",
+          "zh": "安全通知。在高架平台工作的人必须穿安全带。地面的访客应留在标线之后，直到安装完成。",
+          "wordIds": [
+            "v000191"
+          ]
+        }
+      ],
+      "passage": "",
+      "options": [
+        "A safety harness.",
+        "A theatre costume.",
+        "A cotton apron only.",
+        "A wool scarf."
+      ],
+      "answer": 0,
+      "translation": "安全通知。在高架平台工作的人必须穿安全带。地面的访客应留在标线之后，直到安装完成。",
+      "explanation": "根据通知中的明确说明选择，注意所给词汇在实际安排中的含义。",
+      "wordIds": [
+        "v000191"
+      ],
+      "testedWordIds": [
+        "v000191"
+      ],
+      "difficulty": "B1",
+      "application": "根据通知中的明确说明选择，注意所给词汇在实际安排中的含义。",
+      "reviewed": true
+    },
+    {
+      "id": "list04-p6",
+      "part": 6,
+      "prompt": "Choose the word that completes this meeting record.",
+      "transcript": [],
+      "passage": "Internal meeting record\nAlex: Damp storage has caused ____, but the casting mould is clean. The artist can still mould the clay into a bowl.\nSara: The failure may render the old projector useless. Can you render the new images on the graphics workstation instead?\nAlex: Yes, and the support crew will render assistance immediately. We will not use a contractual loophole to avoid the safety checks.",
+      "options": [
+        "mould",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "潮湿储存环境滋生了霉菌，但铸造模具是干净的。艺术家仍可把黏土塑成碗。 故障可能会使旧投影仪无法使用。你能改用图形工作站渲染新图像吗？ 可以，而且支持团队会立刻提供帮助。我们不会钻合同漏洞来逃避安全检查。",
+      "explanation": "此处需要 mould，结合上下文理解 霉；霉菌（英式拼写）。",
+      "wordIds": [
+        "v000194",
+        "v000195",
+        "v000196",
+        "v000197",
+        "v000199",
+        "v000198",
+        "v000200"
+      ],
+      "testedWordIds": [
+        "v000194"
+      ],
+      "difficulty": "B1",
+      "application": "此处需要 mould，结合上下文理解 霉；霉菌（英式拼写）。",
+      "reviewed": true
+    },
+    {
+      "id": "list04-p7",
+      "part": 7,
+      "prompt": "What will they refuse to do?",
+      "transcript": [],
+      "passage": "Team chat\nAlex: Damp storage has caused mould, but the casting mould is clean. The artist can still mould the clay into a bowl.\nSara: The failure may render the old projector useless. Can you render the new images on the graphics workstation instead?\nAlex: Yes, and the support crew will render assistance immediately. We will not use a contractual loophole to avoid the safety checks.",
+      "options": [
+        "Use the graphics workstation.",
+        "Seek help.",
+        "Exploit a loophole to avoid safety checks.",
+        "The message gives no relevant information."
+      ],
+      "answer": 2,
+      "translation": "潮湿储存环境滋生了霉菌，但铸造模具是干净的。艺术家仍可把黏土塑成碗。 故障可能会使旧投影仪无法使用。你能改用图形工作站渲染新图像吗？ 可以，而且支持团队会立刻提供帮助。我们不会钻合同漏洞来逃避安全检查。",
+      "explanation": "他们坚持安全检查，不以合同漏洞逃避责任。",
+      "wordIds": [
+        "v000194",
+        "v000195",
+        "v000196",
+        "v000197",
+        "v000199",
+        "v000198",
+        "v000200"
+      ],
+      "testedWordIds": [],
+      "difficulty": "B1",
+      "application": "他们坚持安全检查，不以合同漏洞逃避责任。",
+      "reviewed": true
+    }
+  ],
+  "notes": [
+    "对话、场景及理解题为本项目原创内容，配图复用现有词汇图片。",
+    "自动 Part 5 补句题使用原始例句和实际词形，已做结构与覆盖校验，仍需教学编辑校审。",
+    "已核查词源 0/50，其余提供例句联想并明确显示待校审。",
+    "覆盖以稳定 wordId 关联，词形计数只检查英语正文，TOEIC 实际考查单独统计 testedWordIds。"
+  ]
+}

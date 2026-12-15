@@ -1,0 +1,900 @@
+Speaker 1: "infant"
+Speaker 2: n. 婴儿；幼儿。
+Speaker 2: 场景1：产科病房，护士第一次称重。
+Speaker 1: The nurse weighed the infant while her parents watched from the doorway.
+Speaker 2: 护士给婴儿称重，孩子的父母在门口看着。
+Speaker 1: The nurse weighed the infant while her parents watched from the doorway.
+Speaker 2: 场景2：公交旅行，父亲托住熟睡的宝宝。
+Speaker 1: A father held his sleeping infant as the bus crossed the bridge.
+Speaker 2: 公交车驶过大桥时，一位父亲抱着熟睡的婴儿。
+Speaker 1: A father held his sleeping infant as the bus crossed the bridge.
+Speaker 2: 场景3：医生讲座，提醒家长检查产品安全。
+Speaker 1: The doctor explained how to choose a safe infant car seat.
+Speaker 2: 医生讲解了怎样选择安全的婴儿汽车座椅。
+Speaker 1: The doctor explained how to choose a safe infant car seat.
+Speaker 2: 场景4：家庭相册，长大后重看旧照片。
+Speaker 1: The infant in this picture is my older brother.
+Speaker 2: 照片里的婴儿是我哥哥。
+Speaker 1: The infant in this picture is my older brother.
+Speaker 2: 场景5：公共卫生，新闻解释死亡率的变化。
+Speaker 1: Better access to clean water helped reduce infant mortality in the region.
+Speaker 2: 更容易获得干净饮用水，有助于降低当地婴儿死亡率。
+Speaker 1: Better access to clean water helped reduce infant mortality in the region.
+Speaker 2: 场景6：育儿故事，宝宝用手探索外界。
+Speaker 1: The infant reached out and grabbed the bright red cloth.
+Speaker 2: 婴儿伸出手，抓住了那块鲜红的布。
+Speaker 1: The infant reached out and grabbed the bright red cloth.
+Speaker 2: 场景7：TOEIC航空服务，提醒婴儿用品规则。
+Speaker 1: Passengers traveling with an infant may bring one folding stroller to the gate.
+Speaker 2: 携婴儿旅行的乘客可携带一辆折叠婴儿车到登机口。
+Speaker 1: Passengers traveling with an infant may bring one folding stroller to the gate.
+Speaker 1: "ancestor"
+Speaker 2: n. 祖先；祖宗。
+Speaker 2: 场景1：家谱研究，从出生记录找人。
+Speaker 1: I found an ancestor who had moved to Canada from Wales.
+Speaker 2: 我查到一位从威尔士移居到加拿大的祖先。
+Speaker 1: I found an ancestor who had moved to Canada from Wales.
+Speaker 2: 场景2：文化习俗，全家在节日追思先辈。
+Speaker 1: The family honors each ancestor with a candle and a bowl of rice.
+Speaker 2: 这家人用一支蜡烛和一碗米饭纪念每一位祖先。
+Speaker 1: The family honors each ancestor with a candle and a bowl of rice.
+Speaker 2: 场景3：生物课堂，比较物种的演化。
+Speaker 1: These two species share a common ancestor, even though they look different.
+Speaker 2: 这两个物种虽然长相不同，却有共同祖先。
+Speaker 1: These two species share a common ancestor, even though they look different.
+Speaker 2: 场景4：历史园区，游客了解古代工艺。
+Speaker 1: The potter learned a technique that an ancestor practiced centuries ago.
+Speaker 2: 这位陶工学会了几个世纪前一位祖先用过的技法。
+Speaker 1: The potter learned a technique that an ancestor practiced centuries ago.
+Speaker 2: 场景5：科技史，博主比较新旧机器。
+Speaker 1: This mechanical calculator was an ancestor of the modern computer.
+Speaker 2: 这台机械计算器是现代计算机的前身。
+Speaker 1: This mechanical calculator was an ancestor of the modern computer.
+Speaker 2: 场景6：村落访问，退休教师讲迁徙史。
+Speaker 1: An ancestor brought the first apple trees to the valley, according to family stories.
+Speaker 2: 据家族传说，有位祖先把第一批苹果树带进了山谷。
+Speaker 1: An ancestor brought the first apple trees to the valley, according to family stories.
+Speaker 2: 场景7：TOEIC档案室通知，说明索取表格。
+Speaker 1: Visitors researching an ancestor can request a copy of the census at reception.
+Speaker 2: 查找祖先资料的访客可在接待处申请人口普查记录副本。
+Speaker 1: Visitors researching an ancestor can request a copy of the census at reception.
+Speaker 1: "extinguish"
+Speaker 2: v. 扑灭；熄灭。
+Speaker 2: 场景1：生日聚会，吹灭蜡烛后许愿。
+Speaker 1: She took a deep breath to extinguish all the candles at once.
+Speaker 2: 她深吸一口气，把蜡烛一次吹灭。
+Speaker 1: She took a deep breath to extinguish all the candles at once.
+Speaker 2: 场景2：消防演练，专业人员扑灭火焰。
+Speaker 1: Firefighters arrived in time to extinguish the fire before it reached the garage.
+Speaker 2: 消防员及时赶到，在火势蔓延到车库前将火扑灭。
+Speaker 1: Firefighters arrived in time to extinguish the fire before it reached the garage.
+Speaker 2: 场景3：露营规程，雨水不代表火已经熄灭。
+Speaker 1: The ranger reminded campers to extinguish their fires before leaving the site.
+Speaker 2: 巡护员提醒露营者，离开营地前必须把火彻底熄灭。
+Speaker 1: The ranger reminded campers to extinguish their fires before leaving the site.
+Speaker 2: 场景4：剧场场景，熄灯是开始演出的信号。
+Speaker 1: The stage crew will extinguish the lights as the overture begins.
+Speaker 2: 序曲响起时，舞台工作人员会熄灯。
+Speaker 1: The stage crew will extinguish the lights as the overture begins.
+Speaker 2: 场景5：人物采访，挫折未扑灭热情。
+Speaker 1: The failure did not extinguish her enthusiasm for research.
+Speaker 2: 失败没有浇灭她对研究的热情。
+Speaker 1: The failure did not extinguish her enthusiasm for research.
+Speaker 2: 场景6：新闻评论，法律影响既有债务。
+Speaker 1: The new ruling did not extinguish the company's duty to repay the debt.
+Speaker 2: 新裁决并没有免除这家公司的偿债义务。
+Speaker 1: The new ruling did not extinguish the company's duty to repay the debt.
+Speaker 2: 场景7：TOEIC车站告示，提醒窗边不得抽烟。
+Speaker 1: Please extinguish all cigarettes before entering the terminal building.
+Speaker 2: 进入航站楼前，请熄灭所有香烟。
+Speaker 1: Please extinguish all cigarettes before entering the terminal building.
+Speaker 1: "heir"
+Speaker 2: n. 继承人；后嗣。
+Speaker 2: 场景1：遗产咨询，律师解释权利。
+Speaker 1: The lawyer notified the heir that the apartment had been left to her.
+Speaker 2: 律师通知这位继承人，那套公寓留给了她。
+Speaker 1: The lawyer notified the heir that the apartment had been left to her.
+Speaker 2: 场景2：王室故事，宫殿为王位继承人举行典礼。
+Speaker 1: The palace held a ceremony for the heir to the throne.
+Speaker 2: 王宫为王位继承人举行了典礼。
+Speaker 1: The palace held a ceremony for the heir to the throne.
+Speaker 2: 场景3：商业新闻，家族审议下一代接班。
+Speaker 1: The owner's younger daughter is widely seen as the heir to the business.
+Speaker 2: 老板的小女儿被广泛视为企业的继承人。
+Speaker 1: The owner's younger daughter is widely seen as the heir to the business.
+Speaker 2: 场景4：推理小说，所有人都猜错了继承者。
+Speaker 1: In the last chapter, the gardener turns out to be the heir.
+Speaker 2: 最后一章揭晓，园丁原来是继承人。
+Speaker 1: In the last chapter, the gardener turns out to be the heir.
+Speaker 2: 场景5：艺术评论，新一代画家延续前者风格。
+Speaker 1: Critics describe the painter as an heir to the city's realist tradition.
+Speaker 2: 评论家认为这位画家继承了该城市的现实主义传统。
+Speaker 1: Critics describe the painter as an heir to the city's realist tradition.
+Speaker 2: 场景6：家族口述，遗产无人接手。
+Speaker 1: When the farmer died without an heir, the estate passed to the state.
+Speaker 2: 农夫去世时没有继承人，这片地产归了国家。
+Speaker 1: When the farmer died without an heir, the estate passed to the state.
+Speaker 2: 场景7：TOEIC银行信函，列出提款权限条件。
+Speaker 1: The bank requires proof of identity before releasing funds to an heir.
+Speaker 2: 银行向继承人支付款项前需要核实身份。
+Speaker 1: The bank requires proof of identity before releasing funds to an heir.
+Speaker 1: "vanish"
+Speaker 2: v. 消失；突然不见。
+Speaker 2: 场景1：海上旅行，小船在雾中渐隐。
+Speaker 1: We watched the sail disappear, then saw the whole boat vanish into the fog.
+Speaker 2: 我们先看到船帆消失，随后整艘船隐没在雾中。
+Speaker 1: We watched the sail disappear, then saw the whole boat vanish into the fog.
+Speaker 2: 场景2：家庭趣事，孩子的零食神秘失踪。
+Speaker 1: Cookies seem to vanish from the jar whenever my cousins visit.
+Speaker 2: 每次我表兄妹来，罐里的饼干似乎就会不翼而飞。
+Speaker 1: Cookies seem to vanish from the jar whenever my cousins visit.
+Speaker 2: 场景3：舞台表演，魔术师完成最后一招。
+Speaker 1: The magician made a silver coin vanish in front of the audience.
+Speaker 2: 魔术师让一枚银币在观众眼前消失。
+Speaker 1: The magician made a silver coin vanish in front of the audience.
+Speaker 2: 场景4：数码整理，用户删除临时文件。
+Speaker 1: The temporary thumbnails vanish when you clear the browser's cache.
+Speaker 2: 清除浏览器缓存时，临时缩略图会消失。
+Speaker 1: The temporary thumbnails vanish when you clear the browser's cache.
+Speaker 2: 场景5：自然科普，湿地悄然减少。
+Speaker 1: Some rare birds may vanish if the marshes are drained.
+Speaker 2: 湿地排干后，有些珍稀鸟类可能会消失。
+Speaker 1: Some rare birds may vanish if the marshes are drained.
+Speaker 2: 场景6：目标管理，临近交付可用时间越来越少。
+Speaker 1: Our free afternoons began to vanish as the deadline approached.
+Speaker 2: 离截止日越来越近，我们空闲的下午开始一个个消失了。
+Speaker 1: Our free afternoons began to vanish as the deadline approached.
+Speaker 2: 场景7：TOEIC库存通知，优惠名额即将用完。
+Speaker 1: The remaining discounted seats may vanish before the booking period ends.
+Speaker 2: 在预订期结束前，剩余优惠座位可能就已被订光。
+Speaker 1: The remaining discounted seats may vanish before the booking period ends.
+Speaker 1: "scout"
+Speaker 2: n. 侦察员；童子军；物色人才者；v. 侦察；物色。
+Speaker 2: 场景1：赛场见闻，球探寻找年轻选手。
+Speaker 1: A talent scout took notes while the young striker warmed up.
+Speaker 2: 年轻前锋热身时，一名球探在旁做记录。
+Speaker 1: A talent scout took notes while the young striker warmed up.
+Speaker 2: 场景2：夏令营故事，童子军生火前请教老师。
+Speaker 1: The scout asked the leader to help put up the new tent.
+Speaker 2: 那名童子军队员请领队帮忙搭新帐篷。
+Speaker 1: The scout asked the leader to help put up the new tent.
+Speaker 2: 场景3：历史电影，侦察兵带回消息。
+Speaker 1: A scout rode back to the camp with news of a blocked road.
+Speaker 2: 一名侦察兵骑马回营，报告道路被堵。
+Speaker 1: A scout rode back to the camp with news of a blocked road.
+Speaker 2: 场景4：影视制作，工作人员先探查地点。
+Speaker 1: The director sent two assistants to scout locations outside the city.
+Speaker 2: 导演派两名助手到城外勘察取景地。
+Speaker 1: The director sent two assistants to scout locations outside the city.
+Speaker 2: 场景5：野外旅行，准备确认前方道路。
+Speaker 1: We stopped to scout the path before taking the bicycles downhill.
+Speaker 2: 我们停下来查看前面的路，然后再骑车下坡。
+Speaker 1: We stopped to scout the path before taking the bicycles downhill.
+Speaker 2: 场景6：招聘现场，创业公司寻找工程师。
+Speaker 1: Several startups plan to scout for engineers at the university fair.
+Speaker 2: 有几家初创公司打算在高校招聘会上寻找工程师。
+Speaker 1: Several startups plan to scout for engineers at the university fair.
+Speaker 2: 场景7：TOEIC会务指令，提前比较会场条件。
+Speaker 1: Tara will scout several conference venues before we sign a booking agreement.
+Speaker 2: 在签订预订协议前，塔拉会先考察几个会议场地。
+Speaker 1: Tara will scout several conference venues before we sign a booking agreement.
+Speaker 1: "boredom"
+Speaker 2: n. 无聊；厌倦。
+Speaker 2: 场景1：火车延误，乘客找事打发时间。
+Speaker 1: To fight boredom during the delay, I started sketching other passengers.
+Speaker 2: 为打发列车晚点时的无聊，我开始给其他乘客画速写。
+Speaker 1: To fight boredom during the delay, I started sketching other passengers.
+Speaker 2: 场景2：图书馆访谈，作家回忆写作起点。
+Speaker 1: She wrote her first story out of boredom on a rainy holiday.
+Speaker 2: 在一个下雨的假日，她因为无聊写了自己的第一篇故事。
+Speaker 1: She wrote her first story out of boredom on a rainy holiday.
+Speaker 2: 场景3：心理课堂，学生讨论注意力变化。
+Speaker 1: The study links boredom with an increased desire to try something new.
+Speaker 2: 研究指出，无聊会让人更想尝试新事物。
+Speaker 1: The study links boredom with an increased desire to try something new.
+Speaker 2: 场景4：办公室调岗，重复劳动影响士气。
+Speaker 1: Boredom set in after months of processing the same forms.
+Speaker 2: 连续数月处理同样的表格后，大家开始感到厌倦。
+Speaker 1: Boredom set in after months of processing the same forms.
+Speaker 2: 场景5：宠物生活，玩具可让室内猫活动。
+Speaker 1: The vet suggested puzzle toys to prevent boredom in indoor cats.
+Speaker 2: 兽医建议用益智玩具，避免室内猫感到无聊。
+Speaker 1: The vet suggested puzzle toys to prevent boredom in indoor cats.
+Speaker 2: 场景6：营地游戏，停电居然带来新创意。
+Speaker 1: What began as boredom turned into an evening of improvised games.
+Speaker 2: 一开始大家觉得无聊，结果整晚都在玩即兴游戏。
+Speaker 1: What began as boredom turned into an evening of improvised games.
+Speaker 2: 场景7：TOEIC岗前培训，课程用实例提高参与度。
+Speaker 1: To prevent boredom, the instructor alternates short talks with hands-on exercises.
+Speaker 2: 为了防止学员觉得无聊，讲师把简短讲解和动手练习交替安排。
+Speaker 1: To prevent boredom, the instructor alternates short talks with hands-on exercises.
+Speaker 1: "tame"
+Speaker 2: adj. 驯服的；温顺的；v. 驯服；控制。
+Speaker 2: 场景1：动物收容，义工确认小兔不怕人。
+Speaker 1: The rabbit is tame enough to take a carrot from your hand.
+Speaker 2: 这只兔子很温顺，会从你手上接胡萝卜。
+Speaker 1: The rabbit is tame enough to take a carrot from your hand.
+Speaker 2: 场景2：古装故事，驯马师先建立信任。
+Speaker 1: The trainer spent weeks learning how to tame the frightened horse.
+Speaker 2: 驯马师用了几个星期，才摸清怎么驯服那匹受惊的马。
+Speaker 1: The trainer spent weeks learning how to tame the frightened horse.
+Speaker 2: 场景3：写作评论，续集内容不够刺激。
+Speaker 1: The sequel seemed tame compared with the studio's surprisingly bold first film.
+Speaker 2: 和那部出乎意料地大胆的首作相比，续集显得平淡。
+Speaker 1: The sequel seemed tame compared with the studio's surprisingly bold first film.
+Speaker 2: 场景4：家庭园艺，园主修理越长越乱的枝叶。
+Speaker 1: We need to tame the climbing plants before they cover the windows.
+Speaker 2: 得先把攀缘植物管理好，免得它们挡住窗户。
+Speaker 1: We need to tame the climbing plants before they cover the windows.
+Speaker 2: 场景5：生活窍门，发型师打理乱发。
+Speaker 1: The stylist used a little cream to tame my hair on the humid day.
+Speaker 2: 天气潮湿，发型师用了一点护发霜来理顺我的头发。
+Speaker 1: The stylist used a little cream to tame my hair on the humid day.
+Speaker 2: 场景6：经济新闻，政策希望控制涨幅。
+Speaker 1: The central bank raised rates in an attempt to tame inflation.
+Speaker 2: 央行提高了利率，试图抑制通货膨胀。
+Speaker 1: The central bank raised rates in an attempt to tame inflation.
+Speaker 2: 场景7：TOEIC流程改革，经理计划压低费用。
+Speaker 1: The new inventory system should help us tame our storage costs.
+Speaker 2: 新的库存系统应该能帮助我们控制仓储成本。
+Speaker 1: The new inventory system should help us tame our storage costs.
+Speaker 1: "tedious"
+Speaker 2: adj. 冗长乏味的；繁琐的。
+Speaker 2: 场景1：家庭整理，给成百张相片写日期。
+Speaker 1: Sorting years of photographs by date was a tedious job.
+Speaker 2: 给多年的照片按日期分类，是一项繁琐的工作。
+Speaker 1: Sorting years of photographs by date was a tedious job.
+Speaker 2: 场景2：职业展示，剪辑师减少乏味段落。
+Speaker 1: The editor cut a tedious interview that added nothing to the documentary.
+Speaker 2: 剪辑师删掉了一段冗长乏味且对纪录片没有帮助的采访。
+Speaker 1: The editor cut a tedious interview that added nothing to the documentary.
+Speaker 2: 场景3：学习经历，学生抱怨长篇复习。
+Speaker 1: I find memorizing lists without examples tedious and frustrating.
+Speaker 2: 我觉得不看例句只背词表既枯燥又让人挫败。
+Speaker 1: I find memorizing lists without examples tedious and frustrating.
+Speaker 2: 场景4：软件开发，测试人员手算数据太慢。
+Speaker 1: Checking every total by hand became tedious during the trial.
+Speaker 2: 试运行时，手工核对每一个总数变得特别繁琐。
+Speaker 1: Checking every total by hand became tedious during the trial.
+Speaker 2: 场景5：旅行插曲，安检队伍缓慢。
+Speaker 1: The tedious wait ended when the airport opened two more security lanes.
+Speaker 2: 机场多开了两条安检通道，这场漫长无聊的等待才算结束。
+Speaker 1: The tedious wait ended when the airport opened two more security lanes.
+Speaker 2: 场景6：手工修理，师傅演示精密清理。
+Speaker 1: Removing old paint from each small groove is tedious but necessary.
+Speaker 2: 从每一条细槽里清除旧漆虽然繁琐，却是必要的。
+Speaker 1: Removing old paint from each small groove is tedious but necessary.
+Speaker 2: 场景7：TOEIC部门改进报告，减少重复录入。
+Speaker 1: The revised form eliminates the tedious task of entering each address twice.
+Speaker 2: 修订后的表格免去了每个地址要输入两遍的繁琐工作。
+Speaker 1: The revised form eliminates the tedious task of entering each address twice.
+Speaker 1: "supreme"
+Speaker 2: adj. 最高的；至高无上的。
+Speaker 2: 场景1：司法新闻，案件移交最高法院。
+Speaker 1: The supreme court will hear arguments from both sides next month.
+Speaker 2: 最高法院下个月将听取双方的陈述。
+Speaker 1: The supreme court will hear arguments from both sides next month.
+Speaker 2: 场景2：政治历史，军队最高统帅印发命令。
+Speaker 1: The monarch remained the supreme commander of the armed forces.
+Speaker 2: 君主仍是武装力量的最高统帅。
+Speaker 1: The monarch remained the supreme commander of the armed forces.
+Speaker 2: 场景3：体育颁奖，记者形容极度努力。
+Speaker 1: Winning the marathon required a supreme effort in the final kilometer.
+Speaker 2: 要赢得马拉松赛，最后一公里需要付出极大的努力。
+Speaker 1: Winning the marathon required a supreme effort in the final kilometer.
+Speaker 2: 场景4：道德讨论，演讲者提出最高价值。
+Speaker 1: She considered honesty a supreme virtue in public life.
+Speaker 2: 她认为诚实是公共生活中最高的美德。
+Speaker 1: She considered honesty a supreme virtue in public life.
+Speaker 2: 场景5：戏剧台词，人物以充分信心面对挑战。
+Speaker 1: He walked into the courtroom with supreme confidence.
+Speaker 2: 他满怀信心地走进了法庭。
+Speaker 1: He walked into the courtroom with supreme confidence.
+Speaker 2: 场景6：历史展览，统治者拥有最终审批权。
+Speaker 1: The council held supreme authority over trade in the port.
+Speaker 2: 议会拥有管理港口贸易的最高权力。
+Speaker 1: The council held supreme authority over trade in the port.
+Speaker 2: 场景7：TOEIC餐厅菜单，服务员介绍招牌口味。
+Speaker 1: The lunch menu now includes a vegetable supreme pizza for two.
+Speaker 2: 午餐菜单新增了一款适合两人分享的豪华蔬菜比萨。
+Speaker 1: The lunch menu now includes a vegetable supreme pizza for two.
+Speaker 1: "coronary"
+Speaker 2: adj. 冠状动脉的；n. 冠状动脉疾病；心脏病发作（非正式）。
+Speaker 2: 场景1：心内科会诊，医生解释血管问题。
+Speaker 1: The scan revealed a narrowing in one coronary artery.
+Speaker 2: 扫描显示有一条冠状动脉狭窄。
+Speaker 1: The scan revealed a narrowing in one coronary artery.
+Speaker 2: 场景2：家庭病史，对话里用非正式说法。
+Speaker 1: My uncle said his father had a coronary in his fifties.
+Speaker 2: 叔叔说他父亲五十多岁时曾突发心脏病。
+Speaker 1: My uncle said his father had a coronary in his fifties.
+Speaker 2: 场景3：健康教育，医生介绍如何降低风险。
+Speaker 1: Regular movement and balanced meals can help reduce the risk of coronary heart disease.
+Speaker 2: 规律运动和均衡饮食有助于降低冠心病风险。
+Speaker 1: Regular movement and balanced meals can help reduce the risk of coronary heart disease.
+Speaker 2: 场景4：外科新闻，介绍医院开展的手术。
+Speaker 1: The hospital has opened a unit specializing in coronary bypass surgery.
+Speaker 2: 医院开设了专门开展冠状动脉搭桥术的病区。
+Speaker 1: The hospital has opened a unit specializing in coronary bypass surgery.
+Speaker 2: 场景5：医学生课堂，用模型讲血流。
+Speaker 1: The lecturer used a model to show how coronary arteries supply the heart muscle.
+Speaker 2: 讲师用模型展示冠状动脉如何给心肌供血。
+Speaker 1: The lecturer used a model to show how coronary arteries supply the heart muscle.
+Speaker 2: 场景6：患者故事，术后在院康复。
+Speaker 1: He spent two days in the coronary care unit before moving to a regular ward.
+Speaker 2: 他在冠心病监护病房住了两天，随后转入普通病房。
+Speaker 1: He spent two days in the coronary care unit before moving to a regular ward.
+Speaker 2: 场景7：TOEIC会议日程，医学院公布新讲座。
+Speaker 1: The afternoon session on coronary imaging will be held in the main auditorium.
+Speaker 2: 下午有关冠状动脉影像的会议将在大礼堂举行。
+Speaker 1: The afternoon session on coronary imaging will be held in the main auditorium.
+Speaker 1: "decisive"
+Speaker 2: adj. 决定性的；果断的。
+Speaker 2: 场景1：体育比赛，最后进球决定胜负。
+Speaker 1: Martinez scored the decisive goal with only a minute left.
+Speaker 2: 比赛只剩一分钟时，马丁内斯攻入决定胜负的一球。
+Speaker 1: Martinez scored the decisive goal with only a minute left.
+Speaker 2: 场景2：护理故事，负责人迅速判断病况。
+Speaker 1: The emergency nurse was decisive when the patient's condition changed.
+Speaker 2: 患者病情发生变化时，急诊护士果断地做出判断。
+Speaker 1: The emergency nurse was decisive when the patient's condition changed.
+Speaker 2: 场景3：庭审新闻，关键证据改写局面。
+Speaker 1: New video evidence played a decisive role in the jury's decision.
+Speaker 2: 新视频证据对陪审团的裁决起了决定作用。
+Speaker 1: New video evidence played a decisive role in the jury's decision.
+Speaker 2: 场景4：历史课堂，讨论战役影响。
+Speaker 1: Historians disagree about which battle was decisive in the campaign.
+Speaker 2: 历史学家对这场战役群中哪一仗起了决定作用看法不一。
+Speaker 1: Historians disagree about which battle was decisive in the campaign.
+Speaker 2: 场景5：舞台排练，导演不犹豫地做选择。
+Speaker 1: The director was decisive about the ending but open to suggestions on lighting.
+Speaker 2: 导演对结尾拿定了主意，但愿意听取灯光方面的建议。
+Speaker 1: The director was decisive about the ending but open to suggestions on lighting.
+Speaker 2: 场景6：学校竞赛，冷静操作避免失误。
+Speaker 1: A decisive move in the final round lifted her into first place.
+Speaker 2: 决赛中的关键一招让她升到了第一名。
+Speaker 1: A decisive move in the final round lifted her into first place.
+Speaker 2: 场景7：TOEIC评标纪要，说明主要考虑因素。
+Speaker 1: Delivery time was the decisive factor when we selected the new supplier.
+Speaker 2: 交货时间是我们选择新供应商的决定性因素。
+Speaker 1: Delivery time was the decisive factor when we selected the new supplier.
+Speaker 1: "ash"
+Speaker 2: n. 灰；灰烬；n. 白蜡树。
+Speaker 2: 场景1：篝火善后，余烬冷却再清理。
+Speaker 1: We waited until the ash was completely cool before cleaning the fireplace.
+Speaker 2: 等灰烬彻底冷却后，我们才清理壁炉。
+Speaker 1: We waited until the ash was completely cool before cleaning the fireplace.
+Speaker 2: 场景2：自然灾害新闻，火山灰覆盖街道。
+Speaker 1: A thick layer of ash covered the streets after the volcano erupted.
+Speaker 2: 火山喷发后，一层厚厚的火山灰覆盖了街道。
+Speaker 1: A thick layer of ash covered the streets after the volcano erupted.
+Speaker 2: 场景3：家具木工，学徒识别常用木材。
+Speaker 1: This sturdy chair is made of ash rather than oak.
+Speaker 2: 这把结实的椅子是白蜡木而不是橡木做的。
+Speaker 1: This sturdy chair is made of ash rather than oak.
+Speaker 2: 场景4：森林生态，观察病害影响。
+Speaker 1: A disease killed nearly every ash on the edge of the village.
+Speaker 2: 一种病害几乎杀死了村边所有的白蜡树。
+Speaker 1: A disease killed nearly every ash on the edge of the village.
+Speaker 2: 场景5：司法调查，人员查看失火后的残留物。
+Speaker 1: The investigator found the missing keys in a pile of ash.
+Speaker 2: 调查人员在一堆灰烬里找到了丢失的钥匙。
+Speaker 1: The investigator found the missing keys in a pile of ash.
+Speaker 2: 场景6：环境课堂，比较不同残留物。
+Speaker 1: Wood ash and coal ash do not have the same chemical composition.
+Speaker 2: 木灰和煤灰的化学成分不一样。
+Speaker 1: Wood ash and coal ash do not have the same chemical composition.
+Speaker 2: 场景7：TOEIC航班通知，火山灰影响航路。
+Speaker 1: Flights may be delayed because a cloud of ash has reached the air corridor.
+Speaker 2: 一片火山灰云团已经进入空中航路，航班可能延误。
+Speaker 1: Flights may be delayed because a cloud of ash has reached the air corridor.
+Speaker 1: "mop"
+Speaker 2: n. 拖把；v. 拖地；擦拭。
+Speaker 2: 场景1：厨房泼洒，用清洁工具吸水。
+Speaker 1: I grabbed a mop when a glass of water spilled across the kitchen floor.
+Speaker 2: 一杯水洒在厨房地板上，我赶紧拿了把拖把。
+Speaker 1: I grabbed a mop when a glass of water spilled across the kitchen floor.
+Speaker 2: 场景2：社区清扫，志愿者轮流工作。
+Speaker 1: Two volunteers mop the hall after each dance lesson.
+Speaker 2: 每节舞蹈课结束后，由两名志愿者拖大厅的地。
+Speaker 1: Two volunteers mop the hall after each dance lesson.
+Speaker 2: 场景3：运动场趣事，队员浑身是汗。
+Speaker 1: He used his towel to mop the sweat from his forehead.
+Speaker 2: 他用毛巾擦去额头上的汗。
+Speaker 1: He used his towel to mop the sweat from his forehead.
+Speaker 2: 场景4：超市采购，清洁员考虑更换部件。
+Speaker 1: We bought a replacement head rather than a completely new mop.
+Speaker 2: 我们只买了替换拖把头，而没买一把新的拖把。
+Speaker 1: We bought a replacement head rather than a completely new mop.
+Speaker 2: 场景5：人物描写，孩子的头发蓬松凌乱。
+Speaker 1: A mop of curly hair fell over the little boy's eyes.
+Speaker 2: 一头蓬松的卷发垂到小男孩眼前。
+Speaker 1: A mop of curly hair fell over the little boy's eyes.
+Speaker 2: 场景6：船上保养，船员解决甲板积水。
+Speaker 1: The crew began to mop up water after the waves subsided.
+Speaker 2: 海浪平息后，船员开始擦清甲板上的积水。
+Speaker 1: The crew began to mop up water after the waves subsided.
+Speaker 2: 场景7：TOEIC清洁指示，雨天拖地增加频次。
+Speaker 1: Please mop the entrance every thirty minutes during wet weather.
+Speaker 2: 雨天请每三十分钟拖一次入口地面。
+Speaker 1: Please mop the entrance every thirty minutes during wet weather.
+Speaker 1: "petty"
+Speaker 2: adj. 琐碎的；小气的。
+Speaker 2: 场景1：室友争吵，分歧其实鸡毛蒜皮。
+Speaker 1: The roommates stopped speaking after a petty argument about a towel.
+Speaker 2: 室友因为一条毛巾发生小争吵，之后就不说话了。
+Speaker 1: The roommates stopped speaking after a petty argument about a towel.
+Speaker 2: 场景2：财务报销，从备用现金支付。
+Speaker 1: Use petty cash to reimburse staff for small purchases like postage.
+Speaker 2: 邮资之类的小笔支出用备用现金报销。
+Speaker 1: Use petty cash to reimburse staff for small purchases like postage.
+Speaker 2: 场景3：警务报道，区分轻微盗窃和严重案件。
+Speaker 1: The market stepped up security after a rise in petty theft.
+Speaker 2: 轻微盗窃案增多后，市场加强了安保。
+Speaker 1: The market stepped up security after a rise in petty theft.
+Speaker 2: 场景4：个人回忆，意识到斤斤计较伤友谊。
+Speaker 1: I was petty enough to count every favor he owed me.
+Speaker 2: 我当时很小气，连他欠我的每一个人情都要数清楚。
+Speaker 1: I was petty enough to count every favor he owed me.
+Speaker 2: 场景5：体育评论，对球员发泄不满的批评。
+Speaker 1: The captain said the personal insults after the game were petty.
+Speaker 2: 队长说赛后的人身攻击很小气。
+Speaker 1: The captain said the personal insults after the game were petty.
+Speaker 2: 场景6：办公室协作，不让细枝末节妨碍大事。
+Speaker 1: Don't let petty disagreements slow down the design review.
+Speaker 2: 别让无关紧要的小分歧拖慢设计评审。
+Speaker 1: Don't let petty disagreements slow down the design review.
+Speaker 2: 场景7：TOEIC会计通告，要求保留小额收据。
+Speaker 1: Employees must submit a receipt for each petty cash transaction.
+Speaker 2: 员工必须为每笔小额备用金交易提交收据。
+Speaker 1: Employees must submit a receipt for each petty cash transaction.
+Speaker 1: "trifle"
+Speaker 2: n. 小事；琐事；v. 轻视；戏弄。
+Speaker 2: 场景1：家庭对话，母亲不愿小事伤感情。
+Speaker 1: It's a trifle, so let's not spend the whole evening arguing.
+Speaker 2: 这只是件小事，别为它吵上一整晚。
+Speaker 1: It's a trifle, so let's not spend the whole evening arguing.
+Speaker 2: 场景2：英式聚餐，主人端上分层甜点。
+Speaker 1: For dessert, our host served a trifle with berries and custard.
+Speaker 2: 甜点时，主人端上了有莓果和蛋奶糊的英式屈莱弗甜品。
+Speaker 1: For dessert, our host served a trifle with berries and custard.
+Speaker 2: 场景3：友谊故事，劝人认真对待他人情感。
+Speaker 1: It's cruel to trifle with someone's feelings just for fun.
+Speaker 2: 把别人的感情当乐子戏弄，太残忍了。
+Speaker 1: It's cruel to trifle with someone's feelings just for fun.
+Speaker 2: 场景4：安全课堂，提醒不要不把危险当回事。
+Speaker 1: Never trifle with the safety instructions when using unfamiliar equipment.
+Speaker 2: 使用不熟悉的设备时，千万不要轻视安全说明。
+Speaker 1: Never trifle with the safety instructions when using unfamiliar equipment.
+Speaker 2: 场景5：历史信件，作家形容天气略凉。
+Speaker 1: The old letter says the weather was a trifle cooler that morning.
+Speaker 2: 那封旧信说那天早晨天气略凉。
+Speaker 1: The old letter says the weather was a trifle cooler that morning.
+Speaker 2: 场景6：艺术创作，客人认为桌面刮痕无关紧要。
+Speaker 1: The owner saw the scratch as a trifle and kept the antique desk.
+Speaker 2: 主人觉得那道划痕微不足道，保留了那张古董书桌。
+Speaker 1: The owner saw the scratch as a trifle and kept the antique desk.
+Speaker 2: 场景7：TOEIC行政讨论，小额成本也要记录。
+Speaker 1: Although the extra postage seems a trifle, it still belongs in the expense report.
+Speaker 2: 额外邮费虽然看似微不足道，还是应该列入费用报告。
+Speaker 1: Although the extra postage seems a trifle, it still belongs in the expense report.
+Speaker 1: "vacuum"
+Speaker 2: n. 真空；n. 真空吸尘器；v. 用吸尘器清扫。
+Speaker 2: 场景1：物理实验，铃声随着空气被抽走变小。
+Speaker 1: The bell grew quieter as the chamber approached a vacuum.
+Speaker 2: 实验容器越来越接近真空时，铃声逐渐变小。
+Speaker 1: The bell grew quieter as the chamber approached a vacuum.
+Speaker 2: 场景2：家庭清洁，狗害怕吸尘器。
+Speaker 1: Our dog hides under the bed whenever I turn on the vacuum.
+Speaker 2: 我一开吸尘器，我们家的狗就躲到床底。
+Speaker 1: Our dog hides under the bed whenever I turn on the vacuum.
+Speaker 2: 场景3：家务分工，客厅清扫安排。
+Speaker 1: Could you vacuum the living room before the guests arrive?
+Speaker 2: 客人到之前你能用吸尘器清扫客厅吗？
+Speaker 1: Could you vacuum the living room before the guests arrive?
+Speaker 2: 场景4：新闻分析，负责人离开后权力真空。
+Speaker 1: The minister's resignation left a power vacuum in the department.
+Speaker 2: 部长辞职后，部门出现了权力真空。
+Speaker 1: The minister's resignation left a power vacuum in the department.
+Speaker 2: 场景5：储存食物，选择抽真空保鲜。
+Speaker 1: The chef stores some ingredients in vacuum-sealed bags.
+Speaker 2: 厨师把部分食材放在真空密封袋里保存。
+Speaker 1: The chef stores some ingredients in vacuum-sealed bags.
+Speaker 2: 场景6：社会讨论，解释数据不可脱离上下文。
+Speaker 1: These figures cannot be understood in a vacuum.
+Speaker 2: 这些数字不能脱离背景单独理解。
+Speaker 1: These figures cannot be understood in a vacuum.
+Speaker 2: 场景7：TOEIC保洁清单，会议结束后吸尘。
+Speaker 1: The cleaning crew will vacuum the conference rooms after the last session.
+Speaker 2: 最后一场会议结束后，保洁人员会用吸尘器清扫会议室。
+Speaker 1: The cleaning crew will vacuum the conference rooms after the last session.
+Speaker 1: "soak"
+Speaker 2: v. 浸泡；浸湿；n. 浸泡。
+Speaker 2: 场景1：厨房准备，豆子隔夜泡水。
+Speaker 1: Soak the beans overnight so they cook evenly the next morning.
+Speaker 2: 把豆子泡一夜，第二天早上就能均匀煮透。
+Speaker 1: Soak the beans overnight so they cook evenly the next morning.
+Speaker 2: 场景2：旅行回忆，疲劳后泡澡放松。
+Speaker 1: A long soak in the bath helped me relax after the hike.
+Speaker 2: 徒步后，在浴缸里泡久一点让我放松下来。
+Speaker 1: A long soak in the bath helped me relax after the hike.
+Speaker 2: 场景3：意外天气，雨会浸透衣服。
+Speaker 1: A sudden shower can soak your clothes in a matter of minutes.
+Speaker 2: 一场突如其来的阵雨几分钟就能浸透衣服。
+Speaker 1: A sudden shower can soak your clothes in a matter of minutes.
+Speaker 2: 场景4：花园灌溉，土壤不能只湿表层。
+Speaker 1: After planting the tree, soak the soil thoroughly around the roots.
+Speaker 2: 种树后，把根部周围的土彻底浇透。
+Speaker 1: After planting the tree, soak the soil thoroughly around the roots.
+Speaker 2: 场景5：城市散步，用心感受现场气氛。
+Speaker 1: We sat outside the café to soak up the atmosphere.
+Speaker 2: 我们坐在咖啡馆外头，尽情感受那里的气氛。
+Speaker 1: We sat outside the café to soak up the atmosphere.
+Speaker 2: 场景6：家中污渍，泡洗有助于松动污物。
+Speaker 1: Give the shirt a short soak in cold water before washing it.
+Speaker 2: 洗衬衫前，先放在冷水里浸泡一会儿。
+Speaker 1: Give the shirt a short soak in cold water before washing it.
+Speaker 2: 场景7：TOEIC展品维护，保洁处置污渍。
+Speaker 1: Do not soak the wooden display trays; wipe them with a damp cloth instead.
+Speaker 2: 不要浸泡木制展示托盘，而应使用湿布擦拭。
+Speaker 1: Do not soak the wooden display trays; wipe them with a damp cloth instead.
+Speaker 1: "chew"
+Speaker 2: v. 咀嚼。
+Speaker 2: 场景1：餐桌提醒，老人吃东西要慢。
+Speaker 1: Take your time and chew the meat thoroughly before swallowing.
+Speaker 2: 慢慢来，把肉嚼透再咽下去。
+Speaker 1: Take your time and chew the meat thoroughly before swallowing.
+Speaker 2: 场景2：宠物训练，防止小狗咬拖鞋。
+Speaker 1: Our puppy likes to chew shoes when nobody is watching.
+Speaker 2: 没人在看时，我们的小狗喜欢啃鞋子。
+Speaker 1: Our puppy likes to chew shoes when nobody is watching.
+Speaker 2: 场景3：习惯观察，小孩紧张时咬笔。
+Speaker 1: She would chew the end of her pencil whenever the test got difficult.
+Speaker 2: 考试题一难，她就会咬笔尾。
+Speaker 1: She would chew the end of her pencil whenever the test got difficult.
+Speaker 2: 场景4：决策讨论，同事暂时不答复。
+Speaker 1: I'll chew on your proposal and give you an answer tomorrow.
+Speaker 2: 我会仔细琢磨你的提议，明天给答复。
+Speaker 1: I'll chew on your proposal and give you an answer tomorrow.
+Speaker 2: 场景5：非正式办公室故事，上司训斥迟到员工。
+Speaker 1: His manager threatened to chew him out for arriving late again.
+Speaker 2: 他又迟到了，经理说要狠狠训他。
+Speaker 1: His manager threatened to chew him out for arriving late again.
+Speaker 2: 场景6：口腔检查，医生询问疼痛发生时机。
+Speaker 1: Does the tooth hurt when you chew on that side?
+Speaker 2: 用那边嚼东西时，那颗牙会痛吗？
+Speaker 1: Does the tooth hurt when you chew on that side?
+Speaker 2: 场景7：TOEIC员工手册，提醒接待礼仪。
+Speaker 1: Staff should not chew gum while speaking to customers at the front desk.
+Speaker 2: 员工在前台同顾客说话时不应嚼口香糖。
+Speaker 1: Staff should not chew gum while speaking to customers at the front desk.
+Speaker 1: "axe"
+Speaker 2: n. 斧头；v. 取消；裁减（非正式）。
+Speaker 2: 场景1：林业博物馆，讲解老式砍伐工具。
+Speaker 1: The guide showed how workers once used an axe to cut timber.
+Speaker 2: 导游展示了工人过去怎样用斧头砍伐木材。
+Speaker 1: The guide showed how workers once used an axe to cut timber.
+Speaker 2: 场景2：新闻编辑，报社取消新专栏。
+Speaker 1: The newspaper decided to axe the sports column after budget talks.
+Speaker 2: 预算讨论后，报社决定砍掉体育专栏。
+Speaker 1: The newspaper decided to axe the sports column after budget talks.
+Speaker 2: 场景3：露营任务，用小斧头劈柴。
+Speaker 1: Dad split a dry log with a small axe at the campsite.
+Speaker 2: 爸爸在营地用一把小斧头劈开一根干木头。
+Speaker 1: Dad split a dry log with a small axe at the campsite.
+Speaker 2: 场景4：制作电影，导演删掉不合适的情节。
+Speaker 1: The director chose to axe the final scene after an early screening.
+Speaker 2: 试映后，导演决定删掉最后一场戏。
+Speaker 1: The director chose to axe the final scene after an early screening.
+Speaker 2: 场景5：消防展馆，孩子看工具陈列。
+Speaker 1: The old fireman's axe is displayed beside a brass helmet.
+Speaker 2: 消防员用过的旧斧头和一个黄铜头盔摆在一起展出。
+Speaker 1: The old fireman's axe is displayed beside a brass helmet.
+Speaker 2: 场景6：习语阅读，主持人探听批评者的动机。
+Speaker 1: The interviewer wondered whether the critic had an axe to grind.
+Speaker 2: 采访人怀疑这位评论者是不是有私心。
+Speaker 1: The interviewer wondered whether the critic had an axe to grind.
+Speaker 2: 场景7：TOEIC商业报道，成本上涨引起削减。
+Speaker 1: The company may axe several evening routes if operating costs continue to rise.
+Speaker 2: 运营成本若继续上涨，公司可能取消几条晚间线路。
+Speaker 1: The company may axe several evening routes if operating costs continue to rise.
+Speaker 1: "barrel"
+Speaker 2: n. 桶；大木桶；v. 高速冲；飞奔。
+Speaker 2: 场景1：酿酒参观，橡木桶用于陈年。
+Speaker 1: The wine spent eighteen months in an oak barrel before bottling.
+Speaker 2: 装瓶前，酒在橡木桶里存放了十八个月。
+Speaker 1: The wine spent eighteen months in an oak barrel before bottling.
+Speaker 2: 场景2：交通故事，小车突然冲下路坡。
+Speaker 1: A delivery van began to barrel down the hill toward the junction.
+Speaker 2: 一辆送货车突然沿坡冲向路口。
+Speaker 1: A delivery van began to barrel down the hill toward the junction.
+Speaker 2: 场景3：能源新闻，用桶作为原油计量单位。
+Speaker 1: The price of oil fell below eighty dollars a barrel.
+Speaker 2: 油价跌破了每桶八十美元。
+Speaker 1: The price of oil fell below eighty dollars a barrel.
+Speaker 2: 场景4：菜园实践，用容器收集雨水。
+Speaker 1: We collect rainwater in a barrel next to the greenhouse.
+Speaker 2: 我们在温室旁放了个桶来收集雨水。
+Speaker 1: We collect rainwater in a barrel next to the greenhouse.
+Speaker 2: 场景5：体育报道，强壮球员冲过对手。
+Speaker 1: The forward tried to barrel past two defenders near the goal.
+Speaker 2: 前锋想在球门附近猛冲过去，突破两名防守球员。
+Speaker 1: The forward tried to barrel past two defenders near the goal.
+Speaker 2: 场景6：民俗活动，老人回忆木桶工艺。
+Speaker 1: My grandfather showed me how the steel bands kept a barrel together.
+Speaker 2: 祖父给我演示了钢箍如何箍紧木桶。
+Speaker 1: My grandfather showed me how the steel bands kept a barrel together.
+Speaker 2: 场景7：TOEIC仓库告示，危险品容器贴标。
+Speaker 1: Each barrel must be labeled before it is moved into storage.
+Speaker 2: 每个桶搬进仓库前都必须贴上标签。
+Speaker 1: Each barrel must be labeled before it is moved into storage.
+Speaker 1: "blade"
+Speaker 2: n. 刀刃；叶片。
+Speaker 2: 场景1：厨房准备，厨师更换切片工具。
+Speaker 1: The knife's blade was too dull to slice the tomatoes cleanly.
+Speaker 2: 刀刃太钝，不能把番茄切得利落。
+Speaker 1: The knife's blade was too dull to slice the tomatoes cleanly.
+Speaker 2: 场景2：能源参观，工程师描述发电设备。
+Speaker 1: A technician inspected each turbine blade after the storm.
+Speaker 2: 暴风雨后，技术员检查了涡轮机的每片叶片。
+Speaker 1: A technician inspected each turbine blade after the storm.
+Speaker 2: 场景3：秋日散步，孩子蹲下观察清晨露水。
+Speaker 1: A tiny drop of dew clung to a single blade of grass.
+Speaker 2: 一小颗露珠挂在一片草叶上。
+Speaker 1: A tiny drop of dew clung to a single blade of grass.
+Speaker 2: 场景4：冰场体验，教练检查鞋下刀刃。
+Speaker 1: The coach noticed a small chip on the skater's left blade.
+Speaker 2: 教练发现滑冰者左脚冰刀上有一处小缺口。
+Speaker 1: The coach noticed a small chip on the skater's left blade.
+Speaker 2: 场景5：农具修理，机具除草前要检查。
+Speaker 1: He replaced the lawn mower blade before cutting the wet grass.
+Speaker 2: 他在割潮湿草坪前更换了割草机刀片。
+Speaker 1: He replaced the lawn mower blade before cutting the wet grass.
+Speaker 2: 场景6：人体课堂，学生辨认背部的骨头。
+Speaker 1: She pointed to the shoulder blade on the skeleton model.
+Speaker 2: 她指了指骨架模型上的肩胛骨。
+Speaker 1: She pointed to the shoulder blade on the skeleton model.
+Speaker 2: 场景7：TOEIC设备安全，操作员等待转轴停止。
+Speaker 1: Do not open the machine's cover until the blade has stopped moving.
+Speaker 2: 刀片完全停止转动前，不要打开机器盖。
+Speaker 1: Do not open the machine's cover until the blade has stopped moving.
+Speaker 1: "bolt"
+Speaker 2: n. 螺栓；v. 突然逃跑；猛冲。
+Speaker 2: 场景1：家具装配，先拧紧部件。
+Speaker 1: Tighten each bolt before turning the table upright.
+Speaker 2: 在把桌子翻正之前，拧紧每一颗螺栓。
+Speaker 1: Tighten each bolt before turning the table upright.
+Speaker 2: 场景2：野外观察，小鹿被声音惊到。
+Speaker 1: One sudden noise made the deer bolt into the woods.
+Speaker 2: 一声突如其来的响动使鹿飞奔进树林。
+Speaker 1: One sudden noise made the deer bolt into the woods.
+Speaker 2: 场景3：夜间防护，屋主睡前把门闩上。
+Speaker 1: I always bolt the back door before going to bed.
+Speaker 2: 我上床前总会把后门闩上。
+Speaker 1: I always bolt the back door before going to bed.
+Speaker 2: 场景4：气象新闻，附近树木遭雷击。
+Speaker 1: A bolt of lightning struck the tall pine behind the house.
+Speaker 2: 一道闪电击中了屋后的高松树。
+Speaker 1: A bolt of lightning struck the tall pine behind the house.
+Speaker 2: 场景5：食物趣闻，狗把早饭全吞了。
+Speaker 1: The anxious dog tends to bolt its food when other pets are nearby.
+Speaker 2: 其他宠物在旁时，这只不安的狗往往狼吞虎咽。
+Speaker 1: The anxious dog tends to bolt its food when other pets are nearby.
+Speaker 2: 场景6：故事写作，消息出乎所有人预料。
+Speaker 1: The news came as a bolt from the blue.
+Speaker 2: 这消息好像晴天霹雳，完全出乎意料。
+Speaker 1: The news came as a bolt from the blue.
+Speaker 2: 场景7：TOEIC质量管理，返修报告确认故障点。
+Speaker 1: The inspection found a loose bolt on the conveyor's support frame.
+Speaker 2: 检查发现传送带支架上有一颗松动的螺栓。
+Speaker 1: The inspection found a loose bolt on the conveyor's support frame.
+Speaker 1: "glue"
+Speaker 2: n. 胶水；粘合剂；v. 粘合。
+Speaker 2: 场景1：手工课堂，给纸卡粘两只耳朵。
+Speaker 1: Use a little glue to attach the paper ears to the mask.
+Speaker 2: 用一点胶水把纸耳朵粘在面具上。
+Speaker 1: Use a little glue to attach the paper ears to the mask.
+Speaker 2: 场景2：相册制作，孩子粘贴旧照片。
+Speaker 1: Don't glue the photographs down until you are happy with the layout.
+Speaker 2: 对布局满意后再把照片粘牢。
+Speaker 1: Don't glue the photographs down until you are happy with the layout.
+Speaker 2: 场景3：木工坊，工匠修复破损的抽屉。
+Speaker 1: We can glue the broken drawer back together instead of replacing it.
+Speaker 2: 可以把坏抽屉粘回去，不用更换。
+Speaker 1: We can glue the broken drawer back together instead of replacing it.
+Speaker 2: 场景4：运动报道，观众寸步不离屏幕。
+Speaker 1: The final was so close that everyone stayed glued to the screen.
+Speaker 2: 决赛比分咬得很紧，大家都紧盯屏幕。
+Speaker 1: The final was so close that everyone stayed glued to the screen.
+Speaker 2: 场景5：社会评论，讨论社区信任的重要性。
+Speaker 1: Trust is the glue that holds a small community together.
+Speaker 2: 信任如同胶水，把一个小社区凝聚在一起。
+Speaker 1: Trust is the glue that holds a small community together.
+Speaker 2: 场景6：艺术装裱，保留老海报用可移除材料。
+Speaker 1: The restorer avoided permanent glue when mounting the original poster.
+Speaker 2: 修复师装裱原版海报时避开了永久性胶黏剂。
+Speaker 1: The restorer avoided permanent glue when mounting the original poster.
+Speaker 2: 场景7：TOEIC车间说明，非永久标记不要用胶水。
+Speaker 1: Never use glue on labels that must be removed before shipment.
+Speaker 2: 对装运前必须撕掉的标签，切勿使用胶水。
+Speaker 1: Never use glue on labels that must be removed before shipment.
+Speaker 1: "grind"
+Speaker 2: v. 磨碎；研磨；v. 磨损；摩擦；n. 苦差事；单调繁重的工作。
+Speaker 2: 场景1：咖啡制作，店员改变研磨粗细。
+Speaker 1: Grind the coffee a little finer for this espresso machine.
+Speaker 2: 这台意式咖啡机需要把咖啡豆磨得再细一点。
+Speaker 1: Grind the coffee a little finer for this espresso machine.
+Speaker 2: 场景2：机械检查，异常声音指向硬件摩擦。
+Speaker 1: Worn bearings can cause the metal parts to grind against each other.
+Speaker 2: 磨损的轴承可能使金属部件相互摩擦。
+Speaker 1: Worn bearings can cause the metal parts to grind against each other.
+Speaker 2: 场景3：工作访谈，员工谈日复一日的辛苦。
+Speaker 1: I enjoy design work, but the daily paperwork is a grind.
+Speaker 2: 我喜欢做设计，但每天的文书工作既枯燥又辛苦。
+Speaker 1: I enjoy design work, but the daily paperwork is a grind.
+Speaker 2: 场景4：饮食传统，用石磨加工谷物。
+Speaker 1: My aunt taught me to grind dried corn into fine flour.
+Speaker 2: 姑妈教我把晒干的玉米磨成细粉。
+Speaker 1: My aunt taught me to grind dried corn into fine flour.
+Speaker 2: 场景5：睡眠随访，医生询问是否磨牙。
+Speaker 1: Some people grind their teeth at night without knowing it.
+Speaker 2: 有些人夜里磨牙，自己却不知道。
+Speaker 1: Some people grind their teeth at night without knowing it.
+Speaker 2: 场景6：灾情报道，交通服务突然中断。
+Speaker 1: The rail network began to grind to a halt after a power cut.
+Speaker 2: 停电之后，铁路网逐渐陷入停顿。
+Speaker 1: The rail network began to grind to a halt after a power cut.
+Speaker 2: 场景7：TOEIC食品加工指示，提醒分开加工不同原料。
+Speaker 1: Please grind the nuts separately before adding them to the mixture.
+Speaker 2: 请把坚果单独磨碎，然后再加入混合物。
+Speaker 1: Please grind the nuts separately before adding them to the mixture.
+Speaker 1: "harness"
+Speaker 2: n. 挽具；安全带；v. 利用；驾驭。
+Speaker 2: 场景1：户外运动，教练检查攀岩者装备。
+Speaker 1: The instructor checked my safety harness before I started climbing.
+Speaker 2: 我开始攀爬前，教练检查了我的安全带。
+Speaker 1: The instructor checked my safety harness before I started climbing.
+Speaker 2: 场景2：清洁能源，城市收集风能。
+Speaker 1: Coastal communities can harness wind power to produce electricity.
+Speaker 2: 沿海社区可利用风能发电。
+Speaker 1: Coastal communities can harness wind power to produce electricity.
+Speaker 2: 场景3：古老交通，马车夫给马套上挽具。
+Speaker 1: The driver adjusted the horse's harness before starting up the hill.
+Speaker 2: 车夫爬坡前调整了马的挽具。
+Speaker 1: The driver adjusted the horse's harness before starting up the hill.
+Speaker 2: 场景4：工业创新，工厂回收废热。
+Speaker 1: The plant plans to harness waste heat to warm nearby buildings.
+Speaker 2: 工厂打算利用余热给附近楼房供暖。
+Speaker 1: The plant plans to harness waste heat to warm nearby buildings.
+Speaker 2: 场景5：宠物照顾，第一次带小狗外出。
+Speaker 1: A good harness keeps pressure off a small dog's neck.
+Speaker 2: 好的胸背带可以避免压迫小狗的脖子。
+Speaker 1: A good harness keeps pressure off a small dog's neck.
+Speaker 2: 场景6：学习运动，教练劝选手用于训练。
+Speaker 1: She learned to harness her nervous energy and focus on the race.
+Speaker 2: 她学会利用紧张时涌出的能量，把注意力放到比赛上。
+Speaker 1: She learned to harness her nervous energy and focus on the race.
+Speaker 2: 场景7：TOEIC工作安全通知，登高须按规佩带。
+Speaker 1: Any worker using the elevated platform must wear a safety harness.
+Speaker 2: 任何使用高架作业台的人员都必须佩戴安全带。
+Speaker 1: Any worker using the elevated platform must wear a safety harness.
+Speaker 1: "spade"
+Speaker 2: n. 铁锹；铲子。
+Speaker 2: 场景1：园艺种植，为树苗准备坑。
+Speaker 1: I used a spade to dig a wide hole for the sapling.
+Speaker 2: 我用铁锹为树苗挖了一个宽坑。
+Speaker 1: I used a spade to dig a wide hole for the sapling.
+Speaker 2: 场景2：海滩旅行，小朋友带玩沙工具。
+Speaker 1: The child packed a red spade for building sandcastles on the beach.
+Speaker 2: 孩子带上了一把红色小铲子，准备在海滩堆沙堡。
+Speaker 1: The child packed a red spade for building sandcastles on the beach.
+Speaker 2: 场景3：博物馆教育，讲农具的年代。
+Speaker 1: The iron spade in the display dates from the nineteenth century.
+Speaker 2: 展出的那把铁锹来自十九世纪。
+Speaker 1: The iron spade in the display dates from the nineteenth century.
+Speaker 2: 场景4：棋牌社团，选手赢下关键一轮。
+Speaker 1: She played a spade to win the final trick.
+Speaker 2: 她出了一张黑桃，赢得最后一墩。
+Speaker 1: She played a spade to win the final trick.
+Speaker 2: 场景5：习语练习，称赞人说话直接。
+Speaker 1: He calls a spade a spade, even when the facts are uncomfortable.
+Speaker 2: 就算真相不好听，他也总是直话直说。
+Speaker 1: He calls a spade a spade, even when the facts are uncomfortable.
+Speaker 2: 场景6：入冬家务，家庭把积雪铲到一侧。
+Speaker 1: A flat metal spade helped me clear the hard snow from the path.
+Speaker 2: 一把平口金属铲帮我清除了小路上冻硬的雪。
+Speaker 1: A flat metal spade helped me clear the hard snow from the path.
+Speaker 2: 场景7：TOEIC园林通知，公共工具须归还。
+Speaker 1: Please return the spade to the tool shed after planting is complete.
+Speaker 2: 栽种完毕后，请把铁锹放回工具棚。
+Speaker 1: Please return the spade to the tool shed after planting is complete.
+Speaker 1: "mould"
+Speaker 2: n. 霉；霉菌（英式拼写）；n. 模具（英式拼写）；v. 塑造；使成形。
+Speaker 2: 场景1：食物储存，发现面包开始长毛。
+Speaker 1: We threw the bread away after finding mould on the crust.
+Speaker 2: 发现面包皮上发霉后，我们把面包扔了。
+Speaker 1: We threw the bread away after finding mould on the crust.
+Speaker 2: 场景2：陶艺课程，把湿陶土压进模具。
+Speaker 1: The teacher pressed a strip of wet clay into the mould.
+Speaker 2: 老师把一条湿陶土压进了模具里。
+Speaker 1: The teacher pressed a strip of wet clay into the mould.
+Speaker 2: 场景3：表演访谈，导演谈塑造新人。
+Speaker 1: The director helped mould a shy teenager into a confident performer.
+Speaker 2: 导演帮一个害羞的少年成长为自信的表演者。
+Speaker 1: The director helped mould a shy teenager into a confident performer.
+Speaker 2: 场景4：室内管理，湿气增加墙面霉变。
+Speaker 1: The survey found mould on the bathroom wall near the window.
+Speaker 2: 检查在浴室窗边的墙面发现了霉菌。
+Speaker 1: The survey found mould on the bathroom wall near the window.
+Speaker 2: 场景5：厨艺制作，巧克力冷却成形。
+Speaker 1: The chef tapped the mould gently to release the chocolates.
+Speaker 2: 厨师轻敲模具，把巧克力取出来。
+Speaker 1: The chef tapped the mould gently to release the chocolates.
+Speaker 2: 场景6：技术项目，用户反馈影响产品设计。
+Speaker 1: Feedback from the pilot group will mould the final design of the app.
+Speaker 2: 试用组的反馈将影响这款应用的最终设计。
+Speaker 1: Feedback from the pilot group will mould the final design of the app.
+Speaker 2: 场景7：TOEIC生产说明，铸造件冷却后才可脱模。
+Speaker 1: Leave each piece in the mould until it has cooled completely.
+Speaker 2: 每件产品要等到完全冷却后才能脱模。
+Speaker 1: Leave each piece in the mould until it has cooled completely.
+Speaker 1: "render"
+Speaker 2: v. 使成为；致使；v. 提供；给予；v. 渲染（计算机图形）。
+Speaker 2: 场景1：交通新闻，积雪使道路无法通行。
+Speaker 1: Heavy snow can render the mountain road impassable for several days.
+Speaker 2: 大雪可能导致山路数日无法通行。
+Speaker 1: Heavy snow can render the mountain road impassable for several days.
+Speaker 2: 场景2：急救培训，提醒先评估现场。
+Speaker 1: Anyone who can safely render assistance should follow the emergency team's directions.
+Speaker 2: 能安全提供帮助的人应听从应急队伍的指示。
+Speaker 1: Anyone who can safely render assistance should follow the emergency team's directions.
+Speaker 2: 场景3：图形课，学生生成模型图像。
+Speaker 1: We used a second computer to render the animated sequence overnight.
+Speaker 2: 我们用另一台电脑通宵渲染这段动画。
+Speaker 1: We used a second computer to render the animated sequence overnight.
+Speaker 2: 场景4：绘画讲解，用细节表现光线。
+Speaker 1: It takes practice to render the reflection of light on moving water.
+Speaker 2: 要绘出流动水面上的反光，需要练习。
+Speaker 1: It takes practice to render the reflection of light on moving water.
+Speaker 2: 场景5：文学翻译，探讨当地俚语。
+Speaker 1: The translator found it difficult to render the joke in natural Japanese.
+Speaker 2: 译者发现很难用自然的日语译出这个笑话。
+Speaker 1: The translator found it difficult to render the joke in natural Japanese.
+Speaker 2: 场景6：法庭记录，法官将宣布结果。
+Speaker 1: The judge is expected to render a decision by the end of the week.
+Speaker 2: 预计法官会在本周结束前作出裁决。
+Speaker 1: The judge is expected to render a decision by the end of the week.
+Speaker 2: 场景7：TOEIC合同条款，客户须及时结算服务费。
+Speaker 1: The contract specifies when the provider must render services and issue an invoice.
+Speaker 2: 合同明确了服务方须在何时提供服务并开具发票。
+Speaker 1: The contract specifies when the provider must render services and issue an invoice.
+Speaker 1: "loophole"
+Speaker 2: n. 漏洞；法律空子。
+Speaker 2: 场景1：法律新闻，规则漏洞造成争议。
+Speaker 1: The court found a loophole that allowed landlords to bypass the fee limit.
+Speaker 2: 法院发现了一个漏洞，使房东可以绕开收费上限。
+Speaker 1: The court found a loophole that allowed landlords to bypass the fee limit.
+Speaker 2: 场景2：税务研究，专家解释监管重点。
+Speaker 1: Lawmakers plan to close a loophole used by some overseas investors.
+Speaker 2: 立法者计划堵住部分海外投资者利用的一个漏洞。
+Speaker 1: Lawmakers plan to close a loophole used by some overseas investors.
+Speaker 2: 场景3：学校调研，报名细则留下空子。
+Speaker 1: A loophole in the rules allowed students to enter the competition twice.
+Speaker 2: 规则有个漏洞，学生可以报名参赛两次。
+Speaker 1: A loophole in the rules allowed students to enter the competition twice.
+Speaker 2: 场景4：软件测试，权限设置被意外绕过。
+Speaker 1: The tester discovered a loophole in the way the app checked user permissions.
+Speaker 2: 测试人员发现应用检查用户权限的方式存在一个漏洞。
+Speaker 1: The tester discovered a loophole in the way the app checked user permissions.
+Speaker 2: 场景5：历史建筑，导游带游客看窄射口。
+Speaker 1: Our guide pointed out a stone loophole for archers in the castle wall.
+Speaker 2: 导游指出城堡墙上有一个供弓箭手射击的狭窄石孔。
+Speaker 1: Our guide pointed out a stone loophole for archers in the castle wall.
+Speaker 2: 场景6：租房经历，合同须重新讨论。
+Speaker 1: The tenants asked the landlord to remove a loophole in the renewal clause.
+Speaker 2: 租客要求房东消除续租条款中的一个漏洞。
+Speaker 1: The tenants asked the landlord to remove a loophole in the renewal clause.
+Speaker 2: 场景7：TOEIC审计通知，报销制度需要修订。
+Speaker 1: An audit revealed a loophole that let staff submit the same expense twice.
+Speaker 2: 审计发现有个漏洞，让员工能把同一笔费用提交两遍。
+Speaker 1: An audit revealed a loophole that let staff submit the same expense twice.

@@ -1,0 +1,2771 @@
+{
+  "schemaVersion": 1,
+  "listId": "list08",
+  "reviewed": true,
+  "roots": [
+    {
+      "wordId": "v000351",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "orchestra",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "管弦乐队。orchestral 表示管弦乐的，symphony orchestra 是交响乐团，conductor 是指挥，musician 是乐手。可以联想指挥带领弦乐、木管、铜管和打击乐共同演奏。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000352",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "trumpet",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "小号；喇叭。trumpeter 是小号演奏者，play the trumpet 是吹小号，乐器名称前常用 the。联想乐手按下活塞，吹响金属小号。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000353",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "preach",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "布道；宣讲。preach 作动词既可表示布道，也可表示宣扬或说教。preacher 加 er 表示布道者。preach a sermon 是讲道，practise what you preach 是言行一致。根据教堂和日常劝说两种画面记义。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000354",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "preach",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "鼓吹；劝诫。preach about 表示宣扬……。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000355",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "prose",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "散文；非韵文。prose 指通常按句子和段落展开的文字，与 verse（韵文）相对。write in prose 是用散文写作，prose style 是散文风格。小说、说明文等都可使用 prose 形式。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000356",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "stake",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "股份；利益关系。stake 名词可指木桩，也可指股份或利益；动词是押上某种重要东西。a stake in a company 是公司股份，wooden stake 是木桩，stake everything on 是孤注一掷。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000357",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "stake",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "桩；木桩。wooden stake 表示木桩。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000358",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "stake",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "押上；拿……冒险。stake everything on 表示把一切押在……上。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000359",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "exert",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "施加；运用。exert 常接 effort、pressure、influence，表示施加或运用。相关名词 exertion 是用力、努力。exert oneself 是尽力或费力。把施压、使力的动词和具体宾语一起记忆，不把它当成表达退出的 exit。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000360",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "radar",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "雷达。radar 是 radio detection and ranging 的缩略词，意思是无线电探测与测距。radar system 是雷达系统，radar screen 是雷达屏幕。联想发出无线电信号、接收反射信号来探测物体的位置。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000361",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "stigma",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "污名；耻辱。stigma 在这里表示社会污名，social stigma 是相关搭配。stigmatize 表示给某人贴上负面标签，stigmatization 是污名化。用不公正标签阻碍求助的情境理解。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000362",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "grave",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "坟墓。grave 名词坟墓与形容词严重的分开记忆。unmarked grave 是无名墓，grave danger 是严重危险。gravely 可表示严肃地或严重地；形容词义强调事情重大而非普通担心。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000363",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "grave",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "严重的；严肃的。grave danger 表示严重危险。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000364",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "curse",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "诅咒；祸害。curse 名词是诅咒，动词可指诅咒或咒骂。cursed 是常见过去式和过去分词，也可作形容词。an ancient curse 是古老诅咒，curse at someone 是冲某人咒骂。可以分别联系传说与交通争执两种语境。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000365",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "curse",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "诅咒；咒骂。curse at 表示咒骂……。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000366",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "scold",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "责骂；训斥。scolding 可作名词表示一顿责骂。scold someone for something 中 for 引出被责备的事，如 scold a student for being late，因迟到训斥学生。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000367",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "torture",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "酷刑；折磨。torture 既是折磨或酷刑的名词，也可以作动词。tortured 是过去式和过去分词，torturous 表示令人折磨的。be tortured by insomnia 可表达被失眠折磨，是引申用法。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000368",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "torture",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "拷打；折磨。be tortured by 表示被……折磨。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000369",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "gigantic",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "巨大的；庞大的。gigantic 是巨大的，相关名词 giant 是巨人或巨型事物。两者词形有关。用远处一座压过周围楼房的庞大建筑记住程度，比 big 强得多。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000370",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "fruitful",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "富有成果的；有成效的。fruit 加形容词后缀 ful 可理解为充满果实的，引申为富有成果的。反义派生词 fruitless 中 less 表示没有。fruitful discussion 是有成效的讨论。想象一次讨论结出可执行方案。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000371",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "heap",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "一堆；大量。heap 是一堆东西，也能作动词表示堆积或大量给予。a heap of documents 是一堆文件，heap praise on 是大加赞赏。用文件越堆越高与赞扬一波接一波作联想，不把 praise 理解为可触摸的物体。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000372",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "heap",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "堆积；大量给予。heap praise on 表示大加赞扬。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000373",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "blur",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "模糊；模糊的影像。blur 名词是模糊影像，动词是使模糊。blurred、blurring 中双写 r；blurry 是模糊的。blur the distinction 表示模糊区别。把相机里移动汽车拖成一片，与工作生活界限不清分别联系具体义和抽象义。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000374",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "blur",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "使模糊；混淆。blur the distinction 表示模糊区别。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000375",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "dim",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "昏暗的；微弱的。dim 可以是昏暗的形容词，也可作调暗的动词。dimmed 和 dimming 双写 m，dimmer 可指调光器。dim light 是昏暗光线，dim the lights 是调暗灯光。比较调光动作前后，记住状态和变化。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000376",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "dim",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "变暗；使黯淡。dim the lights 表示调暗灯光。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000377",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "utter",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "说；发出（声音）。utter 作动词是说出或发出，utter a word 是说一个字；作形容词是完全的、十足的，utter failure 是彻底失败。utterly 是完全地。两种用法用句法位置区分。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000378",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "utter",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "完全的；十足的。utter failure 表示彻底失败。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000379",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "harsh",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "严厉的；恶劣的。harsh 可形容批评严厉、环境恶劣，也可形容光线刺眼或声音刺耳。harshly 是严厉地，harshness 是严厉或刺耳程度。把 harsh criticism 与 harsh light 分成语言和感官两个画面，记住并非所有 harsh 都译作严厉。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000380",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "harsh",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "刺耳的；粗糙刺激的。harsh light 表示刺眼的光。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000381",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "triumph",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "胜利；巨大成功。triumph 既是胜利的名词，也可作获胜的动词；triumphant 是获胜的、得意的。a triumph over adversity 与 triumph over difficulties 都把 over 后面接被战胜的困难。用经历挫折后成功运转的原型机建立记忆。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000382",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "triumph",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "获胜；成功。triumph over 表示战胜……。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000383",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "miserable",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "痛苦的；悲惨的。miserable 表示痛苦或糟糕，也可强调数量少得可怜。相关词 misery 是痛苦，miserably 可表示悲惨地或糟糕地。feel miserable 描述感受，a miserable amount 描述金额少；不要把所有场景都译成情绪难过。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000384",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "miserable",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "糟糕的；少得可怜的。miserable amount 表示少得可怜的数量。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000385",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "rack",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "架子；搁架。rack 名词是架子，如 storage rack、clothes rack；动词义可指折磨，be racked with guilt 是被内疚折磨。rack one's brains 是绞尽脑汁。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000386",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "rack",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "使痛苦；折磨。be racked with 表示饱受……折磨。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000387",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "tragedy",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "悲剧；惨剧。tragedy 可指生活中的惨剧，也可指文学或戏剧中的悲剧，与 comedy（喜剧）相对。tragic 是悲惨的，tragically 是悲惨地。personal tragedy 指个人遭遇的悲剧。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "list08-dialogue",
+      "title": "The Community Arts Centre Reopens / 社区艺术中心重开",
+      "setting": "活动负责人 Maya 与技术协调员 Eli 筹备社区艺术中心重开，从演出采购到安全和宣传，经历困难后以合作完成开幕。",
+      "characters": [
+        {
+          "speaker": "1",
+          "name": "Maya",
+          "role": "活动负责人"
+        },
+        {
+          "speaker": "2",
+          "name": "Eli",
+          "role": "技术协调员"
+        }
+      ],
+      "lines": [
+        {
+          "id": "list08-scene01-line00",
+          "speaker": "1",
+          "en": "The orchestra has confirmed Saturday's concert, and the trumpet player can join the school workshop on Friday.",
+          "zh": "管弦乐队确认星期六演出，小号手还能参加星期五的学校工作坊。",
+          "wordIds": [
+            "v000351",
+            "v000352"
+          ],
+          "scene": "Booking the programme / 安排节目"
+        },
+        {
+          "id": "list08-scene01-line01",
+          "speaker": "2",
+          "en": "The local priest will preach a short sermon at the memorial service before the arts programme begins.",
+          "zh": "艺术活动开始前，当地牧师会在纪念仪式上简短讲道。",
+          "wordIds": [
+            "v000353"
+          ],
+          "scene": "Booking the programme / 安排节目"
+        },
+        {
+          "id": "list08-scene01-line02",
+          "speaker": "1",
+          "en": "Please do not preach about thrift to every visitor. Clear prose in the programme will explain our budget choices better.",
+          "zh": "请不要对每位访客都宣扬节俭。节目册中清楚的文字更能解释我们的预算选择。",
+          "wordIds": [
+            "v000354",
+            "v000355"
+          ],
+          "scene": "Booking the programme / 安排节目"
+        },
+        {
+          "id": "list08-scene01-line03",
+          "speaker": "2",
+          "en": "Agreed. The sponsor has a minority stake in our catering partner, so we will declare that interest openly.",
+          "zh": "同意。赞助方持有餐饮合作商的少数股份，因此我们会公开说明这项利益关系。",
+          "wordIds": [
+            "v000356"
+          ],
+          "scene": "Booking the programme / 安排节目"
+        },
+        {
+          "id": "list08-scene02-line00",
+          "speaker": "1",
+          "en": "A wooden stake supports the young tree beside the entrance. Check that nobody can trip over its rope.",
+          "zh": "入口旁一根木桩支撑着树苗。请检查，别让人被绳子绊倒。",
+          "wordIds": [
+            "v000357"
+          ],
+          "scene": "Safety before ambition / 先安全后规模"
+        },
+        {
+          "id": "list08-scene02-line01",
+          "speaker": "2",
+          "en": "We should not stake the centre's future on one expensive attraction, even if sponsors exert pressure on us.",
+          "zh": "即便赞助商向我们施压，我们也不应把中心的未来押在一项昂贵的活动上。",
+          "wordIds": [
+            "v000358",
+            "v000359"
+          ],
+          "scene": "Safety before ambition / 先安全后规模"
+        },
+        {
+          "id": "list08-scene02-line02",
+          "speaker": "1",
+          "en": "The outdoor screen looks gigantic. Could a wiring error create a grave danger in the rain?",
+          "zh": "室外屏幕看起来很巨大。接线错误是否会在下雨时造成严重危险？",
+          "wordIds": [
+            "v000369",
+            "v000363"
+          ],
+          "scene": "Safety before ambition / 先安全后规模"
+        },
+        {
+          "id": "list08-scene02-line03",
+          "speaker": "2",
+          "en": "The inspector will test it before opening. We can move the display indoors if necessary.",
+          "zh": "检查员会在开幕前测试。如有必要，我们可以把展示移到室内。",
+          "wordIds": [],
+          "scene": "Safety before ambition / 先安全后规模"
+        },
+        {
+          "id": "list08-scene03-line00",
+          "speaker": "1",
+          "en": "The exhibition includes a photograph of an unmarked grave and a testimony about the prohibition of torture.",
+          "zh": "展览包括一座无名墓的照片，以及一份关于禁止酷刑的证言。",
+          "wordIds": [
+            "v000362",
+            "v000367"
+          ],
+          "scene": "Stories told with care / 谨慎讲述故事"
+        },
+        {
+          "id": "list08-scene03-line01",
+          "speaker": "2",
+          "en": "We must avoid social stigma when describing people who seek counselling. A visitor may already be tortured by insomnia or worry.",
+          "zh": "描述寻求心理咨询的人时，我们必须避免社会污名。访客可能已经被失眠或担忧折磨着。",
+          "wordIds": [
+            "v000361",
+            "v000368"
+          ],
+          "scene": "Stories told with care / 谨慎讲述故事"
+        },
+        {
+          "id": "list08-scene03-line02",
+          "speaker": "1",
+          "en": "The theatre piece is about a kingdom under an ancient curse. We should clearly separate that fiction from the historical exhibition.",
+          "zh": "剧目讲述一个受到古老诅咒的王国。我们应该明确区分这个虚构故事和历史展览。",
+          "wordIds": [
+            "v000364"
+          ],
+          "scene": "Stories told with care / 谨慎讲述故事"
+        },
+        {
+          "id": "list08-scene03-line03",
+          "speaker": "2",
+          "en": "I will add that explanation to the programme and provide a quiet room for anyone who needs a break.",
+          "zh": "我会在节目册中加入说明，并为需要休息的人提供一个安静房间。",
+          "wordIds": [],
+          "scene": "Stories told with care / 谨慎讲述故事"
+        },
+        {
+          "id": "list08-scene04-line00",
+          "speaker": "1",
+          "en": "The delivery driver began to curse at a delay, but scolding the new assistant would not solve it.",
+          "zh": "送货司机因延误开始咒骂，但训斥新助理并不能解决问题。",
+          "wordIds": [
+            "v000365",
+            "v000366"
+          ],
+          "scene": "A difficult rehearsal / 困难的排练"
+        },
+        {
+          "id": "list08-scene04-line01",
+          "speaker": "2",
+          "en": "A fruitful discussion gave us a revised schedule. We also moved the heap of documents off the control desk.",
+          "zh": "一次有成效的讨论带来了调整后的时间表。我们还把控制台上的一堆文件移走了。",
+          "wordIds": [
+            "v000370",
+            "v000371"
+          ],
+          "scene": "A difficult rehearsal / 困难的排练"
+        },
+        {
+          "id": "list08-scene04-line02",
+          "speaker": "1",
+          "en": "The dim light makes these cable labels hard to see. Do not dim the lights until everyone has left the platform.",
+          "zh": "昏暗的光线让电缆标签难以看清。所有人离开平台前，不要调暗灯光。",
+          "wordIds": [
+            "v000375",
+            "v000376"
+          ],
+          "scene": "A difficult rehearsal / 困难的排练"
+        },
+        {
+          "id": "list08-scene04-line03",
+          "speaker": "2",
+          "en": "I could hardly utter a word when the first test stopped. Calling it an utter failure would ignore what we have learned.",
+          "zh": "第一次测试停止时，我几乎说不出话。把它称为彻底失败，就忽视了我们的收获。",
+          "wordIds": [
+            "v000377",
+            "v000378"
+          ],
+          "scene": "A difficult rehearsal / 困难的排练"
+        },
+        {
+          "id": "list08-scene05-line00",
+          "speaker": "1",
+          "en": "The airport's new radar system has helped our visiting musicians arrive safely through the fog.",
+          "zh": "机场的新雷达系统帮助来访乐手在雾中安全抵达。",
+          "wordIds": [
+            "v000360"
+          ],
+          "scene": "Messages and boundaries / 信息与界限"
+        },
+        {
+          "id": "list08-scene05-line01",
+          "speaker": "2",
+          "en": "A fast-moving car was only a blur in the news photograph. Let us not use that image to suggest something we cannot verify.",
+          "zh": "新闻照片里疾驰的汽车只是模糊影像。我们不要用这张图暗示无法核实的事情。",
+          "wordIds": [
+            "v000373"
+          ],
+          "scene": "Messages and boundaries / 信息与界限"
+        },
+        {
+          "id": "list08-scene05-line02",
+          "speaker": "1",
+          "en": "Late-night work messages blur the distinction between work and personal life. The crew needs a clear finishing time.",
+          "zh": "深夜工作信息模糊了工作与私人生活的界限。工作人员需要明确的下班时间。",
+          "wordIds": [
+            "v000374"
+          ],
+          "scene": "Messages and boundaries / 信息与界限"
+        },
+        {
+          "id": "list08-scene05-line03",
+          "speaker": "2",
+          "en": "The first report received harsh criticism, but the editor offered specific corrections rather than insults.",
+          "zh": "第一份报告遭到严厉批评，但编辑提出了具体修改意见，而不是侮辱。",
+          "wordIds": [
+            "v000379"
+          ],
+          "scene": "Messages and boundaries / 信息与界限"
+        },
+        {
+          "id": "list08-scene05-line04",
+          "speaker": "1",
+          "en": "We should also remove the harsh light above the interview chair so visitors feel comfortable.",
+          "zh": "我们还应该移走采访椅上方刺眼的灯，让访客更舒适。",
+          "wordIds": [
+            "v000380"
+          ],
+          "scene": "Messages and boundaries / 信息与界限"
+        },
+        {
+          "id": "list08-scene06-line00",
+          "speaker": "1",
+          "en": "The technician feels miserable with a cold, and the contractor offered a miserable amount of compensation for the late equipment.",
+          "zh": "技术员因感冒很难受，而承包商对设备延误给出的补偿少得可怜。",
+          "wordIds": [
+            "v000383",
+            "v000384"
+          ],
+          "scene": "Support after setbacks / 挫折后的支持"
+        },
+        {
+          "id": "list08-scene06-line01",
+          "speaker": "2",
+          "en": "We will let the technician rest. New storage racks will keep the replacement equipment off the floor.",
+          "zh": "我们会让技术员休息。新的储物架会让替换设备不再堆在地上。",
+          "wordIds": [
+            "v000385"
+          ],
+          "scene": "Support after setbacks / 挫折后的支持"
+        },
+        {
+          "id": "list08-scene06-line02",
+          "speaker": "1",
+          "en": "The assistant was racked with guilt over the first failed test, although the wiring fault was not her responsibility.",
+          "zh": "助理因第一次测试失败而饱受内疚折磨，尽管接线故障并不是她的责任。",
+          "wordIds": [
+            "v000386"
+          ],
+          "scene": "Support after setbacks / 挫折后的支持"
+        },
+        {
+          "id": "list08-scene06-line03",
+          "speaker": "2",
+          "en": "Let us explain that gently. A past tragedy taught this community to put people's safety and care before a perfect timetable.",
+          "zh": "我们温和地解释一下。过去的一场悲剧让这个社区懂得，应把人员安全与关怀放在完美时间表之前。",
+          "wordIds": [
+            "v000387"
+          ],
+          "scene": "Support after setbacks / 挫折后的支持"
+        },
+        {
+          "id": "list08-scene07-line00",
+          "speaker": "1",
+          "en": "The orchestra played beautifully, and the media heaped praise on the young trumpet player after the workshop.",
+          "zh": "管弦乐队演奏得很美，工作坊结束后媒体对年轻小号手大加赞赏。",
+          "wordIds": [
+            "v000351",
+            "v000352",
+            "v000372"
+          ],
+          "scene": "An opening worth celebrating / 值得庆祝的开幕"
+        },
+        {
+          "id": "list08-scene07-line01",
+          "speaker": "2",
+          "en": "Opening safely was a triumph over adversity, not just a successful ticket sale.",
+          "zh": "安全开幕是战胜逆境的胜利，而不只是门票销售成功。",
+          "wordIds": [
+            "v000381"
+          ],
+          "scene": "An opening worth celebrating / 值得庆祝的开幕"
+        },
+        {
+          "id": "list08-scene07-line02",
+          "speaker": "1",
+          "en": "The team triumphed over the technical challenges because people shared problems early and listened to each other.",
+          "zh": "团队战胜技术挑战，是因为大家及早交流问题并彼此倾听。",
+          "wordIds": [
+            "v000382"
+          ],
+          "scene": "An opening worth celebrating / 值得庆祝的开幕"
+        },
+        {
+          "id": "list08-scene07-line03",
+          "speaker": "2",
+          "en": "Tomorrow we will send a clear written review to the sponsors, including the remaining repairs and the new support arrangements.",
+          "zh": "明天我们会向赞助方发送清楚的书面复盘，包括剩余维修与新的支持安排。",
+          "wordIds": [],
+          "scene": "An opening worth celebrating / 值得庆祝的开幕"
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "list08-scene01",
+      "title": "Booking the programme / 安排节目",
+      "kind": "TOEIC 商务活动采购",
+      "image": "images/list08/v000351-v2.webp",
+      "lines": [
+        {
+          "id": "list08-scene01-line00",
+          "speaker": "1",
+          "en": "The orchestra has confirmed Saturday's concert, and the trumpet player can join the school workshop on Friday.",
+          "zh": "管弦乐队确认星期六演出，小号手还能参加星期五的学校工作坊。",
+          "wordIds": [
+            "v000351",
+            "v000352"
+          ],
+          "scene": "Booking the programme / 安排节目"
+        },
+        {
+          "id": "list08-scene01-line01",
+          "speaker": "2",
+          "en": "The local priest will preach a short sermon at the memorial service before the arts programme begins.",
+          "zh": "艺术活动开始前，当地牧师会在纪念仪式上简短讲道。",
+          "wordIds": [
+            "v000353"
+          ],
+          "scene": "Booking the programme / 安排节目"
+        },
+        {
+          "id": "list08-scene01-line02",
+          "speaker": "1",
+          "en": "Please do not preach about thrift to every visitor. Clear prose in the programme will explain our budget choices better.",
+          "zh": "请不要对每位访客都宣扬节俭。节目册中清楚的文字更能解释我们的预算选择。",
+          "wordIds": [
+            "v000354",
+            "v000355"
+          ],
+          "scene": "Booking the programme / 安排节目"
+        },
+        {
+          "id": "list08-scene01-line03",
+          "speaker": "2",
+          "en": "Agreed. The sponsor has a minority stake in our catering partner, so we will declare that interest openly.",
+          "zh": "同意。赞助方持有餐饮合作商的少数股份，因此我们会公开说明这项利益关系。",
+          "wordIds": [
+            "v000356"
+          ],
+          "scene": "Booking the programme / 安排节目"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000351",
+          "text": "管弦乐队。常用搭配 symphony orchestra，对应 交响乐团。"
+        },
+        {
+          "wordId": "v000352",
+          "text": "小号；喇叭。常用搭配 play the trumpet，对应 吹小号。"
+        },
+        {
+          "wordId": "v000353",
+          "text": "布道；宣讲。常用搭配 preach a sermon，对应 讲道。"
+        },
+        {
+          "wordId": "v000354",
+          "text": "鼓吹；劝诫。常用搭配 preach about，对应 宣扬……。"
+        },
+        {
+          "wordId": "v000355",
+          "text": "散文。常用搭配 prose style，对应 散文风格。"
+        },
+        {
+          "wordId": "v000356",
+          "text": "股份；利益关系。常用搭配 a stake in，对应 在……中的股份/利益。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "When will the orchestra perform?",
+          "options": [
+            "On Saturday.",
+            "On Friday morning only.",
+            "Next month."
+          ],
+          "answer": 0,
+          "explanation": "第一句明确说管弦乐队确认星期六的音乐会。"
+        }
+      ]
+    },
+    {
+      "id": "list08-scene02",
+      "title": "Safety before ambition / 先安全后规模",
+      "kind": "工作安全与风险",
+      "image": "images/list08/v000357.webp",
+      "lines": [
+        {
+          "id": "list08-scene02-line00",
+          "speaker": "1",
+          "en": "A wooden stake supports the young tree beside the entrance. Check that nobody can trip over its rope.",
+          "zh": "入口旁一根木桩支撑着树苗。请检查，别让人被绳子绊倒。",
+          "wordIds": [
+            "v000357"
+          ],
+          "scene": "Safety before ambition / 先安全后规模"
+        },
+        {
+          "id": "list08-scene02-line01",
+          "speaker": "2",
+          "en": "We should not stake the centre's future on one expensive attraction, even if sponsors exert pressure on us.",
+          "zh": "即便赞助商向我们施压，我们也不应把中心的未来押在一项昂贵的活动上。",
+          "wordIds": [
+            "v000358",
+            "v000359"
+          ],
+          "scene": "Safety before ambition / 先安全后规模"
+        },
+        {
+          "id": "list08-scene02-line02",
+          "speaker": "1",
+          "en": "The outdoor screen looks gigantic. Could a wiring error create a grave danger in the rain?",
+          "zh": "室外屏幕看起来很巨大。接线错误是否会在下雨时造成严重危险？",
+          "wordIds": [
+            "v000369",
+            "v000363"
+          ],
+          "scene": "Safety before ambition / 先安全后规模"
+        },
+        {
+          "id": "list08-scene02-line03",
+          "speaker": "2",
+          "en": "The inspector will test it before opening. We can move the display indoors if necessary.",
+          "zh": "检查员会在开幕前测试。如有必要，我们可以把展示移到室内。",
+          "wordIds": [],
+          "scene": "Safety before ambition / 先安全后规模"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000357",
+          "text": "桩；木桩。常用搭配 wooden stake，对应 木桩。"
+        },
+        {
+          "wordId": "v000358",
+          "text": "押上；拿……冒险。常用搭配 stake everything on，对应 把一切押在……上。"
+        },
+        {
+          "wordId": "v000359",
+          "text": "施加；运用。常用搭配 exert pressure on，对应 对……施加压力。"
+        },
+        {
+          "wordId": "v000369",
+          "text": "巨大的；庞大的。常用搭配 gigantic structure，对应 巨大结构。"
+        },
+        {
+          "wordId": "v000363",
+          "text": "严重的；严肃的。常用搭配 grave danger，对应 严重危险。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What must happen before the outdoor display opens?",
+          "options": [
+            "An inspector must test it.",
+            "The sponsors must cancel every concert.",
+            "The tree must be cut down."
+          ],
+          "answer": 0,
+          "explanation": "最后一句明确要求检查员在开放前完成测试。"
+        }
+      ]
+    },
+    {
+      "id": "list08-scene03",
+      "title": "Stories told with care / 谨慎讲述故事",
+      "kind": "历史与社会关怀",
+      "image": "images/list08/v000362.webp",
+      "lines": [
+        {
+          "id": "list08-scene03-line00",
+          "speaker": "1",
+          "en": "The exhibition includes a photograph of an unmarked grave and a testimony about the prohibition of torture.",
+          "zh": "展览包括一座无名墓的照片，以及一份关于禁止酷刑的证言。",
+          "wordIds": [
+            "v000362",
+            "v000367"
+          ],
+          "scene": "Stories told with care / 谨慎讲述故事"
+        },
+        {
+          "id": "list08-scene03-line01",
+          "speaker": "2",
+          "en": "We must avoid social stigma when describing people who seek counselling. A visitor may already be tortured by insomnia or worry.",
+          "zh": "描述寻求心理咨询的人时，我们必须避免社会污名。访客可能已经被失眠或担忧折磨着。",
+          "wordIds": [
+            "v000361",
+            "v000368"
+          ],
+          "scene": "Stories told with care / 谨慎讲述故事"
+        },
+        {
+          "id": "list08-scene03-line02",
+          "speaker": "1",
+          "en": "The theatre piece is about a kingdom under an ancient curse. We should clearly separate that fiction from the historical exhibition.",
+          "zh": "剧目讲述一个受到古老诅咒的王国。我们应该明确区分这个虚构故事和历史展览。",
+          "wordIds": [
+            "v000364"
+          ],
+          "scene": "Stories told with care / 谨慎讲述故事"
+        },
+        {
+          "id": "list08-scene03-line03",
+          "speaker": "2",
+          "en": "I will add that explanation to the programme and provide a quiet room for anyone who needs a break.",
+          "zh": "我会在节目册中加入说明，并为需要休息的人提供一个安静房间。",
+          "wordIds": [],
+          "scene": "Stories told with care / 谨慎讲述故事"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000362",
+          "text": "坟墓。常用搭配 unmarked grave，对应 无名墓。"
+        },
+        {
+          "wordId": "v000367",
+          "text": "酷刑；折磨。常用搭配 subject someone to torture，对应 对某人施以酷刑。"
+        },
+        {
+          "wordId": "v000361",
+          "text": "污名；耻辱。常用搭配 social stigma，对应 社会污名。"
+        },
+        {
+          "wordId": "v000368",
+          "text": "拷打；折磨。常用搭配 be tortured by，对应 被……折磨。"
+        },
+        {
+          "wordId": "v000364",
+          "text": "诅咒；祸害。常用搭配 a curse on，对应 对……的诅咒。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why will a quiet room be provided?",
+          "options": [
+            "Some visitors may need a break.",
+            "The orchestra needs a new warehouse.",
+            "Every exhibit must be hidden."
+          ],
+          "answer": 0,
+          "explanation": "末句说明安静房间是给需要暂时休息的访客使用的。"
+        }
+      ]
+    },
+    {
+      "id": "list08-scene04",
+      "title": "A difficult rehearsal / 困难的排练",
+      "kind": "人际沟通与舞台",
+      "image": "images/list08/v000375.webp",
+      "lines": [
+        {
+          "id": "list08-scene04-line00",
+          "speaker": "1",
+          "en": "The delivery driver began to curse at a delay, but scolding the new assistant would not solve it.",
+          "zh": "送货司机因延误开始咒骂，但训斥新助理并不能解决问题。",
+          "wordIds": [
+            "v000365",
+            "v000366"
+          ],
+          "scene": "A difficult rehearsal / 困难的排练"
+        },
+        {
+          "id": "list08-scene04-line01",
+          "speaker": "2",
+          "en": "A fruitful discussion gave us a revised schedule. We also moved the heap of documents off the control desk.",
+          "zh": "一次有成效的讨论带来了调整后的时间表。我们还把控制台上的一堆文件移走了。",
+          "wordIds": [
+            "v000370",
+            "v000371"
+          ],
+          "scene": "A difficult rehearsal / 困难的排练"
+        },
+        {
+          "id": "list08-scene04-line02",
+          "speaker": "1",
+          "en": "The dim light makes these cable labels hard to see. Do not dim the lights until everyone has left the platform.",
+          "zh": "昏暗的光线让电缆标签难以看清。所有人离开平台前，不要调暗灯光。",
+          "wordIds": [
+            "v000375",
+            "v000376"
+          ],
+          "scene": "A difficult rehearsal / 困难的排练"
+        },
+        {
+          "id": "list08-scene04-line03",
+          "speaker": "2",
+          "en": "I could hardly utter a word when the first test stopped. Calling it an utter failure would ignore what we have learned.",
+          "zh": "第一次测试停止时，我几乎说不出话。把它称为彻底失败，就忽视了我们的收获。",
+          "wordIds": [
+            "v000377",
+            "v000378"
+          ],
+          "scene": "A difficult rehearsal / 困难的排练"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000365",
+          "text": "诅咒；咒骂。常用搭配 curse at，对应 咒骂……。"
+        },
+        {
+          "wordId": "v000366",
+          "text": "责骂；训斥。常用搭配 scold someone for，对应 因……责骂某人。"
+        },
+        {
+          "wordId": "v000370",
+          "text": "富有成果的；有成效的。常用搭配 fruitful discussion，对应 富有成果的讨论。"
+        },
+        {
+          "wordId": "v000371",
+          "text": "一堆；大量。常用搭配 a heap of，对应 一堆……。"
+        },
+        {
+          "wordId": "v000375",
+          "text": "昏暗的；微弱的。常用搭配 dim light，对应 昏暗的光线。"
+        },
+        {
+          "wordId": "v000376",
+          "text": "变暗；使黯淡。常用搭配 dim the lights，对应 调暗灯光。"
+        },
+        {
+          "wordId": "v000377",
+          "text": "说；发出（声音）。常用搭配 utter a word，对应 说一个字。"
+        },
+        {
+          "wordId": "v000378",
+          "text": "完全的；十足的。常用搭配 utter failure，对应 彻底失败。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "When may the lights be dimmed?",
+          "options": [
+            "After everyone leaves the platform.",
+            "While cables are being labelled.",
+            "Before the crew can see the exit."
+          ],
+          "answer": 0,
+          "explanation": "第三句明确说所有人离开平台后才能调暗灯光。"
+        }
+      ]
+    },
+    {
+      "id": "list08-scene05",
+      "title": "Messages and boundaries / 信息与界限",
+      "kind": "科技与新闻",
+      "image": "images/list08/v000360.webp",
+      "lines": [
+        {
+          "id": "list08-scene05-line00",
+          "speaker": "1",
+          "en": "The airport's new radar system has helped our visiting musicians arrive safely through the fog.",
+          "zh": "机场的新雷达系统帮助来访乐手在雾中安全抵达。",
+          "wordIds": [
+            "v000360"
+          ],
+          "scene": "Messages and boundaries / 信息与界限"
+        },
+        {
+          "id": "list08-scene05-line01",
+          "speaker": "2",
+          "en": "A fast-moving car was only a blur in the news photograph. Let us not use that image to suggest something we cannot verify.",
+          "zh": "新闻照片里疾驰的汽车只是模糊影像。我们不要用这张图暗示无法核实的事情。",
+          "wordIds": [
+            "v000373"
+          ],
+          "scene": "Messages and boundaries / 信息与界限"
+        },
+        {
+          "id": "list08-scene05-line02",
+          "speaker": "1",
+          "en": "Late-night work messages blur the distinction between work and personal life. The crew needs a clear finishing time.",
+          "zh": "深夜工作信息模糊了工作与私人生活的界限。工作人员需要明确的下班时间。",
+          "wordIds": [
+            "v000374"
+          ],
+          "scene": "Messages and boundaries / 信息与界限"
+        },
+        {
+          "id": "list08-scene05-line03",
+          "speaker": "2",
+          "en": "The first report received harsh criticism, but the editor offered specific corrections rather than insults.",
+          "zh": "第一份报告遭到严厉批评，但编辑提出了具体修改意见，而不是侮辱。",
+          "wordIds": [
+            "v000379"
+          ],
+          "scene": "Messages and boundaries / 信息与界限"
+        },
+        {
+          "id": "list08-scene05-line04",
+          "speaker": "1",
+          "en": "We should also remove the harsh light above the interview chair so visitors feel comfortable.",
+          "zh": "我们还应该移走采访椅上方刺眼的灯，让访客更舒适。",
+          "wordIds": [
+            "v000380"
+          ],
+          "scene": "Messages and boundaries / 信息与界限"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000360",
+          "text": "雷达。常用搭配 radar system，对应 雷达系统。"
+        },
+        {
+          "wordId": "v000373",
+          "text": "模糊；模糊的影像。常用搭配 a blur of，对应 模糊的一片……。"
+        },
+        {
+          "wordId": "v000374",
+          "text": "使模糊；混淆。常用搭配 blur the distinction，对应 模糊区别。"
+        },
+        {
+          "wordId": "v000379",
+          "text": "严厉的；恶劣的。常用搭配 harsh criticism，对应 严厉批评。"
+        },
+        {
+          "wordId": "v000380",
+          "text": "刺耳的；粗糙刺激的。常用搭配 harsh light，对应 刺眼的光。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why does the crew need a clear finishing time?",
+          "options": [
+            "Late messages blur work and personal life.",
+            "The radar requires them to work overnight.",
+            "The interviews have been permanently cancelled."
+          ],
+          "answer": 0,
+          "explanation": "第三句指出深夜工作信息模糊工作生活界限，因此需要明确下班时间。"
+        }
+      ]
+    },
+    {
+      "id": "list08-scene06",
+      "title": "Support after setbacks / 挫折后的支持",
+      "kind": "生活与公共安全",
+      "image": "images/list08/v000385.webp",
+      "lines": [
+        {
+          "id": "list08-scene06-line00",
+          "speaker": "1",
+          "en": "The technician feels miserable with a cold, and the contractor offered a miserable amount of compensation for the late equipment.",
+          "zh": "技术员因感冒很难受，而承包商对设备延误给出的补偿少得可怜。",
+          "wordIds": [
+            "v000383",
+            "v000384"
+          ],
+          "scene": "Support after setbacks / 挫折后的支持"
+        },
+        {
+          "id": "list08-scene06-line01",
+          "speaker": "2",
+          "en": "We will let the technician rest. New storage racks will keep the replacement equipment off the floor.",
+          "zh": "我们会让技术员休息。新的储物架会让替换设备不再堆在地上。",
+          "wordIds": [
+            "v000385"
+          ],
+          "scene": "Support after setbacks / 挫折后的支持"
+        },
+        {
+          "id": "list08-scene06-line02",
+          "speaker": "1",
+          "en": "The assistant was racked with guilt over the first failed test, although the wiring fault was not her responsibility.",
+          "zh": "助理因第一次测试失败而饱受内疚折磨，尽管接线故障并不是她的责任。",
+          "wordIds": [
+            "v000386"
+          ],
+          "scene": "Support after setbacks / 挫折后的支持"
+        },
+        {
+          "id": "list08-scene06-line03",
+          "speaker": "2",
+          "en": "Let us explain that gently. A past tragedy taught this community to put people's safety and care before a perfect timetable.",
+          "zh": "我们温和地解释一下。过去的一场悲剧让这个社区懂得，应把人员安全与关怀放在完美时间表之前。",
+          "wordIds": [
+            "v000387"
+          ],
+          "scene": "Support after setbacks / 挫折后的支持"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000383",
+          "text": "痛苦的；悲惨的。常用搭配 feel miserable，对应 感觉很痛苦。"
+        },
+        {
+          "wordId": "v000384",
+          "text": "糟糕的；少得可怜的。常用搭配 miserable amount，对应 少得可怜的数量。"
+        },
+        {
+          "wordId": "v000385",
+          "text": "架子；搁架。常用搭配 storage rack，对应 储物架。"
+        },
+        {
+          "wordId": "v000386",
+          "text": "使痛苦；折磨。常用搭配 be racked with，对应 饱受……折磨。"
+        },
+        {
+          "wordId": "v000387",
+          "text": "悲剧；惨剧。常用搭配 personal tragedy，对应 个人悲剧。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What will the team let the technician do?",
+          "options": [
+            "Rest and recover.",
+            "Work through the night alone.",
+            "Accept responsibility for someone else's fault."
+          ],
+          "answer": 0,
+          "explanation": "第二句明确说明会让感冒的技术员休息。"
+        }
+      ]
+    },
+    {
+      "id": "list08-scene07",
+      "title": "An opening worth celebrating / 值得庆祝的开幕",
+      "kind": "TOEIC 商务活动复盘",
+      "image": "images/list08/v000381.webp",
+      "lines": [
+        {
+          "id": "list08-scene07-line00",
+          "speaker": "1",
+          "en": "The orchestra played beautifully, and the media heaped praise on the young trumpet player after the workshop.",
+          "zh": "管弦乐队演奏得很美，工作坊结束后媒体对年轻小号手大加赞赏。",
+          "wordIds": [
+            "v000351",
+            "v000352",
+            "v000372"
+          ],
+          "scene": "An opening worth celebrating / 值得庆祝的开幕"
+        },
+        {
+          "id": "list08-scene07-line01",
+          "speaker": "2",
+          "en": "Opening safely was a triumph over adversity, not just a successful ticket sale.",
+          "zh": "安全开幕是战胜逆境的胜利，而不只是门票销售成功。",
+          "wordIds": [
+            "v000381"
+          ],
+          "scene": "An opening worth celebrating / 值得庆祝的开幕"
+        },
+        {
+          "id": "list08-scene07-line02",
+          "speaker": "1",
+          "en": "The team triumphed over the technical challenges because people shared problems early and listened to each other.",
+          "zh": "团队战胜技术挑战，是因为大家及早交流问题并彼此倾听。",
+          "wordIds": [
+            "v000382"
+          ],
+          "scene": "An opening worth celebrating / 值得庆祝的开幕"
+        },
+        {
+          "id": "list08-scene07-line03",
+          "speaker": "2",
+          "en": "Tomorrow we will send a clear written review to the sponsors, including the remaining repairs and the new support arrangements.",
+          "zh": "明天我们会向赞助方发送清楚的书面复盘，包括剩余维修与新的支持安排。",
+          "wordIds": [],
+          "scene": "An opening worth celebrating / 值得庆祝的开幕"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000351",
+          "text": "管弦乐队。常用搭配 symphony orchestra，对应 交响乐团。"
+        },
+        {
+          "wordId": "v000352",
+          "text": "小号；喇叭。常用搭配 play the trumpet，对应 吹小号。"
+        },
+        {
+          "wordId": "v000372",
+          "text": "堆积；大量给予。常用搭配 heap praise on，对应 大加赞扬。"
+        },
+        {
+          "wordId": "v000381",
+          "text": "胜利；巨大成功。常用搭配 a triumph over，对应 战胜……。"
+        },
+        {
+          "wordId": "v000382",
+          "text": "获胜；成功。常用搭配 triumph over，对应 战胜……。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why did the team overcome the technical challenges?",
+          "options": [
+            "They shared problems early and listened.",
+            "They hid every problem from one another.",
+            "They cancelled all safety checks."
+          ],
+          "answer": 0,
+          "explanation": "第三句明确把成功归因于及早交流问题与彼此倾听。"
+        }
+      ]
+    }
+  ],
+  "toeic": [
+    {
+      "id": "v000351-p5",
+      "part": 5,
+      "prompt": "The symphony ____ will perform at the weekend.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "orchestra",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "这支交响乐团将在周末演出。",
+      "explanation": "原句中的 orchestra 对应 orchestra（n.，管弦乐队）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000351"
+      ],
+      "testedWordIds": [
+        "v000351"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 orchestra 对应 orchestra（n.，管弦乐队）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000352-p5",
+      "part": 5,
+      "prompt": "He plays the ____ in the school band.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "trumpet",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "他在学校乐队里吹小号。",
+      "explanation": "原句中的 trumpet 对应 trumpet（n.，小号；喇叭）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000352"
+      ],
+      "testedWordIds": [
+        "v000352"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 trumpet 对应 trumpet（n.，小号；喇叭）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000353-p5",
+      "part": 5,
+      "prompt": "The priest ____ a sermon in the church.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "annual",
+        "carefully",
+        "preached"
+      ],
+      "answer": 3,
+      "translation": "牧师在教堂里讲道。",
+      "explanation": "原句中的 preached 对应 preach（v.，布道；宣讲）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000353"
+      ],
+      "testedWordIds": [
+        "v000353"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 preached 对应 preach（v.，布道；宣讲）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000354-p5",
+      "part": 5,
+      "prompt": "He is always ____ about the importance of thrift.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "preaching",
+        "appointment"
+      ],
+      "answer": 2,
+      "translation": "他总是向别人宣扬节俭的重要性。",
+      "explanation": "原句中的 preaching 对应 preach（v.，鼓吹；劝诫）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000354"
+      ],
+      "testedWordIds": [
+        "v000354"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 preaching 对应 preach（v.，鼓吹；劝诫）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000355-p5",
+      "part": 5,
+      "prompt": "The writer's ____ style is very concise.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "prose",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "这位作家的散文风格非常简洁。",
+      "explanation": "原句中的 prose 对应 prose（n.，散文）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000355"
+      ],
+      "testedWordIds": [
+        "v000355"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 prose 对应 prose（n.，散文）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000356-p5",
+      "part": 5,
+      "prompt": "The company acquired a minority ____ in the startup.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "stake",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "公司收购了这家初创企业的少数股份。",
+      "explanation": "原句中的 stake 对应 stake（n.，股份；利益关系）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000356"
+      ],
+      "testedWordIds": [
+        "v000356"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 stake 对应 stake（n.，股份；利益关系）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000357-p5",
+      "part": 5,
+      "prompt": "They used a wooden ____ to support the young tree.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "stake"
+      ],
+      "answer": 3,
+      "translation": "他们用木桩固定年轻的树苗。",
+      "explanation": "原句中的 stake 对应 stake（n.，桩；木桩）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000357"
+      ],
+      "testedWordIds": [
+        "v000357"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 stake 对应 stake（n.，桩；木桩）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000358-p5",
+      "part": 5,
+      "prompt": "He ____ the company's future on the new product.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "staked",
+        "appointment"
+      ],
+      "answer": 2,
+      "translation": "他把公司的未来押在这个新产品上。",
+      "explanation": "原句中的 staked 对应 stake（v.，押上；拿……冒险）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000358"
+      ],
+      "testedWordIds": [
+        "v000358"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 staked 对应 stake（v.，押上；拿……冒险）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000359-p5",
+      "part": 5,
+      "prompt": "Investors ____ pressure on management.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "exerted",
+        "appointment",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "投资者向管理层施加了压力。",
+      "explanation": "原句中的 exerted 对应 exert（v.，施加；运用）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000359"
+      ],
+      "testedWordIds": [
+        "v000359"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 exerted 对应 exert（v.，施加；运用）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000360-p5",
+      "part": 5,
+      "prompt": "The airport upgraded its ____ system.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "radar",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "机场升级了新的雷达系统。",
+      "explanation": "原句中的 radar 对应 radar（n.，雷达）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000360"
+      ],
+      "testedWordIds": [
+        "v000360"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 radar 对应 radar（n.，雷达）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000361-p5",
+      "part": 5,
+      "prompt": "Social ____ may prevent people from seeking help.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "stigma"
+      ],
+      "answer": 3,
+      "translation": "社会污名可能阻止人们寻求帮助。",
+      "explanation": "原句中的 stigma 对应 stigma（n.，污名；耻辱）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000361"
+      ],
+      "testedWordIds": [
+        "v000361"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 stigma 对应 stigma（n.，污名；耻辱）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000362-p5",
+      "part": 5,
+      "prompt": "Archaeologists discovered an unmarked ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "grave",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "考古人员发现了一座无名墓。",
+      "explanation": "原句中的 grave 对应 grave（n.，坟墓）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000362"
+      ],
+      "testedWordIds": [
+        "v000362"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 grave 对应 grave（n.，坟墓）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000363-p5",
+      "part": 5,
+      "prompt": "The error could put the system in ____ danger.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "grave",
+        "appointment",
+        "negotiate"
+      ],
+      "answer": 1,
+      "translation": "这个错误可能造成严重后果。",
+      "explanation": "原句中的 grave 对应 grave（adj.，严重的；严肃的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000363"
+      ],
+      "testedWordIds": [
+        "v000363"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 grave 对应 grave（adj.，严重的；严肃的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000364-p5",
+      "part": 5,
+      "prompt": "The kingdom in the story was under an ancient ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "curse",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "故事中的王国受到古老诅咒。",
+      "explanation": "原句中的 curse 对应 curse（n.，诅咒；祸害）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000364"
+      ],
+      "testedWordIds": [
+        "v000364"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 curse 对应 curse（n.，诅咒；祸害）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000365-p5",
+      "part": 5,
+      "prompt": "The driver angrily ____ at the other car.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "annual",
+        "carefully",
+        "cursed"
+      ],
+      "answer": 3,
+      "translation": "司机生气地对另一辆车咒骂。",
+      "explanation": "原句中的 cursed 对应 curse（v.，诅咒；咒骂）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000365"
+      ],
+      "testedWordIds": [
+        "v000365"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 cursed 对应 curse（v.，诅咒；咒骂）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000366-p5",
+      "part": 5,
+      "prompt": "The teacher ____ the student for being late.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "scolded",
+        "appointment"
+      ],
+      "answer": 2,
+      "translation": "老师因学生迟到而训斥了他。",
+      "explanation": "原句中的 scolded 对应 scold（v.，责骂；训斥）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000366"
+      ],
+      "testedWordIds": [
+        "v000366"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 scolded 对应 scold（v.，责骂；训斥）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000367-p5",
+      "part": 5,
+      "prompt": "International law prohibits ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "torture",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "国际法禁止酷刑。",
+      "explanation": "原句中的 torture 对应 torture（n.，酷刑；折磨）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000367"
+      ],
+      "testedWordIds": [
+        "v000367"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 torture 对应 torture（n.，酷刑；折磨）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000368-p5",
+      "part": 5,
+      "prompt": "He was ____ by insomnia for a long time.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "tortured",
+        "appointment",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "他长期被失眠折磨。",
+      "explanation": "原句中的 tortured 对应 torture（v.，拷打；折磨）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000368"
+      ],
+      "testedWordIds": [
+        "v000368"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 tortured 对应 torture（v.，拷打；折磨）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000369-p5",
+      "part": 5,
+      "prompt": "There is a ____ structure in the distance.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "negotiate",
+        "carefully",
+        "gigantic"
+      ],
+      "answer": 3,
+      "translation": "远处有一座巨大的建筑。",
+      "explanation": "原句中的 gigantic 对应 gigantic（adj.，巨大的；庞大的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000369"
+      ],
+      "testedWordIds": [
+        "v000369"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 gigantic 对应 gigantic（adj.，巨大的；庞大的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000370-p5",
+      "part": 5,
+      "prompt": "The two sides had a ____ discussion.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "carefully",
+        "fruitful",
+        "appointment"
+      ],
+      "answer": 2,
+      "translation": "双方进行了一次富有成果的讨论。",
+      "explanation": "原句中的 fruitful 对应 fruitful（adj.，富有成果的；有成效的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000370"
+      ],
+      "testedWordIds": [
+        "v000370"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 fruitful 对应 fruitful（adj.，富有成果的；有成效的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000371-p5",
+      "part": 5,
+      "prompt": "There was a ____ of documents on the desk.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "heap",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "桌上堆着一大堆文件。",
+      "explanation": "原句中的 heap 对应 heap（n.，一堆；大量）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000371"
+      ],
+      "testedWordIds": [
+        "v000371"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 heap 对应 heap（n.，一堆；大量）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000372-p5",
+      "part": 5,
+      "prompt": "The media ____ praise on the young athlete.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "heaped",
+        "appointment",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "媒体对这位年轻运动员大加赞扬。",
+      "explanation": "原句中的 heaped 对应 heap（v.，堆积；大量给予）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000372"
+      ],
+      "testedWordIds": [
+        "v000372"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 heaped 对应 heap（v.，堆积；大量给予）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000373-p5",
+      "part": 5,
+      "prompt": "The fast-moving car appeared as a ____ in the photo.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "blur"
+      ],
+      "answer": 3,
+      "translation": "快速移动的汽车在照片中变成了一团模糊。",
+      "explanation": "原句中的 blur 对应 blur（n.，模糊；模糊的影像）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000373"
+      ],
+      "testedWordIds": [
+        "v000373"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 blur 对应 blur（n.，模糊；模糊的影像）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000374-p5",
+      "part": 5,
+      "prompt": "New technology has ____ the distinction between work and personal life.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "blurred",
+        "appointment"
+      ],
+      "answer": 2,
+      "translation": "新技术模糊了工作和生活之间的界限。",
+      "explanation": "原句中的 blurred 对应 blur（v.，使模糊；混淆）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000374"
+      ],
+      "testedWordIds": [
+        "v000374"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 blurred 对应 blur（v.，使模糊；混淆）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000375-p5",
+      "part": 5,
+      "prompt": "There was only a ____ light in the room.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "dim",
+        "appointment",
+        "negotiate"
+      ],
+      "answer": 1,
+      "translation": "房间里只有一盏昏暗的灯。",
+      "explanation": "原句中的 dim 对应 dim（adj.，昏暗的；微弱的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000375"
+      ],
+      "testedWordIds": [
+        "v000375"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 dim 对应 dim（adj.，昏暗的；微弱的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000376-p5",
+      "part": 5,
+      "prompt": "The staff ____ the lights before the movie began.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "dimmed",
+        "appointment",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "电影开始前工作人员调暗了灯光。",
+      "explanation": "原句中的 dimmed 对应 dim（v.，变暗；使黯淡）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000376"
+      ],
+      "testedWordIds": [
+        "v000376"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 dimmed 对应 dim（v.，变暗；使黯淡）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000377-p5",
+      "part": 5,
+      "prompt": "He was too shocked to ____ a word.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "annual",
+        "carefully",
+        "utter"
+      ],
+      "answer": 3,
+      "translation": "他震惊得一句话也说不出来。",
+      "explanation": "原句中的 utter 对应 utter（v.，说；发出（声音））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000377"
+      ],
+      "testedWordIds": [
+        "v000377"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 utter 对应 utter（v.，说；发出（声音））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000378-p5",
+      "part": 5,
+      "prompt": "The plan ended in ____ failure.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "carefully",
+        "utter",
+        "appointment"
+      ],
+      "answer": 2,
+      "translation": "这个计划最终彻底失败了。",
+      "explanation": "原句中的 utter 对应 utter（adj.，完全的；十足的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000378"
+      ],
+      "testedWordIds": [
+        "v000378"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 utter 对应 utter（adj.，完全的；十足的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000379-p5",
+      "part": 5,
+      "prompt": "The report received ____ criticism.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "harsh",
+        "appointment",
+        "negotiate"
+      ],
+      "answer": 1,
+      "translation": "这份报告受到了严厉批评。",
+      "explanation": "原句中的 harsh 对应 harsh（adj.，严厉的；恶劣的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000379"
+      ],
+      "testedWordIds": [
+        "v000379"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 harsh 对应 harsh（adj.，严厉的；恶劣的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000380-p5",
+      "part": 5,
+      "prompt": "The ____ light was very uncomfortable.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "harsh",
+        "appointment",
+        "negotiate",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "强烈刺眼的光让人很不舒服。",
+      "explanation": "原句中的 harsh 对应 harsh（adj.，刺耳的；粗糙刺激的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000380"
+      ],
+      "testedWordIds": [
+        "v000380"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 harsh 对应 harsh（adj.，刺耳的；粗糙刺激的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000381-p5",
+      "part": 5,
+      "prompt": "The achievement was seen as a ____ over adversity.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "triumph"
+      ],
+      "answer": 3,
+      "translation": "这项成果被视为科学对困难的一次胜利。",
+      "explanation": "原句中的 triumph 对应 triumph（n.，胜利；巨大成功）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000381"
+      ],
+      "testedWordIds": [
+        "v000381"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 triumph 对应 triumph（n.，胜利；巨大成功）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000382-p5",
+      "part": 5,
+      "prompt": "The team eventually ____ over all the technical challenges.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "triumphed",
+        "appointment"
+      ],
+      "answer": 2,
+      "translation": "团队最终战胜了所有技术难题。",
+      "explanation": "原句中的 triumphed 对应 triumph（v.，获胜；成功）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000382"
+      ],
+      "testedWordIds": [
+        "v000382"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 triumphed 对应 triumph（v.，获胜；成功）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000383-p5",
+      "part": 5,
+      "prompt": "The cold made him feel ____ all day.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "miserable",
+        "appointment",
+        "negotiate"
+      ],
+      "answer": 1,
+      "translation": "感冒让他一整天都很难受。",
+      "explanation": "原句中的 miserable 对应 miserable（adj.，痛苦的；悲惨的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000383"
+      ],
+      "testedWordIds": [
+        "v000383"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 miserable 对应 miserable（adj.，痛苦的；悲惨的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000384-p5",
+      "part": 5,
+      "prompt": "The company offered a ____ amount of compensation.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "miserable",
+        "appointment",
+        "negotiate",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "公司只给出了少得可怜的补偿。",
+      "explanation": "原句中的 miserable 对应 miserable（adj.，糟糕的；少得可怜的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000384"
+      ],
+      "testedWordIds": [
+        "v000384"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 miserable 对应 miserable（adj.，糟糕的；少得可怜的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000385-p5",
+      "part": 5,
+      "prompt": "New storage ____ were installed in the warehouse.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "racks"
+      ],
+      "answer": 3,
+      "translation": "仓库里安装了新的储物架。",
+      "explanation": "原句中的 racks 对应 rack（n.，架子；搁架）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000385"
+      ],
+      "testedWordIds": [
+        "v000385"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 racks 对应 rack（n.，架子；搁架）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000386-p5",
+      "part": 5,
+      "prompt": "He was ____ with guilt.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "racked",
+        "appointment"
+      ],
+      "answer": 2,
+      "translation": "他因内疚而备受折磨。",
+      "explanation": "原句中的 racked 对应 rack（v.，使痛苦；折磨）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000386"
+      ],
+      "testedWordIds": [
+        "v000386"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 racked 对应 rack（v.，使痛苦；折磨）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000387-p5",
+      "part": 5,
+      "prompt": "The accident was a terrible ____ for the family.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "tragedy",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "这场事故对那个家庭来说是一场巨大悲剧。",
+      "explanation": "原句中的 tragedy 对应 tragedy（n.，悲剧；惨剧）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000387"
+      ],
+      "testedWordIds": [
+        "v000387"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 tragedy 对应 tragedy（n.，悲剧；惨剧）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "list08-p1",
+      "part": 1,
+      "prompt": "Which statement best describes the photograph?",
+      "transcript": [
+        {
+          "id": "list08-photo-audio-0",
+          "speaker": "1",
+          "en": "A. An orchestra is gathered on a stage.",
+          "zh": "",
+          "wordIds": [
+            "v000351"
+          ]
+        },
+        {
+          "id": "list08-photo-audio-1",
+          "speaker": "1",
+          "en": "B. A worker is repairing a sink.",
+          "zh": "",
+          "wordIds": []
+        },
+        {
+          "id": "list08-photo-audio-2",
+          "speaker": "1",
+          "en": "C. A group is planting trees.",
+          "zh": "",
+          "wordIds": []
+        },
+        {
+          "id": "list08-photo-audio-3",
+          "speaker": "1",
+          "en": "D. The stage is empty.",
+          "zh": "",
+          "wordIds": []
+        }
+      ],
+      "passage": "",
+      "options": [
+        "An orchestra is gathered on a stage.",
+        "A worker is repairing a sink.",
+        "A group is planting trees.",
+        "The stage is empty."
+      ],
+      "answer": 0,
+      "translation": "选择最符合照片的陈述。",
+      "explanation": "照片中的活动与 orchestra（管弦乐队）相符。其他选项描述了画面中没有的主要活动。",
+      "wordIds": [
+        "v000351"
+      ],
+      "testedWordIds": [
+        "v000351"
+      ],
+      "difficulty": "B1",
+      "application": "照片中的活动与 orchestra（管弦乐队）相符。其他选项描述了画面中没有的主要活动。",
+      "reviewed": true,
+      "image": "images/list08/v000351-v2.webp"
+    },
+    {
+      "id": "list08-p2",
+      "part": 2,
+      "prompt": "Choose the best response to the spoken question.",
+      "transcript": [
+        {
+          "id": "list08-response-question",
+          "speaker": "1",
+          "en": "Where should we put the new storage racks?",
+          "zh": "新的储物架应放在哪里？",
+          "wordIds": [
+            "v000385"
+          ]
+        },
+        {
+          "id": "list08-response-0",
+          "speaker": "2",
+          "en": "A. Beside the warehouse loading area.",
+          "zh": "",
+          "wordIds": []
+        },
+        {
+          "id": "list08-response-1",
+          "speaker": "2",
+          "en": "B. At half past nine.",
+          "zh": "",
+          "wordIds": []
+        },
+        {
+          "id": "list08-response-2",
+          "speaker": "2",
+          "en": "C. Yes, she plays the trumpet.",
+          "zh": "",
+          "wordIds": []
+        }
+      ],
+      "passage": "",
+      "options": [
+        "Beside the warehouse loading area.",
+        "At half past nine.",
+        "Yes, she plays the trumpet."
+      ],
+      "answer": 0,
+      "translation": "新的储物架应放在哪里？",
+      "explanation": "storage racks 是储物架，where 要求地点回应，装卸区旁是适当的地点。",
+      "wordIds": [
+        "v000385"
+      ],
+      "testedWordIds": [
+        "v000385"
+      ],
+      "difficulty": "B1",
+      "application": "storage racks 是储物架，where 要求地点回应，装卸区旁是适当的地点。",
+      "reviewed": true
+    },
+    {
+      "id": "list08-p3",
+      "part": 3,
+      "prompt": "When will the orchestra perform?",
+      "transcript": [
+        {
+          "id": "list08-scene01-line00",
+          "speaker": "1",
+          "en": "The orchestra has confirmed Saturday's concert, and the trumpet player can join the school workshop on Friday.",
+          "zh": "管弦乐队确认星期六演出，小号手还能参加星期五的学校工作坊。",
+          "wordIds": [
+            "v000351",
+            "v000352"
+          ],
+          "scene": "Booking the programme / 安排节目"
+        },
+        {
+          "id": "list08-scene01-line01",
+          "speaker": "2",
+          "en": "The local priest will preach a short sermon at the memorial service before the arts programme begins.",
+          "zh": "艺术活动开始前，当地牧师会在纪念仪式上简短讲道。",
+          "wordIds": [
+            "v000353"
+          ],
+          "scene": "Booking the programme / 安排节目"
+        },
+        {
+          "id": "list08-scene01-line02",
+          "speaker": "1",
+          "en": "Please do not preach about thrift to every visitor. Clear prose in the programme will explain our budget choices better.",
+          "zh": "请不要对每位访客都宣扬节俭。节目册中清楚的文字更能解释我们的预算选择。",
+          "wordIds": [
+            "v000354",
+            "v000355"
+          ],
+          "scene": "Booking the programme / 安排节目"
+        },
+        {
+          "id": "list08-scene01-line03",
+          "speaker": "2",
+          "en": "Agreed. The sponsor has a minority stake in our catering partner, so we will declare that interest openly.",
+          "zh": "同意。赞助方持有餐饮合作商的少数股份，因此我们会公开说明这项利益关系。",
+          "wordIds": [
+            "v000356"
+          ],
+          "scene": "Booking the programme / 安排节目"
+        }
+      ],
+      "passage": "",
+      "options": [
+        "On Saturday.",
+        "On Friday morning only.",
+        "Next month.",
+        "None of these arrangements is mentioned."
+      ],
+      "answer": 0,
+      "translation": "管弦乐队确认星期六演出，小号手还能参加星期五的学校工作坊。 艺术活动开始前，当地牧师会在纪念仪式上简短讲道。 请不要对每位访客都宣扬节俭。节目册中清楚的文字更能解释我们的预算选择。 同意。赞助方持有餐饮合作商的少数股份，因此我们会公开说明这项利益关系。",
+      "explanation": "第一句明确说管弦乐队确认星期六的音乐会。",
+      "wordIds": [
+        "v000351",
+        "v000352",
+        "v000353",
+        "v000354",
+        "v000355",
+        "v000356"
+      ],
+      "testedWordIds": [],
+      "difficulty": "B1",
+      "application": "第一句明确说管弦乐队确认星期六的音乐会。",
+      "reviewed": true
+    },
+    {
+      "id": "list08-p4",
+      "part": 4,
+      "prompt": "What should staff do before the lights are dimmed?",
+      "transcript": [
+        {
+          "id": "list08-announcement",
+          "speaker": "1",
+          "en": "Rehearsal notice. Please leave the platform before the technician dims the lights. The exit signs will remain illuminated. The orchestra will begin once the safety officer confirms that everyone is seated.",
+          "zh": "排练通知。请在技术员调暗灯光前离开平台。出口标志会持续亮着。安全员确认所有人入座后，管弦乐队才开始。",
+          "wordIds": [
+            "v000376"
+          ]
+        }
+      ],
+      "passage": "",
+      "options": [
+        "Leave the platform.",
+        "Remove the exit signs.",
+        "Lock all the doors.",
+        "Start moving heavy equipment."
+      ],
+      "answer": 0,
+      "translation": "排练通知。请在技术员调暗灯光前离开平台。出口标志会持续亮着。安全员确认所有人入座后，管弦乐队才开始。",
+      "explanation": "根据通知中的明确说明选择，注意所给词汇在实际安排中的含义。",
+      "wordIds": [
+        "v000376"
+      ],
+      "testedWordIds": [
+        "v000376"
+      ],
+      "difficulty": "B1",
+      "application": "根据通知中的明确说明选择，注意所给词汇在实际安排中的含义。",
+      "reviewed": true
+    },
+    {
+      "id": "list08-p6",
+      "part": 6,
+      "prompt": "Choose the word that completes this meeting record.",
+      "transcript": [],
+      "passage": "Internal meeting record\nMaya: The ____ has confirmed Saturday's concert, and the trumpet player can join the school workshop on Friday.\nEli: The local priest will preach a short sermon at the memorial service before the arts programme begins.\nMaya: Please do not preach about thrift to every visitor. Clear prose in the programme will explain our budget choices better.\nEli: Agreed. The sponsor has a minority stake in our catering partner, so we will declare that interest openly.",
+      "options": [
+        "orchestra",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "管弦乐队确认星期六演出，小号手还能参加星期五的学校工作坊。 艺术活动开始前，当地牧师会在纪念仪式上简短讲道。 请不要对每位访客都宣扬节俭。节目册中清楚的文字更能解释我们的预算选择。 同意。赞助方持有餐饮合作商的少数股份，因此我们会公开说明这项利益关系。",
+      "explanation": "此处需要 orchestra，结合上下文理解 管弦乐队。",
+      "wordIds": [
+        "v000351",
+        "v000352",
+        "v000353",
+        "v000354",
+        "v000355",
+        "v000356"
+      ],
+      "testedWordIds": [
+        "v000351"
+      ],
+      "difficulty": "B1",
+      "application": "此处需要 orchestra，结合上下文理解 管弦乐队。",
+      "reviewed": true
+    },
+    {
+      "id": "list08-p7",
+      "part": 7,
+      "prompt": "Why did the team overcome the technical challenges?",
+      "transcript": [],
+      "passage": "Team chat\nMaya: The orchestra played beautifully, and the media heaped praise on the young trumpet player after the workshop.\nEli: Opening safely was a triumph over adversity, not just a successful ticket sale.\nMaya: The team triumphed over the technical challenges because people shared problems early and listened to each other.\nEli: Tomorrow we will send a clear written review to the sponsors, including the remaining repairs and the new support arrangements.",
+      "options": [
+        "They shared problems early and listened.",
+        "They hid every problem from one another.",
+        "They cancelled all safety checks.",
+        "The message gives no relevant information."
+      ],
+      "answer": 0,
+      "translation": "管弦乐队演奏得很美，工作坊结束后媒体对年轻小号手大加赞赏。 安全开幕是战胜逆境的胜利，而不只是门票销售成功。 团队战胜技术挑战，是因为大家及早交流问题并彼此倾听。 明天我们会向赞助方发送清楚的书面复盘，包括剩余维修与新的支持安排。",
+      "explanation": "第三句明确把成功归因于及早交流问题与彼此倾听。",
+      "wordIds": [
+        "v000351",
+        "v000352",
+        "v000372",
+        "v000381",
+        "v000382"
+      ],
+      "testedWordIds": [],
+      "difficulty": "B1",
+      "application": "第三句明确把成功归因于及早交流问题与彼此倾听。",
+      "reviewed": true
+    }
+  ],
+  "notes": [
+    "对话、场景及理解题为本项目原创内容，配图复用现有词汇图片。",
+    "自动 Part 5 补句题使用原始例句和实际词形，已做结构与覆盖校验，仍需教学编辑校审。",
+    "已核查词源 0/37，其余提供例句联想并明确显示待校审。",
+    "覆盖以稳定 wordId 关联，词形计数只检查英语正文，TOEIC 实际考查单独统计 testedWordIds。"
+  ]
+}

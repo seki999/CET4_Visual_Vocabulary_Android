@@ -1,0 +1,1006 @@
+{
+  "id": "list08",
+  "title": "List 08",
+  "description": "CET-4 Vocabulary",
+  "items": [
+    {
+      "word": "orchestra",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈɔːkɪstrə/",
+        "us": "/ˈɔːrkɪstrə/"
+      },
+      "meaning": "管弦乐队",
+      "collocation": {
+        "en": "symphony orchestra",
+        "zh": "交响乐团"
+      },
+      "example": {
+        "en": "The symphony orchestra will perform at the weekend.",
+        "zh": "这支交响乐团将在周末演出。"
+      },
+      "id": "v000351",
+      "images": [
+        {
+          "src": "images/list08/v000351-v2.webp",
+          "alt": "orchestra: The symphony orchestra will perform at the weekend."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "da541ac25e96b22f8fe8ea60c2d853599416921ca1ebc4dab5fec16247a214fc"
+    },
+    {
+      "word": "trumpet",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈtrʌmpɪt/",
+        "us": "/ˈtrʌmpɪt/"
+      },
+      "meaning": "小号；喇叭",
+      "collocation": {
+        "en": "play the trumpet",
+        "zh": "吹小号"
+      },
+      "example": {
+        "en": "He plays the trumpet in the school band.",
+        "zh": "他在学校乐队里吹小号。"
+      },
+      "id": "v000352",
+      "images": [
+        {
+          "src": "images/list08/v000352.webp",
+          "alt": "trumpet: He plays the trumpet in the school band."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "1c2aed53332583bef55d8d7f86370032e505c1c16ea31466c3f29e697492f50a"
+    },
+    {
+      "word": "preach",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/priːtʃ/",
+        "us": "/priːtʃ/"
+      },
+      "meaning": "布道；宣讲",
+      "collocation": {
+        "en": "preach a sermon",
+        "zh": "讲道"
+      },
+      "example": {
+        "en": "The priest preached a sermon in the church.",
+        "zh": "牧师在教堂里讲道。"
+      },
+      "id": "v000353",
+      "images": [
+        {
+          "src": "images/list08/v000353.webp",
+          "alt": "preach: The priest preached a sermon in the church."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "44309f11f5f4be42fbae73061b24d43ac7e58921c6adf6a56758f2fcde0b40ba"
+    },
+    {
+      "word": "preach",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/priːtʃ/",
+        "us": "/priːtʃ/"
+      },
+      "meaning": "鼓吹；劝诫",
+      "collocation": {
+        "en": "preach about",
+        "zh": "宣扬……"
+      },
+      "example": {
+        "en": "He is always preaching about the importance of thrift.",
+        "zh": "他总是向别人宣扬节俭的重要性。"
+      },
+      "id": "v000354",
+      "images": [
+        {
+          "src": "images/list08/v000354.webp",
+          "alt": "preach: He is always preaching about the importance of thrift."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "eca365d9f0b9173cf4ee461c2a7277365ba2b0b965ebc24aa1e1cfc367e5d1ef"
+    },
+    {
+      "word": "prose",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/prəʊz/",
+        "us": "/proʊz/"
+      },
+      "meaning": "散文",
+      "collocation": {
+        "en": "prose style",
+        "zh": "散文风格"
+      },
+      "example": {
+        "en": "The writer's prose style is very concise.",
+        "zh": "这位作家的散文风格非常简洁。"
+      },
+      "id": "v000355",
+      "images": [
+        {
+          "src": "images/list08/v000355-v2.webp",
+          "alt": "prose: The writer's prose style is very concise."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "828f699ed3c9ff76b31d0369e075e8de2727f33a5817fd86b11e989c189b20eb"
+    },
+    {
+      "word": "stake",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/steɪk/",
+        "us": "/steɪk/"
+      },
+      "meaning": "股份；利益关系",
+      "collocation": {
+        "en": "a stake in",
+        "zh": "在……中的股份/利益"
+      },
+      "example": {
+        "en": "The company acquired a minority stake in the startup.",
+        "zh": "公司收购了这家初创企业的少数股份。"
+      },
+      "id": "v000356",
+      "images": [
+        {
+          "src": "images/list08/v000356-v2.webp",
+          "alt": "stake: The company acquired a minority stake in the startup."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "d7f50c8992acde9f7e808e12f5fec53d966239a66338d5468f5f30e5e74e0848"
+    },
+    {
+      "word": "stake",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/steɪk/",
+        "us": "/steɪk/"
+      },
+      "meaning": "桩；木桩",
+      "collocation": {
+        "en": "wooden stake",
+        "zh": "木桩"
+      },
+      "example": {
+        "en": "They used a wooden stake to support the young tree.",
+        "zh": "他们用木桩固定年轻的树苗。"
+      },
+      "id": "v000357",
+      "images": [
+        {
+          "src": "images/list08/v000357.webp",
+          "alt": "stake: They used a wooden stake to support the young tree."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "dc46b7a0064768d98e0e25518d96bede612fac5e05b2b4b5cec39e17ecd7ce70"
+    },
+    {
+      "word": "stake",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/steɪk/",
+        "us": "/steɪk/"
+      },
+      "meaning": "押上；拿……冒险",
+      "collocation": {
+        "en": "stake everything on",
+        "zh": "把一切押在……上"
+      },
+      "example": {
+        "en": "He staked the company's future on the new product.",
+        "zh": "他把公司的未来押在这个新产品上。"
+      },
+      "id": "v000358",
+      "images": [
+        {
+          "src": "images/list08/v000358.webp",
+          "alt": "stake: He staked the company's future on the new product."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "a149863b45665134752c6b5cd9849390aa679cd8b3428c01044b2dd2b24df90b"
+    },
+    {
+      "word": "exert",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ɪɡˈzɜːt/",
+        "us": "/ɪɡˈzɜːrt/"
+      },
+      "meaning": "施加；运用",
+      "collocation": {
+        "en": "exert pressure on",
+        "zh": "对……施加压力"
+      },
+      "example": {
+        "en": "Investors exerted pressure on management.",
+        "zh": "投资者向管理层施加了压力。"
+      },
+      "id": "v000359",
+      "images": [
+        {
+          "src": "images/list08/v000359.webp",
+          "alt": "exert: Investors exerted pressure on management."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "febce79cb49b8aba0856b0461b552ed3a523a4a184d4b966dedf0071f45f65cb"
+    },
+    {
+      "word": "radar",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈreɪdɑː(r)/",
+        "us": "/ˈreɪdɑːr/"
+      },
+      "meaning": "雷达",
+      "collocation": {
+        "en": "radar system",
+        "zh": "雷达系统"
+      },
+      "example": {
+        "en": "The airport upgraded its radar system.",
+        "zh": "机场升级了新的雷达系统。"
+      },
+      "id": "v000360",
+      "images": [
+        {
+          "src": "images/list08/v000360.webp",
+          "alt": "radar: The airport upgraded its radar system."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "7d7db224d7cf2fe1694522f537ee0eb809af5dab6d2ae901ec1c89873d9dc1a9"
+    },
+    {
+      "word": "stigma",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈstɪɡmə/",
+        "us": "/ˈstɪɡmə/"
+      },
+      "meaning": "污名；耻辱",
+      "collocation": {
+        "en": "social stigma",
+        "zh": "社会污名"
+      },
+      "example": {
+        "en": "Social stigma may prevent people from seeking help.",
+        "zh": "社会污名可能阻止人们寻求帮助。"
+      },
+      "id": "v000361",
+      "images": [
+        {
+          "src": "images/list08/v000361.webp",
+          "alt": "stigma: Social stigma may prevent people from seeking help."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "b61ecbe98c6aeac814250b2d59a4cc967db9d667ffe594ba84aa61e2d3159117"
+    },
+    {
+      "word": "grave",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ɡreɪv/",
+        "us": "/ɡreɪv/"
+      },
+      "meaning": "坟墓",
+      "collocation": {
+        "en": "unmarked grave",
+        "zh": "无名墓"
+      },
+      "example": {
+        "en": "Archaeologists discovered an unmarked grave.",
+        "zh": "考古人员发现了一座无名墓。"
+      },
+      "id": "v000362",
+      "images": [
+        {
+          "src": "images/list08/v000362.webp",
+          "alt": "grave: Archaeologists discovered an unmarked grave."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "021904691c71003fc369669c697d82d28c1708f3ddc5c4ff4edaa94425d6bb61"
+    },
+    {
+      "word": "grave",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ɡreɪv/",
+        "us": "/ɡreɪv/"
+      },
+      "meaning": "严重的；严肃的",
+      "collocation": {
+        "en": "grave danger",
+        "zh": "严重危险"
+      },
+      "example": {
+        "en": "The error could put the system in grave danger.",
+        "zh": "这个错误可能造成严重后果。"
+      },
+      "id": "v000363",
+      "images": [
+        {
+          "src": "images/list08/v000363.webp",
+          "alt": "grave: The error could put the system in grave danger."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "00f7723255983370caa8aa8ee139c812c5047cf12e4408fba40be5be10d678e7"
+    },
+    {
+      "word": "curse",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/kɜːs/",
+        "us": "/kɜːrs/"
+      },
+      "meaning": "诅咒；祸害",
+      "collocation": {
+        "en": "a curse on",
+        "zh": "对……的诅咒"
+      },
+      "example": {
+        "en": "The kingdom in the story was under an ancient curse.",
+        "zh": "故事中的王国受到古老诅咒。"
+      },
+      "id": "v000364",
+      "images": [
+        {
+          "src": "images/list08/v000364.webp",
+          "alt": "curse: The kingdom in the story was under an ancient curse."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "78820b806f964b4a6f4cbfa1f118d49522f663d748ce9c950726b4acc04b9e91"
+    },
+    {
+      "word": "curse",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/kɜːs/",
+        "us": "/kɜːrs/"
+      },
+      "meaning": "诅咒；咒骂",
+      "collocation": {
+        "en": "curse at",
+        "zh": "咒骂……"
+      },
+      "example": {
+        "en": "The driver angrily cursed at the other car.",
+        "zh": "司机生气地对另一辆车咒骂。"
+      },
+      "id": "v000365",
+      "images": [
+        {
+          "src": "images/list08/v000365.webp",
+          "alt": "curse: The driver angrily cursed at the other car."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "d69a8989ebc194dec31dfff1324f45249fc8274fd242903893e047c868724ff3"
+    },
+    {
+      "word": "scold",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/skəʊld/",
+        "us": "/skoʊld/"
+      },
+      "meaning": "责骂；训斥",
+      "collocation": {
+        "en": "scold someone for",
+        "zh": "因……责骂某人"
+      },
+      "example": {
+        "en": "The teacher scolded the student for being late.",
+        "zh": "老师因学生迟到而训斥了他。"
+      },
+      "id": "v000366",
+      "images": [
+        {
+          "src": "images/list08/v000366.webp",
+          "alt": "scold: The teacher scolded the student for being late."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "62cce641c82b0a374e6fa6479faecd8c337a006aa66ffbc01e5cc99858d24bcd"
+    },
+    {
+      "word": "torture",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈtɔːtʃə(r)/",
+        "us": "/ˈtɔːrtʃər/"
+      },
+      "meaning": "酷刑；折磨",
+      "collocation": {
+        "en": "subject someone to torture",
+        "zh": "对某人施以酷刑"
+      },
+      "example": {
+        "en": "International law prohibits torture.",
+        "zh": "国际法禁止酷刑。"
+      },
+      "id": "v000367",
+      "images": [
+        {
+          "src": "images/list08/v000367.webp",
+          "alt": "torture: International law prohibits torture."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "7a0d7a8e1aeacc49ad792e96143431391e286c45809a0925a330aabc491a5476"
+    },
+    {
+      "word": "torture",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ˈtɔːtʃə(r)/",
+        "us": "/ˈtɔːrtʃər/"
+      },
+      "meaning": "拷打；折磨",
+      "collocation": {
+        "en": "be tortured by",
+        "zh": "被……折磨"
+      },
+      "example": {
+        "en": "He was tortured by insomnia for a long time.",
+        "zh": "他长期被失眠折磨。"
+      },
+      "id": "v000368",
+      "images": [
+        {
+          "src": "images/list08/v000368.webp",
+          "alt": "torture: He was tortured by insomnia for a long time."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "52e1addd56121a1f44c72cf6e76515a8803dc22e0ad8167ffcaddf449a36e643"
+    },
+    {
+      "word": "gigantic",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/dʒaɪˈɡæntɪk/",
+        "us": "/dʒaɪˈɡæntɪk/"
+      },
+      "meaning": "巨大的；庞大的",
+      "collocation": {
+        "en": "gigantic structure",
+        "zh": "巨大结构"
+      },
+      "example": {
+        "en": "There is a gigantic structure in the distance.",
+        "zh": "远处有一座巨大的建筑。"
+      },
+      "id": "v000369",
+      "images": [
+        {
+          "src": "images/list08/v000369.webp",
+          "alt": "gigantic: There is a gigantic structure in the distance."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "a863a1e8a2c6937b426627cfeb31215264f0b7b44607d9abcc5d86ad5a507418"
+    },
+    {
+      "word": "fruitful",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ˈfruːtfl/",
+        "us": "/ˈfruːtfl/"
+      },
+      "meaning": "富有成果的；有成效的",
+      "collocation": {
+        "en": "fruitful discussion",
+        "zh": "富有成果的讨论"
+      },
+      "example": {
+        "en": "The two sides had a fruitful discussion.",
+        "zh": "双方进行了一次富有成果的讨论。"
+      },
+      "id": "v000370",
+      "images": [
+        {
+          "src": "images/list08/v000370.webp",
+          "alt": "fruitful: The two sides had a fruitful discussion."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "90d3bb476bb2d489dd9c001519468b63a1438e74d994711324302a308d03a842"
+    },
+    {
+      "word": "heap",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/hiːp/",
+        "us": "/hiːp/"
+      },
+      "meaning": "一堆；大量",
+      "collocation": {
+        "en": "a heap of",
+        "zh": "一堆……"
+      },
+      "example": {
+        "en": "There was a heap of documents on the desk.",
+        "zh": "桌上堆着一大堆文件。"
+      },
+      "id": "v000371",
+      "images": [
+        {
+          "src": "images/list08/v000371.webp",
+          "alt": "heap: There was a heap of documents on the desk."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "4526008f23ec44499517281ef5cc7e669489f9d1df1452afb014a3fc88a1696a"
+    },
+    {
+      "word": "heap",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/hiːp/",
+        "us": "/hiːp/"
+      },
+      "meaning": "堆积；大量给予",
+      "collocation": {
+        "en": "heap praise on",
+        "zh": "大加赞扬"
+      },
+      "example": {
+        "en": "The media heaped praise on the young athlete.",
+        "zh": "媒体对这位年轻运动员大加赞扬。"
+      },
+      "id": "v000372",
+      "images": [
+        {
+          "src": "images/list08/v000372.webp",
+          "alt": "heap: The media heaped praise on the young athlete."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "0c86ea1ba6700712a9004bfef2c6595b7219357a76e95696b60ff911f9528c9f"
+    },
+    {
+      "word": "blur",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/blɜː(r)/",
+        "us": "/blɜːr/"
+      },
+      "meaning": "模糊；模糊的影像",
+      "collocation": {
+        "en": "a blur of",
+        "zh": "模糊的一片……"
+      },
+      "example": {
+        "en": "The fast-moving car appeared as a blur in the photo.",
+        "zh": "快速移动的汽车在照片中变成了一团模糊。"
+      },
+      "id": "v000373",
+      "images": [
+        {
+          "src": "images/list08/v000373.webp",
+          "alt": "blur: The fast-moving car appeared as a blur in the photo."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "10775b02716362cf97d10124d6a37db7c87f613100b0d41c4a257faf79748921"
+    },
+    {
+      "word": "blur",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/blɜː(r)/",
+        "us": "/blɜːr/"
+      },
+      "meaning": "使模糊；混淆",
+      "collocation": {
+        "en": "blur the distinction",
+        "zh": "模糊区别"
+      },
+      "example": {
+        "en": "New technology has blurred the distinction between work and personal life.",
+        "zh": "新技术模糊了工作和生活之间的界限。"
+      },
+      "id": "v000374",
+      "images": [
+        {
+          "src": "images/list08/v000374.webp",
+          "alt": "blur: New technology has blurred the distinction between work and personal life."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "6572f7292f91e32840f87a2f1b6da4fa94246ccf8e0528ad46d001875d212d86"
+    },
+    {
+      "word": "dim",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/dɪm/",
+        "us": "/dɪm/"
+      },
+      "meaning": "昏暗的；微弱的",
+      "collocation": {
+        "en": "dim light",
+        "zh": "昏暗的光线"
+      },
+      "example": {
+        "en": "There was only a dim light in the room.",
+        "zh": "房间里只有一盏昏暗的灯。"
+      },
+      "id": "v000375",
+      "images": [
+        {
+          "src": "images/list08/v000375.webp",
+          "alt": "dim: There was only a dim light in the room."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "b6ffb197e13207047eee5841372a559c0b3e8c5c332ceeb932a63f29e4bbdb76"
+    },
+    {
+      "word": "dim",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/dɪm/",
+        "us": "/dɪm/"
+      },
+      "meaning": "变暗；使黯淡",
+      "collocation": {
+        "en": "dim the lights",
+        "zh": "调暗灯光"
+      },
+      "example": {
+        "en": "The staff dimmed the lights before the movie began.",
+        "zh": "电影开始前工作人员调暗了灯光。"
+      },
+      "id": "v000376",
+      "images": [
+        {
+          "src": "images/list08/v000376.webp",
+          "alt": "dim: The staff dimmed the lights before the movie began."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "55b10656494053cea1bd3935ec52897a570e3effef607f0589fe26bb5c4ba160"
+    },
+    {
+      "word": "utter",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ˈʌtə(r)/",
+        "us": "/ˈʌtər/"
+      },
+      "meaning": "说；发出（声音）",
+      "collocation": {
+        "en": "utter a word",
+        "zh": "说一个字"
+      },
+      "example": {
+        "en": "He was too shocked to utter a word.",
+        "zh": "他震惊得一句话也说不出来。"
+      },
+      "id": "v000377",
+      "images": [
+        {
+          "src": "images/list08/v000377.webp",
+          "alt": "utter: He was too shocked to utter a word."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "c0dc29180b7aeb0ac118f355cc1dddfb0101da3400c7188907437af640df9f53"
+    },
+    {
+      "word": "utter",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ˈʌtə(r)/",
+        "us": "/ˈʌtər/"
+      },
+      "meaning": "完全的；十足的",
+      "collocation": {
+        "en": "utter failure",
+        "zh": "彻底失败"
+      },
+      "example": {
+        "en": "The plan ended in utter failure.",
+        "zh": "这个计划最终彻底失败了。"
+      },
+      "id": "v000378",
+      "images": [
+        {
+          "src": "images/list08/v000378.webp",
+          "alt": "utter: The plan ended in utter failure."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "9d8170e91c7e000da1a5be9896c353b46696419c0e86028f3fcb56abaa87012c"
+    },
+    {
+      "word": "harsh",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/hɑːʃ/",
+        "us": "/hɑːrʃ/"
+      },
+      "meaning": "严厉的；恶劣的",
+      "collocation": {
+        "en": "harsh criticism",
+        "zh": "严厉批评"
+      },
+      "example": {
+        "en": "The report received harsh criticism.",
+        "zh": "这份报告受到了严厉批评。"
+      },
+      "id": "v000379",
+      "images": [
+        {
+          "src": "images/list08/v000379.webp",
+          "alt": "harsh: The report received harsh criticism."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "031888d304920690f81bfe42f635001fc1e7393ac68816afc3b49a79ebbf5d23"
+    },
+    {
+      "word": "harsh",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/hɑːʃ/",
+        "us": "/hɑːrʃ/"
+      },
+      "meaning": "刺耳的；粗糙刺激的",
+      "collocation": {
+        "en": "harsh light",
+        "zh": "刺眼的光"
+      },
+      "example": {
+        "en": "The harsh light was very uncomfortable.",
+        "zh": "强烈刺眼的光让人很不舒服。"
+      },
+      "id": "v000380",
+      "images": [
+        {
+          "src": "images/list08/v000380.webp",
+          "alt": "harsh: The harsh light was very uncomfortable."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "ce5c4cb0cc8252bae6280328dcc9dc9c1998d1bf5539b2356bad32c4782342ad"
+    },
+    {
+      "word": "triumph",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈtraɪʌmf/",
+        "us": "/ˈtraɪʌmf/"
+      },
+      "meaning": "胜利；巨大成功",
+      "collocation": {
+        "en": "a triumph over",
+        "zh": "战胜……"
+      },
+      "example": {
+        "en": "The achievement was seen as a triumph over adversity.",
+        "zh": "这项成果被视为科学对困难的一次胜利。"
+      },
+      "id": "v000381",
+      "images": [
+        {
+          "src": "images/list08/v000381.webp",
+          "alt": "triumph: The achievement was seen as a triumph over adversity."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "74c269a0a753f7cb9611e22cc49f7cb45525c20bbd643622c6caf0d04caad9bf"
+    },
+    {
+      "word": "triumph",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ˈtraɪʌmf/",
+        "us": "/ˈtraɪʌmf/"
+      },
+      "meaning": "获胜；成功",
+      "collocation": {
+        "en": "triumph over",
+        "zh": "战胜……"
+      },
+      "example": {
+        "en": "The team eventually triumphed over all the technical challenges.",
+        "zh": "团队最终战胜了所有技术难题。"
+      },
+      "id": "v000382",
+      "images": [
+        {
+          "src": "images/list08/v000382.webp",
+          "alt": "triumph: The team eventually triumphed over all the technical challenges."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "0eb2e6ae225f3841512d985128bed0172f9399ccd409fe033fe090a668fd6f50"
+    },
+    {
+      "word": "miserable",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ˈmɪzrəbl/",
+        "us": "/ˈmɪzrəbl/"
+      },
+      "meaning": "痛苦的；悲惨的",
+      "collocation": {
+        "en": "feel miserable",
+        "zh": "感觉很痛苦"
+      },
+      "example": {
+        "en": "The cold made him feel miserable all day.",
+        "zh": "感冒让他一整天都很难受。"
+      },
+      "id": "v000383",
+      "images": [
+        {
+          "src": "images/list08/v000383-v2.webp",
+          "alt": "miserable: The cold made him feel miserable all day."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "4d750367efa6b8d75e6ebc5bc4c95a0c6f5f015542c049da787985150134a913"
+    },
+    {
+      "word": "miserable",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ˈmɪzrəbl/",
+        "us": "/ˈmɪzrəbl/"
+      },
+      "meaning": "糟糕的；少得可怜的",
+      "collocation": {
+        "en": "miserable amount",
+        "zh": "少得可怜的数量"
+      },
+      "example": {
+        "en": "The company offered a miserable amount of compensation.",
+        "zh": "公司只给出了少得可怜的补偿。"
+      },
+      "id": "v000384",
+      "images": [
+        {
+          "src": "images/list08/v000384-v2.webp",
+          "alt": "miserable: The company offered a miserable amount of compensation."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "98a7cf7c4b97bd6bc9de658f325847a84aae891cb5e1683b80c2e945b5aa84c8"
+    },
+    {
+      "word": "rack",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ræk/",
+        "us": "/ræk/"
+      },
+      "meaning": "架子；搁架",
+      "collocation": {
+        "en": "storage rack",
+        "zh": "储物架"
+      },
+      "example": {
+        "en": "New storage racks were installed in the warehouse.",
+        "zh": "仓库里安装了新的储物架。"
+      },
+      "id": "v000385",
+      "images": [
+        {
+          "src": "images/list08/v000385.webp",
+          "alt": "rack: New storage racks were installed in the warehouse."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "3d562369f2747dffc5e91c5adf44cf130fcd8c3ddfb25abd71ab4029fc1167bf"
+    },
+    {
+      "word": "rack",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ræk/",
+        "us": "/ræk/"
+      },
+      "meaning": "使痛苦；折磨",
+      "collocation": {
+        "en": "be racked with",
+        "zh": "饱受……折磨"
+      },
+      "example": {
+        "en": "He was racked with guilt.",
+        "zh": "他因内疚而备受折磨。"
+      },
+      "id": "v000386",
+      "images": [
+        {
+          "src": "images/list08/v000386.webp",
+          "alt": "rack: He was racked with guilt."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "bc9873e2024e3d5c7361aa2715d5a43c042a8396be0e944cab31ad0489e217e2"
+    },
+    {
+      "word": "tragedy",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈtrædʒədi/",
+        "us": "/ˈtrædʒədi/"
+      },
+      "meaning": "悲剧；惨剧",
+      "collocation": {
+        "en": "personal tragedy",
+        "zh": "个人悲剧"
+      },
+      "example": {
+        "en": "The accident was a terrible tragedy for the family.",
+        "zh": "这场事故对那个家庭来说是一场巨大悲剧。"
+      },
+      "id": "v000387",
+      "images": [
+        {
+          "src": "images/list08/v000387-v2.webp",
+          "alt": "tragedy: The accident was a terrible tragedy for the family."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "b272219d74554cbc459274e0d85a9176f265368761a82cc0fd6891ac87bc5eef"
+    }
+  ]
+}

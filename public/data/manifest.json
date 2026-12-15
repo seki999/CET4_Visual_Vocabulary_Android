@@ -1,0 +1,53 @@
+{
+  "total": 387,
+  "lists": [
+    {
+      "id": "list01",
+      "title": "List 01",
+      "count": 50,
+      "file": "data/list01.json"
+    },
+    {
+      "id": "list02",
+      "title": "List 02",
+      "count": 50,
+      "file": "data/list02.json"
+    },
+    {
+      "id": "list03",
+      "title": "List 03",
+      "count": 50,
+      "file": "data/list03.json"
+    },
+    {
+      "id": "list04",
+      "title": "List 04",
+      "count": 50,
+      "file": "data/list04.json"
+    },
+    {
+      "id": "list05",
+      "title": "List 05",
+      "count": 50,
+      "file": "data/list05.json"
+    },
+    {
+      "id": "list06",
+      "title": "List 06",
+      "count": 50,
+      "file": "data/list06.json"
+    },
+    {
+      "id": "list07",
+      "title": "List 07",
+      "count": 50,
+      "file": "data/list07.json"
+    },
+    {
+      "id": "list08",
+      "title": "List 08",
+      "count": 37,
+      "file": "data/list08.json"
+    }
+  ]
+}

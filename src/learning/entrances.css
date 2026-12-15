@@ -1,0 +1,74 @@
+.learning-entrances {
+  margin: 16px 0 24px;
+}
+.learning-entrance-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.learning-entrance-title h2 {
+  font-size: 18px;
+  margin: 0;
+}
+.learning-entrance-title a {
+  font-size: 13px;
+  color: #305c50;
+}
+.learning-entry-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 9px;
+}
+.learning-entry {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 16px 12px;
+  text-decoration: none;
+  color: #233d36;
+  border: 1px solid #d7e2d6;
+  border-radius: 12px;
+  background: #f1f6e9;
+}
+.learning-entry small {
+  font-size: 10px;
+}
+.learning-entry.entry-speaking {
+  background: #edf0ff;
+}
+.learning-entry.entry-roots {
+  background: #fff2d9;
+}
+.learning-entry.entry-dialogue {
+  background: #ffece6;
+}
+.learning-entry.entry-scenarios {
+  background: #e5f5f2;
+}
+.learning-entry.entry-toeic {
+  background: #f3eaff;
+}
+.learning-entry:hover {
+  border-color: #4b7567;
+}
+.app.image-focus .learning-entrances {
+  display: none;
+}
+@media (max-width: 1000px) {
+  .learning-entry-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 440px) {
+  .learning-entry-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .learning-entrance-title {
+    align-items: flex-start;
+  }
+  .learning-entrance-title a {
+    font-size: 11px;
+  }
+}

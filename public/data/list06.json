@@ -1,0 +1,1807 @@
+{
+  "id": "list06",
+  "title": "List 06",
+  "description": "CET-4 Vocabulary",
+  "items": [
+    {
+      "word": "gaol",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/dʒeɪl/",
+        "us": "/dʒeɪl/"
+      },
+      "meaning": "监狱（英式旧拼写）",
+      "collocation": {
+        "en": "be sent to gaol",
+        "zh": "被送进监狱"
+      },
+      "example": {
+        "en": "This spelling is rarely used in modern English.",
+        "zh": "这个拼写在现代英语中已很少见。"
+      },
+      "id": "v000251",
+      "images": [
+        {
+          "id": "generated-v000251",
+          "src": "images/list06/v000251.webp",
+          "alt": "gaol: This spelling is rarely used in modern English.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "a4c2d3f30c9c243a719dcc78e72a82b6b58a34320515cb8d030ddf257ff411b7"
+    },
+    {
+      "word": "sin",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/sɪn/",
+        "us": "/sɪn/"
+      },
+      "meaning": "罪；罪恶",
+      "collocation": {
+        "en": "commit a sin",
+        "zh": "犯下罪过"
+      },
+      "example": {
+        "en": "In this religious tradition, deception is regarded as a sin.",
+        "zh": "在这种宗教传统中，欺骗被视为一种罪。"
+      },
+      "id": "v000252",
+      "images": [
+        {
+          "id": "generated-v000252",
+          "src": "images/list06/v000252.webp",
+          "alt": "sin: In this religious tradition, deception is regarded as a sin.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "80a71d5a09bc7ede72ebcac0632dc47f2ac1f3a7e4fc7bbd0ad6a6d789b84549"
+    },
+    {
+      "word": "sin",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/sɪn/",
+        "us": "/sɪn/"
+      },
+      "meaning": "犯罪；犯过错",
+      "collocation": {
+        "en": "sin against",
+        "zh": "违背；得罪……"
+      },
+      "example": {
+        "en": "He felt that he had sinned against his own principles.",
+        "zh": "他认为自己违背了自己的原则。"
+      },
+      "id": "v000253",
+      "images": [
+        {
+          "id": "generated-v000253",
+          "src": "images/list06/v000253.webp",
+          "alt": "sin: He felt that he had sinned against his own principles.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "f5b8d3ab849bfab4678a3ef943c021bbca21abfac3ee7536b81115e98d459318"
+    },
+    {
+      "word": "buckle",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈbʌkl/",
+        "us": "/ˈbʌkl/"
+      },
+      "meaning": "扣环；搭扣",
+      "collocation": {
+        "en": "belt buckle",
+        "zh": "皮带扣"
+      },
+      "example": {
+        "en": "The belt buckle is made of metal.",
+        "zh": "这个皮带扣是金属制的。"
+      },
+      "id": "v000254",
+      "images": [
+        {
+          "id": "generated-v000254",
+          "src": "images/list06/v000254.webp",
+          "alt": "buckle: The belt buckle is made of metal.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "f29912dcb2934ee5c990914af8b65ff8ebd239cf930b6d30e1743c0284efc642"
+    },
+    {
+      "word": "buckle",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ˈbʌkl/",
+        "us": "/ˈbʌkl/"
+      },
+      "meaning": "扣紧；弯曲变形",
+      "collocation": {
+        "en": "buckle under pressure",
+        "zh": "在压力下屈服"
+      },
+      "example": {
+        "en": "Part of the bridge buckled under the extreme heat.",
+        "zh": "桥梁的一部分在高温下发生了变形。"
+      },
+      "id": "v000255",
+      "images": [
+        {
+          "id": "generated-v000255",
+          "src": "images/list06/v000255.webp",
+          "alt": "buckle: Part of the bridge buckled under the extreme heat.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "5a3bbbf36777f2f284445cbabaa36d6e7eb95322257eb9113c87342e671277a1"
+    },
+    {
+      "word": "costume",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈkɒstjuːm/",
+        "us": "/ˈkɑːstuːm/"
+      },
+      "meaning": "服装；戏服",
+      "collocation": {
+        "en": "traditional costume",
+        "zh": "传统服装"
+      },
+      "example": {
+        "en": "The performers appeared on stage in traditional costumes.",
+        "zh": "演员们穿着传统服装登台。"
+      },
+      "id": "v000256",
+      "images": [
+        {
+          "id": "generated-v000256",
+          "src": "images/list06/v000256.webp",
+          "alt": "costume: The performers appeared on stage in traditional costumes.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "80a8bc3aa914eae34ac082a115581fc974d72146b9218303367f9327ea475097"
+    },
+    {
+      "word": "gorgeous",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ˈɡɔːdʒəs/",
+        "us": "/ˈɡɔːrdʒəs/"
+      },
+      "meaning": "华丽的；极漂亮的",
+      "collocation": {
+        "en": "gorgeous view",
+        "zh": "绝美景色"
+      },
+      "example": {
+        "en": "There is a gorgeous view from the top of the mountain.",
+        "zh": "从山顶可以看到绝美的景色。"
+      },
+      "id": "v000257",
+      "images": [
+        {
+          "id": "generated-v000257",
+          "src": "images/list06/v000257.webp",
+          "alt": "gorgeous: There is a gorgeous view from the top of the mountain.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "6e8d77b9baeddee425e49a722c4ae6fb127323bd452dc56788bf3ed145d84cdd"
+    },
+    {
+      "word": "gown",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ɡaʊn/",
+        "us": "/ɡaʊn/"
+      },
+      "meaning": "长袍；礼服",
+      "collocation": {
+        "en": "evening gown",
+        "zh": "晚礼服"
+      },
+      "example": {
+        "en": "She wore an elegant evening gown.",
+        "zh": "她穿着一件优雅的晚礼服。"
+      },
+      "id": "v000258",
+      "images": [
+        {
+          "id": "generated-v000258",
+          "src": "images/list06/v000258.webp",
+          "alt": "gown: She wore an elegant evening gown.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "aeedb2097217df3e5ccc07c715be675a1105e88d6cd7849482197f8e5b5e52c5"
+    },
+    {
+      "word": "pants",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/pænts/",
+        "us": "/pænts/"
+      },
+      "meaning": "裤子（美式）；内裤（英式）",
+      "collocation": {
+        "en": "a pair of pants",
+        "zh": "一条裤子"
+      },
+      "example": {
+        "en": "He bought a new pair of black pants.",
+        "zh": "他买了一条新的黑色裤子。"
+      },
+      "id": "v000259",
+      "images": [
+        {
+          "id": "generated-v000259",
+          "src": "images/list06/v000259.webp",
+          "alt": "pants: He bought a new pair of black pants.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "96f362faf329c933223f9dc4b234a0dcb51b65f18d6f71d0c0200fde2cf80ec9"
+    },
+    {
+      "word": "rag",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ræɡ/",
+        "us": "/ræɡ/"
+      },
+      "meaning": "破布；抹布",
+      "collocation": {
+        "en": "cleaning rag",
+        "zh": "清洁抹布"
+      },
+      "example": {
+        "en": "He wiped the grease off the table with a cleaning rag.",
+        "zh": "他用抹布擦掉桌上的油污。"
+      },
+      "id": "v000260",
+      "images": [
+        {
+          "id": "generated-v000260",
+          "src": "images/list06/v000260.webp",
+          "alt": "rag: He wiped the grease off the table with a cleaning rag.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "2ef9113de730b964ba7b35a97ea366b1b1de37250964475afdcaef133b3a0985"
+    },
+    {
+      "word": "ribbon",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈrɪbən/",
+        "us": "/ˈrɪbən/"
+      },
+      "meaning": "丝带；缎带",
+      "collocation": {
+        "en": "tie with a ribbon",
+        "zh": "用丝带系住"
+      },
+      "example": {
+        "en": "She tied the gift with a red ribbon.",
+        "zh": "她用红色丝带把礼物系好。"
+      },
+      "id": "v000261",
+      "images": [
+        {
+          "id": "generated-v000261",
+          "src": "images/list06/v000261.webp",
+          "alt": "ribbon: She tied the gift with a red ribbon.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "ccd74700601d7190e33c8acaf772c8e0b03147eca2a6256c44712f6e16284370"
+    },
+    {
+      "word": "sleeve",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/sliːv/",
+        "us": "/sliːv/"
+      },
+      "meaning": "袖子",
+      "collocation": {
+        "en": "long sleeve",
+        "zh": "长袖"
+      },
+      "example": {
+        "en": "This shirt has long sleeves.",
+        "zh": "这件衬衫有长袖。"
+      },
+      "id": "v000262",
+      "images": [
+        {
+          "id": "generated-v000262",
+          "src": "images/list06/v000262.webp",
+          "alt": "sleeve: This shirt has long sleeves.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "22d52a4753aa4635d5709e1de285fb17c1ca2eb2c459d378215bd15d517809d9"
+    },
+    {
+      "word": "stain",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/steɪn/",
+        "us": "/steɪn/"
+      },
+      "meaning": "污渍；斑点",
+      "collocation": {
+        "en": "remove a stain",
+        "zh": "去除污渍"
+      },
+      "example": {
+        "en": "This cleaner can remove coffee stains.",
+        "zh": "这个清洁剂可以去除咖啡渍。"
+      },
+      "id": "v000263",
+      "images": [
+        {
+          "id": "generated-v000263",
+          "src": "images/list06/v000263.webp",
+          "alt": "stain: This cleaner can remove coffee stains.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "10f9230f38268d73b8ed75396793387d6f4266559cbda81ce61a83b67b299155"
+    },
+    {
+      "word": "stain",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/steɪn/",
+        "us": "/steɪn/"
+      },
+      "meaning": "弄脏；染色",
+      "collocation": {
+        "en": "stain the fabric",
+        "zh": "把布料染色/弄脏"
+      },
+      "example": {
+        "en": "The red wine stained the tablecloth.",
+        "zh": "红酒把桌布弄脏了。"
+      },
+      "id": "v000264",
+      "images": [
+        {
+          "id": "generated-v000264",
+          "src": "images/list06/v000264.webp",
+          "alt": "stain: The red wine stained the tablecloth.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "a61bb7bb4c65e3dace6cc177dfd6f2dbb9511fd3e54e44ce2b65350e84d80825"
+    },
+    {
+      "word": "stocking",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈstɒkɪŋ/",
+        "us": "/ˈstɑːkɪŋ/"
+      },
+      "meaning": "长袜；长筒袜",
+      "collocation": {
+        "en": "a pair of stockings",
+        "zh": "一双长筒袜"
+      },
+      "example": {
+        "en": "She bought a new pair of stockings.",
+        "zh": "她买了一双新的长筒袜。"
+      },
+      "id": "v000265",
+      "images": [
+        {
+          "id": "generated-v000265",
+          "src": "images/list06/v000265.webp",
+          "alt": "stocking: She bought a new pair of stockings.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "6e0971af69dec1c4a583b0c3bd11133a77e2f6c4b4747480ca2554c33baff886"
+    },
+    {
+      "word": "stripe",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/straɪp/",
+        "us": "/straɪp/"
+      },
+      "meaning": "条纹；条带",
+      "collocation": {
+        "en": "striped shirt",
+        "zh": "条纹衬衫"
+      },
+      "example": {
+        "en": "He is wearing a blue-and-white striped shirt.",
+        "zh": "他穿着一件蓝白条纹衬衫。"
+      },
+      "id": "v000266",
+      "images": [
+        {
+          "id": "generated-v000266",
+          "src": "images/list06/v000266.webp",
+          "alt": "stripe: He is wearing a blue-and-white striped shirt.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "e8fa85093e080503f854fa168e14c1636e2e89f300036caa4e06692aa1b0efa5"
+    },
+    {
+      "word": "humble",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ˈhʌmbl/",
+        "us": "/ˈhʌmbl/"
+      },
+      "meaning": "谦逊的；普通的",
+      "collocation": {
+        "en": "humble beginnings",
+        "zh": "普通的出身"
+      },
+      "example": {
+        "en": "Despite his success, he has remained humble.",
+        "zh": "他虽然取得成功，但一直很谦逊。"
+      },
+      "id": "v000267",
+      "images": [
+        {
+          "id": "generated-v000267",
+          "src": "images/list06/v000267.webp",
+          "alt": "humble: Despite his success, he has remained humble.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "198dac26da7160fac518e4e2b18df83d15f20d6f1205fc8eee7097e39e3965ff"
+    },
+    {
+      "word": "humble",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ˈhʌmbl/",
+        "us": "/ˈhʌmbl/"
+      },
+      "meaning": "使谦逊；使受挫",
+      "collocation": {
+        "en": "be humbled by",
+        "zh": "因……而感到谦卑"
+      },
+      "example": {
+        "en": "He was humbled by the support he received.",
+        "zh": "他被大家的支持深深感动并感到谦卑。"
+      },
+      "id": "v000268",
+      "images": [
+        {
+          "id": "generated-v000268",
+          "src": "images/list06/v000268.webp",
+          "alt": "humble: He was humbled by the support he received.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "58d349ba93a2f6694f6e1c309e19dd39212b571c35ac4bf901b28253a7003d89"
+    },
+    {
+      "word": "cherish",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ˈtʃerɪʃ/",
+        "us": "/ˈtʃerɪʃ/"
+      },
+      "meaning": "珍爱；珍惜",
+      "collocation": {
+        "en": "cherish a memory",
+        "zh": "珍惜回忆"
+      },
+      "example": {
+        "en": "She cherishes the memories of living with her grandparents.",
+        "zh": "她一直珍惜和祖父母一起生活的回忆。"
+      },
+      "id": "v000269",
+      "images": [
+        {
+          "id": "generated-v000269",
+          "src": "images/list06/v000269.webp",
+          "alt": "cherish: She cherishes the memories of living with her grandparents.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "1effaf4a16e41881b03ff85f7ca4e6a7f72ca9930421261dde8b500427a228d0"
+    },
+    {
+      "word": "rough",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/rʌf/",
+        "us": "/rʌf/"
+      },
+      "meaning": "粗糙的；不平的",
+      "collocation": {
+        "en": "rough surface",
+        "zh": "粗糙表面"
+      },
+      "example": {
+        "en": "The wall still has a rough surface.",
+        "zh": "墙面的表面仍然很粗糙。"
+      },
+      "id": "v000270",
+      "images": [
+        {
+          "id": "generated-v000270",
+          "src": "images/list06/v000270.webp",
+          "alt": "rough: The wall still has a rough surface.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "1f7f11f11312edafa388dccb43e00063c3c78b452f5e15cefa8e46fb6cb36f3e"
+    },
+    {
+      "word": "rough",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/rʌf/",
+        "us": "/rʌf/"
+      },
+      "meaning": "艰难的；恶劣的",
+      "collocation": {
+        "en": "rough time",
+        "zh": "艰难时期"
+      },
+      "example": {
+        "en": "The company went through a rough time last year.",
+        "zh": "公司去年经历了一段艰难时期。"
+      },
+      "id": "v000271",
+      "images": [
+        {
+          "id": "generated-v000271",
+          "src": "images/list06/v000271.webp",
+          "alt": "rough: The company went through a rough time last year.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "27d27ef561ddc7ce7e72de3741ff0c5b28a6e2cfdffc3019a02ccd5e80657b1e"
+    },
+    {
+      "word": "rough",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/rʌf/",
+        "us": "/rʌf/"
+      },
+      "meaning": "粗略的；大致的",
+      "collocation": {
+        "en": "rough estimate",
+        "zh": "粗略估算"
+      },
+      "example": {
+        "en": "Please give me a rough estimate of the cost first.",
+        "zh": "请先给我一个大致的成本估算。"
+      },
+      "id": "v000272",
+      "images": [
+        {
+          "id": "generated-v000272",
+          "src": "images/list06/v000272.webp",
+          "alt": "rough: Please give me a rough estimate of the cost first.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "af6faf4918f0d1743cd10cde809c86ea5b480449394fd81cca67ab8d591fcc92"
+    },
+    {
+      "word": "plural",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈplʊərəl/",
+        "us": "/ˈplʊrəl/"
+      },
+      "meaning": "复数形式",
+      "collocation": {
+        "en": "plural form",
+        "zh": "复数形式"
+      },
+      "example": {
+        "en": "The plural form of this noun is irregular.",
+        "zh": "这个名词的复数形式是不规则的。"
+      },
+      "id": "v000273",
+      "images": [
+        {
+          "id": "generated-v000273",
+          "src": "images/list06/v000273.webp",
+          "alt": "plural: The plural form of this noun is irregular.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "0fd89a458c8a6f70825128b7ba02100e09308d16a4944358cf233ead0bdaf9a5"
+    },
+    {
+      "word": "plural",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ˈplʊərəl/",
+        "us": "/ˈplʊrəl/"
+      },
+      "meaning": "复数的",
+      "collocation": {
+        "en": "plural noun",
+        "zh": "复数名词"
+      },
+      "example": {
+        "en": "These words are used as plural nouns in the sentence.",
+        "zh": "这些词在句中用作复数名词。"
+      },
+      "id": "v000274",
+      "images": [
+        {
+          "id": "generated-v000274",
+          "src": "images/list06/v000274.webp",
+          "alt": "plural: These words are used as plural nouns in the sentence.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "a8da4b0301d883973b95f5e0edc164a228244b74285ccf35de564c7d773e5e52"
+    },
+    {
+      "word": "reckon",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ˈrekən/",
+        "us": "/ˈrekən/"
+      },
+      "meaning": "认为；估计",
+      "collocation": {
+        "en": "reckon that",
+        "zh": "认为……"
+      },
+      "example": {
+        "en": "I reckon that this task will take two days.",
+        "zh": "我估计这个任务需要两天。"
+      },
+      "id": "v000275",
+      "images": [
+        {
+          "id": "generated-v000275",
+          "src": "images/list06/v000275.webp",
+          "alt": "reckon: I reckon that this task will take two days.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "4ab63e1521d0469c5f0fe2fa85f24402698c2a435e163d36c5c20f1918e18e24"
+    },
+    {
+      "word": "reckon",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ˈrekən/",
+        "us": "/ˈrekən/"
+      },
+      "meaning": "计算；估算",
+      "collocation": {
+        "en": "reckon the cost",
+        "zh": "估算成本"
+      },
+      "example": {
+        "en": "The engineer is reckoning the repair cost.",
+        "zh": "工程师正在估算维修成本。"
+      },
+      "id": "v000276",
+      "images": [
+        {
+          "id": "generated-v000276",
+          "src": "images/list06/v000276.webp",
+          "alt": "reckon: The engineer is reckoning the repair cost.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "0c988cedd46d7b8b2d605162e690608356e80ec4f5cb13bc7749f60ae38e1b2a"
+    },
+    {
+      "word": "raid",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/reɪd/",
+        "us": "/reɪd/"
+      },
+      "meaning": "突袭；搜查",
+      "collocation": {
+        "en": "police raid",
+        "zh": "警方突击搜查"
+      },
+      "example": {
+        "en": "Police carried out a raid early in the morning.",
+        "zh": "警方在清晨进行了一次突击搜查。"
+      },
+      "id": "v000277",
+      "images": [
+        {
+          "id": "generated-v000277",
+          "src": "images/list06/v000277.webp",
+          "alt": "raid: Police carried out a raid early in the morning.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "382897e9b68da558ca89ad6dad5e7be5d809c9f55b1d560ab6f3006e159c3000"
+    },
+    {
+      "word": "raid",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/reɪd/",
+        "us": "/reɪd/"
+      },
+      "meaning": "突袭；抢劫",
+      "collocation": {
+        "en": "raid a building",
+        "zh": "突袭建筑"
+      },
+      "example": {
+        "en": "Police raided the suspect's hideout.",
+        "zh": "警方突袭了嫌疑人的藏身处。"
+      },
+      "id": "v000278",
+      "images": [
+        {
+          "id": "generated-v000278",
+          "src": "images/list06/v000278.webp",
+          "alt": "raid: Police raided the suspect's hideout.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "e580fafda9955efa2a7eda365e8283c05044e75a89a2aa6cdd2c334fe18d31e7"
+    },
+    {
+      "word": "hedge",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/hedʒ/",
+        "us": "/hedʒ/"
+      },
+      "meaning": "树篱；篱笆",
+      "collocation": {
+        "en": "trim a hedge",
+        "zh": "修剪树篱"
+      },
+      "example": {
+        "en": "He trimmed the hedge in the garden at the weekend.",
+        "zh": "他周末修剪了院子里的树篱。"
+      },
+      "id": "v000279",
+      "images": [
+        {
+          "id": "generated-v000279",
+          "src": "images/list06/v000279.webp",
+          "alt": "hedge: He trimmed the hedge in the garden at the weekend.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "6426fd47c4d1d419411fb960fb2eed3e1ed11917b118a0cf0aba5aee0a12c9de"
+    },
+    {
+      "word": "hedge",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/hedʒ/",
+        "us": "/hedʒ/"
+      },
+      "meaning": "规避风险；对冲",
+      "collocation": {
+        "en": "hedge against",
+        "zh": "对冲……风险"
+      },
+      "example": {
+        "en": "The company hedged against currency risk with forward contracts.",
+        "zh": "公司通过远期合约对冲汇率风险。"
+      },
+      "id": "v000280",
+      "images": [
+        {
+          "id": "generated-v000280",
+          "src": "images/list06/v000280.webp",
+          "alt": "hedge: The company hedged against currency risk with forward contracts.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "61407f427a3fe449d0ae046965b09d990edaf37924564e2e7e8320ec2fc069ec"
+    },
+    {
+      "word": "swollen",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ˈswəʊlən/",
+        "us": "/ˈswoʊlən/"
+      },
+      "meaning": "肿胀的；膨胀的",
+      "collocation": {
+        "en": "swollen ankle",
+        "zh": "肿胀的脚踝"
+      },
+      "example": {
+        "en": "His ankle became swollen after the injury.",
+        "zh": "他的脚踝受伤后肿了起来。"
+      },
+      "id": "v000281",
+      "images": [
+        {
+          "id": "generated-v000281",
+          "src": "images/list06/v000281.webp",
+          "alt": "swollen: His ankle became swollen after the injury.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "a0ed0a803813c341998e0d5e705d3839f0f965bcdad6a87c9ca14ad2f2f9c051"
+    },
+    {
+      "word": "pop",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/pɒp/",
+        "us": "/pɑːp/"
+      },
+      "meaning": "突然出现；砰地打开",
+      "collocation": {
+        "en": "pop up",
+        "zh": "突然出现"
+      },
+      "example": {
+        "en": "A warning window suddenly popped up on the screen.",
+        "zh": "屏幕上突然弹出了一个警告窗口。"
+      },
+      "id": "v000282",
+      "images": [
+        {
+          "id": "generated-v000282",
+          "src": "images/list06/v000282.webp",
+          "alt": "pop: A warning window suddenly popped up on the screen.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "76fe8cabb18881832ccecac8ef49e212433720c99c07af9393dd331a182f03f2"
+    },
+    {
+      "word": "pop",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/pɒp/",
+        "us": "/pɑːp/"
+      },
+      "meaning": "流行音乐",
+      "collocation": {
+        "en": "pop music",
+        "zh": "流行音乐"
+      },
+      "example": {
+        "en": "She really enjoys listening to pop music.",
+        "zh": "她非常喜欢听流行音乐。"
+      },
+      "id": "v000283",
+      "images": [
+        {
+          "id": "generated-v000283",
+          "src": "images/list06/v000283.webp",
+          "alt": "pop: She really enjoys listening to pop music.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "477416987a7593a525537066d58d325ba0ffd74d993d8f53c1d9fe1eefe5f478"
+    },
+    {
+      "word": "pop",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/pɒp/",
+        "us": "/pɑːp/"
+      },
+      "meaning": "砰的一声",
+      "collocation": {
+        "en": "with a pop",
+        "zh": "砰的一声"
+      },
+      "example": {
+        "en": "The balloon burst with a pop.",
+        "zh": "气球砰的一声爆了。"
+      },
+      "id": "v000284",
+      "images": [
+        {
+          "id": "generated-v000284",
+          "src": "images/list06/v000284.webp",
+          "alt": "pop: The balloon burst with a pop.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "beede856dd59b38939a34d9297c5cf9af158f47ed622ef23c5bd2b191d663943"
+    },
+    {
+      "word": "slip",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/slɪp/",
+        "us": "/slɪp/"
+      },
+      "meaning": "滑倒；滑落",
+      "collocation": {
+        "en": "slip on",
+        "zh": "在……上滑倒"
+      },
+      "example": {
+        "en": "He slipped on the wet floor.",
+        "zh": "他在湿地板上滑倒了。"
+      },
+      "id": "v000285",
+      "images": [
+        {
+          "id": "generated-v000285",
+          "src": "images/list06/v000285.webp",
+          "alt": "slip: He slipped on the wet floor.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "95aa2aab711724a7dc54b67ec7c609b10c6da6f3bd7ec2f50fc3ec5a35f90686"
+    },
+    {
+      "word": "slip",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/slɪp/",
+        "us": "/slɪp/"
+      },
+      "meaning": "小错误；疏忽",
+      "collocation": {
+        "en": "a slip of the tongue",
+        "zh": "口误"
+      },
+      "example": {
+        "en": "It was just a slip of the tongue.",
+        "zh": "那只是一次无意的口误。"
+      },
+      "id": "v000286",
+      "images": [
+        {
+          "id": "generated-v000286",
+          "src": "images/list06/v000286.webp",
+          "alt": "slip: It was just a slip of the tongue.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "113a8d5f7c9e41e0d829a2e5d89620c2e7d4c96527df42cd8c550074f6402590"
+    },
+    {
+      "word": "slip",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/slɪp/",
+        "us": "/slɪp/"
+      },
+      "meaning": "纸条；单据",
+      "collocation": {
+        "en": "pay slip",
+        "zh": "工资单"
+      },
+      "example": {
+        "en": "Employees can view their pay slips online.",
+        "zh": "员工可以在线查看工资单。"
+      },
+      "id": "v000287",
+      "images": [
+        {
+          "id": "generated-v000287",
+          "src": "images/list06/v000287.webp",
+          "alt": "slip: Employees can view their pay slips online.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "694144e8c9a3d99efb801db3621848362a006367c19277493cc579f1e5c523c5"
+    },
+    {
+      "word": "disintegrate",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/dɪsˈɪntɪɡreɪt/",
+        "us": "/dɪsˈɪntɪɡreɪt/"
+      },
+      "meaning": "碎裂；解体",
+      "collocation": {
+        "en": "disintegrate into",
+        "zh": "分解成……"
+      },
+      "example": {
+        "en": "The old material gradually disintegrated into small pieces.",
+        "zh": "旧材料逐渐碎裂成小块。"
+      },
+      "id": "v000288",
+      "images": [
+        {
+          "id": "generated-v000288",
+          "src": "images/list06/v000288.webp",
+          "alt": "disintegrate: The old material gradually disintegrated into small pieces.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "e370ce6d1d0625b3d4a027bb64caf0eed8f6924d37235416cb7ea40179dfc075"
+    },
+    {
+      "word": "doom",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/duːm/",
+        "us": "/duːm/"
+      },
+      "meaning": "厄运；毁灭",
+      "collocation": {
+        "en": "a sense of doom",
+        "zh": "厄运将临的感觉"
+      },
+      "example": {
+        "en": "The market decline created a sense of doom.",
+        "zh": "市场下跌引发了一种悲观情绪。"
+      },
+      "id": "v000289",
+      "images": [
+        {
+          "id": "generated-v000289",
+          "src": "images/list06/v000289.webp",
+          "alt": "doom: The market decline created a sense of doom.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "3442dd27ad0965f15c0736d8aef6aab1aac4fed0ae39a6d0686430e309c4785a"
+    },
+    {
+      "word": "doom",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/duːm/",
+        "us": "/duːm/"
+      },
+      "meaning": "使注定失败；使毁灭",
+      "collocation": {
+        "en": "be doomed to fail",
+        "zh": "注定失败"
+      },
+      "example": {
+        "en": "A project without enough funding may be doomed to fail.",
+        "zh": "没有足够资金的项目很可能注定失败。"
+      },
+      "id": "v000290",
+      "images": [
+        {
+          "id": "generated-v000290",
+          "src": "images/list06/v000290.webp",
+          "alt": "doom: A project without enough funding may be doomed to fail.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "66ba23a0b998e867448d6a4e48defc0a5719257b397d5c5280162a3d0d1c38e6"
+    },
+    {
+      "word": "presumably",
+      "partOfSpeech": "adv.",
+      "ipa": {
+        "uk": "/prɪˈzjuːməbli/",
+        "us": "/prɪˈzuːməbli/"
+      },
+      "meaning": "大概；想必",
+      "collocation": {
+        "en": "presumably because",
+        "zh": "大概因为……"
+      },
+      "example": {
+        "en": "He did not reply, presumably because he was too busy.",
+        "zh": "他没有回复，大概是因为太忙了。"
+      },
+      "id": "v000291",
+      "images": [
+        {
+          "id": "generated-v000291",
+          "src": "images/list06/v000291.webp",
+          "alt": "presumably: He did not reply, presumably because he was too busy.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "70ea3377cc28e4c037bd92a8b8a2b4a562f0e745ca3ebade488ac470ad975f2b"
+    },
+    {
+      "word": "cosmos",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈkɒzmɒs/",
+        "us": "/ˈkɑːzmoʊs/"
+      },
+      "meaning": "宇宙；有序世界",
+      "collocation": {
+        "en": "the vast cosmos",
+        "zh": "浩瀚宇宙"
+      },
+      "example": {
+        "en": "Scientists continue to explore the vast cosmos.",
+        "zh": "科学家一直在探索浩瀚的宇宙。"
+      },
+      "id": "v000292",
+      "images": [
+        {
+          "id": "generated-v000292",
+          "src": "images/list06/v000292.webp",
+          "alt": "cosmos: Scientists continue to explore the vast cosmos.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "f91d3aa448a5896cd66bb649e360992c3ad3a3efc39d54acf8134063cf95d5e8"
+    },
+    {
+      "word": "exterior",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ɪkˈstɪəriə(r)/",
+        "us": "/ɪkˈstɪriər/"
+      },
+      "meaning": "外部；外表",
+      "collocation": {
+        "en": "building exterior",
+        "zh": "建筑外部"
+      },
+      "example": {
+        "en": "The building exterior needs to be repainted.",
+        "zh": "建筑外部需要重新涂装。"
+      },
+      "id": "v000293",
+      "images": [
+        {
+          "id": "generated-v000293",
+          "src": "images/list06/v000293.webp",
+          "alt": "exterior: The building exterior needs to be repainted.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "275c87123868c8ed7cb2af98305e171bb979b1ec31551e41af65ee4059e016ab"
+    },
+    {
+      "word": "exterior",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ɪkˈstɪəriə(r)/",
+        "us": "/ɪkˈstɪriər/"
+      },
+      "meaning": "外部的；外面的",
+      "collocation": {
+        "en": "exterior wall",
+        "zh": "外墙"
+      },
+      "example": {
+        "en": "Rainwater damaged part of the exterior wall.",
+        "zh": "雨水损坏了部分外墙。"
+      },
+      "id": "v000294",
+      "images": [
+        {
+          "id": "generated-v000294",
+          "src": "images/list06/v000294.webp",
+          "alt": "exterior: Rainwater damaged part of the exterior wall.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "a8a5667e9ce0e745546d8de794c7967724a4012c72517c33784687878dde1d5f"
+    },
+    {
+      "word": "sphere",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/sfɪə(r)/",
+        "us": "/sfɪr/"
+      },
+      "meaning": "球体；球形",
+      "collocation": {
+        "en": "perfect sphere",
+        "zh": "完美球体"
+      },
+      "example": {
+        "en": "The model is close to a perfect sphere.",
+        "zh": "这个模型接近一个完美球体。"
+      },
+      "id": "v000295",
+      "images": [
+        {
+          "id": "generated-v000295",
+          "src": "images/list06/v000295.webp",
+          "alt": "sphere: The model is close to a perfect sphere.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "3a2a99e8759c32a6775fa62ba31dcb889539c553b78a4924c826c56087c32c4d"
+    },
+    {
+      "word": "sphere",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/sfɪə(r)/",
+        "us": "/sfɪr/"
+      },
+      "meaning": "领域；范围",
+      "collocation": {
+        "en": "sphere of influence",
+        "zh": "势力范围；影响范围"
+      },
+      "example": {
+        "en": "The policy expanded the company's sphere of influence.",
+        "zh": "这项政策扩大了公司的影响范围。"
+      },
+      "id": "v000296",
+      "images": [
+        {
+          "id": "generated-v000296",
+          "src": "images/list06/v000296.webp",
+          "alt": "sphere: The policy expanded the company's sphere of influence.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "88c967bac31f3126ef634f40ae1abec94f8e21271b0f42eb528fe892ac59b1de"
+    },
+    {
+      "word": "ridicule",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈrɪdɪkjuːl/",
+        "us": "/ˈrɪdɪkjuːl/"
+      },
+      "meaning": "嘲笑；奚落",
+      "collocation": {
+        "en": "subject to ridicule",
+        "zh": "受到嘲笑"
+      },
+      "example": {
+        "en": "His idea was initially subjected to ridicule.",
+        "zh": "他的想法起初受到了嘲笑。"
+      },
+      "id": "v000297",
+      "images": [
+        {
+          "id": "generated-v000297",
+          "src": "images/list06/v000297.webp",
+          "alt": "ridicule: His idea was initially subjected to ridicule.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "9d21cbb67774c094ff6d7a17b4cd8dd0e6eda32f9d6649a6a8cd0f1c81b3c141"
+    },
+    {
+      "word": "ridicule",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ˈrɪdɪkjuːl/",
+        "us": "/ˈrɪdɪkjuːl/"
+      },
+      "meaning": "嘲笑；奚落",
+      "collocation": {
+        "en": "ridicule someone for",
+        "zh": "因……嘲笑某人"
+      },
+      "example": {
+        "en": "You should not ridicule people for their accents.",
+        "zh": "不应该因为别人的口音而嘲笑他们。"
+      },
+      "id": "v000298",
+      "images": [
+        {
+          "id": "generated-v000298",
+          "src": "images/list06/v000298.webp",
+          "alt": "ridicule: You should not ridicule people for their accents.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "5039c05feffa9069331841d40fb5e5da872b54961ee30b94964c4f653bce6bc7"
+    },
+    {
+      "word": "veto",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈviːtəʊ/",
+        "us": "/ˈviːtoʊ/"
+      },
+      "meaning": "否决；否决权",
+      "collocation": {
+        "en": "exercise a veto",
+        "zh": "行使否决权"
+      },
+      "example": {
+        "en": "The president may exercise a veto over the bill.",
+        "zh": "总统可以对该法案行使否决权。"
+      },
+      "id": "v000299",
+      "images": [
+        {
+          "id": "generated-v000299",
+          "src": "images/list06/v000299.webp",
+          "alt": "veto: The president may exercise a veto over the bill.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "b7039b9ddc2b64c32dac150bdbf064f161e6040536fc16ce1714ac9607b65a2f"
+    },
+    {
+      "word": "veto",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ˈviːtəʊ/",
+        "us": "/ˈviːtoʊ/"
+      },
+      "meaning": "否决",
+      "collocation": {
+        "en": "veto a proposal",
+        "zh": "否决提案"
+      },
+      "example": {
+        "en": "The board vetoed the investment proposal.",
+        "zh": "董事会否决了这个投资计划。"
+      },
+      "id": "v000300",
+      "images": [
+        {
+          "id": "generated-v000300",
+          "src": "images/list06/v000300.webp",
+          "alt": "veto: The board vetoed the investment proposal.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "6b5503be96d25507181c2faf294f78328eb15daeff70a5912d13d27df839c3de"
+    }
+  ]
+}

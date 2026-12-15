@@ -1,0 +1,1807 @@
+{
+  "id": "list04",
+  "title": "List 04",
+  "description": "CET-4 Vocabulary",
+  "items": [
+    {
+      "word": "infant",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈɪnfənt/",
+        "us": "/ˈɪnfənt/"
+      },
+      "meaning": "婴儿；幼儿",
+      "collocation": {
+        "en": "infant mortality",
+        "zh": "婴儿死亡率"
+      },
+      "example": {
+        "en": "Medical advances have reduced infant mortality.",
+        "zh": "医疗进步降低了婴儿死亡率。"
+      },
+      "id": "v000151",
+      "images": [
+        {
+          "id": "generated-v000151",
+          "src": "images/list04/v000151.webp",
+          "alt": "infant: Medical advances have reduced infant mortality.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "060bd19ddedddea992427b5d981da4b12018bdcce1ecdfef3be9e294819ad84f"
+    },
+    {
+      "word": "ancestor",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈænsestə(r)/",
+        "us": "/ˈænsestər/"
+      },
+      "meaning": "祖先；祖宗",
+      "collocation": {
+        "en": "common ancestor",
+        "zh": "共同祖先"
+      },
+      "example": {
+        "en": "The two species may share a common ancestor.",
+        "zh": "这两个物种可能拥有共同祖先。"
+      },
+      "id": "v000152",
+      "images": [
+        {
+          "id": "generated-v000152",
+          "src": "images/list04/v000152.webp",
+          "alt": "ancestor: The two species may share a common ancestor.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "708ee2fba8eaa0d4f24817e41c112074e4abbffc191f78c5563fb3a7cefbefed"
+    },
+    {
+      "word": "extinguish",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ɪkˈstɪŋɡwɪʃ/",
+        "us": "/ɪkˈstɪŋɡwɪʃ/"
+      },
+      "meaning": "扑灭；熄灭",
+      "collocation": {
+        "en": "extinguish a fire",
+        "zh": "扑灭火灾"
+      },
+      "example": {
+        "en": "Firefighters quickly extinguished the fire.",
+        "zh": "消防员很快扑灭了火灾。"
+      },
+      "id": "v000153",
+      "images": [
+        {
+          "id": "generated-v000153",
+          "src": "images/list04/v000153.webp",
+          "alt": "extinguish: Firefighters quickly extinguished the fire.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "75c44fa5f32f1083dda5bce1438f391de1664232c3bdcdf975071eafe28358fd"
+    },
+    {
+      "word": "heir",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/eə(r)/",
+        "us": "/er/"
+      },
+      "meaning": "继承人；后嗣",
+      "collocation": {
+        "en": "heir to",
+        "zh": "……的继承人"
+      },
+      "example": {
+        "en": "He is regarded as the heir to the family business.",
+        "zh": "他被认为是家族企业的继承人。"
+      },
+      "id": "v000154",
+      "images": [
+        {
+          "id": "generated-v000154",
+          "src": "images/list04/v000154.webp",
+          "alt": "heir: He is regarded as the heir to the family business.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "e6214d7976ccb814302885c4b85b3a21cc83e0c39223ca9be1d7df0ba10576bf"
+    },
+    {
+      "word": "vanish",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ˈvænɪʃ/",
+        "us": "/ˈvænɪʃ/"
+      },
+      "meaning": "消失；突然不见",
+      "collocation": {
+        "en": "vanish without a trace",
+        "zh": "消失得无影无踪"
+      },
+      "example": {
+        "en": "The small boat soon vanished into the fog.",
+        "zh": "那艘小船很快消失在雾中。"
+      },
+      "id": "v000155",
+      "images": [
+        {
+          "id": "generated-v000155",
+          "src": "images/list04/v000155.webp",
+          "alt": "vanish: The small boat soon vanished into the fog.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "ceabdcdeef6ed02bfca19553743d618b1553d10ef67a5c89aa6b185e38d67093"
+    },
+    {
+      "word": "scout",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/skaʊt/",
+        "us": "/skaʊt/"
+      },
+      "meaning": "侦察员；童子军；物色人才者",
+      "collocation": {
+        "en": "talent scout",
+        "zh": "星探；人才物色者"
+      },
+      "example": {
+        "en": "A talent scout spotted him during the match.",
+        "zh": "一名星探在比赛中发现了他。"
+      },
+      "id": "v000156",
+      "images": [
+        {
+          "id": "generated-v000156",
+          "src": "images/list04/v000156.webp",
+          "alt": "scout: A talent scout spotted him during the match.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "1c8416413e7b7358ff80084ab0ac5fcb38d6a8a0ba39bbf1bb19db46f998e532"
+    },
+    {
+      "word": "scout",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/skaʊt/",
+        "us": "/skaʊt/"
+      },
+      "meaning": "侦察；物色",
+      "collocation": {
+        "en": "scout for talent",
+        "zh": "物色人才"
+      },
+      "example": {
+        "en": "The company is scouting for engineers nationwide.",
+        "zh": "公司正在全国范围内物色工程师。"
+      },
+      "id": "v000157",
+      "images": [
+        {
+          "id": "generated-v000157",
+          "src": "images/list04/v000157.webp",
+          "alt": "scout: The company is scouting for engineers nationwide.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "85374a81c9860da04bf3e8a04b93974cc8a501c6a3af7bb4de75e3a745840f14"
+    },
+    {
+      "word": "boredom",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈbɔːdəm/",
+        "us": "/ˈbɔːrdəm/"
+      },
+      "meaning": "无聊；厌倦",
+      "collocation": {
+        "en": "out of boredom",
+        "zh": "因为无聊"
+      },
+      "example": {
+        "en": "He started sorting old photos out of boredom.",
+        "zh": "他因为无聊开始整理旧照片。"
+      },
+      "id": "v000158",
+      "images": [
+        {
+          "id": "generated-v000158",
+          "src": "images/list04/v000158.webp",
+          "alt": "boredom: He started sorting old photos out of boredom.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "d5dfc3d6e387378f19f14c4f012bcd8d5a526df63e855d40c3be7aa063b64e05"
+    },
+    {
+      "word": "tame",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/teɪm/",
+        "us": "/teɪm/"
+      },
+      "meaning": "驯服的；温顺的",
+      "collocation": {
+        "en": "tame animal",
+        "zh": "驯养动物"
+      },
+      "example": {
+        "en": "The bird has become very tame.",
+        "zh": "这只鸟已经非常温顺了。"
+      },
+      "id": "v000159",
+      "images": [
+        {
+          "id": "generated-v000159",
+          "src": "images/list04/v000159.webp",
+          "alt": "tame: The bird has become very tame.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "3456733f46e3a5fb533d4ba7b22359ef9cc3a851bb9246ddc308addeffaa7818"
+    },
+    {
+      "word": "tame",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/teɪm/",
+        "us": "/teɪm/"
+      },
+      "meaning": "驯服；控制",
+      "collocation": {
+        "en": "tame inflation",
+        "zh": "控制通货膨胀"
+      },
+      "example": {
+        "en": "The government hopes to tame inflation with new policies.",
+        "zh": "政府希望通过新政策抑制通货膨胀。"
+      },
+      "id": "v000160",
+      "images": [
+        {
+          "id": "generated-v000160",
+          "src": "images/list04/v000160.webp",
+          "alt": "tame: The government hopes to tame inflation with new policies.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "975b5fe39af7ba3755e50383e26e8ec18b4748d110b65512e9e0c15de52bce10"
+    },
+    {
+      "word": "tedious",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ˈtiːdiəs/",
+        "us": "/ˈtiːdiəs/"
+      },
+      "meaning": "冗长乏味的；繁琐的",
+      "collocation": {
+        "en": "tedious task",
+        "zh": "繁琐任务"
+      },
+      "example": {
+        "en": "Entering all the data manually is a tedious task.",
+        "zh": "手工录入这些数据是一项繁琐的工作。"
+      },
+      "id": "v000161",
+      "images": [
+        {
+          "id": "generated-v000161",
+          "src": "images/list04/v000161.webp",
+          "alt": "tedious: Entering all the data manually is a tedious task.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "709924e6f5fc4addc27580501eb8dd95f047f760fba338849cd8908efafe310a"
+    },
+    {
+      "word": "supreme",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/suːˈpriːm/",
+        "us": "/suːˈpriːm/"
+      },
+      "meaning": "最高的；至高无上的",
+      "collocation": {
+        "en": "supreme authority",
+        "zh": "最高权力"
+      },
+      "example": {
+        "en": "The Supreme Court has supreme authority on the legal issue.",
+        "zh": "最高法院在该法律问题上拥有最终权威。"
+      },
+      "id": "v000162",
+      "images": [
+        {
+          "id": "generated-v000162",
+          "src": "images/list04/v000162.webp",
+          "alt": "supreme: The Supreme Court has supreme authority on the legal issue.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "a7dc807e8d894f9d490df50fd94d9df60c2f96959b22f75999383813d74d6982"
+    },
+    {
+      "word": "coronary",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ˈkɒrənəri/",
+        "us": "/ˈkɔːrəneri/"
+      },
+      "meaning": "冠状动脉的",
+      "collocation": {
+        "en": "coronary artery",
+        "zh": "冠状动脉"
+      },
+      "example": {
+        "en": "The doctor examined his coronary arteries.",
+        "zh": "医生检查了他的冠状动脉。"
+      },
+      "id": "v000163",
+      "images": [
+        {
+          "id": "generated-v000163",
+          "src": "images/list04/v000163.webp",
+          "alt": "coronary: The doctor examined his coronary arteries.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "e1b3cceb85785fd303437eb4f424ed47450ac876b9f36228be2c35c720f597e8"
+    },
+    {
+      "word": "coronary",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈkɒrənəri/",
+        "us": "/ˈkɔːrəneri/"
+      },
+      "meaning": "冠状动脉疾病；心脏病发作（非正式）",
+      "collocation": {
+        "en": "suffer a coronary",
+        "zh": "突发心脏病"
+      },
+      "example": {
+        "en": "He was taken to hospital after suffering a coronary.",
+        "zh": "他因突发心脏病被送往医院。"
+      },
+      "id": "v000164",
+      "images": [
+        {
+          "id": "generated-v000164",
+          "src": "images/list04/v000164.webp",
+          "alt": "coronary: He was taken to hospital after suffering a coronary.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "d58822a1bf9f9fa4dc895ce795bed9365eaa06f33fc376ae5bc51718b9ea0415"
+    },
+    {
+      "word": "decisive",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/dɪˈsaɪsɪv/",
+        "us": "/dɪˈsaɪsɪv/"
+      },
+      "meaning": "决定性的；果断的",
+      "collocation": {
+        "en": "decisive action",
+        "zh": "果断行动"
+      },
+      "example": {
+        "en": "Management took decisive action to solve the problem.",
+        "zh": "管理层采取了果断行动解决问题。"
+      },
+      "id": "v000165",
+      "images": [
+        {
+          "id": "generated-v000165",
+          "src": "images/list04/v000165.webp",
+          "alt": "decisive: Management took decisive action to solve the problem.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "783956106952630cced134cd337ce480ed483592a69fc3e445f374017608591f"
+    },
+    {
+      "word": "ash",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/æʃ/",
+        "us": "/æʃ/"
+      },
+      "meaning": "灰；灰烬",
+      "collocation": {
+        "en": "volcanic ash",
+        "zh": "火山灰"
+      },
+      "example": {
+        "en": "Volcanic ash covered the nearby villages.",
+        "zh": "火山灰覆盖了附近的村庄。"
+      },
+      "id": "v000166",
+      "images": [
+        {
+          "id": "generated-v000166",
+          "src": "images/list04/v000166.webp",
+          "alt": "ash: Volcanic ash covered the nearby villages.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "800f3ed47e3dbedf223715fd996222b90eb8fc000424ca57076ca059ac3db287"
+    },
+    {
+      "word": "ash",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/æʃ/",
+        "us": "/æʃ/"
+      },
+      "meaning": "白蜡树",
+      "collocation": {
+        "en": "ash tree",
+        "zh": "白蜡树"
+      },
+      "example": {
+        "en": "Several ash trees grow in the park.",
+        "zh": "公园里种着几棵白蜡树。"
+      },
+      "id": "v000167",
+      "images": [
+        {
+          "id": "generated-v000167",
+          "src": "images/list04/v000167.webp",
+          "alt": "ash: Several ash trees grow in the park.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "f9f1b9831ae08cd5dfba6def20ea6e62412e70ee792f891a2d38dcffa42c7d4d"
+    },
+    {
+      "word": "mop",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/mɒp/",
+        "us": "/mɑːp/"
+      },
+      "meaning": "拖把",
+      "collocation": {
+        "en": "floor mop",
+        "zh": "拖把"
+      },
+      "example": {
+        "en": "I cleaned the kitchen floor with a mop.",
+        "zh": "我用拖把清理了厨房地板。"
+      },
+      "id": "v000168",
+      "images": [
+        {
+          "id": "generated-v000168",
+          "src": "images/list04/v000168.webp",
+          "alt": "mop: I cleaned the kitchen floor with a mop.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "5fc7d80dd122620c3e7f19575df05674ac9885284c81276a13a882d39c121313"
+    },
+    {
+      "word": "mop",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/mɒp/",
+        "us": "/mɑːp/"
+      },
+      "meaning": "拖地；擦拭",
+      "collocation": {
+        "en": "mop the floor",
+        "zh": "拖地"
+      },
+      "example": {
+        "en": "Please mop the corridor floor.",
+        "zh": "请把走廊的地拖一下。"
+      },
+      "id": "v000169",
+      "images": [
+        {
+          "id": "generated-v000169",
+          "src": "images/list04/v000169.webp",
+          "alt": "mop: Please mop the corridor floor.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "ad92211f6b3ef26b189a48a105996daded906af93291b71194b1af79a7c6eb3f"
+    },
+    {
+      "word": "petty",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ˈpeti/",
+        "us": "/ˈpeti/"
+      },
+      "meaning": "琐碎的；小气的",
+      "collocation": {
+        "en": "petty argument",
+        "zh": "琐碎争吵"
+      },
+      "example": {
+        "en": "Do not get into petty arguments over small matters.",
+        "zh": "不要因为小事争吵。"
+      },
+      "id": "v000170",
+      "images": [
+        {
+          "id": "generated-v000170",
+          "src": "images/list04/v000170.webp",
+          "alt": "petty: Do not get into petty arguments over small matters.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "856b3ae2528683d05057e607854dae758643e4900f8efd949614088e29199852"
+    },
+    {
+      "word": "trifle",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈtraɪfl/",
+        "us": "/ˈtraɪfl/"
+      },
+      "meaning": "小事；琐事",
+      "collocation": {
+        "en": "a mere trifle",
+        "zh": "区区小事"
+      },
+      "example": {
+        "en": "For him, it was a mere trifle.",
+        "zh": "对他来说这只是件小事。"
+      },
+      "id": "v000171",
+      "images": [
+        {
+          "id": "generated-v000171",
+          "src": "images/list04/v000171.webp",
+          "alt": "trifle: For him, it was a mere trifle.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "3c7ab70ca81384727b40ac863eb4ef4033a4895d386c13165f39e90671de0419"
+    },
+    {
+      "word": "trifle",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ˈtraɪfl/",
+        "us": "/ˈtraɪfl/"
+      },
+      "meaning": "轻视；戏弄",
+      "collocation": {
+        "en": "trifle with",
+        "zh": "轻视；玩弄……"
+      },
+      "example": {
+        "en": "Do not trifle with safety issues.",
+        "zh": "不要拿安全问题当儿戏。"
+      },
+      "id": "v000172",
+      "images": [
+        {
+          "id": "generated-v000172",
+          "src": "images/list04/v000172.webp",
+          "alt": "trifle: Do not trifle with safety issues.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "b6eb9aa72600b9f26abbfb28b40d07e347d86bcca990cd8efff74e11b4481ba8"
+    },
+    {
+      "word": "vacuum",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈvækjuːm/",
+        "us": "/ˈvækjuːm/"
+      },
+      "meaning": "真空",
+      "collocation": {
+        "en": "in a vacuum",
+        "zh": "在真空中；脱离实际地"
+      },
+      "example": {
+        "en": "Sound cannot travel in a vacuum.",
+        "zh": "声音不能在真空中传播。"
+      },
+      "id": "v000173",
+      "images": [
+        {
+          "id": "generated-v000173",
+          "src": "images/list04/v000173.webp",
+          "alt": "vacuum: Sound cannot travel in a vacuum.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "b6b3cf47e4daf373e43fe339a9924240ede10032d885572044ad37b733d478c8"
+    },
+    {
+      "word": "vacuum",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈvækjuːm/",
+        "us": "/ˈvækjuːm/"
+      },
+      "meaning": "真空吸尘器",
+      "collocation": {
+        "en": "vacuum cleaner",
+        "zh": "吸尘器"
+      },
+      "example": {
+        "en": "This vacuum cleaner has strong suction.",
+        "zh": "这台吸尘器吸力很强。"
+      },
+      "id": "v000174",
+      "images": [
+        {
+          "id": "generated-v000174",
+          "src": "images/list04/v000174.webp",
+          "alt": "vacuum: This vacuum cleaner has strong suction.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "f98deb6f29e49bb3cda08db5b74a3e64c00bcda328740807fb8ce864032012e1"
+    },
+    {
+      "word": "vacuum",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ˈvækjuːm/",
+        "us": "/ˈvækjuːm/"
+      },
+      "meaning": "用吸尘器清扫",
+      "collocation": {
+        "en": "vacuum the carpet",
+        "zh": "用吸尘器清理地毯"
+      },
+      "example": {
+        "en": "I vacuum the carpet every week.",
+        "zh": "我每周都会用吸尘器清理地毯。"
+      },
+      "id": "v000175",
+      "images": [
+        {
+          "id": "generated-v000175",
+          "src": "images/list04/v000175.webp",
+          "alt": "vacuum: I vacuum the carpet every week.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "66e99d54014aeedfefca8cde1dbb57b162ba3a9c5d48d88ce387ee6bf675dc0e"
+    },
+    {
+      "word": "soak",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/səʊk/",
+        "us": "/soʊk/"
+      },
+      "meaning": "浸泡；浸湿",
+      "collocation": {
+        "en": "soak in water",
+        "zh": "浸泡在水中"
+      },
+      "example": {
+        "en": "Soak the beans in water overnight.",
+        "zh": "把豆子在水里泡一夜。"
+      },
+      "id": "v000176",
+      "images": [
+        {
+          "id": "generated-v000176",
+          "src": "images/list04/v000176.webp",
+          "alt": "soak: Soak the beans in water overnight.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "e792680a605205b7d7ea52f20ac3edbf11757715b049a736e3640c535351cd4f"
+    },
+    {
+      "word": "soak",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/səʊk/",
+        "us": "/soʊk/"
+      },
+      "meaning": "浸泡",
+      "collocation": {
+        "en": "have a soak",
+        "zh": "泡澡"
+      },
+      "example": {
+        "en": "He had a long soak after a busy day.",
+        "zh": "忙了一天后他泡了个热水澡。"
+      },
+      "id": "v000177",
+      "images": [
+        {
+          "id": "generated-v000177",
+          "src": "images/list04/v000177.webp",
+          "alt": "soak: He had a long soak after a busy day.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "0bd4c709d81a0a980ff1a5c11d44dd8618945c37c4bb83ed3a0ad63e661df112"
+    },
+    {
+      "word": "chew",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/tʃuː/",
+        "us": "/tʃuː/"
+      },
+      "meaning": "咀嚼",
+      "collocation": {
+        "en": "chew thoroughly",
+        "zh": "充分咀嚼"
+      },
+      "example": {
+        "en": "Chew your food thoroughly when eating.",
+        "zh": "吃饭时要把食物充分咀嚼。"
+      },
+      "id": "v000178",
+      "images": [
+        {
+          "id": "generated-v000178",
+          "src": "images/list04/v000178.webp",
+          "alt": "chew: Chew your food thoroughly when eating.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "fefaefe9e26ff8871b7fa6dda3a00a8aa81cb5336b19e4e5deaad7f07153682d"
+    },
+    {
+      "word": "axe",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/æks/",
+        "us": "/æks/"
+      },
+      "meaning": "斧头",
+      "collocation": {
+        "en": "chop with an axe",
+        "zh": "用斧头砍"
+      },
+      "example": {
+        "en": "He chopped the wood with an axe.",
+        "zh": "他用斧头劈木头。"
+      },
+      "id": "v000179",
+      "images": [
+        {
+          "id": "generated-v000179",
+          "src": "images/list04/v000179.webp",
+          "alt": "axe: He chopped the wood with an axe.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "8d4f4131fcc0881d911036ed2b4c80b3b983ee6e662a9c85a2f6089ed0a6ab2d"
+    },
+    {
+      "word": "axe",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/æks/",
+        "us": "/æks/"
+      },
+      "meaning": "取消；裁减（非正式）",
+      "collocation": {
+        "en": "axe a project",
+        "zh": "取消项目"
+      },
+      "example": {
+        "en": "The company axed the project because of budget constraints.",
+        "zh": "公司因预算问题取消了这个项目。"
+      },
+      "id": "v000180",
+      "images": [
+        {
+          "id": "generated-v000180",
+          "src": "images/list04/v000180.webp",
+          "alt": "axe: The company axed the project because of budget constraints.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "1e0f64ecf85007f5686f80241f17fae388d686bcb076bbd8837dc362ed78b553"
+    },
+    {
+      "word": "barrel",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈbærəl/",
+        "us": "/ˈbærəl/"
+      },
+      "meaning": "桶；大木桶",
+      "collocation": {
+        "en": "a barrel of oil",
+        "zh": "一桶石油"
+      },
+      "example": {
+        "en": "Oil prices are quoted per barrel.",
+        "zh": "油价按每桶计算。"
+      },
+      "id": "v000181",
+      "images": [
+        {
+          "id": "generated-v000181",
+          "src": "images/list04/v000181.webp",
+          "alt": "barrel: Oil prices are quoted per barrel.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "a80624e5bcd722a29e0589f611861310334369acb01ea84aa4007c38f727d8d9"
+    },
+    {
+      "word": "barrel",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ˈbærəl/",
+        "us": "/ˈbærəl/"
+      },
+      "meaning": "高速冲；飞奔",
+      "collocation": {
+        "en": "barrel down",
+        "zh": "高速冲下……"
+      },
+      "example": {
+        "en": "The truck came barreling down the highway.",
+        "zh": "卡车沿公路高速驶来。"
+      },
+      "id": "v000182",
+      "images": [
+        {
+          "id": "generated-v000182",
+          "src": "images/list04/v000182.webp",
+          "alt": "barrel: The truck came barreling down the highway.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "870728845675e24d7131cf29fbbf8dfdee55a524daac4e9a886b4f6b4c9b90ee"
+    },
+    {
+      "word": "blade",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/bleɪd/",
+        "us": "/bleɪd/"
+      },
+      "meaning": "刀刃；叶片",
+      "collocation": {
+        "en": "sharp blade",
+        "zh": "锋利刀刃"
+      },
+      "example": {
+        "en": "Be extra careful when using a sharp blade.",
+        "zh": "使用锋利刀刃时要格外小心。"
+      },
+      "id": "v000183",
+      "images": [
+        {
+          "id": "generated-v000183",
+          "src": "images/list04/v000183.webp",
+          "alt": "blade: Be extra careful when using a sharp blade.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "b50577838f5d46cea3862ebc8dee5cbb5c959c84dd032cb81f083e59c55c2a0c"
+    },
+    {
+      "word": "bolt",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/bəʊlt/",
+        "us": "/boʊlt/"
+      },
+      "meaning": "螺栓",
+      "collocation": {
+        "en": "tighten a bolt",
+        "zh": "拧紧螺栓"
+      },
+      "example": {
+        "en": "Please tighten this bolt a little more.",
+        "zh": "请把这个螺栓再拧紧一点。"
+      },
+      "id": "v000184",
+      "images": [
+        {
+          "id": "generated-v000184",
+          "src": "images/list04/v000184.webp",
+          "alt": "bolt: Please tighten this bolt a little more.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "0671bf88059363fbe2283e27dc1b7aad9c11b6c24a71f2a58f61ca2e8089bf34"
+    },
+    {
+      "word": "bolt",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/bəʊlt/",
+        "us": "/boʊlt/"
+      },
+      "meaning": "突然逃跑；猛冲",
+      "collocation": {
+        "en": "bolt from",
+        "zh": "从……突然逃走"
+      },
+      "example": {
+        "en": "The horse bolted after being startled.",
+        "zh": "那匹马受惊后突然跑开了。"
+      },
+      "id": "v000185",
+      "images": [
+        {
+          "id": "generated-v000185",
+          "src": "images/list04/v000185.webp",
+          "alt": "bolt: The horse bolted after being startled.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "71022e131586c136c0fca4cb6028ce384442d8f1340ae3361a3fb2711ce0ece8"
+    },
+    {
+      "word": "glue",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ɡluː/",
+        "us": "/ɡluː/"
+      },
+      "meaning": "胶水；粘合剂",
+      "collocation": {
+        "en": "strong glue",
+        "zh": "强力胶"
+      },
+      "example": {
+        "en": "This strong glue is suitable for bonding wood.",
+        "zh": "这种强力胶适合粘木头。"
+      },
+      "id": "v000186",
+      "images": [
+        {
+          "id": "generated-v000186",
+          "src": "images/list04/v000186.webp",
+          "alt": "glue: This strong glue is suitable for bonding wood.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "ac5f464eded212807e14453d8d016ab207b8cb3203e316801d74046fe93b68bd"
+    },
+    {
+      "word": "glue",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ɡluː/",
+        "us": "/ɡluː/"
+      },
+      "meaning": "粘合",
+      "collocation": {
+        "en": "glue together",
+        "zh": "粘在一起"
+      },
+      "example": {
+        "en": "Glue the two parts together.",
+        "zh": "把这两个部件粘在一起。"
+      },
+      "id": "v000187",
+      "images": [
+        {
+          "id": "generated-v000187",
+          "src": "images/list04/v000187.webp",
+          "alt": "glue: Glue the two parts together.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "14414c7110b024cd64eb30af1306c3d246adf484ab738e2a0ba10f6570d3d1de"
+    },
+    {
+      "word": "grind",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ɡraɪnd/",
+        "us": "/ɡraɪnd/"
+      },
+      "meaning": "磨碎；研磨",
+      "collocation": {
+        "en": "grind coffee beans",
+        "zh": "研磨咖啡豆"
+      },
+      "example": {
+        "en": "I grind coffee beans fresh every morning.",
+        "zh": "我每天早晨现磨咖啡豆。"
+      },
+      "id": "v000188",
+      "images": [
+        {
+          "id": "generated-v000188",
+          "src": "images/list04/v000188.webp",
+          "alt": "grind: I grind coffee beans fresh every morning.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "6b5b29594c7fb29e087c494921259ff8aba28e245c42f436359d3fbefb5690a2"
+    },
+    {
+      "word": "grind",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ɡraɪnd/",
+        "us": "/ɡraɪnd/"
+      },
+      "meaning": "磨损；摩擦",
+      "collocation": {
+        "en": "grind against",
+        "zh": "与……摩擦"
+      },
+      "example": {
+        "en": "The metal parts are grinding against each other.",
+        "zh": "金属零件正在相互摩擦。"
+      },
+      "id": "v000189",
+      "images": [
+        {
+          "id": "generated-v000189",
+          "src": "images/list04/v000189.webp",
+          "alt": "grind: The metal parts are grinding against each other.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "b6346c892db54ceb343b5564a0e9355bf1a37199c5c82f302da219797c060b8a"
+    },
+    {
+      "word": "grind",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ɡraɪnd/",
+        "us": "/ɡraɪnd/"
+      },
+      "meaning": "苦差事；单调繁重的工作",
+      "collocation": {
+        "en": "daily grind",
+        "zh": "日常苦差事"
+      },
+      "example": {
+        "en": "He is tired of the daily grind.",
+        "zh": "他厌倦了每天单调繁重的工作。"
+      },
+      "id": "v000190",
+      "images": [
+        {
+          "id": "generated-v000190",
+          "src": "images/list04/v000190.webp",
+          "alt": "grind: He is tired of the daily grind.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "4c2908dbf16bda96c80ff47629cace9102fd5020cefc3596e33a59fc8234ad90"
+    },
+    {
+      "word": "harness",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈhɑːnɪs/",
+        "us": "/ˈhɑːrnɪs/"
+      },
+      "meaning": "挽具；安全带",
+      "collocation": {
+        "en": "safety harness",
+        "zh": "安全带"
+      },
+      "example": {
+        "en": "You must wear a safety harness when working at height.",
+        "zh": "高空作业时必须佩戴安全带。"
+      },
+      "id": "v000191",
+      "images": [
+        {
+          "id": "generated-v000191",
+          "src": "images/list04/v000191.webp",
+          "alt": "harness: You must wear a safety harness when working at height.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "0d80189d1626b472ced806c55a69626486bbb7f79bfbc287ccdd28414f4346f1"
+    },
+    {
+      "word": "harness",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ˈhɑːnɪs/",
+        "us": "/ˈhɑːrnɪs/"
+      },
+      "meaning": "利用；驾驭",
+      "collocation": {
+        "en": "harness energy",
+        "zh": "利用能源"
+      },
+      "example": {
+        "en": "The technology can harness solar energy to generate electricity.",
+        "zh": "这项技术可以利用太阳能发电。"
+      },
+      "id": "v000192",
+      "images": [
+        {
+          "id": "generated-v000192",
+          "src": "images/list04/v000192.webp",
+          "alt": "harness: The technology can harness solar energy to generate electricity.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "de978148cca45ff9bc6951ed40e4d7d3648f5689c8423be055f568f71a515bf8"
+    },
+    {
+      "word": "spade",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/speɪd/",
+        "us": "/speɪd/"
+      },
+      "meaning": "铁锹；铲子",
+      "collocation": {
+        "en": "dig with a spade",
+        "zh": "用铁锹挖"
+      },
+      "example": {
+        "en": "He dug the soil in the garden with a spade.",
+        "zh": "他用铁锹在花园里挖土。"
+      },
+      "id": "v000193",
+      "images": [
+        {
+          "id": "generated-v000193",
+          "src": "images/list04/v000193.webp",
+          "alt": "spade: He dug the soil in the garden with a spade.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "ccc2dbe1ee0ee8e2d70e71c9a9f347f01db4e959f3deab6392b99d5940095ebf"
+    },
+    {
+      "word": "mould",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/məʊld/",
+        "us": "/moʊld/"
+      },
+      "meaning": "霉；霉菌（英式拼写）",
+      "collocation": {
+        "en": "mould growth",
+        "zh": "霉菌生长"
+      },
+      "example": {
+        "en": "Damp conditions encourage mould growth.",
+        "zh": "潮湿环境容易导致霉菌滋生。"
+      },
+      "id": "v000194",
+      "images": [
+        {
+          "id": "generated-v000194",
+          "src": "images/list04/v000194.webp",
+          "alt": "mould: Damp conditions encourage mould growth.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "71c12cbcaa59f5860199f26dc35acab4de3d76be8d9d811976a4a5b7bae30d58"
+    },
+    {
+      "word": "mould",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/məʊld/",
+        "us": "/moʊld/"
+      },
+      "meaning": "模具（英式拼写）",
+      "collocation": {
+        "en": "pour into a mould",
+        "zh": "倒入模具"
+      },
+      "example": {
+        "en": "Pour the melted material into a mould.",
+        "zh": "把融化的材料倒入模具。"
+      },
+      "id": "v000195",
+      "images": [
+        {
+          "id": "generated-v000195",
+          "src": "images/list04/v000195.webp",
+          "alt": "mould: Pour the melted material into a mould.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "b865d4ca0c1cd6bcd13eb25c7c62ad163cea3bb680fbb1c6a2d9181ad6a5b210"
+    },
+    {
+      "word": "mould",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/məʊld/",
+        "us": "/moʊld/"
+      },
+      "meaning": "塑造；使成形",
+      "collocation": {
+        "en": "mould into shape",
+        "zh": "塑造成形"
+      },
+      "example": {
+        "en": "The craftsman moulded the clay into a bowl.",
+        "zh": "工匠把黏土塑造成碗。"
+      },
+      "id": "v000196",
+      "images": [
+        {
+          "id": "generated-v000196",
+          "src": "images/list04/v000196.webp",
+          "alt": "mould: The craftsman moulded the clay into a bowl.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "20cf62a9661cdec65d0ba2a0f64aca3085bab8dc3b63857b20dcdbe80dbf1ca5"
+    },
+    {
+      "word": "render",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ˈrendə(r)/",
+        "us": "/ˈrendər/"
+      },
+      "meaning": "使成为；致使",
+      "collocation": {
+        "en": "render useless",
+        "zh": "使变得无用"
+      },
+      "example": {
+        "en": "The failure rendered the equipment useless.",
+        "zh": "这次故障使设备无法使用。"
+      },
+      "id": "v000197",
+      "images": [
+        {
+          "id": "generated-v000197",
+          "src": "images/list04/v000197.webp",
+          "alt": "render: The failure rendered the equipment useless.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "e0d57a6ccaa59f09997c3a03547231050be5cbcc0194ed37dc3007d436ae6918"
+    },
+    {
+      "word": "render",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ˈrendə(r)/",
+        "us": "/ˈrendər/"
+      },
+      "meaning": "提供；给予",
+      "collocation": {
+        "en": "render assistance",
+        "zh": "提供帮助"
+      },
+      "example": {
+        "en": "The rescue workers rendered assistance immediately.",
+        "zh": "救援人员立即提供了帮助。"
+      },
+      "id": "v000198",
+      "images": [
+        {
+          "id": "generated-v000198",
+          "src": "images/list04/v000198.webp",
+          "alt": "render: The rescue workers rendered assistance immediately.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "9779fbdf96abf9f67969796edc77af163e4e567483f6bc0345971910da1b5a81"
+    },
+    {
+      "word": "render",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ˈrendə(r)/",
+        "us": "/ˈrendər/"
+      },
+      "meaning": "渲染（计算机图形）",
+      "collocation": {
+        "en": "render an image",
+        "zh": "渲染图像"
+      },
+      "example": {
+        "en": "The graphics card can render complex images in real time.",
+        "zh": "显卡可以实时渲染复杂图像。"
+      },
+      "id": "v000199",
+      "images": [
+        {
+          "id": "generated-v000199",
+          "src": "images/list04/v000199.webp",
+          "alt": "render: The graphics card can render complex images in real time.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "6d8adf7564db7b8bf3fb5af0b7021dbe48a4a154b8809dbe1ddb051a547c5071"
+    },
+    {
+      "word": "loophole",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈluːphəʊl/",
+        "us": "/ˈluːphoʊl/"
+      },
+      "meaning": "漏洞；法律空子",
+      "collocation": {
+        "en": "exploit a loophole",
+        "zh": "钻漏洞"
+      },
+      "example": {
+        "en": "Some companies exploit legal loopholes to reduce taxes.",
+        "zh": "一些公司利用法律漏洞避税。"
+      },
+      "id": "v000200",
+      "images": [
+        {
+          "id": "generated-v000200",
+          "src": "images/list04/v000200.webp",
+          "alt": "loophole: Some companies exploit legal loopholes to reduce taxes.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "84fde0450a6bd7b8135c55d5ed7c96b5edf2f393b72ae1995f22cb27f14ac096"
+    }
+  ]
+}

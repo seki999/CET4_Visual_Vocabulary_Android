@@ -1,0 +1,3296 @@
+{
+  "schemaVersion": 1,
+  "listId": "list03",
+  "reviewed": true,
+  "roots": [
+    {
+      "wordId": "v000101",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "blonde",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "形容词，金发的。作形容词多描述头发金黄，作名词可以指金发女性；现代英语也常用 blond 作形容词。相关词 brunette 指深色头发的女性。记忆时先描述 hair，再用名词指人。 常用搭配：blonde hair（金色头发）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000102",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "blonde",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "金发女子。a blonde woman 表示金发女子。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000103",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "gang",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，帮派；一群人。先记“一起行动的一群人”，再根据情景判断是否指犯罪团伙。相关词 gang member 是团伙成员，crew 是一班人。想象朋友随口说 the gang 和警方说 street gang 的区别。 常用搭配：street gang（街头帮派）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000104",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "heroine",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，女英雄；女主角。与 hero（英雄）联记，the heroine of the story 指故事的女主角。heroic 是英勇的，heroism 是英雄行为。heroin 指海洛因，与 heroine 拼写接近，要根据语境辨义。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000105",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "lad",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，男孩；小伙子（非正式）。非正式用语，表示男孩或年轻小伙子。相关词 lass 是地区用语里的姑娘，kid 是较通用口语。想象有人热情地招呼年轻店员，注意不是正式公文用词。 常用搭配：young lad（年轻小伙子）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000106",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "lass",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，女孩；姑娘（苏格兰/北英格兰用法）。属于在苏格兰和英格兰北部等地可听见的姑娘称呼。lad 指男孩或小伙子，young woman 是更通用的说法。把地域和口语色彩一起记住。 常用搭配：young lass（年轻姑娘）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000107",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "maiden",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，少女；未婚女子（文学/旧式）。名词多见于旧式或文学语境中的少女；形容词强调“第一次”，可修饰首航和首次演讲。相关词 maidenhood 是少女时期，inaugural 是首次的。阅读时看它在句子中修饰什么。 常用搭配：young maiden（年轻少女）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000108",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "maiden",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "首次的；处女的。maiden voyage 表示首航。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000109",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "widow",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，寡妇；遗孀。widow 通常是女性，widower 通常是男性，widowed 是丧偶的。用“配偶去世”而不是泛指单身来记，尤其注意这一说法可能涉及个人经历。 常用搭配：war widow（战争遗孀）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000110",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "interpersonal",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "形容词，人际的。inter 表示相互之间，personal 与人或个人有关，整体是人与人之间的。相关词 international 是国际间的，interaction 是互动。把两个人沟通、反馈和化解分歧的场面连起来。 常用搭配：interpersonal skills（人际交往能力）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000111",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "deficient",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "形容词，不足的；缺乏的。和 deficiency 缺乏、deficit 赤字或不足一起记。deficient in 常接缺少的成分或技能。想象饮食少了某种营养，不是完全没有营养，而是没有达到所需量。 常用搭配：deficient in（缺乏……）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000112",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "bang",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，砰的一声；巨响。可用声音联想来记。作名词是一声巨响，作动词是猛烈碰撞或敲打。相关词 slam 是砰然关上，knock 是敲击，强度可随上下文变化。 常用搭配：with a bang（砰的一声）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000113",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "bang",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "猛敲；砰地撞。bang on the door 表示猛敲门。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000114",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "parade",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，游行；阅兵。名词是队伍列队前进的活动，动词可以表示列队经过或当众炫示。相关词 procession 是有序行进的队伍，march 是行进。用庆祝队伍经过主街的画面区分动作和活动。 常用搭配：military parade（阅兵式）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000115",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "parade",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "列队行进；展示。parade through 表示列队经过……。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000116",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "procession",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，行列；游行队伍。和 proceed 前进、process 过程同属相关词族，-ion 常用于形成名词。这里突出一个队伍依次经过，而不是任何随意的人群。想象参加仪式的人排成一列慢慢经过。 常用搭配：funeral procession（送葬队伍）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000117",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "riot",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，暴乱；骚乱。表示集体骚乱。rioter 指参与者，rioting 指骚乱行为；peaceful protest 是和平抗议，不等于 riot。用报道的画面区分事件、行动和参与者。 常用搭配：break out into a riot（爆发骚乱）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000118",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "riot",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "参与骚乱。riot in the streets 表示在街头骚乱。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000119",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "siege",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，围攻；包围。under siege 可以形容被持续围困，亦有比喻用法。相关词 besiege 是围攻，blockade 是封锁。想象城镇出口被控制，人员和补给进出困难。 常用搭配：under siege（遭到围攻）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000120",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "acute",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "形容词，急性的；严重的。把“尖锐”当联想线索：剧痛像尖锐的刺，敏锐观察像能穿透细节。acute angle 是锐角，acutely 是强烈地或敏锐地。医疗里 acute 还与 chronic 慢性的相对。 常用搭配：acute pain（剧烈疼痛）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000121",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "acute",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "敏锐的；敏感的。acute awareness 表示敏锐意识。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000122",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "fraudster",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，骗子；诈骗犯。fraud 是欺诈，-ster 表示从事或具有某种特征的人，所以 fraudster 是实施诈骗的人。相关词 fraudulent 是欺诈性的，scammer 是骗子。想象收到伪装成银行的付款链接。 常用搭配：online fraudster（网络诈骗犯）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000123",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "villa",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，别墅；度假屋。villa 多指带度假或独立住宅色彩的别墅，holiday villa 指度假别墅，resort 指度假场所。想象旅客租下一整栋带花园的房子，而不是只订酒店客房。 常用搭配：luxury villa（豪华别墅）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000124",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "brag",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "动词，吹嘘；炫耀。整词重点是自夸，常搭配 brag about。bragging 是吹嘘，boast 通常也是自夸，语境中亦可指拥有令人自豪的事物。想象一个人聊天时反复炫耀自己的成绩。 常用搭配：brag about（吹嘘……）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000125",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "prevail",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "动词，获胜；占上风。整词可以借“占优势”联系两种含义：在竞争中胜出，或使某种思想、做法变得普遍。prevailing 是流行的、占优势的；prevalent 是普遍存在的。注意 over 与 in 的搭配不同。 常用搭配：prevail over（战胜……）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000126",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "prevail",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "盛行；普遍存在。prevail in 表示在……中盛行。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000127",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "cognitive",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "形容词，认知的。cognition 是认知，cognitive 是认知方面的；同一词族还有 cognitively，认知层面地。相关词 perception 是知觉，reasoning 是推理。想象大脑识别信息、记忆并判断的过程。 常用搭配：cognitive ability（认知能力）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000128",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "Confucian",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "形容词，儒家的；孔子学说的。与孔子的西文名字 Confucius 相关，词形使用 Confuc- 和表示相关或身份的 -ian。Confucian values 是儒家价值观；Confucian 也可作名词指儒家信奉者，Confucianism 指儒家思想。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000129",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "Confucian",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "儒家学者；儒家信奉者。Confucian scholar 表示儒家学者。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000130",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "fable",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，寓言；寓言故事。fable 常指带寓意的短故事，fabulist 是寓言作者；parable 是借故事说明道理的譬喻。用乌鸦、狐狸和最后一句寓意帮助回忆。 常用搭配：Aesop's fables（伊索寓言）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000131",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "fairy",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，仙女；小精灵。fairy tale 是童话故事，不要求故事里一定出现仙女；fairy-tale 也可形容如童话般的。相关词 sprite 是精灵，folktale 是民间传说。 常用搭配：fairy tale（童话故事）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000132",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "delicate",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "形容词，脆弱的；易碎的。核心联想是需要小心对待：精巧物品怕损坏，敏感问题怕措辞不当。delicately 是细致或慎重地，delicacy 可指精巧、微妙，也可指美食。语境决定选义。 常用搭配：delicate equipment（精密易损设备）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000133",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "delicate",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "微妙的；棘手的。delicate issue 表示敏感问题。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000134",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "attorney",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，律师；代理人（尤指美式法律用语）。美式语境常指律师，也可表示获授权代理人。相关词 defense attorney 是辩护律师，power of attorney 是授权书或代理权。想象有人依法代表当事人处理事务。 常用搭配：defense attorney（辩护律师）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000135",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "broker",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，经纪人；中间商。名词是撮合交易的人；动词是撮合这个动作。brokerage 是经纪业务或经纪公司，mediator 是调解人。想象双方本来谈不拢，中间人把条件谈到能成交。 常用搭配：stock broker（股票经纪人）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000136",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "broker",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "促成；斡旋。broker a deal 表示促成交易。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000137",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "dean",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，院长；系主任。在大学里常指负责某个学院或特定事务的高阶管理者。相关表达 dean of students 指负责学生事务的主管，faculty 可指学院或教职员。把大学与中小学的 principal 分开。 常用搭配：dean of the faculty（学院院长）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000138",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "deputy",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，副职；代理人。整词核心是有授权、可代行职责。名词可指副职人员，放在职务前表示副职。deputize 表示授权代理，assistant 是助手但不一定有代理权限。 常用搭配：appoint a deputy（任命一名副手）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000139",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "deputy",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "副的；代理的。deputy manager 表示副经理。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000140",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "hence",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "副词，因此；由此。在这里指出前面的原因带出后面的结果。在正式表述中也有“从现在起”的用法，如 two years hence。相关连接语 therefore 表示因此，thus 表示因此或以这种方式。 常用搭配：hence the need for（因此需要……）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000141",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "equitable",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "形容词，公平的；公正合理的。equity 指公平或权益，词尾 -able 帮助记这个形容词。equitable 重在公正合理，equal 重在数值或程度相同。想象按不同需求合理分配资源，未必每个人数量完全一样。 常用搭配：equitable distribution（公平分配）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000142",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "kettle",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，水壶。kettle 是烧水用的壶，teapot 是泡茶用的壶。相关词 electric kettle 是电热水壶，kettleful 是一壶的量。想象先烧水，再把热水倒进茶壶。 常用搭配：electric kettle（电热水壶）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000143",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "lid",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，盖子；盖。指遮在容器开口上的盖。相关词 cap 常指小瓶盖或帽子，cover 是更宽泛的覆盖物。想象锅里的水正在沸腾，先把盖掀开一点再观察。 常用搭配：put the lid on（盖上盖子）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000144",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "memorandum",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，备忘录；书面说明。memor- 和 memory、memorial 同有记忆的联想。memorandum 是正式备忘录，memo 是常用简称。想象会议结束后有人把达成的事项书面记下，以后能回看。 常用搭配：memorandum of understanding（谅解备忘录）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000145",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "mug",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，大杯；马克杯。整词分开记：名词是通常带把手的杯子；街头抢劫的动词不要由杯子推导。相关表达 mugging 是街头抢劫，coffee cup 是咖啡杯。用桌上的杯子和新闻中的事件形成两个记忆点。 常用搭配：coffee mug（咖啡杯）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000146",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "mug",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "抢劫（街头）。mug someone 表示抢劫某人。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000147",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "rug",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，小地毯；地垫。rug 通常是一块可搬动的地毯；carpet 可以是铺满地面的地毯。相关词 mat 是垫子，area rug 是区域地毯。想象地板只在沙发前铺了一块毯子。 常用搭配：wool rug（羊毛地毯）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000148",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "stool",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，凳子；无靠背座椅。整词有两个本组常见义项，一个是常无靠背的凳子，一个是医学语境的粪便。相关词 footstool 是脚凳，sample 是样本。看到 bar 和 sample 时分别切换不同画面。 常用搭配：bar stool（吧台凳）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000149",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "stool",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "粪便（医学用语）。stool sample 表示粪便样本。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000150",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "naked",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "形容词，裸体的；无遮盖的。表示没有覆盖或不借助器具。nakedness 是赤裸，naked eye 是不借助望远镜、显微镜等的肉眼。想象先看到无遮盖的事物，再直接用双眼观察细节。 常用搭配：naked eye（肉眼）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "list03-dialogue",
+      "title": "The Community Clinic Festival / 社区诊所节",
+      "setting": "Emma 为社区健康节写报道，Leo 负责即将开放的法律与健康服务中心。两人要协调校园节目、街头活动和诊所说明会，并查清一笔可疑捐款。",
+      "characters": [
+        {
+          "speaker": "1",
+          "name": "Emma",
+          "role": "社区记者"
+        },
+        {
+          "speaker": "2",
+          "name": "Leo",
+          "role": "法律与健康中心协调员"
+        }
+      ],
+      "lines": [
+        {
+          "id": "list03-scene01-line00",
+          "speaker": "1",
+          "en": "The blonde woman at the door is our first volunteer. Her blonde hair makes her easy to spot in the crowd.",
+          "zh": "门口的金发女子是第一位志愿者，她的金发让人在群众中很容易认出她。",
+          "wordIds": [
+            "v000101",
+            "v000102"
+          ],
+          "scene": "Meeting the volunteers / 认识志愿者"
+        },
+        {
+          "id": "list03-scene01-line01",
+          "speaker": "2",
+          "en": "That young lad has offered to carry the boxes, and the lass from the local shop has brought extra tea.",
+          "zh": "那位小伙子主动提出搬箱子，当地商店的姑娘还带来了额外的茶。",
+          "wordIds": [
+            "v000105",
+            "v000106"
+          ],
+          "scene": "Meeting the volunteers / 认识志愿者"
+        },
+        {
+          "id": "list03-scene01-line02",
+          "speaker": "1",
+          "en": "They say a gang has been troubling the neighbourhood. We should ask the police about safety before the festival.",
+          "zh": "他们说有个帮派最近在社区惹麻烦，节庆前我们应该向警方询问安全事宜。",
+          "wordIds": [
+            "v000103"
+          ],
+          "scene": "Meeting the volunteers / 认识志愿者"
+        },
+        {
+          "id": "list03-scene02-line00",
+          "speaker": "1",
+          "en": "The school play follows a brave maiden, the heroine of a village adventure. It is her maiden appearance on this stage.",
+          "zh": "学校戏剧讲述一位勇敢少女的乡村冒险，她就是故事的女主角。这也是她第一次登上这个舞台。",
+          "wordIds": [
+            "v000104",
+            "v000107",
+            "v000108"
+          ],
+          "scene": "The school's story stage / 学校的故事舞台"
+        },
+        {
+          "id": "list03-scene02-line01",
+          "speaker": "2",
+          "en": "One scene comes from a fable, and another sounds almost like a fairy tale.",
+          "zh": "其中一幕来自寓言，另一幕听起来简直像童话。",
+          "wordIds": [
+            "v000130",
+            "v000131"
+          ],
+          "scene": "The school's story stage / 学校的故事舞台"
+        },
+        {
+          "id": "list03-scene02-line02",
+          "speaker": "1",
+          "en": "The teacher has asked a Confucian scholar to explain the Confucian values behind the final act.",
+          "zh": "老师邀请了一位儒家学者，解释最后一幕所体现的儒家价值观。",
+          "wordIds": [
+            "v000128",
+            "v000129"
+          ],
+          "scene": "The school's story stage / 学校的故事舞台"
+        },
+        {
+          "id": "list03-scene03-line00",
+          "speaker": "1",
+          "en": "The deputy manager is here. Our deputy director will chair the planning meeting before the parade.",
+          "zh": "副经理到了。游行前，副主任会主持策划会议。",
+          "wordIds": [
+            "v000138",
+            "v000139",
+            "v000114"
+          ],
+          "scene": "Planning the procession / 安排行列"
+        },
+        {
+          "id": "list03-scene03-line01",
+          "speaker": "2",
+          "en": "We will parade through the main street, but the funeral procession must pass first.",
+          "zh": "我们会沿主街列队经过，但必须先让送葬队伍通过。",
+          "wordIds": [
+            "v000115",
+            "v000116"
+          ],
+          "scene": "Planning the procession / 安排行列"
+        },
+        {
+          "id": "list03-scene03-line02",
+          "speaker": "1",
+          "en": "After last month's riot, some residents fear people may riot again. The centre felt under siege for days.",
+          "zh": "上个月发生骚乱后，一些居民担心人们再度闹事。服务中心连着几天都像被围困一样。",
+          "wordIds": [
+            "v000117",
+            "v000118",
+            "v000119"
+          ],
+          "scene": "Planning the procession / 安排行列"
+        },
+        {
+          "id": "list03-scene03-line03",
+          "speaker": "2",
+          "en": "A peaceful timetable and good interpersonal skills will matter more than a noisy speech.",
+          "zh": "平和的时间安排和良好的人际沟通，会比喧闹的演讲更重要。",
+          "wordIds": [
+            "v000110"
+          ],
+          "scene": "Planning the procession / 安排行列"
+        },
+        {
+          "id": "list03-scene04-line00",
+          "speaker": "1",
+          "en": "Our attorney is examining the donation. A broker offered to broker a deal that sounded unusually generous.",
+          "zh": "我们的律师正在审查捐款。一位经纪人曾主动斡旋一笔交易，条件好得出奇。",
+          "wordIds": [
+            "v000134",
+            "v000135",
+            "v000136"
+          ],
+          "scene": "The suspicious donation / 可疑捐款"
+        },
+        {
+          "id": "list03-scene04-line01",
+          "speaker": "2",
+          "en": "The police now suspect an online fraudster. The donor also likes to brag about a luxury villa.",
+          "zh": "警方现在怀疑对方是网络诈骗者。那位捐赠者还喜欢吹嘘自己的豪华别墅。",
+          "wordIds": [
+            "v000122",
+            "v000123",
+            "v000124"
+          ],
+          "scene": "The suspicious donation / 可疑捐款"
+        },
+        {
+          "id": "list03-scene04-line02",
+          "speaker": "1",
+          "en": "This is a delicate issue, so the dean has asked for written evidence before the college signs anything.",
+          "zh": "这是个敏感问题，因此院长要求在学院签署任何文件前先提供书面证据。",
+          "wordIds": [
+            "v000133",
+            "v000137"
+          ],
+          "scene": "The suspicious donation / 可疑捐款"
+        },
+        {
+          "id": "list03-scene05-line00",
+          "speaker": "1",
+          "en": "A widow has brought her family to the clinic. The doctor is checking acute chest pain in another room.",
+          "zh": "一位遗孀带家人来到了诊所。医生正在另一个房间检查一名急性胸痛患者。",
+          "wordIds": [
+            "v000109",
+            "v000120"
+          ],
+          "scene": "The health demonstration / 健康演示"
+        },
+        {
+          "id": "list03-scene05-line01",
+          "speaker": "2",
+          "en": "The nutrition display shows why that limited diet is deficient in vitamins, and why sleep affects cognitive ability.",
+          "zh": "营养展板说明了单一饮食为何缺乏维生素，以及睡眠为何影响认知能力。",
+          "wordIds": [
+            "v000111",
+            "v000127"
+          ],
+          "scene": "The health demonstration / 健康演示"
+        },
+        {
+          "id": "list03-scene05-line02",
+          "speaker": "1",
+          "en": "Please bring a stool for the demonstration. The sealed container is for a stool sample, which the doctor will explain privately.",
+          "zh": "请搬一张凳子供演示用。那个密封容器是粪便取样用的，医生会单独说明。",
+          "wordIds": [
+            "v000148",
+            "v000149"
+          ],
+          "scene": "The health demonstration / 健康演示"
+        },
+        {
+          "id": "list03-scene05-line03",
+          "speaker": "2",
+          "en": "The laboratory display also explains why bacteria cannot be seen with the naked eye.",
+          "zh": "实验室展示还解释了细菌为什么不能用肉眼看见。",
+          "wordIds": [
+            "v000150"
+          ],
+          "scene": "The health demonstration / 健康演示"
+        },
+        {
+          "id": "list03-scene06-line00",
+          "speaker": "1",
+          "en": "A sudden bang came from the kitchen. Someone had let the door bang shut while carrying a kettle.",
+          "zh": "厨房突然传来砰的一声。有人提水壶时让门砰地关上了。",
+          "wordIds": [
+            "v000112",
+            "v000113",
+            "v000142"
+          ],
+          "scene": "Ready to open / 开门准备"
+        },
+        {
+          "id": "list03-scene06-line01",
+          "speaker": "2",
+          "en": "The lid is safe, but keep the coffee mug away from the delicate measuring equipment.",
+          "zh": "盖子没事，但请把马克杯放得离精密测量设备远一些。",
+          "wordIds": [
+            "v000132",
+            "v000143",
+            "v000145"
+          ],
+          "scene": "Ready to open / 开门准备"
+        },
+        {
+          "id": "list03-scene06-line02",
+          "speaker": "1",
+          "en": "I will move the rug. The neighbourhood notice says someone tried to mug a visitor near the station yesterday.",
+          "zh": "我来挪地毯。社区公告说昨天车站附近有人试图抢劫来访者。",
+          "wordIds": [
+            "v000146",
+            "v000147"
+          ],
+          "scene": "Ready to open / 开门准备"
+        },
+        {
+          "id": "list03-scene06-line03",
+          "speaker": "2",
+          "en": "Then our acute awareness of security risks must lead to practical action, not fear.",
+          "zh": "那我们对安全风险的敏锐意识，就该转化为实际行动，而不是恐惧。",
+          "wordIds": [
+            "v000121"
+          ],
+          "scene": "Ready to open / 开门准备"
+        },
+        {
+          "id": "list03-scene07-line00",
+          "speaker": "1",
+          "en": "Reason must prevail over anger today. The old practice that used to prevail here is no longer fair.",
+          "zh": "今天必须让理性战胜怒气。这里过去盛行的老做法已经不公平了。",
+          "wordIds": [
+            "v000125",
+            "v000126"
+          ],
+          "scene": "An agreement at last / 终于达成协议"
+        },
+        {
+          "id": "list03-scene07-line01",
+          "speaker": "2",
+          "en": "Our funds are limited, hence the need for an equitable distribution among the clinic and school activities.",
+          "zh": "我们的资金有限，因此需要在诊所与学校活动之间公平分配。",
+          "wordIds": [
+            "v000140",
+            "v000141"
+          ],
+          "scene": "An agreement at last / 终于达成协议"
+        },
+        {
+          "id": "list03-scene07-line02",
+          "speaker": "1",
+          "en": "Both organisations have now signed the memorandum of understanding. We can publish the festival programme.",
+          "zh": "两个机构现在都签署了谅解备忘录，我们可以公布节庆日程了。",
+          "wordIds": [
+            "v000144"
+          ],
+          "scene": "An agreement at last / 终于达成协议"
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "list03-scene01",
+      "title": "Meeting the volunteers / 认识志愿者",
+      "kind": "社区与人物",
+      "image": "images/list03/v000103.webp",
+      "lines": [
+        {
+          "id": "list03-scene01-line00",
+          "speaker": "1",
+          "en": "The blonde woman at the door is our first volunteer. Her blonde hair makes her easy to spot in the crowd.",
+          "zh": "门口的金发女子是第一位志愿者，她的金发让人在群众中很容易认出她。",
+          "wordIds": [
+            "v000101",
+            "v000102"
+          ],
+          "scene": "Meeting the volunteers / 认识志愿者"
+        },
+        {
+          "id": "list03-scene01-line01",
+          "speaker": "2",
+          "en": "That young lad has offered to carry the boxes, and the lass from the local shop has brought extra tea.",
+          "zh": "那位小伙子主动提出搬箱子，当地商店的姑娘还带来了额外的茶。",
+          "wordIds": [
+            "v000105",
+            "v000106"
+          ],
+          "scene": "Meeting the volunteers / 认识志愿者"
+        },
+        {
+          "id": "list03-scene01-line02",
+          "speaker": "1",
+          "en": "They say a gang has been troubling the neighbourhood. We should ask the police about safety before the festival.",
+          "zh": "他们说有个帮派最近在社区惹麻烦，节庆前我们应该向警方询问安全事宜。",
+          "wordIds": [
+            "v000103"
+          ],
+          "scene": "Meeting the volunteers / 认识志愿者"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000101",
+          "text": "金发的。常用搭配 blonde hair，对应 金色头发。"
+        },
+        {
+          "wordId": "v000102",
+          "text": "金发女子。常用搭配 a blonde woman，对应 金发女子。"
+        },
+        {
+          "wordId": "v000105",
+          "text": "男孩；小伙子（非正式）。常用搭配 young lad，对应 年轻小伙子。"
+        },
+        {
+          "wordId": "v000106",
+          "text": "女孩；姑娘（苏格兰/北英格兰用法）。常用搭配 young lass，对应 年轻姑娘。"
+        },
+        {
+          "wordId": "v000103",
+          "text": "帮派；一群人。常用搭配 street gang，对应 街头帮派。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why will they consult the police?",
+          "options": [
+            "To arrange a poem.",
+            "Because of neighbourhood safety concerns.",
+            "To order tea."
+          ],
+          "answer": 1,
+          "explanation": "志愿者提到了帮派问题，因此需要确认安全安排。"
+        }
+      ]
+    },
+    {
+      "id": "list03-scene02",
+      "title": "The school's story stage / 学校的故事舞台",
+      "kind": "文学与历史",
+      "image": "images/list03/v000130.webp",
+      "lines": [
+        {
+          "id": "list03-scene02-line00",
+          "speaker": "1",
+          "en": "The school play follows a brave maiden, the heroine of a village adventure. It is her maiden appearance on this stage.",
+          "zh": "学校戏剧讲述一位勇敢少女的乡村冒险，她就是故事的女主角。这也是她第一次登上这个舞台。",
+          "wordIds": [
+            "v000104",
+            "v000107",
+            "v000108"
+          ],
+          "scene": "The school's story stage / 学校的故事舞台"
+        },
+        {
+          "id": "list03-scene02-line01",
+          "speaker": "2",
+          "en": "One scene comes from a fable, and another sounds almost like a fairy tale.",
+          "zh": "其中一幕来自寓言，另一幕听起来简直像童话。",
+          "wordIds": [
+            "v000130",
+            "v000131"
+          ],
+          "scene": "The school's story stage / 学校的故事舞台"
+        },
+        {
+          "id": "list03-scene02-line02",
+          "speaker": "1",
+          "en": "The teacher has asked a Confucian scholar to explain the Confucian values behind the final act.",
+          "zh": "老师邀请了一位儒家学者，解释最后一幕所体现的儒家价值观。",
+          "wordIds": [
+            "v000128",
+            "v000129"
+          ],
+          "scene": "The school's story stage / 学校的故事舞台"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000104",
+          "text": "女英雄；女主角。常用搭配 the heroine of the story，对应 故事的女主角。"
+        },
+        {
+          "wordId": "v000107",
+          "text": "少女；未婚女子（文学/旧式）。常用搭配 young maiden，对应 年轻少女。"
+        },
+        {
+          "wordId": "v000108",
+          "text": "首次的；处女的。常用搭配 maiden voyage，对应 首航。"
+        },
+        {
+          "wordId": "v000130",
+          "text": "寓言；寓言故事。常用搭配 Aesop's fables，对应 伊索寓言。"
+        },
+        {
+          "wordId": "v000131",
+          "text": "仙女；小精灵。常用搭配 fairy tale，对应 童话故事。"
+        },
+        {
+          "wordId": "v000128",
+          "text": "儒家的；孔子学说的。常用搭配 Confucian values，对应 儒家价值观。"
+        },
+        {
+          "wordId": "v000129",
+          "text": "儒家学者；儒家信奉者。常用搭配 Confucian scholar，对应 儒家学者。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Who will explain the play's values?",
+          "options": [
+            "A Confucian scholar.",
+            "An airline pilot.",
+            "A bank cashier."
+          ],
+          "answer": 0,
+          "explanation": "学校请儒家学者讲解剧中价值观。"
+        }
+      ]
+    },
+    {
+      "id": "list03-scene03",
+      "title": "Planning the procession / 安排行列",
+      "kind": "城市活动与新闻",
+      "image": "images/list03/v000114.webp",
+      "lines": [
+        {
+          "id": "list03-scene03-line00",
+          "speaker": "1",
+          "en": "The deputy manager is here. Our deputy director will chair the planning meeting before the parade.",
+          "zh": "副经理到了。游行前，副主任会主持策划会议。",
+          "wordIds": [
+            "v000138",
+            "v000139",
+            "v000114"
+          ],
+          "scene": "Planning the procession / 安排行列"
+        },
+        {
+          "id": "list03-scene03-line01",
+          "speaker": "2",
+          "en": "We will parade through the main street, but the funeral procession must pass first.",
+          "zh": "我们会沿主街列队经过，但必须先让送葬队伍通过。",
+          "wordIds": [
+            "v000115",
+            "v000116"
+          ],
+          "scene": "Planning the procession / 安排行列"
+        },
+        {
+          "id": "list03-scene03-line02",
+          "speaker": "1",
+          "en": "After last month's riot, some residents fear people may riot again. The centre felt under siege for days.",
+          "zh": "上个月发生骚乱后，一些居民担心人们再度闹事。服务中心连着几天都像被围困一样。",
+          "wordIds": [
+            "v000117",
+            "v000118",
+            "v000119"
+          ],
+          "scene": "Planning the procession / 安排行列"
+        },
+        {
+          "id": "list03-scene03-line03",
+          "speaker": "2",
+          "en": "A peaceful timetable and good interpersonal skills will matter more than a noisy speech.",
+          "zh": "平和的时间安排和良好的人际沟通，会比喧闹的演讲更重要。",
+          "wordIds": [
+            "v000110"
+          ],
+          "scene": "Planning the procession / 安排行列"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000138",
+          "text": "副职；代理人。常用搭配 deputy director，对应 副主任。"
+        },
+        {
+          "wordId": "v000139",
+          "text": "副的；代理的。常用搭配 deputy manager，对应 副经理。"
+        },
+        {
+          "wordId": "v000114",
+          "text": "游行；阅兵。常用搭配 military parade，对应 阅兵式。"
+        },
+        {
+          "wordId": "v000115",
+          "text": "列队行进；展示。常用搭配 parade through，对应 列队经过……。"
+        },
+        {
+          "wordId": "v000116",
+          "text": "行列；游行队伍。常用搭配 funeral procession，对应 送葬队伍。"
+        },
+        {
+          "wordId": "v000117",
+          "text": "暴乱；骚乱。常用搭配 break out into a riot，对应 爆发骚乱。"
+        },
+        {
+          "wordId": "v000118",
+          "text": "参与骚乱。常用搭配 riot in the streets，对应 在街头骚乱。"
+        },
+        {
+          "wordId": "v000119",
+          "text": "围攻；包围。常用搭配 under siege，对应 遭到围攻。"
+        },
+        {
+          "wordId": "v000110",
+          "text": "人际的。常用搭配 interpersonal skills，对应 人际交往能力。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Which group will pass first?",
+          "options": [
+            "The school parade.",
+            "The funeral procession.",
+            "The reporters."
+          ],
+          "answer": 1,
+          "explanation": "为尊重送葬安排，他们让送葬队伍先行。"
+        }
+      ]
+    },
+    {
+      "id": "list03-scene04",
+      "title": "The suspicious donation / 可疑捐款",
+      "kind": "TOEIC 商务与法律",
+      "image": "images/list03/v000136.webp",
+      "lines": [
+        {
+          "id": "list03-scene04-line00",
+          "speaker": "1",
+          "en": "Our attorney is examining the donation. A broker offered to broker a deal that sounded unusually generous.",
+          "zh": "我们的律师正在审查捐款。一位经纪人曾主动斡旋一笔交易，条件好得出奇。",
+          "wordIds": [
+            "v000134",
+            "v000135",
+            "v000136"
+          ],
+          "scene": "The suspicious donation / 可疑捐款"
+        },
+        {
+          "id": "list03-scene04-line01",
+          "speaker": "2",
+          "en": "The police now suspect an online fraudster. The donor also likes to brag about a luxury villa.",
+          "zh": "警方现在怀疑对方是网络诈骗者。那位捐赠者还喜欢吹嘘自己的豪华别墅。",
+          "wordIds": [
+            "v000122",
+            "v000123",
+            "v000124"
+          ],
+          "scene": "The suspicious donation / 可疑捐款"
+        },
+        {
+          "id": "list03-scene04-line02",
+          "speaker": "1",
+          "en": "This is a delicate issue, so the dean has asked for written evidence before the college signs anything.",
+          "zh": "这是个敏感问题，因此院长要求在学院签署任何文件前先提供书面证据。",
+          "wordIds": [
+            "v000133",
+            "v000137"
+          ],
+          "scene": "The suspicious donation / 可疑捐款"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000134",
+          "text": "律师；代理人（尤指美式法律用语）。常用搭配 defense attorney，对应 辩护律师。"
+        },
+        {
+          "wordId": "v000135",
+          "text": "经纪人；中间商。常用搭配 stock broker，对应 股票经纪人。"
+        },
+        {
+          "wordId": "v000136",
+          "text": "促成；斡旋。常用搭配 broker a deal，对应 促成交易。"
+        },
+        {
+          "wordId": "v000122",
+          "text": "骗子；诈骗犯。常用搭配 online fraudster，对应 网络诈骗犯。"
+        },
+        {
+          "wordId": "v000123",
+          "text": "别墅；度假屋。常用搭配 luxury villa，对应 豪华别墅。"
+        },
+        {
+          "wordId": "v000124",
+          "text": "吹嘘；炫耀。常用搭配 brag about，对应 吹嘘……。"
+        },
+        {
+          "wordId": "v000133",
+          "text": "微妙的；棘手的。常用搭配 delicate issue，对应 敏感问题。"
+        },
+        {
+          "wordId": "v000137",
+          "text": "院长；系主任。常用搭配 dean of the faculty，对应 学院院长。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What must be obtained before signing?",
+          "options": [
+            "A larger villa.",
+            "Written evidence.",
+            "A street performance."
+          ],
+          "answer": 1,
+          "explanation": "院长要求先核实书面证据。"
+        }
+      ]
+    },
+    {
+      "id": "list03-scene05",
+      "title": "The health demonstration / 健康演示",
+      "kind": "医疗与科学",
+      "image": "images/list03/v000149.webp",
+      "lines": [
+        {
+          "id": "list03-scene05-line00",
+          "speaker": "1",
+          "en": "A widow has brought her family to the clinic. The doctor is checking acute chest pain in another room.",
+          "zh": "一位遗孀带家人来到了诊所。医生正在另一个房间检查一名急性胸痛患者。",
+          "wordIds": [
+            "v000109",
+            "v000120"
+          ],
+          "scene": "The health demonstration / 健康演示"
+        },
+        {
+          "id": "list03-scene05-line01",
+          "speaker": "2",
+          "en": "The nutrition display shows why that limited diet is deficient in vitamins, and why sleep affects cognitive ability.",
+          "zh": "营养展板说明了单一饮食为何缺乏维生素，以及睡眠为何影响认知能力。",
+          "wordIds": [
+            "v000111",
+            "v000127"
+          ],
+          "scene": "The health demonstration / 健康演示"
+        },
+        {
+          "id": "list03-scene05-line02",
+          "speaker": "1",
+          "en": "Please bring a stool for the demonstration. The sealed container is for a stool sample, which the doctor will explain privately.",
+          "zh": "请搬一张凳子供演示用。那个密封容器是粪便取样用的，医生会单独说明。",
+          "wordIds": [
+            "v000148",
+            "v000149"
+          ],
+          "scene": "The health demonstration / 健康演示"
+        },
+        {
+          "id": "list03-scene05-line03",
+          "speaker": "2",
+          "en": "The laboratory display also explains why bacteria cannot be seen with the naked eye.",
+          "zh": "实验室展示还解释了细菌为什么不能用肉眼看见。",
+          "wordIds": [
+            "v000150"
+          ],
+          "scene": "The health demonstration / 健康演示"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000109",
+          "text": "寡妇；遗孀。常用搭配 war widow，对应 战争遗孀。"
+        },
+        {
+          "wordId": "v000120",
+          "text": "急性的；严重的。常用搭配 acute pain，对应 剧烈疼痛。"
+        },
+        {
+          "wordId": "v000111",
+          "text": "不足的；缺乏的。常用搭配 deficient in，对应 缺乏……。"
+        },
+        {
+          "wordId": "v000127",
+          "text": "认知的。常用搭配 cognitive ability，对应 认知能力。"
+        },
+        {
+          "wordId": "v000148",
+          "text": "凳子；无靠背座椅。常用搭配 bar stool，对应 吧台凳。"
+        },
+        {
+          "wordId": "v000149",
+          "text": "粪便（医学用语）。常用搭配 stool sample，对应 粪便样本。"
+        },
+        {
+          "wordId": "v000150",
+          "text": "裸体的；无遮盖的。常用搭配 naked eye，对应 肉眼。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What does the sealed container hold or collect?",
+          "options": [
+            "A watercolour sample.",
+            "A medical stool sample.",
+            "A street map."
+          ],
+          "answer": 1,
+          "explanation": "容器用于医学取样，两种 stool 的含义需要区分。"
+        }
+      ]
+    },
+    {
+      "id": "list03-scene06",
+      "title": "Ready to open / 开门准备",
+      "kind": "生活与物品",
+      "image": "images/list03/v000144.webp",
+      "lines": [
+        {
+          "id": "list03-scene06-line00",
+          "speaker": "1",
+          "en": "A sudden bang came from the kitchen. Someone had let the door bang shut while carrying a kettle.",
+          "zh": "厨房突然传来砰的一声。有人提水壶时让门砰地关上了。",
+          "wordIds": [
+            "v000112",
+            "v000113",
+            "v000142"
+          ],
+          "scene": "Ready to open / 开门准备"
+        },
+        {
+          "id": "list03-scene06-line01",
+          "speaker": "2",
+          "en": "The lid is safe, but keep the coffee mug away from the delicate measuring equipment.",
+          "zh": "盖子没事，但请把马克杯放得离精密测量设备远一些。",
+          "wordIds": [
+            "v000132",
+            "v000143",
+            "v000145"
+          ],
+          "scene": "Ready to open / 开门准备"
+        },
+        {
+          "id": "list03-scene06-line02",
+          "speaker": "1",
+          "en": "I will move the rug. The neighbourhood notice says someone tried to mug a visitor near the station yesterday.",
+          "zh": "我来挪地毯。社区公告说昨天车站附近有人试图抢劫来访者。",
+          "wordIds": [
+            "v000146",
+            "v000147"
+          ],
+          "scene": "Ready to open / 开门准备"
+        },
+        {
+          "id": "list03-scene06-line03",
+          "speaker": "2",
+          "en": "Then our acute awareness of security risks must lead to practical action, not fear.",
+          "zh": "那我们对安全风险的敏锐意识，就该转化为实际行动，而不是恐惧。",
+          "wordIds": [
+            "v000121"
+          ],
+          "scene": "Ready to open / 开门准备"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000112",
+          "text": "砰的一声；巨响。常用搭配 with a bang，对应 砰的一声。"
+        },
+        {
+          "wordId": "v000113",
+          "text": "猛敲；砰地撞。常用搭配 bang on the door，对应 猛敲门。"
+        },
+        {
+          "wordId": "v000142",
+          "text": "水壶。常用搭配 electric kettle，对应 电热水壶。"
+        },
+        {
+          "wordId": "v000132",
+          "text": "脆弱的；易碎的。常用搭配 delicate equipment，对应 精密易损设备。"
+        },
+        {
+          "wordId": "v000143",
+          "text": "盖子；盖。常用搭配 put the lid on，对应 盖上盖子。"
+        },
+        {
+          "wordId": "v000145",
+          "text": "大杯；马克杯。常用搭配 coffee mug，对应 咖啡杯。"
+        },
+        {
+          "wordId": "v000146",
+          "text": "抢劫（街头）。常用搭配 mug someone，对应 抢劫某人。"
+        },
+        {
+          "wordId": "v000147",
+          "text": "小地毯；地垫。常用搭配 wool rug，对应 羊毛地毯。"
+        },
+        {
+          "wordId": "v000121",
+          "text": "敏锐的；敏感的。常用搭配 acute awareness，对应 敏锐意识。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What should be kept away from the measuring equipment?",
+          "options": [
+            "The coffee mug.",
+            "The parade permit.",
+            "The play script."
+          ],
+          "answer": 0,
+          "explanation": "杯子可能泼洒液体，因此要远离精密设备。"
+        }
+      ]
+    },
+    {
+      "id": "list03-scene07",
+      "title": "An agreement at last / 终于达成协议",
+      "kind": "协作与公平",
+      "image": "images/list03/v000143.webp",
+      "lines": [
+        {
+          "id": "list03-scene07-line00",
+          "speaker": "1",
+          "en": "Reason must prevail over anger today. The old practice that used to prevail here is no longer fair.",
+          "zh": "今天必须让理性战胜怒气。这里过去盛行的老做法已经不公平了。",
+          "wordIds": [
+            "v000125",
+            "v000126"
+          ],
+          "scene": "An agreement at last / 终于达成协议"
+        },
+        {
+          "id": "list03-scene07-line01",
+          "speaker": "2",
+          "en": "Our funds are limited, hence the need for an equitable distribution among the clinic and school activities.",
+          "zh": "我们的资金有限，因此需要在诊所与学校活动之间公平分配。",
+          "wordIds": [
+            "v000140",
+            "v000141"
+          ],
+          "scene": "An agreement at last / 终于达成协议"
+        },
+        {
+          "id": "list03-scene07-line02",
+          "speaker": "1",
+          "en": "Both organisations have now signed the memorandum of understanding. We can publish the festival programme.",
+          "zh": "两个机构现在都签署了谅解备忘录，我们可以公布节庆日程了。",
+          "wordIds": [
+            "v000144"
+          ],
+          "scene": "An agreement at last / 终于达成协议"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000125",
+          "text": "获胜；占上风。常用搭配 prevail over，对应 战胜……。"
+        },
+        {
+          "wordId": "v000126",
+          "text": "盛行；普遍存在。常用搭配 prevail in，对应 在……中盛行。"
+        },
+        {
+          "wordId": "v000140",
+          "text": "因此；由此。常用搭配 hence the need for，对应 因此需要……。"
+        },
+        {
+          "wordId": "v000141",
+          "text": "公平的；公正合理的。常用搭配 equitable distribution，对应 公平分配。"
+        },
+        {
+          "wordId": "v000144",
+          "text": "备忘录；书面说明。常用搭配 memorandum of understanding，对应 谅解备忘录。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What allows the programme to be published?",
+          "options": [
+            "A signed memorandum of understanding.",
+            "A cancelled clinic.",
+            "An anonymous promise."
+          ],
+          "answer": 0,
+          "explanation": "双方签署谅解备忘录后，合作安排才最终确定。"
+        }
+      ]
+    }
+  ],
+  "toeic": [
+    {
+      "id": "v000101-p5",
+      "part": 5,
+      "prompt": "She has light ____ hair.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "negotiate",
+        "carefully",
+        "blonde"
+      ],
+      "answer": 3,
+      "translation": "她有一头浅金色的头发。",
+      "explanation": "原句中的 blonde 对应 blonde（adj.，金发的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000101"
+      ],
+      "testedWordIds": [
+        "v000101"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 blonde 对应 blonde（adj.，金发的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000102-p5",
+      "part": 5,
+      "prompt": "A ____ woman entered the cafe.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "blonde",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "一名金发女子走进了咖啡馆。",
+      "explanation": "原句中的 blonde 对应 blonde（n.，金发女子）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000102"
+      ],
+      "testedWordIds": [
+        "v000102"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 blonde 对应 blonde（n.，金发女子）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000103-p5",
+      "part": 5,
+      "prompt": "Police are investigating a street ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "gang",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "警方正在调查一个街头帮派。",
+      "explanation": "原句中的 gang 对应 gang（n.，帮派；一群人）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000103"
+      ],
+      "testedWordIds": [
+        "v000103"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 gang 对应 gang（n.，帮派；一群人）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000104-p5",
+      "part": 5,
+      "prompt": "She is the ____ of the novel.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "heroine",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "她是这部小说的女主角。",
+      "explanation": "原句中的 heroine 对应 heroine（n.，女英雄；女主角）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000104"
+      ],
+      "testedWordIds": [
+        "v000104"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 heroine 对应 heroine（n.，女英雄；女主角）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000105-p5",
+      "part": 5,
+      "prompt": "The young ____ offered to carry the elderly man's luggage.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "lad"
+      ],
+      "answer": 3,
+      "translation": "那个年轻小伙子主动帮老人提行李。",
+      "explanation": "原句中的 lad 对应 lad（n.，男孩；小伙子（非正式））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000105"
+      ],
+      "testedWordIds": [
+        "v000105"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 lad 对应 lad（n.，男孩；小伙子（非正式））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000106-p5",
+      "part": 5,
+      "prompt": "The young ____ works at a local shop.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "lass",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "那个年轻姑娘在当地商店工作。",
+      "explanation": "原句中的 lass 对应 lass（n.，女孩；姑娘（苏格兰/北英格兰用法））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000106"
+      ],
+      "testedWordIds": [
+        "v000106"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 lass 对应 lass（n.，女孩；姑娘（苏格兰/北英格兰用法））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000107-p5",
+      "part": 5,
+      "prompt": "The story tells of the adventures of a young ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "maiden",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "故事讲述了一位年轻少女的冒险。",
+      "explanation": "原句中的 maiden 对应 maiden（n.，少女；未婚女子（文学/旧式））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000107"
+      ],
+      "testedWordIds": [
+        "v000107"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 maiden 对应 maiden（n.，少女；未婚女子（文学/旧式））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000108-p5",
+      "part": 5,
+      "prompt": "The ship will make its ____ voyage next month.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "maiden",
+        "appointment",
+        "negotiate",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "这艘船将在下月进行首航。",
+      "explanation": "原句中的 maiden 对应 maiden（adj.，首次的；处女的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000108"
+      ],
+      "testedWordIds": [
+        "v000108"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 maiden 对应 maiden（adj.，首次的；处女的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000109-p5",
+      "part": 5,
+      "prompt": "The fund supports war ____ and their families.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "widows"
+      ],
+      "answer": 3,
+      "translation": "这项基金帮助战争遗孀及其家庭。",
+      "explanation": "原句中的 widows 对应 widow（n.，寡妇；遗孀）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000109"
+      ],
+      "testedWordIds": [
+        "v000109"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 widows 对应 widow（n.，寡妇；遗孀）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000110-p5",
+      "part": 5,
+      "prompt": "Good ____ skills are important for management roles.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "carefully",
+        "interpersonal",
+        "appointment"
+      ],
+      "answer": 2,
+      "translation": "良好的人际交往能力对管理岗位很重要。",
+      "explanation": "原句中的 interpersonal 对应 interpersonal（adj.，人际的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000110"
+      ],
+      "testedWordIds": [
+        "v000110"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 interpersonal 对应 interpersonal（adj.，人际的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000111-p5",
+      "part": 5,
+      "prompt": "This diet is ____ in vitamins.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "deficient",
+        "appointment",
+        "negotiate"
+      ],
+      "answer": 1,
+      "translation": "这种饮食缺乏维生素。",
+      "explanation": "原句中的 deficient 对应 deficient（adj.，不足的；缺乏的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000111"
+      ],
+      "testedWordIds": [
+        "v000111"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 deficient 对应 deficient（adj.，不足的；缺乏的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000112-p5",
+      "part": 5,
+      "prompt": "The door closed with a ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "bang",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "门砰的一声关上了。",
+      "explanation": "原句中的 bang 对应 bang（n.，砰的一声；巨响）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000112"
+      ],
+      "testedWordIds": [
+        "v000112"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 bang 对应 bang（n.，砰的一声；巨响）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000113-p5",
+      "part": 5,
+      "prompt": "Someone was ____ on the door outside.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "annual",
+        "carefully",
+        "banging"
+      ],
+      "answer": 3,
+      "translation": "有人在外面用力敲门。",
+      "explanation": "原句中的 banging 对应 bang（v.，猛敲；砰地撞）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000113"
+      ],
+      "testedWordIds": [
+        "v000113"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 banging 对应 bang（v.，猛敲；砰地撞）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000114-p5",
+      "part": 5,
+      "prompt": "A large military ____ was held on the national holiday.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "parade",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "国庆日举行了大型阅兵式。",
+      "explanation": "原句中的 parade 对应 parade（n.，游行；阅兵）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000114"
+      ],
+      "testedWordIds": [
+        "v000114"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 parade 对应 parade（n.，游行；阅兵）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000115-p5",
+      "part": 5,
+      "prompt": "The celebration group ____ through the city center.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "paraded",
+        "appointment",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "庆祝队伍穿过市中心。",
+      "explanation": "原句中的 paraded 对应 parade（v.，列队行进；展示）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000115"
+      ],
+      "testedWordIds": [
+        "v000115"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 paraded 对应 parade（v.，列队行进；展示）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000116-p5",
+      "part": 5,
+      "prompt": "The funeral ____ moved slowly through the streets.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "procession",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "送葬队伍缓慢穿过街道。",
+      "explanation": "原句中的 procession 对应 procession（n.，行列；游行队伍）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000116"
+      ],
+      "testedWordIds": [
+        "v000116"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 procession 对应 procession（n.，行列；游行队伍）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000117-p5",
+      "part": 5,
+      "prompt": "The protest later developed into a ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "riot"
+      ],
+      "answer": 3,
+      "translation": "抗议活动后来演变成了骚乱。",
+      "explanation": "原句中的 riot 对应 riot（n.，暴乱；骚乱）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000117"
+      ],
+      "testedWordIds": [
+        "v000117"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 riot 对应 riot（n.，暴乱；骚乱）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000118-p5",
+      "part": 5,
+      "prompt": "Some people ____ in the streets.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "rioted",
+        "appointment"
+      ],
+      "answer": 2,
+      "translation": "一些人在街头参与骚乱。",
+      "explanation": "原句中的 rioted 对应 riot（v.，参与骚乱）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000118"
+      ],
+      "testedWordIds": [
+        "v000118"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 rioted 对应 riot（v.，参与骚乱）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000119-p5",
+      "part": 5,
+      "prompt": "The city remained under ____ for several weeks.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "siege",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "这座城市被围困了数周。",
+      "explanation": "原句中的 siege 对应 siege（n.，围攻；包围）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000119"
+      ],
+      "testedWordIds": [
+        "v000119"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 siege 对应 siege（n.，围攻；包围）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000120-p5",
+      "part": 5,
+      "prompt": "The patient developed ____ chest pain.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "acute",
+        "appointment",
+        "negotiate",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "患者出现了急性胸痛。",
+      "explanation": "原句中的 acute 对应 acute（adj.，急性的；严重的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000120"
+      ],
+      "testedWordIds": [
+        "v000120"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 acute 对应 acute（adj.，急性的；严重的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000121-p5",
+      "part": 5,
+      "prompt": "He has an ____ awareness of security risks.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "negotiate",
+        "carefully",
+        "acute"
+      ],
+      "answer": 3,
+      "translation": "他对安全风险有很敏锐的认识。",
+      "explanation": "原句中的 acute 对应 acute（adj.，敏锐的；敏感的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000121"
+      ],
+      "testedWordIds": [
+        "v000121"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 acute 对应 acute（adj.，敏锐的；敏感的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000122-p5",
+      "part": 5,
+      "prompt": "Police arrested an online ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "fraudster",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "警方抓获了一名网络诈骗犯。",
+      "explanation": "原句中的 fraudster 对应 fraudster（n.，骗子；诈骗犯）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000122"
+      ],
+      "testedWordIds": [
+        "v000122"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 fraudster 对应 fraudster（n.，骗子；诈骗犯）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000123-p5",
+      "part": 5,
+      "prompt": "They rented a luxury ____ by the sea.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "villa",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "他们在海边租了一栋豪华别墅。",
+      "explanation": "原句中的 villa 对应 villa（n.，别墅；度假屋）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000123"
+      ],
+      "testedWordIds": [
+        "v000123"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 villa 对应 villa（n.，别墅；度假屋）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000124-p5",
+      "part": 5,
+      "prompt": "He is always ____ about his achievements.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "bragging",
+        "appointment",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "他总喜欢炫耀自己的成绩。",
+      "explanation": "原句中的 bragging 对应 brag（v.，吹嘘；炫耀）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000124"
+      ],
+      "testedWordIds": [
+        "v000124"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 bragging 对应 brag（v.，吹嘘；炫耀）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000125-p5",
+      "part": 5,
+      "prompt": "In the end, reason ____ over emotion.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "annual",
+        "carefully",
+        "prevailed"
+      ],
+      "answer": 3,
+      "translation": "最终理性战胜了情绪。",
+      "explanation": "原句中的 prevailed 对应 prevail（v.，获胜；占上风）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000125"
+      ],
+      "testedWordIds": [
+        "v000125"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 prevailed 对应 prevail（v.，获胜；占上风）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000126-p5",
+      "part": 5,
+      "prompt": "This practice ____ at the time.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "prevailed",
+        "appointment"
+      ],
+      "answer": 2,
+      "translation": "这种做法在当时十分普遍。",
+      "explanation": "原句中的 prevailed 对应 prevail（v.，盛行；普遍存在）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000126"
+      ],
+      "testedWordIds": [
+        "v000126"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 prevailed 对应 prevail（v.，盛行；普遍存在）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000127-p5",
+      "part": 5,
+      "prompt": "Lack of sleep can affect ____ ability.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "cognitive",
+        "appointment",
+        "negotiate"
+      ],
+      "answer": 1,
+      "translation": "睡眠不足会影响认知能力。",
+      "explanation": "原句中的 cognitive 对应 cognitive（adj.，认知的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000127"
+      ],
+      "testedWordIds": [
+        "v000127"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 cognitive 对应 cognitive（adj.，认知的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000128-p5",
+      "part": 5,
+      "prompt": "The book discusses the influence of ____ values on society.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "Confucian",
+        "appointment",
+        "negotiate",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "这本书讨论了儒家价值观对社会的影响。",
+      "explanation": "原句中的 Confucian 对应 Confucian（adj.，儒家的；孔子学说的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000128"
+      ],
+      "testedWordIds": [
+        "v000128"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 Confucian 对应 Confucian（adj.，儒家的；孔子学说的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000129-p5",
+      "part": 5,
+      "prompt": "The ____ scholar left behind many writings.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "Confucian"
+      ],
+      "answer": 3,
+      "translation": "这位儒家学者留下了大量著作。",
+      "explanation": "原句中的 Confucian 对应 Confucian（n.，儒家学者；儒家信奉者）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000129"
+      ],
+      "testedWordIds": [
+        "v000129"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 Confucian 对应 Confucian（n.，儒家学者；儒家信奉者）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000130-p5",
+      "part": 5,
+      "prompt": "The children are reading Aesop's ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "fables",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "孩子们正在读伊索寓言。",
+      "explanation": "原句中的 fables 对应 fable（n.，寓言；寓言故事）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000130"
+      ],
+      "testedWordIds": [
+        "v000130"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 fables 对应 fable（n.，寓言；寓言故事）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000131-p5",
+      "part": 5,
+      "prompt": "The story sounds like a ____ tale.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "fairy",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "这个故事听起来像童话一样。",
+      "explanation": "原句中的 fairy 对应 fairy（n.，仙女；小精灵）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000131"
+      ],
+      "testedWordIds": [
+        "v000131"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 fairy 对应 fairy（n.，仙女；小精灵）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000132-p5",
+      "part": 5,
+      "prompt": "Be careful when handling this ____ equipment.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "delicate",
+        "appointment",
+        "negotiate",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "搬运这些精密设备时要小心。",
+      "explanation": "原句中的 delicate 对应 delicate（adj.，脆弱的；易碎的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000132"
+      ],
+      "testedWordIds": [
+        "v000132"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 delicate 对应 delicate（adj.，脆弱的；易碎的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000133-p5",
+      "part": 5,
+      "prompt": "This is a ____ issue that needs careful handling.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "negotiate",
+        "carefully",
+        "delicate"
+      ],
+      "answer": 3,
+      "translation": "这是一个需要谨慎处理的敏感问题。",
+      "explanation": "原句中的 delicate 对应 delicate（adj.，微妙的；棘手的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000133"
+      ],
+      "testedWordIds": [
+        "v000133"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 delicate 对应 delicate（adj.，微妙的；棘手的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000134-p5",
+      "part": 5,
+      "prompt": "The defense ____ submitted new evidence to the court.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "attorney",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "辩护律师向法庭提交了新的证据。",
+      "explanation": "原句中的 attorney 对应 attorney（n.，律师；代理人（尤指美式法律用语））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000134"
+      ],
+      "testedWordIds": [
+        "v000134"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 attorney 对应 attorney（n.，律师；代理人（尤指美式法律用语））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000135-p5",
+      "part": 5,
+      "prompt": "He bought the shares through a stock ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "broker",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "他通过股票经纪人购买了这些股票。",
+      "explanation": "原句中的 broker 对应 broker（n.，经纪人；中间商）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000135"
+      ],
+      "testedWordIds": [
+        "v000135"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 broker 对应 broker（n.，经纪人；中间商）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000136-p5",
+      "part": 5,
+      "prompt": "The two sides eventually reached an agreement after a third party ____ a deal.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "brokered",
+        "appointment",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "双方最终在第三方斡旋下达成协议。",
+      "explanation": "原句中的 brokered 对应 broker（v.，促成；斡旋）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000136"
+      ],
+      "testedWordIds": [
+        "v000136"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 brokered 对应 broker（v.，促成；斡旋）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000137-p5",
+      "part": 5,
+      "prompt": "The ____ of the faculty attended the graduation ceremony.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "dean"
+      ],
+      "answer": 3,
+      "translation": "学院院长出席了毕业典礼。",
+      "explanation": "原句中的 dean 对应 dean（n.，院长；系主任）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000137"
+      ],
+      "testedWordIds": [
+        "v000137"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 dean 对应 dean（n.，院长；系主任）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000138-p5",
+      "part": 5,
+      "prompt": "The ____ director will chair today's meeting.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "deputy",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "副主任将主持今天的会议。",
+      "explanation": "原句中的 deputy 对应 deputy（n.，副职；代理人）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000138"
+      ],
+      "testedWordIds": [
+        "v000138"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 deputy 对应 deputy（n.，副职；代理人）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000139-p5",
+      "part": 5,
+      "prompt": "She currently works as a ____ manager.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "deputy",
+        "appointment",
+        "negotiate"
+      ],
+      "answer": 1,
+      "translation": "她目前担任副经理。",
+      "explanation": "原句中的 deputy 对应 deputy（adj.，副的；代理的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000139"
+      ],
+      "testedWordIds": [
+        "v000139"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 deputy 对应 deputy（adj.，副的；代理的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000140-p5",
+      "part": 5,
+      "prompt": "Costs are rising, ____ the need for greater efficiency.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "hence",
+        "appointment",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "成本不断上升，因此需要提高效率。",
+      "explanation": "原句中的 hence 对应 hence（adv.，因此；由此）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000140"
+      ],
+      "testedWordIds": [
+        "v000140"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 hence 对应 hence（adv.，因此；由此）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000141-p5",
+      "part": 5,
+      "prompt": "The company wants a more ____ distribution of bonuses.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "negotiate",
+        "carefully",
+        "equitable"
+      ],
+      "answer": 3,
+      "translation": "公司希望建立更公平的奖金分配制度。",
+      "explanation": "原句中的 equitable 对应 equitable（adj.，公平的；公正合理的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000141"
+      ],
+      "testedWordIds": [
+        "v000141"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 equitable 对应 equitable（adj.，公平的；公正合理的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000142-p5",
+      "part": 5,
+      "prompt": "I use an electric ____ to boil water for tea.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "kettle",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "我用电热水壶烧水泡茶。",
+      "explanation": "原句中的 kettle 对应 kettle（n.，水壶）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000142"
+      ],
+      "testedWordIds": [
+        "v000142"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 kettle 对应 kettle（n.，水壶）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000143-p5",
+      "part": 5,
+      "prompt": "Please put the ____ on the pot while the soup is cooking.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "lid",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "煮汤时请盖上锅盖。",
+      "explanation": "原句中的 lid 对应 lid（n.，盖子；盖）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000143"
+      ],
+      "testedWordIds": [
+        "v000143"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 lid 对应 lid（n.，盖子；盖）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000144-p5",
+      "part": 5,
+      "prompt": "The two companies signed a ____ of understanding.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "memorandum",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "两家公司签署了一份谅解备忘录。",
+      "explanation": "原句中的 memorandum 对应 memorandum（n.，备忘录；书面说明）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000144"
+      ],
+      "testedWordIds": [
+        "v000144"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 memorandum 对应 memorandum（n.，备忘录；书面说明）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000145-p5",
+      "part": 5,
+      "prompt": "There is a coffee ____ on the desk.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "mug"
+      ],
+      "answer": 3,
+      "translation": "桌上放着一个咖啡杯。",
+      "explanation": "原句中的 mug 对应 mug（n.，大杯；马克杯）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000145"
+      ],
+      "testedWordIds": [
+        "v000145"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 mug 对应 mug（n.，大杯；马克杯）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000146-p5",
+      "part": 5,
+      "prompt": "A tourist was ____ near the station.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "mugged",
+        "appointment"
+      ],
+      "answer": 2,
+      "translation": "游客在车站附近遭到抢劫。",
+      "explanation": "原句中的 mugged 对应 mug（v.，抢劫（街头））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000146"
+      ],
+      "testedWordIds": [
+        "v000146"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 mugged 对应 mug（v.，抢劫（街头））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000147-p5",
+      "part": 5,
+      "prompt": "There is a wool ____ in the center of the living room.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "rug",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "客厅中央铺着一块羊毛地毯。",
+      "explanation": "原句中的 rug 对应 rug（n.，小地毯；地垫）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000147"
+      ],
+      "testedWordIds": [
+        "v000147"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 rug 对应 rug（n.，小地毯；地垫）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000148-p5",
+      "part": 5,
+      "prompt": "He sat on a bar ____ while waiting for his friend.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "stool",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "他坐在吧台凳上等朋友。",
+      "explanation": "原句中的 stool 对应 stool（n.，凳子；无靠背座椅）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000148"
+      ],
+      "testedWordIds": [
+        "v000148"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 stool 对应 stool（n.，凳子；无靠背座椅）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000149-p5",
+      "part": 5,
+      "prompt": "The doctor asked the patient to provide a ____ sample.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "stool"
+      ],
+      "answer": 3,
+      "translation": "医生要求患者提供粪便样本。",
+      "explanation": "原句中的 stool 对应 stool（n.，粪便（医学用语））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000149"
+      ],
+      "testedWordIds": [
+        "v000149"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 stool 对应 stool（n.，粪便（医学用语））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000150-p5",
+      "part": 5,
+      "prompt": "This bacterium cannot be seen with the ____ eye.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "carefully",
+        "naked",
+        "appointment"
+      ],
+      "answer": 2,
+      "translation": "这种细菌用肉眼看不见。",
+      "explanation": "原句中的 naked 对应 naked（adj.，裸体的；无遮盖的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000150"
+      ],
+      "testedWordIds": [
+        "v000150"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 naked 对应 naked（adj.，裸体的；无遮盖的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "list03-p1",
+      "part": 1,
+      "prompt": "Which statement best describes the photograph?",
+      "transcript": [
+        {
+          "id": "list03-photo-audio-0",
+          "speaker": "1",
+          "en": "A. A doctor is discussing a stool sample with a patient.",
+          "zh": "",
+          "wordIds": [
+            "v000149"
+          ]
+        },
+        {
+          "id": "list03-photo-audio-1",
+          "speaker": "1",
+          "en": "B. A farmer is driving a truck.",
+          "zh": "",
+          "wordIds": []
+        },
+        {
+          "id": "list03-photo-audio-2",
+          "speaker": "1",
+          "en": "C. A person is playing badminton.",
+          "zh": "",
+          "wordIds": []
+        },
+        {
+          "id": "list03-photo-audio-3",
+          "speaker": "1",
+          "en": "D. A theatre audience is applauding.",
+          "zh": "",
+          "wordIds": []
+        }
+      ],
+      "passage": "",
+      "options": [
+        "A doctor is discussing a stool sample with a patient.",
+        "A farmer is driving a truck.",
+        "A person is playing badminton.",
+        "A theatre audience is applauding."
+      ],
+      "answer": 0,
+      "translation": "选择最符合照片的陈述。",
+      "explanation": "照片中的活动与 stool（粪便（医学用语））相符。其他选项描述了画面中没有的主要活动。",
+      "wordIds": [
+        "v000149"
+      ],
+      "testedWordIds": [
+        "v000149"
+      ],
+      "difficulty": "B1",
+      "application": "照片中的活动与 stool（粪便（医学用语））相符。其他选项描述了画面中没有的主要活动。",
+      "reviewed": true,
+      "image": "images/list03/v000149.webp"
+    },
+    {
+      "id": "list03-p2",
+      "part": 2,
+      "prompt": "Choose the best response to the spoken question.",
+      "transcript": [
+        {
+          "id": "list03-response-question",
+          "speaker": "1",
+          "en": "Could you fill the kettle before the meeting?",
+          "zh": "会议前你能给水壶加水吗？",
+          "wordIds": [
+            "v000142"
+          ]
+        },
+        {
+          "id": "list03-response-0",
+          "speaker": "2",
+          "en": "A. Certainly, I will add some water.",
+          "zh": "",
+          "wordIds": []
+        },
+        {
+          "id": "list03-response-1",
+          "speaker": "2",
+          "en": "B. The train is late.",
+          "zh": "",
+          "wordIds": []
+        },
+        {
+          "id": "list03-response-2",
+          "speaker": "2",
+          "en": "C. She is our attorney.",
+          "zh": "",
+          "wordIds": []
+        }
+      ],
+      "passage": "",
+      "options": [
+        "Certainly, I will add some water.",
+        "The train is late.",
+        "She is our attorney."
+      ],
+      "answer": 0,
+      "translation": "会议前你能给水壶加水吗？",
+      "explanation": "kettle 是水壶，适当回应是同意加水。",
+      "wordIds": [
+        "v000142"
+      ],
+      "testedWordIds": [
+        "v000142"
+      ],
+      "difficulty": "B1",
+      "application": "kettle 是水壶，适当回应是同意加水。",
+      "reviewed": true
+    },
+    {
+      "id": "list03-p3",
+      "part": 3,
+      "prompt": "What must be obtained before signing?",
+      "transcript": [
+        {
+          "id": "list03-scene04-line00",
+          "speaker": "1",
+          "en": "Our attorney is examining the donation. A broker offered to broker a deal that sounded unusually generous.",
+          "zh": "我们的律师正在审查捐款。一位经纪人曾主动斡旋一笔交易，条件好得出奇。",
+          "wordIds": [
+            "v000134",
+            "v000135",
+            "v000136"
+          ],
+          "scene": "The suspicious donation / 可疑捐款"
+        },
+        {
+          "id": "list03-scene04-line01",
+          "speaker": "2",
+          "en": "The police now suspect an online fraudster. The donor also likes to brag about a luxury villa.",
+          "zh": "警方现在怀疑对方是网络诈骗者。那位捐赠者还喜欢吹嘘自己的豪华别墅。",
+          "wordIds": [
+            "v000122",
+            "v000123",
+            "v000124"
+          ],
+          "scene": "The suspicious donation / 可疑捐款"
+        },
+        {
+          "id": "list03-scene04-line02",
+          "speaker": "1",
+          "en": "This is a delicate issue, so the dean has asked for written evidence before the college signs anything.",
+          "zh": "这是个敏感问题，因此院长要求在学院签署任何文件前先提供书面证据。",
+          "wordIds": [
+            "v000133",
+            "v000137"
+          ],
+          "scene": "The suspicious donation / 可疑捐款"
+        }
+      ],
+      "passage": "",
+      "options": [
+        "A larger villa.",
+        "Written evidence.",
+        "A street performance.",
+        "None of these arrangements is mentioned."
+      ],
+      "answer": 1,
+      "translation": "我们的律师正在审查捐款。一位经纪人曾主动斡旋一笔交易，条件好得出奇。 警方现在怀疑对方是网络诈骗者。那位捐赠者还喜欢吹嘘自己的豪华别墅。 这是个敏感问题，因此院长要求在学院签署任何文件前先提供书面证据。",
+      "explanation": "院长要求先核实书面证据。",
+      "wordIds": [
+        "v000134",
+        "v000135",
+        "v000136",
+        "v000122",
+        "v000123",
+        "v000124",
+        "v000133",
+        "v000137"
+      ],
+      "testedWordIds": [],
+      "difficulty": "B1",
+      "application": "院长要求先核实书面证据。",
+      "reviewed": true
+    },
+    {
+      "id": "list03-p4",
+      "part": 4,
+      "prompt": "Which group will pass first?",
+      "transcript": [
+        {
+          "id": "list03-announcement",
+          "speaker": "1",
+          "en": "Street notice. The funeral procession will pass along the main street before the festival parade. Please wait at the community centre until the route is clear.",
+          "zh": "街道通知。送葬队伍将先于节庆游行通过主街。请在社区中心等候，直至路线空出来。",
+          "wordIds": [
+            "v000116"
+          ]
+        }
+      ],
+      "passage": "",
+      "options": [
+        "The funeral procession.",
+        "The festival parade.",
+        "The school choir.",
+        "The delivery vans."
+      ],
+      "answer": 0,
+      "translation": "街道通知。送葬队伍将先于节庆游行通过主街。请在社区中心等候，直至路线空出来。",
+      "explanation": "根据通知中的明确说明选择，注意所给词汇在实际安排中的含义。",
+      "wordIds": [
+        "v000116"
+      ],
+      "testedWordIds": [
+        "v000116"
+      ],
+      "difficulty": "B1",
+      "application": "根据通知中的明确说明选择，注意所给词汇在实际安排中的含义。",
+      "reviewed": true
+    },
+    {
+      "id": "list03-p6",
+      "part": 6,
+      "prompt": "Choose the word that completes this meeting record.",
+      "transcript": [],
+      "passage": "Internal meeting record\nEmma: Our ____ is examining the donation. A broker offered to broker a deal that sounded unusually generous.\nLeo: The police now suspect an online fraudster. The donor also likes to brag about a luxury villa.\nEmma: This is a delicate issue, so the dean has asked for written evidence before the college signs anything.",
+      "options": [
+        "attorney",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "我们的律师正在审查捐款。一位经纪人曾主动斡旋一笔交易，条件好得出奇。 警方现在怀疑对方是网络诈骗者。那位捐赠者还喜欢吹嘘自己的豪华别墅。 这是个敏感问题，因此院长要求在学院签署任何文件前先提供书面证据。",
+      "explanation": "此处需要 attorney，结合上下文理解 律师；代理人（尤指美式法律用语）。",
+      "wordIds": [
+        "v000134",
+        "v000135",
+        "v000136",
+        "v000122",
+        "v000123",
+        "v000124",
+        "v000133",
+        "v000137"
+      ],
+      "testedWordIds": [
+        "v000134"
+      ],
+      "difficulty": "B1",
+      "application": "此处需要 attorney，结合上下文理解 律师；代理人（尤指美式法律用语）。",
+      "reviewed": true
+    },
+    {
+      "id": "list03-p7",
+      "part": 7,
+      "prompt": "What allows the programme to be published?",
+      "transcript": [],
+      "passage": "Team chat\nEmma: Reason must prevail over anger today. The old practice that used to prevail here is no longer fair.\nLeo: Our funds are limited, hence the need for an equitable distribution among the clinic and school activities.\nEmma: Both organisations have now signed the memorandum of understanding. We can publish the festival programme.",
+      "options": [
+        "A signed memorandum of understanding.",
+        "A cancelled clinic.",
+        "An anonymous promise.",
+        "The message gives no relevant information."
+      ],
+      "answer": 0,
+      "translation": "今天必须让理性战胜怒气。这里过去盛行的老做法已经不公平了。 我们的资金有限，因此需要在诊所与学校活动之间公平分配。 两个机构现在都签署了谅解备忘录，我们可以公布节庆日程了。",
+      "explanation": "双方签署谅解备忘录后，合作安排才最终确定。",
+      "wordIds": [
+        "v000125",
+        "v000126",
+        "v000140",
+        "v000141",
+        "v000144"
+      ],
+      "testedWordIds": [],
+      "difficulty": "B1",
+      "application": "双方签署谅解备忘录后，合作安排才最终确定。",
+      "reviewed": true
+    }
+  ],
+  "notes": [
+    "对话、场景及理解题为本项目原创内容，配图复用现有词汇图片。",
+    "自动 Part 5 补句题使用原始例句和实际词形，已做结构与覆盖校验，仍需教学编辑校审。",
+    "已核查词源 0/50，其余提供例句联想并明确显示待校审。",
+    "覆盖以稳定 wordId 关联，词形计数只检查英语正文，TOEIC 实际考查单独统计 testedWordIds。"
+  ]
+}

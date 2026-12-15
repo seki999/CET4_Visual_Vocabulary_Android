@@ -1,0 +1,3284 @@
+{
+  "schemaVersion": 1,
+  "listId": "list06",
+  "reviewed": true,
+  "roots": [
+    {
+      "wordId": "v000251",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "gaol",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，监狱（英式旧拼写）。gaol 是 jail 的旧式拼法之一，读法相同，现代写作通常优先 jail。相关词 jailer 指看守，imprisonment 是监禁。读历史材料看到 gaol 时可以直接换成 jail 来理解。 常用搭配：be sent to gaol（被送进监狱）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000252",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "sin",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，罪；罪恶。sin 可指宗教或道德意义上的过错，不一定是法律犯罪。sinner 是罪人，sinful 是有罪的，crime 是法律词。用道德评价与法庭认定分辨两者。 常用搭配：commit a sin（犯下罪过）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000253",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "sin",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "犯罪；犯过错。sin against 表示违背；得罪……。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000254",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "buckle",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，扣环；搭扣。名词是把带子固定住的扣；动词扣紧时直接对应这个动作。动词亦可指承压后屈服、变形。unbuckle 是解开搭扣，belt buckle 是皮带扣。分别记扣带与受力变形。 常用搭配：belt buckle（皮带扣）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000255",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "buckle",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "扣紧；弯曲变形。buckle under pressure 表示在压力下屈服。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000256",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "costume",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，服装；戏服。整词常指服装体现角色、时代或文化。costume designer 是服装设计师，costume party 是化装聚会。与 clothes 的一般含义区分，用戏台上的角色和节庆民族服装联想。 常用搭配：traditional costume（传统服装）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000257",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "gorgeous",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "形容词，华丽的；极漂亮的。表示十分漂亮、华丽。gorgeously 表示漂亮地，stunning 是很惊艳的。想象行人看到晚霞停下来，只能说一声太美了。 常用搭配：gorgeous view（绝美景色）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000258",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "gown",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，长袍；礼服。指礼服或某种长袍。evening gown 是晚礼服，graduation gown 是毕业袍，hospital gown 是病号服。都是穿在身上的服装，但场合和样式非常不同。 常用搭配：evening gown（晚礼服）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000259",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "pants",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，裤子（美式）；内裤（英式）。常用复数形式。美式 pants 多指长裤，英式通常可指内裤；英式说长裤常用 trousers。a pair of 是计数方式。购物时先确定对方使用的英语地区。 常用搭配：a pair of pants（一条裤子）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000260",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "rag",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，破布；抹布。指破布或抹布。rags 常指破衣烂衫，ragged 表示衣物破旧或边缘参差。想象旧棉衫剪下来的一角变成擦拭用布。 常用搭配：cleaning rag（清洁抹布）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000261",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "ribbon",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，丝带；缎带。指狭长柔软的带子。ribbon bow 是丝带扎的结，ribbon cutting 是剪彩仪式。把礼盒上的带子和开幕剪彩的带子并排记，注意不是普通绳索。 常用搭配：tie with a ribbon（用丝带系住）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000262",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "sleeve",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，袖子。指袖子或用于包裹的套。sleeveless 是无袖的，long-sleeved 是长袖的。可以想象胳膊穿入衣袖，再联想唱片插进 protective sleeve 保护套。 常用搭配：long sleeve（长袖）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000263",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "stain",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，污渍；斑点。整词核心是颜色留下了痕迹。名词是留下的斑点，动词既可指意外弄脏，也可指有意着色。stain remover 是去污剂，stained glass 是彩色玻璃。看结果是否刻意。 常用搭配：remove a stain（去除污渍）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000264",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "stain",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "弄脏；染色。stain the fabric 表示把布料染色/弄脏。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000265",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "stocking",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，长袜；长筒袜。a pair of stockings 是一双长筒袜，sock 通常指较短的袜子。stocking filler（英式）或 stocking stuffer（美式）指放进圣诞袜的小礼物。可以联想壁炉旁挂着的圣诞袜。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000266",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "stripe",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，条纹；条带。核心是一条明显的带状颜色或图案。striped 是有条纹的，pinstripe 是细条纹；stripe 和 strip 要分开拼。用衬衫上反复出现的细线把名词和形容词联系起来。 常用搭配：a narrow stripe（一条窄条纹）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000267",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "humble",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "形容词，谦逊的；普通的。核心语境是不居高自傲，也可指地位或条件不高。humility 是谦逊，humbly 表示谦逊地。动词 humble 指某事让人放低姿态，想象受挫后重新审视自己。 常用搭配：humble beginnings（普通的出身）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000268",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "humble",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "使谦逊；使受挫。be humbled by 表示因……而感到谦卑。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000269",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "cherish",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "动词，珍爱；珍惜。指珍爱并用心保留，cherished 表示珍视的，treasure 也可作动词表示珍爱。想象把旧照片小心收好，不是单纯觉得照片好看。 常用搭配：cherish a memory（珍惜回忆）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000270",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "rough",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "形容词，粗糙的；不平的。把不平顺的触感当联想：表面不平，经历不顺，草稿或估算还没雕琢精细。roughly 常指大约，roughness 是粗糙。根据它修饰表面、时期还是数字来选义。 常用搭配：rough surface（粗糙表面）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000271",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "rough",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "艰难的；恶劣的。rough time 表示艰难时期。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000272",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "rough",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "粗略的；大致的。rough estimate 表示粗略估算。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000273",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "plural",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，复数形式。plural 与 singular（单数）相对。pluralize 表示使变复数；plurality 可指多样性，也可指相对多数，票数领先时不一定超过总票数的一半。an irregular plural 是一个不规则复数形式。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000274",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "plural",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "复数的。plural noun 表示复数名词。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000275",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "reckon",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "动词，认为；估计。整词先抓“根据已有信息得出一个判断”，可用于主观认为，也可用于计算。reckoning 是计算或清算，estimate 是估计。看到 that 后多指认为，看到 cost 时多指估算。 常用搭配：reckon that（认为……）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000276",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "reckon",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "计算；估算。reckon the cost 表示估算成本。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000277",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "raid",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，突袭；搜查。整词核心是在对方没有防备时突然采取行动。可以是警方的行动、军事行动，也可作动词描述突袭。raider 是袭击者，air raid 是空袭，警方语境不一定有抢劫含义。 常用搭配：police raid（警方突击搜查）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000278",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "raid",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "突袭；抢劫。raid a building 表示突袭建筑。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000279",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "hedge",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，树篱；篱笆。先记挡在边界上的树篱，再把“挡住不利变化”当成金融风险联想。hedging 是对冲，hedgerow 是一排树篱。不是每项 hedge 都消除风险，常只是降低风险。 常用搭配：trim a hedge（修剪树篱）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000280",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "hedge",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "规避风险；对冲。hedge against 表示对冲……风险。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000281",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "swollen",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "形容词，肿胀的；膨胀的。swollen 是 swell（膨胀、肿大）的过去分词，也常作形容词。swelling 是肿胀，swell up 是肿起来，swollen ankle 是肿胀的脚踝。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000282",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "pop",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "动词，突然出现；砰地打开。表示突然响动时可借声音联想；表示流行音乐的 pop 是 popular 的简称。pop up 指突然出现，popping 可形容爆裂声或跳动的动作。 常用搭配：pop up（突然出现）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000283",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "pop",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "流行音乐。pop music 表示流行音乐。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000284",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "pop",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "砰的一声。with a pop 表示砰的一声。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000285",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "slip",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "动词，滑倒；滑落。先记光滑表面带来的滑动，口误是话没控制住的比喻；表示小纸片或单据则单独记。slippery 是滑的，slip-up 是小疏漏。pay slip 是工资单，不是打滑。 常用搭配：slip on（在……上滑倒）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000286",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "slip",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "小错误；疏忽。a slip of the tongue 表示口误。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000287",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "slip",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "纸条；单据。pay slip 表示工资单。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000288",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "disintegrate",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "动词，碎裂；解体。dis 表示分离，integrate 是使成整体；disintegrate 就是原来完整的东西裂开或解体。相关词 integration 是整合，integrity 是完整或正直。想象老纸一捏就散成细屑。 常用搭配：disintegrate into（分解成……）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000289",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "doom",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，厄运；毁灭。整词抓“像被宣判了不好的结局”。名词可指厄运，动词常见 be doomed to，表示注定遭到坏结果。doomsday 是末日，doomed 是注定失败的。注意语气通常很强。 常用搭配：a sense of doom（厄运将临的感觉）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000290",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "doom",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "使注定失败；使毁灭。be doomed to fail 表示注定失败。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000291",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "presumably",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "副词，大概；想必。与 presume 推测、presumption 推定一起记；-ly 把 presumable 转为副词。它表示根据现有信息做合理判断，但没有完全证实，并不等于 certainly 肯定。 常用搭配：presumably because（大概因为……）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000292",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "cosmos",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，宇宙；有序世界。整词与 cosmic 宇宙的、cosmology 宇宙学一起记。可把它和广阔宇宙的画面连起来，宇宙学关注整体起源和演化；不要把 astronomy 天文学与 cosmology 当成完全同义。 常用搭配：the vast cosmos（浩瀚宇宙）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000293",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "exterior",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，外部；外表。与 external 外部的、interior 内部一起记。exterior 作名词指外部部分，作形容词指位于外侧。想象走出屋门回头看外墙，再走进客厅，从内外两侧分辨。 常用搭配：building exterior（建筑外部）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000294",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "exterior",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "外部的；外面的。exterior wall 表示外墙。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000295",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "sphere",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，球体；球形。球体的空间形象可转成某种范围或领域。spherical 是球形的，hemisphere 是半球；sphere of influence 指影响范围，不是真正的球。想象以一个中心向周围扩展的范围。 常用搭配：perfect sphere（完美球体）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000296",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "sphere",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "领域；范围。sphere of influence 表示势力范围；影响范围。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000297",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "ridicule",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，嘲笑；奚落。整词跟 ridiculous 荒唐可笑的并记。ridicule 比普通 laugh 更强调把人或事当笑柄，可能带贬损。作名词是嘲笑，作动词是当众嘲弄；mock 是相关词。 常用搭配：subject to ridicule（受到嘲笑）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000298",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "ridicule",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "嘲笑；奚落。ridicule someone for 表示因……嘲笑某人。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000299",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "veto",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，否决；否决权。来自拉丁语表示“我禁止”的形式，现代英语可指正式否决或否决权。vetoed 是已经被否决的，reject 是更宽泛的拒绝。想象有权者说不同意后提案不能照原样通过。 常用搭配：exercise a veto（行使否决权）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000300",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "veto",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "否决。veto a proposal 表示否决提案。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "list06-dialogue",
+      "title": "The Theatre Restoration Deadline / 剧院修复期限",
+      "setting": "Nina 的修复工作室负责旧剧院重新开放，Owen 负责基金会与演出安排。两人需要在预算与设备问题中守住原则，让节目按时上演。",
+      "characters": [
+        {
+          "speaker": "1",
+          "name": "Nina",
+          "role": "剧院修复工作室负责人"
+        },
+        {
+          "speaker": "2",
+          "name": "Owen",
+          "role": "文化基金会项目协调员"
+        }
+      ],
+      "lines": [
+        {
+          "id": "list06-scene01-line00",
+          "speaker": "1",
+          "en": "The archive uses the old spelling gaol because part of this building once served as a prison.",
+          "zh": "档案使用 gaol 这种旧拼写，是因为这栋建筑的一部分曾经被用作监狱。",
+          "wordIds": [
+            "v000251"
+          ],
+          "scene": "A building with a history / 一栋有历史的建筑"
+        },
+        {
+          "id": "list06-scene01-line01",
+          "speaker": "2",
+          "en": "Our opening talk discusses why deception may be called a sin in some traditions. I would feel I had sinned against my principles if we hid the repair costs.",
+          "zh": "开场讲座会讨论某些传统为何把欺骗称作罪。我若隐瞒修复费用，就会觉得自己违背了原则。",
+          "wordIds": [
+            "v000252",
+            "v000253"
+          ],
+          "scene": "A building with a history / 一栋有历史的建筑"
+        },
+        {
+          "id": "list06-scene01-line02",
+          "speaker": "1",
+          "en": "Then we should give a rough estimate now and reckon the full cost after the engineer's inspection.",
+          "zh": "那我们现在先给出粗略估算，等工程师检查后再计算完整费用。",
+          "wordIds": [
+            "v000272",
+            "v000276"
+          ],
+          "scene": "A building with a history / 一栋有历史的建筑"
+        },
+        {
+          "id": "list06-scene02-line00",
+          "speaker": "1",
+          "en": "The metal buckle is sound, but the bridge outside may buckle in this heat. Keep the costumes inside until we check the route.",
+          "zh": "金属扣环没问题，但外面的桥在高温下可能会变形。确认路线之前，先把戏服留在室内。",
+          "wordIds": [
+            "v000254",
+            "v000255",
+            "v000256"
+          ],
+          "scene": "The costume workshop / 戏服工作间"
+        },
+        {
+          "id": "list06-scene02-line01",
+          "speaker": "2",
+          "en": "The evening gown is ready, as are the black pants and the new pair of stockings.",
+          "zh": "晚礼服、黑色长裤和那双新长筒袜都准备好了。",
+          "wordIds": [
+            "v000258",
+            "v000259",
+            "v000265"
+          ],
+          "scene": "The costume workshop / 戏服工作间"
+        },
+        {
+          "id": "list06-scene02-line02",
+          "speaker": "1",
+          "en": "This shirt has a long sleeve and a blue stripe. Please tie the gift with that red ribbon when you finish.",
+          "zh": "这件衬衫有长袖和一条蓝色条纹。做完以后，请用那条红丝带把礼物系好。",
+          "wordIds": [
+            "v000261",
+            "v000262",
+            "v000266"
+          ],
+          "scene": "The costume workshop / 戏服工作间"
+        },
+        {
+          "id": "list06-scene02-line03",
+          "speaker": "2",
+          "en": "I will use a rag on the worktable. This stain remover should lift the coffee mark before the red wine can stain anything else.",
+          "zh": "我会用抹布擦工作台。去渍剂应该能除掉咖啡印，免得红酒再把别的东西染脏。",
+          "wordIds": [
+            "v000260",
+            "v000263",
+            "v000264"
+          ],
+          "scene": "The costume workshop / 戏服工作间"
+        },
+        {
+          "id": "list06-scene03-line00",
+          "speaker": "1",
+          "en": "I reckon the work will take two days. That rough wall still needs sanding, and the company has had a rough year.",
+          "zh": "我估计工程需要两天。那面粗糙的墙还需要打磨，公司过去一年也过得很艰难。",
+          "wordIds": [
+            "v000270",
+            "v000271",
+            "v000275"
+          ],
+          "scene": "A careful estimate / 谨慎估算"
+        },
+        {
+          "id": "list06-scene03-line01",
+          "speaker": "2",
+          "en": "The budget is already tight. We can hedge against currency changes with a forward contract for the imported lights.",
+          "zh": "预算已经很紧。我们可以为进口灯具签远期合约，来对冲汇率变化。",
+          "wordIds": [
+            "v000280"
+          ],
+          "scene": "A careful estimate / 谨慎估算"
+        },
+        {
+          "id": "list06-scene03-line02",
+          "speaker": "1",
+          "en": "Good. I will ask the gardener to trim the hedge so the delivery team can reach the entrance.",
+          "zh": "好。我会请园丁修剪树篱，方便配送团队到达入口。",
+          "wordIds": [
+            "v000279"
+          ],
+          "scene": "A careful estimate / 谨慎估算"
+        },
+        {
+          "id": "list06-scene04-line00",
+          "speaker": "1",
+          "en": "The police carried out a raid at dawn and later raided a suspected fraudster's hideout nearby.",
+          "zh": "警方在黎明时进行了突击搜查，后来又搜查了附近一名诈骗嫌疑人的藏身处。",
+          "wordIds": [
+            "v000277",
+            "v000278"
+          ],
+          "scene": "An interruption at dawn / 黎明时的打断"
+        },
+        {
+          "id": "list06-scene04-line01",
+          "speaker": "2",
+          "en": "That explains the noise. A warning window also began to pop up on our screen, presumably because the network was overloaded.",
+          "zh": "那就解释了噪声。电脑上也开始弹出警告窗口，大概是网络过载了。",
+          "wordIds": [
+            "v000282",
+            "v000291"
+          ],
+          "scene": "An interruption at dawn / 黎明时的打断"
+        },
+        {
+          "id": "list06-scene04-line02",
+          "speaker": "1",
+          "en": "The technician has a swollen ankle after he slipped on the wet floor. We must not ask him to carry the heavy case.",
+          "zh": "技术员在湿地板上滑倒后，脚踝肿了起来。我们不能让他再搬那个重箱子。",
+          "wordIds": [
+            "v000281",
+            "v000285"
+          ],
+          "scene": "An interruption at dawn / 黎明时的打断"
+        },
+        {
+          "id": "list06-scene05-line00",
+          "speaker": "1",
+          "en": "The new show explores the cosmos. Its centrepiece is a model close to a perfect sphere.",
+          "zh": "新节目探索宇宙，中心展品是一个接近完美球体的模型。",
+          "wordIds": [
+            "v000292",
+            "v000295"
+          ],
+          "scene": "The science performance / 科学主题演出"
+        },
+        {
+          "id": "list06-scene05-line01",
+          "speaker": "2",
+          "en": "One part teaches the plural of child. The plural noun children will replace the incorrect word on the slide.",
+          "zh": "其中一段教授 child 的复数。复数名词 children 会替换幻灯片上的错误用词。",
+          "wordIds": [
+            "v000273",
+            "v000274"
+          ],
+          "scene": "The science performance / 科学主题演出"
+        },
+        {
+          "id": "list06-scene05-line02",
+          "speaker": "1",
+          "en": "That was my slip of the tongue during rehearsal. I was thinking about the staff's online pay slip.",
+          "zh": "排练时那是我的一次口误。我当时在想着员工的在线工资单。",
+          "wordIds": [
+            "v000286",
+            "v000287"
+          ],
+          "scene": "The science performance / 科学主题演出"
+        },
+        {
+          "id": "list06-scene05-line03",
+          "speaker": "2",
+          "en": "A balloon should burst with a pop before the pop music starts, but the old backing material may disintegrate if we move it again.",
+          "zh": "流行音乐开始前，一个气球应该砰地爆开，但旧背板如果再搬一次，可能会碎裂。",
+          "wordIds": [
+            "v000283",
+            "v000284",
+            "v000288"
+          ],
+          "scene": "The science performance / 科学主题演出"
+        },
+        {
+          "id": "list06-scene06-line00",
+          "speaker": "1",
+          "en": "The building exterior needs work because rain damaged the exterior wall. That news has created a sense of doom among the donors.",
+          "zh": "建筑外部需要维修，因为雨水损坏了外墙。这让捐赠者们产生了悲观情绪。",
+          "wordIds": [
+            "v000289",
+            "v000293",
+            "v000294"
+          ],
+          "scene": "A difficult board meeting / 艰难的董事会"
+        },
+        {
+          "id": "list06-scene06-line01",
+          "speaker": "2",
+          "en": "Without funding, the project may be doomed. The board could veto the extra investment, and the chair says a veto is possible.",
+          "zh": "没有资金，项目可能注定失败。董事会可能否决追加投资，主席也说否决是有可能的。",
+          "wordIds": [
+            "v000290",
+            "v000299",
+            "v000300"
+          ],
+          "scene": "A difficult board meeting / 艰难的董事会"
+        },
+        {
+          "id": "list06-scene06-line02",
+          "speaker": "1",
+          "en": "We must not ridicule the engineer's idea or expose him to ridicule over his accent. The plan deserves a fair hearing.",
+          "zh": "我们不能嘲笑工程师的想法，也不能因为他的口音而让他受到嘲笑。这个方案值得公平讨论。",
+          "wordIds": [
+            "v000297",
+            "v000298"
+          ],
+          "scene": "A difficult board meeting / 艰难的董事会"
+        },
+        {
+          "id": "list06-scene06-line03",
+          "speaker": "2",
+          "en": "A sound partnership could extend our sphere of influence, but we should earn that trust rather than demand it.",
+          "zh": "可靠的合作关系可以扩大我们的影响范围，而这份信任应该靠我们的努力赢得。",
+          "wordIds": [
+            "v000296"
+          ],
+          "scene": "A difficult board meeting / 艰难的董事会"
+        },
+        {
+          "id": "list06-scene07-line00",
+          "speaker": "1",
+          "en": "The final view is gorgeous. I will cherish the memory of everyone helping us through the crisis.",
+          "zh": "最后的景色真漂亮。我会珍惜大家帮助我们渡过危机的回忆。",
+          "wordIds": [
+            "v000257",
+            "v000269"
+          ],
+          "scene": "Opening the doors / 重新开门"
+        },
+        {
+          "id": "list06-scene07-line01",
+          "speaker": "2",
+          "en": "Your success has kept you humble, and I feel humbled by the support we have received.",
+          "zh": "你取得成功后依然谦逊，而大家给予的支持也让我深受感动、心怀谦卑。",
+          "wordIds": [
+            "v000267",
+            "v000268"
+          ],
+          "scene": "Opening the doors / 重新开门"
+        },
+        {
+          "id": "list06-scene07-line02",
+          "speaker": "1",
+          "en": "Then let the audience in. This restored theatre will belong to everyone who worked for it.",
+          "zh": "那就让观众入场吧。这座修复后的剧院属于每一个为它付出的人。",
+          "wordIds": [],
+          "scene": "Opening the doors / 重新开门"
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "list06-scene01",
+      "title": "A building with a history / 一栋有历史的建筑",
+      "kind": "历史与伦理",
+      "image": "images/list06/v000251.webp",
+      "lines": [
+        {
+          "id": "list06-scene01-line00",
+          "speaker": "1",
+          "en": "The archive uses the old spelling gaol because part of this building once served as a prison.",
+          "zh": "档案使用 gaol 这种旧拼写，是因为这栋建筑的一部分曾经被用作监狱。",
+          "wordIds": [
+            "v000251"
+          ],
+          "scene": "A building with a history / 一栋有历史的建筑"
+        },
+        {
+          "id": "list06-scene01-line01",
+          "speaker": "2",
+          "en": "Our opening talk discusses why deception may be called a sin in some traditions. I would feel I had sinned against my principles if we hid the repair costs.",
+          "zh": "开场讲座会讨论某些传统为何把欺骗称作罪。我若隐瞒修复费用，就会觉得自己违背了原则。",
+          "wordIds": [
+            "v000252",
+            "v000253"
+          ],
+          "scene": "A building with a history / 一栋有历史的建筑"
+        },
+        {
+          "id": "list06-scene01-line02",
+          "speaker": "1",
+          "en": "Then we should give a rough estimate now and reckon the full cost after the engineer's inspection.",
+          "zh": "那我们现在先给出粗略估算，等工程师检查后再计算完整费用。",
+          "wordIds": [
+            "v000272",
+            "v000276"
+          ],
+          "scene": "A building with a history / 一栋有历史的建筑"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000251",
+          "text": "监狱（英式旧拼写）。常用搭配 be sent to gaol，对应 被送进监狱。"
+        },
+        {
+          "wordId": "v000252",
+          "text": "罪；罪恶。常用搭配 commit a sin，对应 犯下罪过。"
+        },
+        {
+          "wordId": "v000253",
+          "text": "犯罪；犯过错。常用搭配 sin against，对应 违背；得罪……。"
+        },
+        {
+          "wordId": "v000272",
+          "text": "粗略的；大致的。常用搭配 rough estimate，对应 粗略估算。"
+        },
+        {
+          "wordId": "v000276",
+          "text": "计算；估算。常用搭配 reckon the cost，对应 估算成本。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why is the word gaol in the archive?",
+          "options": [
+            "It is an older spelling linked to the building's prison history.",
+            "It names a computer programme.",
+            "It is a new type of curtain."
+          ],
+          "answer": 0,
+          "explanation": "gaol 是与建筑历史用途相关的旧拼写。"
+        }
+      ]
+    },
+    {
+      "id": "list06-scene02",
+      "title": "The costume workshop / 戏服工作间",
+      "kind": "服装与工艺",
+      "image": "images/list06/v000261.webp",
+      "lines": [
+        {
+          "id": "list06-scene02-line00",
+          "speaker": "1",
+          "en": "The metal buckle is sound, but the bridge outside may buckle in this heat. Keep the costumes inside until we check the route.",
+          "zh": "金属扣环没问题，但外面的桥在高温下可能会变形。确认路线之前，先把戏服留在室内。",
+          "wordIds": [
+            "v000254",
+            "v000255",
+            "v000256"
+          ],
+          "scene": "The costume workshop / 戏服工作间"
+        },
+        {
+          "id": "list06-scene02-line01",
+          "speaker": "2",
+          "en": "The evening gown is ready, as are the black pants and the new pair of stockings.",
+          "zh": "晚礼服、黑色长裤和那双新长筒袜都准备好了。",
+          "wordIds": [
+            "v000258",
+            "v000259",
+            "v000265"
+          ],
+          "scene": "The costume workshop / 戏服工作间"
+        },
+        {
+          "id": "list06-scene02-line02",
+          "speaker": "1",
+          "en": "This shirt has a long sleeve and a blue stripe. Please tie the gift with that red ribbon when you finish.",
+          "zh": "这件衬衫有长袖和一条蓝色条纹。做完以后，请用那条红丝带把礼物系好。",
+          "wordIds": [
+            "v000261",
+            "v000262",
+            "v000266"
+          ],
+          "scene": "The costume workshop / 戏服工作间"
+        },
+        {
+          "id": "list06-scene02-line03",
+          "speaker": "2",
+          "en": "I will use a rag on the worktable. This stain remover should lift the coffee mark before the red wine can stain anything else.",
+          "zh": "我会用抹布擦工作台。去渍剂应该能除掉咖啡印，免得红酒再把别的东西染脏。",
+          "wordIds": [
+            "v000260",
+            "v000263",
+            "v000264"
+          ],
+          "scene": "The costume workshop / 戏服工作间"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000254",
+          "text": "扣环；搭扣。常用搭配 belt buckle，对应 皮带扣。"
+        },
+        {
+          "wordId": "v000255",
+          "text": "扣紧；弯曲变形。常用搭配 buckle under pressure，对应 在压力下屈服。"
+        },
+        {
+          "wordId": "v000256",
+          "text": "服装；戏服。常用搭配 traditional costume，对应 传统服装。"
+        },
+        {
+          "wordId": "v000258",
+          "text": "长袍；礼服。常用搭配 evening gown，对应 晚礼服。"
+        },
+        {
+          "wordId": "v000259",
+          "text": "裤子（美式）；内裤（英式）。常用搭配 a pair of pants，对应 一条裤子。"
+        },
+        {
+          "wordId": "v000265",
+          "text": "长袜；长筒袜。常用搭配 a pair of stockings，对应 一双长筒袜。"
+        },
+        {
+          "wordId": "v000261",
+          "text": "丝带；缎带。常用搭配 tie with a ribbon，对应 用丝带系住。"
+        },
+        {
+          "wordId": "v000262",
+          "text": "袖子。常用搭配 long sleeve，对应 长袖。"
+        },
+        {
+          "wordId": "v000266",
+          "text": "条纹；条带。常用搭配 striped shirt，对应 条纹衬衫。"
+        },
+        {
+          "wordId": "v000260",
+          "text": "破布；抹布。常用搭配 cleaning rag，对应 清洁抹布。"
+        },
+        {
+          "wordId": "v000263",
+          "text": "污渍；斑点。常用搭配 remove a stain，对应 去除污渍。"
+        },
+        {
+          "wordId": "v000264",
+          "text": "弄脏；染色。常用搭配 stain the fabric，对应 把布料染色/弄脏。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What is the red ribbon for?",
+          "options": [
+            "A gift.",
+            "A server cable.",
+            "A bridge repair."
+          ],
+          "answer": 0,
+          "explanation": "红丝带用来系礼物。"
+        }
+      ]
+    },
+    {
+      "id": "list06-scene03",
+      "title": "A careful estimate / 谨慎估算",
+      "kind": "TOEIC 商务与预算",
+      "image": "images/list06/v000276.webp",
+      "lines": [
+        {
+          "id": "list06-scene03-line00",
+          "speaker": "1",
+          "en": "I reckon the work will take two days. That rough wall still needs sanding, and the company has had a rough year.",
+          "zh": "我估计工程需要两天。那面粗糙的墙还需要打磨，公司过去一年也过得很艰难。",
+          "wordIds": [
+            "v000270",
+            "v000271",
+            "v000275"
+          ],
+          "scene": "A careful estimate / 谨慎估算"
+        },
+        {
+          "id": "list06-scene03-line01",
+          "speaker": "2",
+          "en": "The budget is already tight. We can hedge against currency changes with a forward contract for the imported lights.",
+          "zh": "预算已经很紧。我们可以为进口灯具签远期合约，来对冲汇率变化。",
+          "wordIds": [
+            "v000280"
+          ],
+          "scene": "A careful estimate / 谨慎估算"
+        },
+        {
+          "id": "list06-scene03-line02",
+          "speaker": "1",
+          "en": "Good. I will ask the gardener to trim the hedge so the delivery team can reach the entrance.",
+          "zh": "好。我会请园丁修剪树篱，方便配送团队到达入口。",
+          "wordIds": [
+            "v000279"
+          ],
+          "scene": "A careful estimate / 谨慎估算"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000270",
+          "text": "粗糙的；不平的。常用搭配 rough surface，对应 粗糙表面。"
+        },
+        {
+          "wordId": "v000271",
+          "text": "艰难的；恶劣的。常用搭配 rough time，对应 艰难时期。"
+        },
+        {
+          "wordId": "v000275",
+          "text": "认为；估计。常用搭配 reckon that，对应 认为……。"
+        },
+        {
+          "wordId": "v000280",
+          "text": "规避风险；对冲。常用搭配 hedge against，对应 对冲……风险。"
+        },
+        {
+          "wordId": "v000279",
+          "text": "树篱；篱笆。常用搭配 trim a hedge，对应 修剪树篱。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why consider a forward contract?",
+          "options": [
+            "To hedge against currency risk.",
+            "To water the hedge.",
+            "To replace the theatre script."
+          ],
+          "answer": 0,
+          "explanation": "远期合约用于对冲进口灯具带来的汇率风险。"
+        }
+      ]
+    },
+    {
+      "id": "list06-scene04",
+      "title": "An interruption at dawn / 黎明时的打断",
+      "kind": "悬疑与应急",
+      "image": "images/list06/v000277.webp",
+      "lines": [
+        {
+          "id": "list06-scene04-line00",
+          "speaker": "1",
+          "en": "The police carried out a raid at dawn and later raided a suspected fraudster's hideout nearby.",
+          "zh": "警方在黎明时进行了突击搜查，后来又搜查了附近一名诈骗嫌疑人的藏身处。",
+          "wordIds": [
+            "v000277",
+            "v000278"
+          ],
+          "scene": "An interruption at dawn / 黎明时的打断"
+        },
+        {
+          "id": "list06-scene04-line01",
+          "speaker": "2",
+          "en": "That explains the noise. A warning window also began to pop up on our screen, presumably because the network was overloaded.",
+          "zh": "那就解释了噪声。电脑上也开始弹出警告窗口，大概是网络过载了。",
+          "wordIds": [
+            "v000282",
+            "v000291"
+          ],
+          "scene": "An interruption at dawn / 黎明时的打断"
+        },
+        {
+          "id": "list06-scene04-line02",
+          "speaker": "1",
+          "en": "The technician has a swollen ankle after he slipped on the wet floor. We must not ask him to carry the heavy case.",
+          "zh": "技术员在湿地板上滑倒后，脚踝肿了起来。我们不能让他再搬那个重箱子。",
+          "wordIds": [
+            "v000281",
+            "v000285"
+          ],
+          "scene": "An interruption at dawn / 黎明时的打断"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000277",
+          "text": "突袭；搜查。常用搭配 police raid，对应 警方突击搜查。"
+        },
+        {
+          "wordId": "v000278",
+          "text": "突袭；抢劫。常用搭配 raid a building，对应 突袭建筑。"
+        },
+        {
+          "wordId": "v000282",
+          "text": "突然出现；砰地打开。常用搭配 pop up，对应 突然出现。"
+        },
+        {
+          "wordId": "v000291",
+          "text": "大概；想必。常用搭配 presumably because，对应 大概因为……。"
+        },
+        {
+          "wordId": "v000281",
+          "text": "肿胀的；膨胀的。常用搭配 swollen ankle，对应 肿胀的脚踝。"
+        },
+        {
+          "wordId": "v000285",
+          "text": "滑倒；滑落。常用搭配 slip on，对应 在……上滑倒。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why should the technician avoid carrying the case?",
+          "options": [
+            "His ankle is swollen after a fall.",
+            "He dislikes pop music.",
+            "The case contains costumes."
+          ],
+          "answer": 0,
+          "explanation": "技术员脚踝受伤，不适合搬运重物。"
+        }
+      ]
+    },
+    {
+      "id": "list06-scene05",
+      "title": "The science performance / 科学主题演出",
+      "kind": "科学与语言",
+      "image": "images/list06/v000292.webp",
+      "lines": [
+        {
+          "id": "list06-scene05-line00",
+          "speaker": "1",
+          "en": "The new show explores the cosmos. Its centrepiece is a model close to a perfect sphere.",
+          "zh": "新节目探索宇宙，中心展品是一个接近完美球体的模型。",
+          "wordIds": [
+            "v000292",
+            "v000295"
+          ],
+          "scene": "The science performance / 科学主题演出"
+        },
+        {
+          "id": "list06-scene05-line01",
+          "speaker": "2",
+          "en": "One part teaches the plural of child. The plural noun children will replace the incorrect word on the slide.",
+          "zh": "其中一段教授 child 的复数。复数名词 children 会替换幻灯片上的错误用词。",
+          "wordIds": [
+            "v000273",
+            "v000274"
+          ],
+          "scene": "The science performance / 科学主题演出"
+        },
+        {
+          "id": "list06-scene05-line02",
+          "speaker": "1",
+          "en": "That was my slip of the tongue during rehearsal. I was thinking about the staff's online pay slip.",
+          "zh": "排练时那是我的一次口误。我当时在想着员工的在线工资单。",
+          "wordIds": [
+            "v000286",
+            "v000287"
+          ],
+          "scene": "The science performance / 科学主题演出"
+        },
+        {
+          "id": "list06-scene05-line03",
+          "speaker": "2",
+          "en": "A balloon should burst with a pop before the pop music starts, but the old backing material may disintegrate if we move it again.",
+          "zh": "流行音乐开始前，一个气球应该砰地爆开，但旧背板如果再搬一次，可能会碎裂。",
+          "wordIds": [
+            "v000283",
+            "v000284",
+            "v000288"
+          ],
+          "scene": "The science performance / 科学主题演出"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000292",
+          "text": "宇宙；有序世界。常用搭配 the vast cosmos，对应 浩瀚宇宙。"
+        },
+        {
+          "wordId": "v000295",
+          "text": "球体；球形。常用搭配 perfect sphere，对应 完美球体。"
+        },
+        {
+          "wordId": "v000273",
+          "text": "复数形式。常用搭配 plural form，对应 复数形式。"
+        },
+        {
+          "wordId": "v000274",
+          "text": "复数的。常用搭配 plural noun，对应 复数名词。"
+        },
+        {
+          "wordId": "v000286",
+          "text": "小错误；疏忽。常用搭配 a slip of the tongue，对应 口误。"
+        },
+        {
+          "wordId": "v000287",
+          "text": "纸条；单据。常用搭配 pay slip，对应 工资单。"
+        },
+        {
+          "wordId": "v000283",
+          "text": "流行音乐。常用搭配 pop music，对应 流行音乐。"
+        },
+        {
+          "wordId": "v000284",
+          "text": "砰的一声。常用搭配 with a pop，对应 砰的一声。"
+        },
+        {
+          "wordId": "v000288",
+          "text": "碎裂；解体。常用搭配 disintegrate into，对应 分解成……。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What needs correcting on the slide?",
+          "options": [
+            "A plural noun.",
+            "A currency rate.",
+            "The colour of the balloon."
+          ],
+          "answer": 0,
+          "explanation": "老师会用正确的复数名词 children 替换错误用词。"
+        }
+      ]
+    },
+    {
+      "id": "list06-scene06",
+      "title": "A difficult board meeting / 艰难的董事会",
+      "kind": "商务与表达",
+      "image": "images/list06/v000300.webp",
+      "lines": [
+        {
+          "id": "list06-scene06-line00",
+          "speaker": "1",
+          "en": "The building exterior needs work because rain damaged the exterior wall. That news has created a sense of doom among the donors.",
+          "zh": "建筑外部需要维修，因为雨水损坏了外墙。这让捐赠者们产生了悲观情绪。",
+          "wordIds": [
+            "v000289",
+            "v000293",
+            "v000294"
+          ],
+          "scene": "A difficult board meeting / 艰难的董事会"
+        },
+        {
+          "id": "list06-scene06-line01",
+          "speaker": "2",
+          "en": "Without funding, the project may be doomed. The board could veto the extra investment, and the chair says a veto is possible.",
+          "zh": "没有资金，项目可能注定失败。董事会可能否决追加投资，主席也说否决是有可能的。",
+          "wordIds": [
+            "v000290",
+            "v000299",
+            "v000300"
+          ],
+          "scene": "A difficult board meeting / 艰难的董事会"
+        },
+        {
+          "id": "list06-scene06-line02",
+          "speaker": "1",
+          "en": "We must not ridicule the engineer's idea or expose him to ridicule over his accent. The plan deserves a fair hearing.",
+          "zh": "我们不能嘲笑工程师的想法，也不能因为他的口音而让他受到嘲笑。这个方案值得公平讨论。",
+          "wordIds": [
+            "v000297",
+            "v000298"
+          ],
+          "scene": "A difficult board meeting / 艰难的董事会"
+        },
+        {
+          "id": "list06-scene06-line03",
+          "speaker": "2",
+          "en": "A sound partnership could extend our sphere of influence, but we should earn that trust rather than demand it.",
+          "zh": "可靠的合作关系可以扩大我们的影响范围，而这份信任应该靠我们的努力赢得。",
+          "wordIds": [
+            "v000296"
+          ],
+          "scene": "A difficult board meeting / 艰难的董事会"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000289",
+          "text": "厄运；毁灭。常用搭配 a sense of doom，对应 厄运将临的感觉。"
+        },
+        {
+          "wordId": "v000293",
+          "text": "外部；外表。常用搭配 building exterior，对应 建筑外部。"
+        },
+        {
+          "wordId": "v000294",
+          "text": "外部的；外面的。常用搭配 exterior wall，对应 外墙。"
+        },
+        {
+          "wordId": "v000290",
+          "text": "使注定失败；使毁灭。常用搭配 be doomed to fail，对应 注定失败。"
+        },
+        {
+          "wordId": "v000299",
+          "text": "否决；否决权。常用搭配 exercise a veto，对应 行使否决权。"
+        },
+        {
+          "wordId": "v000300",
+          "text": "否决。常用搭配 veto a proposal，对应 否决提案。"
+        },
+        {
+          "wordId": "v000297",
+          "text": "嘲笑；奚落。常用搭配 subject to ridicule，对应 受到嘲笑。"
+        },
+        {
+          "wordId": "v000298",
+          "text": "嘲笑；奚落。常用搭配 ridicule someone for，对应 因……嘲笑某人。"
+        },
+        {
+          "wordId": "v000296",
+          "text": "领域；范围。常用搭配 sphere of influence，对应 势力范围；影响范围。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What response do they want for the engineer's proposal?",
+          "options": [
+            "A fair hearing.",
+            "Immediate ridicule.",
+            "A decision based on his accent."
+          ],
+          "answer": 0,
+          "explanation": "他们要求就方案本身公平讨论。"
+        }
+      ]
+    },
+    {
+      "id": "list06-scene07",
+      "title": "Opening the doors / 重新开门",
+      "kind": "社区与庆祝",
+      "image": "images/list06/v000267.webp",
+      "lines": [
+        {
+          "id": "list06-scene07-line00",
+          "speaker": "1",
+          "en": "The final view is gorgeous. I will cherish the memory of everyone helping us through the crisis.",
+          "zh": "最后的景色真漂亮。我会珍惜大家帮助我们渡过危机的回忆。",
+          "wordIds": [
+            "v000257",
+            "v000269"
+          ],
+          "scene": "Opening the doors / 重新开门"
+        },
+        {
+          "id": "list06-scene07-line01",
+          "speaker": "2",
+          "en": "Your success has kept you humble, and I feel humbled by the support we have received.",
+          "zh": "你取得成功后依然谦逊，而大家给予的支持也让我深受感动、心怀谦卑。",
+          "wordIds": [
+            "v000267",
+            "v000268"
+          ],
+          "scene": "Opening the doors / 重新开门"
+        },
+        {
+          "id": "list06-scene07-line02",
+          "speaker": "1",
+          "en": "Then let the audience in. This restored theatre will belong to everyone who worked for it.",
+          "zh": "那就让观众入场吧。这座修复后的剧院属于每一个为它付出的人。",
+          "wordIds": [],
+          "scene": "Opening the doors / 重新开门"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000257",
+          "text": "华丽的；极漂亮的。常用搭配 gorgeous view，对应 绝美景色。"
+        },
+        {
+          "wordId": "v000269",
+          "text": "珍爱；珍惜。常用搭配 cherish a memory，对应 珍惜回忆。"
+        },
+        {
+          "wordId": "v000267",
+          "text": "谦逊的；普通的。常用搭配 humble beginnings，对应 普通的出身。"
+        },
+        {
+          "wordId": "v000268",
+          "text": "使谦逊；使受挫。常用搭配 be humbled by，对应 因……而感到谦卑。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "How do the organisers respond to the successful opening?",
+          "options": [
+            "With gratitude and humility.",
+            "By hiding all the costs.",
+            "By mocking the audience."
+          ],
+          "answer": 0,
+          "explanation": "结尾强调感激与谦逊。"
+        }
+      ]
+    }
+  ],
+  "toeic": [
+    {
+      "id": "v000251-p5",
+      "part": 5,
+      "prompt": "The historical record says that he was sent to ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "gaol",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "历史记录说他曾被送进监狱。",
+      "explanation": "原句中的 gaol 对应 gaol（n.，监狱（英式旧拼写））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000251"
+      ],
+      "testedWordIds": [
+        "v000251"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 gaol 对应 gaol（n.，监狱（英式旧拼写））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000252-p5",
+      "part": 5,
+      "prompt": "In this religious tradition, deception is regarded as a ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "sin",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "在这种宗教传统中，欺骗被视为一种罪。",
+      "explanation": "原句中的 sin 对应 sin（n.，罪；罪恶）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000252"
+      ],
+      "testedWordIds": [
+        "v000252"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 sin 对应 sin（n.，罪；罪恶）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000253-p5",
+      "part": 5,
+      "prompt": "He felt that he had ____ against his own principles.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "annual",
+        "carefully",
+        "sinned"
+      ],
+      "answer": 3,
+      "translation": "他认为自己违背了自己的原则。",
+      "explanation": "原句中的 sinned 对应 sin（v.，犯罪；犯过错）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000253"
+      ],
+      "testedWordIds": [
+        "v000253"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 sinned 对应 sin（v.，犯罪；犯过错）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000254-p5",
+      "part": 5,
+      "prompt": "The belt ____ is made of metal.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "buckle",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "这个皮带扣是金属制的。",
+      "explanation": "原句中的 buckle 对应 buckle（n.，扣环；搭扣）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000254"
+      ],
+      "testedWordIds": [
+        "v000254"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 buckle 对应 buckle（n.，扣环；搭扣）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000255-p5",
+      "part": 5,
+      "prompt": "Part of the bridge ____ under the extreme heat.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "buckled",
+        "appointment",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "桥梁的一部分在高温下发生了变形。",
+      "explanation": "原句中的 buckled 对应 buckle（v.，扣紧；弯曲变形）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000255"
+      ],
+      "testedWordIds": [
+        "v000255"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 buckled 对应 buckle（v.，扣紧；弯曲变形）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000256-p5",
+      "part": 5,
+      "prompt": "The performers appeared on stage in traditional ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "costumes",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "演员们穿着传统服装登台。",
+      "explanation": "原句中的 costumes 对应 costume（n.，服装；戏服）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000256"
+      ],
+      "testedWordIds": [
+        "v000256"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 costumes 对应 costume（n.，服装；戏服）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000257-p5",
+      "part": 5,
+      "prompt": "There is a ____ view from the top of the mountain.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "negotiate",
+        "carefully",
+        "gorgeous"
+      ],
+      "answer": 3,
+      "translation": "从山顶可以看到绝美的景色。",
+      "explanation": "原句中的 gorgeous 对应 gorgeous（adj.，华丽的；极漂亮的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000257"
+      ],
+      "testedWordIds": [
+        "v000257"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 gorgeous 对应 gorgeous（adj.，华丽的；极漂亮的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000258-p5",
+      "part": 5,
+      "prompt": "She wore an elegant evening ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "gown",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "她穿着一件优雅的晚礼服。",
+      "explanation": "原句中的 gown 对应 gown（n.，长袍；礼服）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000258"
+      ],
+      "testedWordIds": [
+        "v000258"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 gown 对应 gown（n.，长袍；礼服）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000259-p5",
+      "part": 5,
+      "prompt": "He bought a new pair of black ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "pants",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "他买了一条新的黑色裤子。",
+      "explanation": "原句中的 pants 对应 pants（n.，裤子（美式）；内裤（英式））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000259"
+      ],
+      "testedWordIds": [
+        "v000259"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 pants 对应 pants（n.，裤子（美式）；内裤（英式））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000260-p5",
+      "part": 5,
+      "prompt": "He wiped the grease off the table with a cleaning ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "rag",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "他用抹布擦掉桌上的油污。",
+      "explanation": "原句中的 rag 对应 rag（n.，破布；抹布）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000260"
+      ],
+      "testedWordIds": [
+        "v000260"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 rag 对应 rag（n.，破布；抹布）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000261-p5",
+      "part": 5,
+      "prompt": "She tied the gift with a red ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "ribbon"
+      ],
+      "answer": 3,
+      "translation": "她用红色丝带把礼物系好。",
+      "explanation": "原句中的 ribbon 对应 ribbon（n.，丝带；缎带）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000261"
+      ],
+      "testedWordIds": [
+        "v000261"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 ribbon 对应 ribbon（n.，丝带；缎带）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000262-p5",
+      "part": 5,
+      "prompt": "This shirt has long ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "sleeves",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "这件衬衫有长袖。",
+      "explanation": "原句中的 sleeves 对应 sleeve（n.，袖子）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000262"
+      ],
+      "testedWordIds": [
+        "v000262"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 sleeves 对应 sleeve（n.，袖子）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000263-p5",
+      "part": 5,
+      "prompt": "This cleaner can remove coffee ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "stains",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "这个清洁剂可以去除咖啡渍。",
+      "explanation": "原句中的 stains 对应 stain（n.，污渍；斑点）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000263"
+      ],
+      "testedWordIds": [
+        "v000263"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 stains 对应 stain（n.，污渍；斑点）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000264-p5",
+      "part": 5,
+      "prompt": "The red wine ____ the tablecloth.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "stained",
+        "appointment",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "红酒把桌布弄脏了。",
+      "explanation": "原句中的 stained 对应 stain（v.，弄脏；染色）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000264"
+      ],
+      "testedWordIds": [
+        "v000264"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 stained 对应 stain（v.，弄脏；染色）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000265-p5",
+      "part": 5,
+      "prompt": "She bought a new pair of ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "stockings"
+      ],
+      "answer": 3,
+      "translation": "她买了一双新的长筒袜。",
+      "explanation": "原句中的 stockings 对应 stocking（n.，长袜；长筒袜）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000265"
+      ],
+      "testedWordIds": [
+        "v000265"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 stockings 对应 stocking（n.，长袜；长筒袜）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000266-p5",
+      "part": 5,
+      "prompt": "He is wearing a blue-and-white ____ shirt.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "striped",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "他穿着一件蓝白条纹衬衫。",
+      "explanation": "原句中的 striped 对应 stripe（n.，条纹；条带）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000266"
+      ],
+      "testedWordIds": [
+        "v000266"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 striped 对应 stripe（n.，条纹；条带）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000267-p5",
+      "part": 5,
+      "prompt": "Despite his success, he has remained ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "humble",
+        "appointment",
+        "negotiate"
+      ],
+      "answer": 1,
+      "translation": "他虽然取得成功，但一直很谦逊。",
+      "explanation": "原句中的 humble 对应 humble（adj.，谦逊的；普通的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000267"
+      ],
+      "testedWordIds": [
+        "v000267"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 humble 对应 humble（adj.，谦逊的；普通的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000268-p5",
+      "part": 5,
+      "prompt": "He was ____ by the support he received.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "humbled",
+        "appointment",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "他被大家的支持深深感动并感到谦卑。",
+      "explanation": "原句中的 humbled 对应 humble（v.，使谦逊；使受挫）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000268"
+      ],
+      "testedWordIds": [
+        "v000268"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 humbled 对应 humble（v.，使谦逊；使受挫）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000269-p5",
+      "part": 5,
+      "prompt": "She ____ the memories of living with her grandparents.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "annual",
+        "carefully",
+        "cherishes"
+      ],
+      "answer": 3,
+      "translation": "她一直珍惜和祖父母一起生活的回忆。",
+      "explanation": "原句中的 cherishes 对应 cherish（v.，珍爱；珍惜）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000269"
+      ],
+      "testedWordIds": [
+        "v000269"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 cherishes 对应 cherish（v.，珍爱；珍惜）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000270-p5",
+      "part": 5,
+      "prompt": "The wall still has a ____ surface.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "carefully",
+        "rough",
+        "appointment"
+      ],
+      "answer": 2,
+      "translation": "墙面的表面仍然很粗糙。",
+      "explanation": "原句中的 rough 对应 rough（adj.，粗糙的；不平的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000270"
+      ],
+      "testedWordIds": [
+        "v000270"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 rough 对应 rough（adj.，粗糙的；不平的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000271-p5",
+      "part": 5,
+      "prompt": "The company went through a ____ time last year.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "rough",
+        "appointment",
+        "negotiate"
+      ],
+      "answer": 1,
+      "translation": "公司去年经历了一段艰难时期。",
+      "explanation": "原句中的 rough 对应 rough（adj.，艰难的；恶劣的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000271"
+      ],
+      "testedWordIds": [
+        "v000271"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 rough 对应 rough（adj.，艰难的；恶劣的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000272-p5",
+      "part": 5,
+      "prompt": "Please give me a ____ estimate of the cost first.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "rough",
+        "appointment",
+        "negotiate",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "请先给我一个大致的成本估算。",
+      "explanation": "原句中的 rough 对应 rough（adj.，粗略的；大致的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000272"
+      ],
+      "testedWordIds": [
+        "v000272"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 rough 对应 rough（adj.，粗略的；大致的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000273-p5",
+      "part": 5,
+      "prompt": "The ____ form of this noun is irregular.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "plural"
+      ],
+      "answer": 3,
+      "translation": "这个名词的复数形式是不规则的。",
+      "explanation": "原句中的 plural 对应 plural（n.，复数形式）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000273"
+      ],
+      "testedWordIds": [
+        "v000273"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 plural 对应 plural（n.，复数形式）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000274-p5",
+      "part": 5,
+      "prompt": "These words are used as ____ nouns in the sentence.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "carefully",
+        "plural",
+        "appointment"
+      ],
+      "answer": 2,
+      "translation": "这些词在句中用作复数名词。",
+      "explanation": "原句中的 plural 对应 plural（adj.，复数的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000274"
+      ],
+      "testedWordIds": [
+        "v000274"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 plural 对应 plural（adj.，复数的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000275-p5",
+      "part": 5,
+      "prompt": "I ____ that this task will take two days.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "reckon",
+        "appointment",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "我估计这个任务需要两天。",
+      "explanation": "原句中的 reckon 对应 reckon（v.，认为；估计）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000275"
+      ],
+      "testedWordIds": [
+        "v000275"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 reckon 对应 reckon（v.，认为；估计）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000276-p5",
+      "part": 5,
+      "prompt": "The engineer is ____ the repair cost.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "reckoning",
+        "appointment",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "工程师正在估算维修成本。",
+      "explanation": "原句中的 reckoning 对应 reckon（v.，计算；估算）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000276"
+      ],
+      "testedWordIds": [
+        "v000276"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 reckoning 对应 reckon（v.，计算；估算）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000277-p5",
+      "part": 5,
+      "prompt": "Police carried out a ____ early in the morning.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "raid"
+      ],
+      "answer": 3,
+      "translation": "警方在清晨进行了一次突击搜查。",
+      "explanation": "原句中的 raid 对应 raid（n.，突袭；搜查）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000277"
+      ],
+      "testedWordIds": [
+        "v000277"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 raid 对应 raid（n.，突袭；搜查）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000278-p5",
+      "part": 5,
+      "prompt": "Police ____ the suspect's hideout.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "raided",
+        "appointment"
+      ],
+      "answer": 2,
+      "translation": "警方突袭了嫌疑人的藏身处。",
+      "explanation": "原句中的 raided 对应 raid（v.，突袭；抢劫）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000278"
+      ],
+      "testedWordIds": [
+        "v000278"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 raided 对应 raid（v.，突袭；抢劫）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000279-p5",
+      "part": 5,
+      "prompt": "He trimmed the ____ in the garden at the weekend.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "hedge",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "他周末修剪了院子里的树篱。",
+      "explanation": "原句中的 hedge 对应 hedge（n.，树篱；篱笆）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000279"
+      ],
+      "testedWordIds": [
+        "v000279"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 hedge 对应 hedge（n.，树篱；篱笆）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000280-p5",
+      "part": 5,
+      "prompt": "The company ____ against currency risk with forward contracts.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "hedged",
+        "appointment",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "公司通过远期合约对冲汇率风险。",
+      "explanation": "原句中的 hedged 对应 hedge（v.，规避风险；对冲）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000280"
+      ],
+      "testedWordIds": [
+        "v000280"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 hedged 对应 hedge（v.，规避风险；对冲）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000281-p5",
+      "part": 5,
+      "prompt": "His ankle became ____ after the injury.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "negotiate",
+        "carefully",
+        "swollen"
+      ],
+      "answer": 3,
+      "translation": "他的脚踝受伤后肿了起来。",
+      "explanation": "原句中的 swollen 对应 swollen（adj.，肿胀的；膨胀的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000281"
+      ],
+      "testedWordIds": [
+        "v000281"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 swollen 对应 swollen（adj.，肿胀的；膨胀的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000282-p5",
+      "part": 5,
+      "prompt": "A warning window suddenly ____ up on the screen.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "popped",
+        "appointment"
+      ],
+      "answer": 2,
+      "translation": "屏幕上突然弹出了一个警告窗口。",
+      "explanation": "原句中的 popped 对应 pop（v.，突然出现；砰地打开）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000282"
+      ],
+      "testedWordIds": [
+        "v000282"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 popped 对应 pop（v.，突然出现；砰地打开）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000283-p5",
+      "part": 5,
+      "prompt": "She really enjoys listening to ____ music.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "pop",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "她非常喜欢听流行音乐。",
+      "explanation": "原句中的 pop 对应 pop（n.，流行音乐）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000283"
+      ],
+      "testedWordIds": [
+        "v000283"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 pop 对应 pop（n.，流行音乐）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000284-p5",
+      "part": 5,
+      "prompt": "The balloon burst with a ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "pop",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "气球砰的一声爆了。",
+      "explanation": "原句中的 pop 对应 pop（n.，砰的一声）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000284"
+      ],
+      "testedWordIds": [
+        "v000284"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 pop 对应 pop（n.，砰的一声）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000285-p5",
+      "part": 5,
+      "prompt": "He ____ on the wet floor.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "annual",
+        "carefully",
+        "slipped"
+      ],
+      "answer": 3,
+      "translation": "他在湿地板上滑倒了。",
+      "explanation": "原句中的 slipped 对应 slip（v.，滑倒；滑落）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000285"
+      ],
+      "testedWordIds": [
+        "v000285"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 slipped 对应 slip（v.，滑倒；滑落）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000286-p5",
+      "part": 5,
+      "prompt": "It was just a ____ of the tongue.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "slip",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "那只是一次无意的口误。",
+      "explanation": "原句中的 slip 对应 slip（n.，小错误；疏忽）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000286"
+      ],
+      "testedWordIds": [
+        "v000286"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 slip 对应 slip（n.，小错误；疏忽）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000287-p5",
+      "part": 5,
+      "prompt": "Employees can view their pay ____ online.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "slips",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "员工可以在线查看工资单。",
+      "explanation": "原句中的 slips 对应 slip（n.，纸条；单据）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000287"
+      ],
+      "testedWordIds": [
+        "v000287"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 slips 对应 slip（n.，纸条；单据）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000288-p5",
+      "part": 5,
+      "prompt": "The old material gradually ____ into small pieces.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "disintegrated",
+        "appointment",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "旧材料逐渐碎裂成小块。",
+      "explanation": "原句中的 disintegrated 对应 disintegrate（v.，碎裂；解体）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000288"
+      ],
+      "testedWordIds": [
+        "v000288"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 disintegrated 对应 disintegrate（v.，碎裂；解体）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000289-p5",
+      "part": 5,
+      "prompt": "The market decline created a sense of ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "doom"
+      ],
+      "answer": 3,
+      "translation": "市场下跌引发了一种悲观情绪。",
+      "explanation": "原句中的 doom 对应 doom（n.，厄运；毁灭）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000289"
+      ],
+      "testedWordIds": [
+        "v000289"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 doom 对应 doom（n.，厄运；毁灭）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000290-p5",
+      "part": 5,
+      "prompt": "A project without enough funding may be ____ to fail.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "doomed",
+        "appointment"
+      ],
+      "answer": 2,
+      "translation": "没有足够资金的项目很可能注定失败。",
+      "explanation": "原句中的 doomed 对应 doom（v.，使注定失败；使毁灭）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000290"
+      ],
+      "testedWordIds": [
+        "v000290"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 doomed 对应 doom（v.，使注定失败；使毁灭）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000291-p5",
+      "part": 5,
+      "prompt": "He did not reply, ____ because he was too busy.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "presumably",
+        "appointment",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "他没有回复，大概是因为太忙了。",
+      "explanation": "原句中的 presumably 对应 presumably（adv.，大概；想必）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000291"
+      ],
+      "testedWordIds": [
+        "v000291"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 presumably 对应 presumably（adv.，大概；想必）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000292-p5",
+      "part": 5,
+      "prompt": "Scientists continue to explore the vast ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "cosmos",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "科学家一直在探索浩瀚的宇宙。",
+      "explanation": "原句中的 cosmos 对应 cosmos（n.，宇宙；有序世界）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000292"
+      ],
+      "testedWordIds": [
+        "v000292"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 cosmos 对应 cosmos（n.，宇宙；有序世界）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000293-p5",
+      "part": 5,
+      "prompt": "The building ____ needs to be repainted.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "exterior"
+      ],
+      "answer": 3,
+      "translation": "建筑外部需要重新涂装。",
+      "explanation": "原句中的 exterior 对应 exterior（n.，外部；外表）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000293"
+      ],
+      "testedWordIds": [
+        "v000293"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 exterior 对应 exterior（n.，外部；外表）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000294-p5",
+      "part": 5,
+      "prompt": "Rainwater damaged part of the ____ wall.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "carefully",
+        "exterior",
+        "appointment"
+      ],
+      "answer": 2,
+      "translation": "雨水损坏了部分外墙。",
+      "explanation": "原句中的 exterior 对应 exterior（adj.，外部的；外面的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000294"
+      ],
+      "testedWordIds": [
+        "v000294"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 exterior 对应 exterior（adj.，外部的；外面的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000295-p5",
+      "part": 5,
+      "prompt": "The model is close to a perfect ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "sphere",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "这个模型接近一个完美球体。",
+      "explanation": "原句中的 sphere 对应 sphere（n.，球体；球形）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000295"
+      ],
+      "testedWordIds": [
+        "v000295"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 sphere 对应 sphere（n.，球体；球形）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000296-p5",
+      "part": 5,
+      "prompt": "The policy expanded the company's ____ of influence.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "sphere",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "这项政策扩大了公司的影响范围。",
+      "explanation": "原句中的 sphere 对应 sphere（n.，领域；范围）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000296"
+      ],
+      "testedWordIds": [
+        "v000296"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 sphere 对应 sphere（n.，领域；范围）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000297-p5",
+      "part": 5,
+      "prompt": "His idea was initially subjected to ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "ridicule"
+      ],
+      "answer": 3,
+      "translation": "他的想法起初受到了嘲笑。",
+      "explanation": "原句中的 ridicule 对应 ridicule（n.，嘲笑；奚落）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000297"
+      ],
+      "testedWordIds": [
+        "v000297"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 ridicule 对应 ridicule（n.，嘲笑；奚落）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000298-p5",
+      "part": 5,
+      "prompt": "You should not ____ people for their accents.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "ridicule",
+        "appointment"
+      ],
+      "answer": 2,
+      "translation": "不应该因为别人的口音而嘲笑他们。",
+      "explanation": "原句中的 ridicule 对应 ridicule（v.，嘲笑；奚落）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000298"
+      ],
+      "testedWordIds": [
+        "v000298"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 ridicule 对应 ridicule（v.，嘲笑；奚落）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000299-p5",
+      "part": 5,
+      "prompt": "The president may exercise a ____ over the bill.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "veto",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "总统可以对该法案行使否决权。",
+      "explanation": "原句中的 veto 对应 veto（n.，否决；否决权）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000299"
+      ],
+      "testedWordIds": [
+        "v000299"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 veto 对应 veto（n.，否决；否决权）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000300-p5",
+      "part": 5,
+      "prompt": "The board ____ the investment proposal.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "vetoed",
+        "appointment",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "董事会否决了这个投资计划。",
+      "explanation": "原句中的 vetoed 对应 veto（v.，否决）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000300"
+      ],
+      "testedWordIds": [
+        "v000300"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 vetoed 对应 veto（v.，否决）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "list06-p1",
+      "part": 1,
+      "prompt": "Which statement best describes the photograph?",
+      "transcript": [
+        {
+          "id": "list06-photo-audio-0",
+          "speaker": "1",
+          "en": "A. A woman is tying a ribbon around a gift.",
+          "zh": "",
+          "wordIds": [
+            "v000261"
+          ]
+        },
+        {
+          "id": "list06-photo-audio-1",
+          "speaker": "1",
+          "en": "B. A crowd is in a courtroom.",
+          "zh": "",
+          "wordIds": []
+        },
+        {
+          "id": "list06-photo-audio-2",
+          "speaker": "1",
+          "en": "C. The woman is driving.",
+          "zh": "",
+          "wordIds": []
+        },
+        {
+          "id": "list06-photo-audio-3",
+          "speaker": "1",
+          "en": "D. A man is carrying a ladder.",
+          "zh": "",
+          "wordIds": []
+        }
+      ],
+      "passage": "",
+      "options": [
+        "A woman is tying a ribbon around a gift.",
+        "A crowd is in a courtroom.",
+        "The woman is driving.",
+        "A man is carrying a ladder."
+      ],
+      "answer": 0,
+      "translation": "选择最符合照片的陈述。",
+      "explanation": "照片中的活动与 ribbon（丝带；缎带）相符。其他选项描述了画面中没有的主要活动。",
+      "wordIds": [
+        "v000261"
+      ],
+      "testedWordIds": [
+        "v000261"
+      ],
+      "difficulty": "B1",
+      "application": "照片中的活动与 ribbon（丝带；缎带）相符。其他选项描述了画面中没有的主要活动。",
+      "reviewed": true,
+      "image": "images/list06/v000261.webp"
+    },
+    {
+      "id": "list06-p2",
+      "part": 2,
+      "prompt": "Choose the best response to the spoken question.",
+      "transcript": [
+        {
+          "id": "list06-response-question",
+          "speaker": "1",
+          "en": "Which ribbon should I use for the gift?",
+          "zh": "礼物应该用哪条丝带？",
+          "wordIds": [
+            "v000261"
+          ]
+        },
+        {
+          "id": "list06-response-0",
+          "speaker": "2",
+          "en": "A. The red one on the counter.",
+          "zh": "",
+          "wordIds": []
+        },
+        {
+          "id": "list06-response-1",
+          "speaker": "2",
+          "en": "B. The board meets tomorrow.",
+          "zh": "",
+          "wordIds": []
+        },
+        {
+          "id": "list06-response-2",
+          "speaker": "2",
+          "en": "C. The wall needs sanding.",
+          "zh": "",
+          "wordIds": []
+        }
+      ],
+      "passage": "",
+      "options": [
+        "The red one on the counter.",
+        "The board meets tomorrow.",
+        "The wall needs sanding."
+      ],
+      "answer": 0,
+      "translation": "礼物应该用哪条丝带？",
+      "explanation": "ribbon 指丝带，选择具体一条才能回答 which。",
+      "wordIds": [
+        "v000261"
+      ],
+      "testedWordIds": [
+        "v000261"
+      ],
+      "difficulty": "B1",
+      "application": "ribbon 指丝带，选择具体一条才能回答 which。",
+      "reviewed": true
+    },
+    {
+      "id": "list06-p3",
+      "part": 3,
+      "prompt": "Why consider a forward contract?",
+      "transcript": [
+        {
+          "id": "list06-scene03-line00",
+          "speaker": "1",
+          "en": "I reckon the work will take two days. That rough wall still needs sanding, and the company has had a rough year.",
+          "zh": "我估计工程需要两天。那面粗糙的墙还需要打磨，公司过去一年也过得很艰难。",
+          "wordIds": [
+            "v000270",
+            "v000271",
+            "v000275"
+          ],
+          "scene": "A careful estimate / 谨慎估算"
+        },
+        {
+          "id": "list06-scene03-line01",
+          "speaker": "2",
+          "en": "The budget is already tight. We can hedge against currency changes with a forward contract for the imported lights.",
+          "zh": "预算已经很紧。我们可以为进口灯具签远期合约，来对冲汇率变化。",
+          "wordIds": [
+            "v000280"
+          ],
+          "scene": "A careful estimate / 谨慎估算"
+        },
+        {
+          "id": "list06-scene03-line02",
+          "speaker": "1",
+          "en": "Good. I will ask the gardener to trim the hedge so the delivery team can reach the entrance.",
+          "zh": "好。我会请园丁修剪树篱，方便配送团队到达入口。",
+          "wordIds": [
+            "v000279"
+          ],
+          "scene": "A careful estimate / 谨慎估算"
+        }
+      ],
+      "passage": "",
+      "options": [
+        "To hedge against currency risk.",
+        "To water the hedge.",
+        "To replace the theatre script.",
+        "None of these arrangements is mentioned."
+      ],
+      "answer": 0,
+      "translation": "我估计工程需要两天。那面粗糙的墙还需要打磨，公司过去一年也过得很艰难。 预算已经很紧。我们可以为进口灯具签远期合约，来对冲汇率变化。 好。我会请园丁修剪树篱，方便配送团队到达入口。",
+      "explanation": "远期合约用于对冲进口灯具带来的汇率风险。",
+      "wordIds": [
+        "v000270",
+        "v000271",
+        "v000275",
+        "v000280",
+        "v000279"
+      ],
+      "testedWordIds": [],
+      "difficulty": "B1",
+      "application": "远期合约用于对冲进口灯具带来的汇率风险。",
+      "reviewed": true
+    },
+    {
+      "id": "list06-p4",
+      "part": 4,
+      "prompt": "Why will the team use a forward contract?",
+      "transcript": [
+        {
+          "id": "list06-announcement",
+          "speaker": "1",
+          "en": "Finance update. The lighting supplier will invoice us in foreign currency. We plan to hedge against exchange-rate changes using a forward contract. The delivery date remains unchanged.",
+          "zh": "财务更新。灯具供应商将以外币开票。我们计划通过远期合约对冲汇率变化，交货日期不变。",
+          "wordIds": [
+            "v000280"
+          ]
+        }
+      ],
+      "passage": "",
+      "options": [
+        "To hedge against currency risk.",
+        "To replace the supplier's lamps.",
+        "To cancel the opening.",
+        "To trim the garden hedge."
+      ],
+      "answer": 0,
+      "translation": "财务更新。灯具供应商将以外币开票。我们计划通过远期合约对冲汇率变化，交货日期不变。",
+      "explanation": "根据通知中的明确说明选择，注意所给词汇在实际安排中的含义。",
+      "wordIds": [
+        "v000280"
+      ],
+      "testedWordIds": [
+        "v000280"
+      ],
+      "difficulty": "B1",
+      "application": "根据通知中的明确说明选择，注意所给词汇在实际安排中的含义。",
+      "reviewed": true
+    },
+    {
+      "id": "list06-p6",
+      "part": 6,
+      "prompt": "Choose the word that completes this meeting record.",
+      "transcript": [],
+      "passage": "Internal meeting record\nNina: I reckon the work will take two days. That ____ wall still needs sanding, and the company has had a rough year.\nOwen: The budget is already tight. We can hedge against currency changes with a forward contract for the imported lights.\nNina: Good. I will ask the gardener to trim the hedge so the delivery team can reach the entrance.",
+      "options": [
+        "rough",
+        "appointment",
+        "negotiate",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "我估计工程需要两天。那面粗糙的墙还需要打磨，公司过去一年也过得很艰难。 预算已经很紧。我们可以为进口灯具签远期合约，来对冲汇率变化。 好。我会请园丁修剪树篱，方便配送团队到达入口。",
+      "explanation": "此处需要 rough，结合上下文理解 粗糙的；不平的。",
+      "wordIds": [
+        "v000270",
+        "v000271",
+        "v000275",
+        "v000280",
+        "v000279"
+      ],
+      "testedWordIds": [
+        "v000270"
+      ],
+      "difficulty": "B1",
+      "application": "此处需要 rough，结合上下文理解 粗糙的；不平的。",
+      "reviewed": true
+    },
+    {
+      "id": "list06-p7",
+      "part": 7,
+      "prompt": "How do the organisers respond to the successful opening?",
+      "transcript": [],
+      "passage": "Team chat\nNina: The final view is gorgeous. I will cherish the memory of everyone helping us through the crisis.\nOwen: Your success has kept you humble, and I feel humbled by the support we have received.\nNina: Then let the audience in. This restored theatre will belong to everyone who worked for it.",
+      "options": [
+        "With gratitude and humility.",
+        "By hiding all the costs.",
+        "By mocking the audience.",
+        "The message gives no relevant information."
+      ],
+      "answer": 0,
+      "translation": "最后的景色真漂亮。我会珍惜大家帮助我们渡过危机的回忆。 你取得成功后依然谦逊，而大家给予的支持也让我深受感动、心怀谦卑。 那就让观众入场吧。这座修复后的剧院属于每一个为它付出的人。",
+      "explanation": "结尾强调感激与谦逊。",
+      "wordIds": [
+        "v000257",
+        "v000269",
+        "v000267",
+        "v000268"
+      ],
+      "testedWordIds": [],
+      "difficulty": "B1",
+      "application": "结尾强调感激与谦逊。",
+      "reviewed": true
+    }
+  ],
+  "notes": [
+    "对话、场景及理解题为本项目原创内容，配图复用现有词汇图片。",
+    "自动 Part 5 补句题使用原始例句和实际词形，已做结构与覆盖校验，仍需教学编辑校审。",
+    "已核查词源 0/50，其余提供例句联想并明确显示待校审。",
+    "覆盖以稳定 wordId 关联，词形计数只检查英语正文，TOEIC 实际考查单独统计 testedWordIds。"
+  ]
+}

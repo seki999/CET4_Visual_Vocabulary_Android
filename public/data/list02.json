@@ -1,0 +1,1807 @@
+{
+  "id": "list02",
+  "title": "List 02",
+  "description": "CET-4 Vocabulary",
+  "items": [
+    {
+      "word": "worthwhile",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ˌwɜːθˈwaɪl/",
+        "us": "/ˌwɜːrθˈwaɪl/"
+      },
+      "meaning": "值得的；有价值的",
+      "collocation": {
+        "en": "worthwhile investment",
+        "zh": "值得的投资"
+      },
+      "example": {
+        "en": "Learning English is a worthwhile long-term investment.",
+        "zh": "学习英语是一项值得的长期投资。"
+      },
+      "id": "v000051",
+      "images": [
+        {
+          "id": "generated-v000051",
+          "src": "images/list02/v000051.webp",
+          "alt": "worthwhile: worthwhile investment",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "f0776bf03df8a9032a82a9bb932dbce1c8f68518b7343667490a7b2b76f42b3e"
+    },
+    {
+      "word": "mill",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/mɪl/",
+        "us": "/mɪl/"
+      },
+      "meaning": "磨坊；工厂",
+      "collocation": {
+        "en": "steel mill",
+        "zh": "钢铁厂"
+      },
+      "example": {
+        "en": "The city used to have many steel mills.",
+        "zh": "这座城市过去有很多钢铁厂。"
+      },
+      "id": "v000052",
+      "images": [
+        {
+          "id": "generated-v000052",
+          "src": "images/list02/v000052.webp",
+          "alt": "mill: steel mill",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "2e453645cdea524c1ee0f42b158a4c19654162eafada9f1e205b2142a40b41b7"
+    },
+    {
+      "word": "mill",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/mɪl/",
+        "us": "/mɪl/"
+      },
+      "meaning": "碾磨；磨碎",
+      "collocation": {
+        "en": "mill grain",
+        "zh": "磨谷物"
+      },
+      "example": {
+        "en": "People used watermills to mill grain.",
+        "zh": "过去人们用水磨来磨谷物。"
+      },
+      "id": "v000053",
+      "images": [
+        {
+          "id": "generated-v000053",
+          "src": "images/list02/v000053.webp",
+          "alt": "mill: mill grain",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "c57424bd5f3e2a58fab2d29b472e16f0ba6da05619d8411e083db06b8e33b888"
+    },
+    {
+      "word": "brake",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/breɪk/",
+        "us": "/breɪk/"
+      },
+      "meaning": "刹车；制动器",
+      "collocation": {
+        "en": "apply the brakes",
+        "zh": "踩刹车"
+      },
+      "example": {
+        "en": "The driver suddenly applied the brakes.",
+        "zh": "司机突然踩下刹车。"
+      },
+      "id": "v000054",
+      "images": [
+        {
+          "id": "generated-v000054",
+          "src": "images/list02/v000054.webp",
+          "alt": "brake: apply the brakes",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "539d5e69c647f565e8659d766bb488fdf3f9aff997cb50f875377bb088a5a7f7"
+    },
+    {
+      "word": "brake",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/breɪk/",
+        "us": "/breɪk/"
+      },
+      "meaning": "刹车；制动",
+      "collocation": {
+        "en": "brake sharply",
+        "zh": "急刹车"
+      },
+      "example": {
+        "en": "He braked sharply to avoid the pedestrian.",
+        "zh": "为了避开行人，他猛地刹车。"
+      },
+      "id": "v000055",
+      "images": [
+        {
+          "id": "generated-v000055",
+          "src": "images/list02/v000055.webp",
+          "alt": "brake: brake sharply",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "6907d09d4a3bf974062089596cf426874019911aee29e075556c012a636b18d1"
+    },
+    {
+      "word": "deck",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/dek/",
+        "us": "/dek/"
+      },
+      "meaning": "甲板",
+      "collocation": {
+        "en": "upper deck",
+        "zh": "上层甲板"
+      },
+      "example": {
+        "en": "The passengers stood on the upper deck to enjoy the sea view.",
+        "zh": "乘客们站在上层甲板看海景。"
+      },
+      "id": "v000056",
+      "images": [
+        {
+          "id": "generated-v000056",
+          "src": "images/list02/v000056.webp",
+          "alt": "deck: upper deck",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "372a19d3dc219e617bbb84dd486b1e5cffacb43525b59dcd6195b9eea04eca1c"
+    },
+    {
+      "word": "deck",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/dek/",
+        "us": "/dek/"
+      },
+      "meaning": "装饰",
+      "collocation": {
+        "en": "deck out",
+        "zh": "装饰；打扮"
+      },
+      "example": {
+        "en": "The hall was decked out beautifully for the festival.",
+        "zh": "大厅为节日装饰得十分漂亮。"
+      },
+      "id": "v000057",
+      "images": [
+        {
+          "id": "generated-v000057",
+          "src": "images/list02/v000057.webp",
+          "alt": "deck: deck out",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "866ff0e1f01695bd2b6095071f16e4d9a8b9bfb990d1a2f94dc41508fec44ada"
+    },
+    {
+      "word": "hatch",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/hætʃ/",
+        "us": "/hætʃ/"
+      },
+      "meaning": "舱口；小门",
+      "collocation": {
+        "en": "open the hatch",
+        "zh": "打开舱口"
+      },
+      "example": {
+        "en": "The crew opened the hatch to inspect the cargo hold.",
+        "zh": "船员打开舱口检查货舱。"
+      },
+      "id": "v000058",
+      "images": [
+        {
+          "id": "generated-v000058",
+          "src": "images/list02/v000058.webp",
+          "alt": "hatch: open the hatch",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "0b600e172c8ee59b66e775ff696e691eeeb50daab4bd1318785f022f586a62ae"
+    },
+    {
+      "word": "hatch",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/hætʃ/",
+        "us": "/hætʃ/"
+      },
+      "meaning": "孵化",
+      "collocation": {
+        "en": "eggs hatch",
+        "zh": "蛋孵化"
+      },
+      "example": {
+        "en": "The eggs will hatch in about two weeks.",
+        "zh": "这些蛋将在大约两周后孵化。"
+      },
+      "id": "v000059",
+      "images": [
+        {
+          "id": "generated-v000059",
+          "src": "images/list02/v000059.webp",
+          "alt": "hatch: eggs hatch",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "cfa5d7e21ef6237e4af5c7c3a1088b5274dd2df67a5a8789f09cc0c74355112c"
+    },
+    {
+      "word": "hatch",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/hætʃ/",
+        "us": "/hætʃ/"
+      },
+      "meaning": "策划；密谋",
+      "collocation": {
+        "en": "hatch a plan",
+        "zh": "策划计划"
+      },
+      "example": {
+        "en": "They secretly hatched a new business plan.",
+        "zh": "他们秘密策划了一个新的商业计划。"
+      },
+      "id": "v000060",
+      "images": [
+        {
+          "id": "generated-v000060",
+          "src": "images/list02/v000060.webp",
+          "alt": "hatch: hatch a plan",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "98e5e2dc6c72b6952c6fdaa4194ce9aba1603d2892d03810180dfa9a651b994a"
+    },
+    {
+      "word": "saddle",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈsædl/",
+        "us": "/ˈsædl/"
+      },
+      "meaning": "马鞍；车座",
+      "collocation": {
+        "en": "bicycle saddle",
+        "zh": "自行车座"
+      },
+      "example": {
+        "en": "The bicycle saddle needs to be raised slightly.",
+        "zh": "这个自行车座需要调高一点。"
+      },
+      "id": "v000061",
+      "images": [
+        {
+          "id": "generated-v000061",
+          "src": "images/list02/v000061.webp",
+          "alt": "saddle: bicycle saddle",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "d7ed760830b86a8d9109498a07024795e5c9f27f00d674649f0f69192234551f"
+    },
+    {
+      "word": "saddle",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ˈsædl/",
+        "us": "/ˈsædl/"
+      },
+      "meaning": "使承担（责任、债务）",
+      "collocation": {
+        "en": "saddle someone with",
+        "zh": "使某人背负……"
+      },
+      "example": {
+        "en": "The company should not saddle young employees with too much responsibility.",
+        "zh": "公司不应该让年轻员工背负过多责任。"
+      },
+      "id": "v000062",
+      "images": [
+        {
+          "id": "generated-v000062",
+          "src": "images/list02/v000062.webp",
+          "alt": "saddle: saddle someone with",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "2a78a0b92a099557dad725646209413dfea3737f586f00dd07af856e44b412fe"
+    },
+    {
+      "word": "trunk",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/trʌŋk/",
+        "us": "/trʌŋk/"
+      },
+      "meaning": "树干",
+      "collocation": {
+        "en": "tree trunk",
+        "zh": "树干"
+      },
+      "example": {
+        "en": "The trunk of the old tree is very thick.",
+        "zh": "这棵老树的树干非常粗。"
+      },
+      "id": "v000063",
+      "images": [
+        {
+          "id": "generated-v000063",
+          "src": "images/list02/v000063.webp",
+          "alt": "trunk: tree trunk",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "b9dafe6e239237dda955a8f7c2c6ac877036d6085a9916f2ebab93479be9f59f"
+    },
+    {
+      "word": "trunk",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/trʌŋk/",
+        "us": "/trʌŋk/"
+      },
+      "meaning": "汽车后备箱（美）",
+      "collocation": {
+        "en": "car trunk",
+        "zh": "汽车后备箱"
+      },
+      "example": {
+        "en": "Please put the luggage in the car trunk.",
+        "zh": "请把行李放进后备箱。"
+      },
+      "id": "v000064",
+      "images": [
+        {
+          "id": "generated-v000064",
+          "src": "images/list02/v000064.webp",
+          "alt": "trunk: car trunk",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "2931a4871f277b808a99b7e2b02a83ac3b4adf88eb88e82d0affed13fabaddb8"
+    },
+    {
+      "word": "trunk",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/trʌŋk/",
+        "us": "/trʌŋk/"
+      },
+      "meaning": "象鼻",
+      "collocation": {
+        "en": "elephant's trunk",
+        "zh": "象鼻"
+      },
+      "example": {
+        "en": "The elephant picked up the food with its trunk.",
+        "zh": "大象用鼻子卷起了食物。"
+      },
+      "id": "v000065",
+      "images": [
+        {
+          "id": "generated-v000065",
+          "src": "images/list02/v000065.webp",
+          "alt": "trunk: elephant's trunk",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "463ea9bbaca5dcee18acb374a97e5ad3bc0ce9c515c692f55a5bb692f539e241"
+    },
+    {
+      "word": "tyre",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈtaɪə(r)/",
+        "us": "/ˈtaɪər/"
+      },
+      "meaning": "轮胎（英式拼写）",
+      "collocation": {
+        "en": "flat tyre",
+        "zh": "爆胎；瘪胎"
+      },
+      "example": {
+        "en": "We got a flat tyre on the expressway.",
+        "zh": "我们在高速公路上遇到了爆胎。"
+      },
+      "id": "v000066",
+      "images": [
+        {
+          "id": "generated-v000066",
+          "src": "images/list02/v000066.webp",
+          "alt": "tyre: flat tyre",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "e50f2fe513eb2cceceb9eda9be5decf147c5e868a89975522a059053add093b8"
+    },
+    {
+      "word": "cope",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/kəʊp/",
+        "us": "/koʊp/"
+      },
+      "meaning": "应付；处理",
+      "collocation": {
+        "en": "cope with",
+        "zh": "应付……"
+      },
+      "example": {
+        "en": "The team must learn to cope with unexpected problems.",
+        "zh": "团队必须学会应对突发问题。"
+      },
+      "id": "v000067",
+      "images": [
+        {
+          "id": "generated-v000067",
+          "src": "images/list02/v000067.webp",
+          "alt": "cope: cope with",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "80c4765e3b1c70059cf11f4bd561f2db68db3e359fa131f099c72be9721741d8"
+    },
+    {
+      "word": "beam",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/biːm/",
+        "us": "/biːm/"
+      },
+      "meaning": "梁；横梁",
+      "collocation": {
+        "en": "steel beam",
+        "zh": "钢梁"
+      },
+      "example": {
+        "en": "The bridge is supported by large steel beams.",
+        "zh": "这座桥由大型钢梁支撑。"
+      },
+      "id": "v000068",
+      "images": [
+        {
+          "id": "generated-v000068",
+          "src": "images/list02/v000068.webp",
+          "alt": "beam: steel beam",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "7faf0800ebeced2bb19fc6d13f88692695f37baff29e9c70ffa7fe6d004f6e32"
+    },
+    {
+      "word": "beam",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/biːm/",
+        "us": "/biːm/"
+      },
+      "meaning": "光束",
+      "collocation": {
+        "en": "beam of light",
+        "zh": "一束光"
+      },
+      "example": {
+        "en": "A beam of light entered the room through the window.",
+        "zh": "一束光从窗户照进房间。"
+      },
+      "id": "v000069",
+      "images": [
+        {
+          "id": "generated-v000069",
+          "src": "images/list02/v000069.webp",
+          "alt": "beam: beam of light",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "0b92b09ef7ef7c3bc8b701a9d649a732bfbba1a77188d1c9fbfc36ee2650dd0e"
+    },
+    {
+      "word": "beam",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/biːm/",
+        "us": "/biːm/"
+      },
+      "meaning": "喜笑颜开；传送",
+      "collocation": {
+        "en": "beam with pride",
+        "zh": "自豪地笑容满面"
+      },
+      "example": {
+        "en": "He beamed with pride after hearing the good news.",
+        "zh": "听到这个好消息后，他高兴得满脸笑容。"
+      },
+      "id": "v000070",
+      "images": [
+        {
+          "id": "generated-v000070",
+          "src": "images/list02/v000070.webp",
+          "alt": "beam: beam with pride",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "b4f651b5be48205d5c29a76ab949ffc8bf3c6625f958093b702aad733c75c3bf"
+    },
+    {
+      "word": "grin",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ɡrɪn/",
+        "us": "/ɡrɪn/"
+      },
+      "meaning": "咧嘴笑",
+      "collocation": {
+        "en": "grin broadly",
+        "zh": "咧嘴大笑"
+      },
+      "example": {
+        "en": "He grinned broadly after hearing the good news.",
+        "zh": "听到好消息后，他咧嘴笑了。"
+      },
+      "id": "v000071",
+      "images": [
+        {
+          "id": "generated-v000071",
+          "src": "images/list02/v000071.webp",
+          "alt": "grin: grin broadly",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "f5a59134844e3f58ee3060c13ac38648da9c4323bd8073c55473ca10e322e611"
+    },
+    {
+      "word": "grin",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ɡrɪn/",
+        "us": "/ɡrɪn/"
+      },
+      "meaning": "咧嘴笑；露齿笑",
+      "collocation": {
+        "en": "with a grin",
+        "zh": "咧嘴笑着"
+      },
+      "example": {
+        "en": "She waved to everyone with a grin.",
+        "zh": "她咧嘴笑着向大家挥手。"
+      },
+      "id": "v000072",
+      "images": [
+        {
+          "id": "generated-v000072",
+          "src": "images/list02/v000072.webp",
+          "alt": "grin: with a grin",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "d96b937dd358e88b30513e0fab58e760fee83dfb738251fe37ff889facb13c53"
+    },
+    {
+      "word": "madden",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ˈmædn/",
+        "us": "/ˈmædn/"
+      },
+      "meaning": "使非常生气；使发狂",
+      "collocation": {
+        "en": "madden someone",
+        "zh": "使某人恼火"
+      },
+      "example": {
+        "en": "The constant noise is maddening me.",
+        "zh": "不断的噪音快把我逼疯了。"
+      },
+      "id": "v000073",
+      "images": [
+        {
+          "id": "generated-v000073",
+          "src": "images/list02/v000073.webp",
+          "alt": "madden: madden someone",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "2f3d7a1fcda3954bf15579e4bf15e87fbb540ff0a17da724deabfab0fbd48169"
+    },
+    {
+      "word": "weep",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/wiːp/",
+        "us": "/wiːp/"
+      },
+      "meaning": "哭泣；流泪",
+      "collocation": {
+        "en": "weep for",
+        "zh": "为……哭泣"
+      },
+      "example": {
+        "en": "She began to weep after hearing the news.",
+        "zh": "她听到这个消息后哭了起来。"
+      },
+      "id": "v000074",
+      "images": [
+        {
+          "id": "generated-v000074",
+          "src": "images/list02/v000074.webp",
+          "alt": "weep: weep for",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "8b5c2f07392a298926ad1351df7b748abb6d2f96e7f93789641eaba676f0b0bc"
+    },
+    {
+      "word": "yell",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/jel/",
+        "us": "/jel/"
+      },
+      "meaning": "大喊；吼叫",
+      "collocation": {
+        "en": "yell at",
+        "zh": "冲……大喊"
+      },
+      "example": {
+        "en": "Do not yell at the children.",
+        "zh": "不要对孩子大喊大叫。"
+      },
+      "id": "v000075",
+      "images": [
+        {
+          "id": "generated-v000075",
+          "src": "images/list02/v000075.webp",
+          "alt": "yell: yell at",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "fd36b1eb32d4b1d5b8ebd2f3dc2ec9e538e162d98c81188314a0abe115576129"
+    },
+    {
+      "word": "yell",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/jel/",
+        "us": "/jel/"
+      },
+      "meaning": "喊叫声",
+      "collocation": {
+        "en": "give a yell",
+        "zh": "大喊一声"
+      },
+      "example": {
+        "en": "He suddenly gave a yell.",
+        "zh": "他突然发出一声喊叫。"
+      },
+      "id": "v000076",
+      "images": [
+        {
+          "id": "generated-v000076",
+          "src": "images/list02/v000076.webp",
+          "alt": "yell: give a yell",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "97868e4b6b1236626ea9509710ea23e34d9b921dab2559f536ac93b1cd9f7cee"
+    },
+    {
+      "word": "frown",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/fraʊn/",
+        "us": "/fraʊn/"
+      },
+      "meaning": "皱眉",
+      "collocation": {
+        "en": "frown at",
+        "zh": "对……皱眉"
+      },
+      "example": {
+        "en": "She frowned at the mistake.",
+        "zh": "她看到错误后皱起了眉头。"
+      },
+      "id": "v000077",
+      "images": [
+        {
+          "id": "generated-v000077",
+          "src": "images/list02/v000077.webp",
+          "alt": "frown: frown at",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "2b33c7f1ecb75a3bfeace77def77b5a5fab16ce02d8dfe8f5040b01031e84033"
+    },
+    {
+      "word": "frown",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/fraʊn/",
+        "us": "/fraʊn/"
+      },
+      "meaning": "皱眉的表情",
+      "collocation": {
+        "en": "with a frown",
+        "zh": "皱着眉"
+      },
+      "example": {
+        "en": "He looked at the report with a frown.",
+        "zh": "他皱着眉看着报告。"
+      },
+      "id": "v000078",
+      "images": [
+        {
+          "id": "generated-v000078",
+          "src": "images/list02/v000078.webp",
+          "alt": "frown: with a frown",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "4629b1d753fa5a9e5670e0bbcc7aa77c62f5fd0632c2104608b436fc46ee3790"
+    },
+    {
+      "word": "hatred",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈheɪtrɪd/",
+        "us": "/ˈheɪtrɪd/"
+      },
+      "meaning": "仇恨；憎恶",
+      "collocation": {
+        "en": "hatred of",
+        "zh": "对……的仇恨"
+      },
+      "example": {
+        "en": "The conflict deepened the hatred between the two sides.",
+        "zh": "这场冲突加深了双方的仇恨。"
+      },
+      "id": "v000079",
+      "images": [
+        {
+          "id": "generated-v000079",
+          "src": "images/list02/v000079.webp",
+          "alt": "hatred: hatred of",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "3e4ad08adc8dbcbbbc7d9bfa2e12e15d20169a1e905afe627df56680b2cc5b05"
+    },
+    {
+      "word": "spite",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/spaɪt/",
+        "us": "/spaɪt/"
+      },
+      "meaning": "恶意；怨恨",
+      "collocation": {
+        "en": "in spite of",
+        "zh": "尽管；不管"
+      },
+      "example": {
+        "en": "In spite of the rain, we left as planned.",
+        "zh": "尽管下雨，我们还是按计划出发了。"
+      },
+      "id": "v000080",
+      "images": [
+        {
+          "id": "generated-v000080",
+          "src": "images/list02/v000080.webp",
+          "alt": "spite: In spite of the rain, we left as planned.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "32d1756b6c78b501b54e6a9ad1724d105e887b68b71a8978400353ec9c9137f4"
+    },
+    {
+      "word": "spite",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/spaɪt/",
+        "us": "/spaɪt/"
+      },
+      "meaning": "故意刁难；使恼怒",
+      "collocation": {
+        "en": "spite someone",
+        "zh": "故意刁难某人"
+      },
+      "example": {
+        "en": "He did it simply to spite the other person.",
+        "zh": "他这样做只是为了故意气对方。"
+      },
+      "id": "v000081",
+      "images": [
+        {
+          "id": "generated-v000081",
+          "src": "images/list02/v000081.webp",
+          "alt": "spite: He did it simply to spite the other person.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "332212a64d52abdd06003b1badfb6eaa6d379e64033d51a158388772a22e3df6"
+    },
+    {
+      "word": "clap",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/klæp/",
+        "us": "/klæp/"
+      },
+      "meaning": "鼓掌；拍手",
+      "collocation": {
+        "en": "clap one's hands",
+        "zh": "拍手"
+      },
+      "example": {
+        "en": "The audience clapped enthusiastically after the performance.",
+        "zh": "演出结束后观众热烈鼓掌。"
+      },
+      "id": "v000082",
+      "images": [
+        {
+          "id": "generated-v000082",
+          "src": "images/list02/v000082.webp",
+          "alt": "clap: The audience clapped enthusiastically after the performance.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "63c03d211a02260c2df77b00e4c9ea77a29c525ab68c4e58ed8b7f3f7f290d80"
+    },
+    {
+      "word": "clap",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/klæp/",
+        "us": "/klæp/"
+      },
+      "meaning": "拍手声；掌声",
+      "collocation": {
+        "en": "a round of applause",
+        "zh": "一阵掌声"
+      },
+      "example": {
+        "en": "The speech ended with a round of applause.",
+        "zh": "演讲结束时全场响起一阵掌声。"
+      },
+      "id": "v000083",
+      "images": [
+        {
+          "id": "generated-v000083",
+          "src": "images/list02/v000083.webp",
+          "alt": "clap: The speech ended with a round of applause.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "901794fd403885a68a8a306bbf2632e3c7b3e2f7e3fa2950ee6b9ba1f8a34db4"
+    },
+    {
+      "word": "clown",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/klaʊn/",
+        "us": "/klaʊn/"
+      },
+      "meaning": "小丑；滑稽的人",
+      "collocation": {
+        "en": "circus clown",
+        "zh": "马戏团小丑"
+      },
+      "example": {
+        "en": "The circus clown made the children laugh.",
+        "zh": "孩子们被马戏团小丑逗得哈哈大笑。"
+      },
+      "id": "v000084",
+      "images": [
+        {
+          "id": "generated-v000084",
+          "src": "images/list02/v000084.webp",
+          "alt": "clown: The circus clown made the children laugh.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "9c1efddf83844b4c7e3026271a72a83339802c81f50b021ddc7aba0dd945de50"
+    },
+    {
+      "word": "principal",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈprɪnsəpl/",
+        "us": "/ˈprɪnsəpl/"
+      },
+      "meaning": "校长；负责人",
+      "collocation": {
+        "en": "school principal",
+        "zh": "学校校长"
+      },
+      "example": {
+        "en": "The school principal gave a speech at the graduation ceremony.",
+        "zh": "校长在毕业典礼上发表了讲话。"
+      },
+      "id": "v000085",
+      "images": [
+        {
+          "id": "generated-v000085",
+          "src": "images/list02/v000085.webp",
+          "alt": "principal: The school principal gave a speech at the graduation ceremony.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "86e0685b040fa9cb1fb33e0e49169c94a8d9e2bb90979ab80a590d13bcb16f19"
+    },
+    {
+      "word": "principal",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ˈprɪnsəpl/",
+        "us": "/ˈprɪnsəpl/"
+      },
+      "meaning": "主要的；最重要的",
+      "collocation": {
+        "en": "principal reason",
+        "zh": "主要原因"
+      },
+      "example": {
+        "en": "Rising costs were the principal reason for the project delay.",
+        "zh": "成本上升是项目延期的主要原因。"
+      },
+      "id": "v000086",
+      "images": [
+        {
+          "id": "generated-v000086",
+          "src": "images/list02/v000086.webp",
+          "alt": "principal: Rising costs were the principal reason for the project delay.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "6280aec94351da6189e0b97345abf2874cb4f1cb3cdc4f4b549fe7c861b74955"
+    },
+    {
+      "word": "pace",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/peɪs/",
+        "us": "/peɪs/"
+      },
+      "meaning": "步速；速度；节奏",
+      "collocation": {
+        "en": "at a steady pace",
+        "zh": "以稳定的速度"
+      },
+      "example": {
+        "en": "The team is moving the project forward at a steady pace.",
+        "zh": "团队正以稳定的速度推进项目。"
+      },
+      "id": "v000087",
+      "images": [
+        {
+          "id": "generated-v000087",
+          "src": "images/list02/v000087.webp",
+          "alt": "pace: The team is moving the project forward at a steady pace.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "915b3a6bff76caffd74d35cd5d17f0070baa72825c75f52c835be6d8f03c7ae9"
+    },
+    {
+      "word": "pace",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/peɪs/",
+        "us": "/peɪs/"
+      },
+      "meaning": "来回踱步；调整节奏",
+      "collocation": {
+        "en": "pace back and forth",
+        "zh": "来回踱步"
+      },
+      "example": {
+        "en": "He paced back and forth outside the meeting room.",
+        "zh": "他在会议室外来回踱步。"
+      },
+      "id": "v000088",
+      "images": [
+        {
+          "id": "generated-v000088",
+          "src": "images/list02/v000088.webp",
+          "alt": "pace: He paced back and forth outside the meeting room.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "800485f5c2b7801ca5dd1917cbe30bbb1fb076586553f31df839d45fad30eabd"
+    },
+    {
+      "word": "canteen",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/kænˈtiːn/",
+        "us": "/kænˈtiːn/"
+      },
+      "meaning": "食堂；餐厅",
+      "collocation": {
+        "en": "school canteen",
+        "zh": "学校食堂"
+      },
+      "example": {
+        "en": "The students have lunch in the school canteen.",
+        "zh": "学生们中午在学校食堂吃饭。"
+      },
+      "id": "v000089",
+      "images": [
+        {
+          "id": "generated-v000089",
+          "src": "images/list02/v000089.webp",
+          "alt": "canteen: The students have lunch in the school canteen.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "9e4cac213dd7d985503dcc66090ecd0c66c22fcbdcc8ed98a66680d46621e355"
+    },
+    {
+      "word": "diploma",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/dɪˈpləʊmə/",
+        "us": "/dɪˈploʊmə/"
+      },
+      "meaning": "毕业文凭；证书",
+      "collocation": {
+        "en": "receive a diploma",
+        "zh": "获得文凭"
+      },
+      "example": {
+        "en": "She received a diploma after completing the course.",
+        "zh": "她完成课程后获得了毕业文凭。"
+      },
+      "id": "v000090",
+      "images": [
+        {
+          "id": "generated-v000090",
+          "src": "images/list02/v000090.webp",
+          "alt": "diploma: She received a diploma after completing the course.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "f3df65671c1942d7b794946bd707ce7f114c5dab7e278fcebdcfab03c4200f8a"
+    },
+    {
+      "word": "dorm",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/dɔːm/",
+        "us": "/dɔːrm/"
+      },
+      "meaning": "宿舍（非正式）",
+      "collocation": {
+        "en": "college dorm",
+        "zh": "大学宿舍"
+      },
+      "example": {
+        "en": "He lived in a college dorm during his first year.",
+        "zh": "他大学第一年住在宿舍。"
+      },
+      "id": "v000091",
+      "images": [
+        {
+          "id": "generated-v000091",
+          "src": "images/list02/v000091.webp",
+          "alt": "dorm: He lived in a college dorm during his first year.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "e57d055fecc238be6785bb2b039eb03eb2024740f7482b3064ebfc1135ca8c59"
+    },
+    {
+      "word": "dropout",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈdrɒpaʊt/",
+        "us": "/ˈdrɑːpaʊt/"
+      },
+      "meaning": "辍学者；退出者",
+      "collocation": {
+        "en": "school dropout",
+        "zh": "辍学者"
+      },
+      "example": {
+        "en": "The program aims to help school dropouts return to education.",
+        "zh": "这个项目旨在帮助辍学青年重返教育。"
+      },
+      "id": "v000092",
+      "images": [
+        {
+          "id": "generated-v000092",
+          "src": "images/list02/v000092.webp",
+          "alt": "dropout: The program aims to help school dropouts return to education.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "48d6c29af9a41c5f2c27090364347543c7ca9b574d1b9e0d536db38e51379e09"
+    },
+    {
+      "word": "gymnasium",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/dʒɪmˈneɪziəm/",
+        "us": "/dʒɪmˈneɪziəm/"
+      },
+      "meaning": "体育馆；健身房",
+      "collocation": {
+        "en": "school gymnasium",
+        "zh": "学校体育馆"
+      },
+      "example": {
+        "en": "The graduation ceremony was held in the school gymnasium.",
+        "zh": "毕业典礼在学校体育馆举行。"
+      },
+      "id": "v000093",
+      "images": [
+        {
+          "id": "generated-v000093",
+          "src": "images/list02/v000093.webp",
+          "alt": "gymnasium: The graduation ceremony was held in the school gymnasium.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "2573819719106d372ac017752a5762179c3e1415ed973d1ea976e63a91dccdfa"
+    },
+    {
+      "word": "recite",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/rɪˈsaɪt/",
+        "us": "/rɪˈsaɪt/"
+      },
+      "meaning": "背诵；朗诵",
+      "collocation": {
+        "en": "recite a poem",
+        "zh": "背诵诗歌"
+      },
+      "example": {
+        "en": "The student recited a poem in class.",
+        "zh": "学生在课堂上背诵了一首诗。"
+      },
+      "id": "v000094",
+      "images": [
+        {
+          "id": "generated-v000094",
+          "src": "images/list02/v000094.webp",
+          "alt": "recite: The student recited a poem in class.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "db184b32fac9a733ee2ba6ea63eee9a09b73a4c02b0863551dc40f16e18c4949"
+    },
+    {
+      "word": "semester",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/sɪˈmestə(r)/",
+        "us": "/sɪˈmestər/"
+      },
+      "meaning": "学期",
+      "collocation": {
+        "en": "spring semester",
+        "zh": "春季学期"
+      },
+      "example": {
+        "en": "The spring semester will begin in April.",
+        "zh": "春季学期将在四月开始。"
+      },
+      "id": "v000095",
+      "images": [
+        {
+          "id": "generated-v000095",
+          "src": "images/list02/v000095.webp",
+          "alt": "semester: The spring semester will begin in April.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "c0e44d7eb4c9a112e1d64266ab57d31fc05d13cae53a50bcbf021033c8a5db07"
+    },
+    {
+      "word": "bound",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/baʊnd/",
+        "us": "/baʊnd/"
+      },
+      "meaning": "一定会；必然的",
+      "collocation": {
+        "en": "be bound to",
+        "zh": "一定会……"
+      },
+      "example": {
+        "en": "If you keep working hard, you are bound to improve.",
+        "zh": "如果继续努力，你一定会进步。"
+      },
+      "id": "v000096",
+      "images": [
+        {
+          "id": "generated-v000096",
+          "src": "images/list02/v000096.webp",
+          "alt": "bound: If you keep working hard, you are bound to improve.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "7862fff4d4e7c1646e182420dbd201fae346d5b76893a3ee24d7b25d132a5319"
+    },
+    {
+      "word": "bound",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/baʊnd/",
+        "us": "/baʊnd/"
+      },
+      "meaning": "开往……的",
+      "collocation": {
+        "en": "Tokyo-bound train",
+        "zh": "开往东京的列车"
+      },
+      "example": {
+        "en": "We boarded a Tokyo-bound train.",
+        "zh": "我们乘上了开往东京的列车。"
+      },
+      "id": "v000097",
+      "images": [
+        {
+          "id": "generated-v000097",
+          "src": "images/list02/v000097.webp",
+          "alt": "bound: We boarded a Tokyo-bound train.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "c22141ed90050873601df878a81553827dd200d6909991bf0ce8190287c68e31"
+    },
+    {
+      "word": "bound",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/baʊnd/",
+        "us": "/baʊnd/"
+      },
+      "meaning": "跳跃；快速前进",
+      "collocation": {
+        "en": "bound up the stairs",
+        "zh": "跳着上楼"
+      },
+      "example": {
+        "en": "The child bounded up the stairs excitedly.",
+        "zh": "孩子兴奋地跑上楼梯。"
+      },
+      "id": "v000098",
+      "images": [
+        {
+          "id": "generated-v000098",
+          "src": "images/list02/v000098.webp",
+          "alt": "bound: The child bounded up the stairs excitedly.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "a68722e464d0085dd5328400bf3828016b244d02aabc2aa75a120002bc34bec3"
+    },
+    {
+      "word": "undertake",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ˌʌndəˈteɪk/",
+        "us": "/ˌʌndərˈteɪk/"
+      },
+      "meaning": "承担；着手做",
+      "collocation": {
+        "en": "undertake a project",
+        "zh": "承担项目"
+      },
+      "example": {
+        "en": "The team will undertake a new cloud migration project.",
+        "zh": "团队将承担一项新的云迁移项目。"
+      },
+      "id": "v000099",
+      "images": [
+        {
+          "id": "generated-v000099",
+          "src": "images/list02/v000099.webp",
+          "alt": "undertake: The team will undertake a new cloud migration project.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "3f85b770e40316c1bda880d8fca7f2bb724aeccf798bdb7bd00070d0a9162ac7"
+    },
+    {
+      "word": "bachelor",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈbætʃələ(r)/",
+        "us": "/ˈbætʃələr/"
+      },
+      "meaning": "单身男子；学士",
+      "collocation": {
+        "en": "bachelor's degree",
+        "zh": "学士学位"
+      },
+      "example": {
+        "en": "He has a bachelor's degree in computer science.",
+        "zh": "他拥有计算机科学学士学位。"
+      },
+      "id": "v000100",
+      "images": [
+        {
+          "id": "generated-v000100",
+          "src": "images/list02/v000100.webp",
+          "alt": "bachelor: He has a bachelor's degree in computer science.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "18a16ba3b6f6b472780815237f4d7a9bef1f479ac694210663c6014ff243f7d1"
+    }
+  ]
+}

@@ -1,0 +1,4144 @@
+{
+  "schemaVersion": 1,
+  "listId": "list07",
+  "reviewed": true,
+  "roots": [
+    {
+      "wordId": "v000301",
+      "reviewed": true,
+      "parts": [
+        {
+          "text": "sheer",
+          "kind": "whole",
+          "meaning": "纯粹的、完全的"
+        }
+      ],
+      "etymology": "词典追溯至表示明亮、清澈的古英语 scīr 等形式。",
+      "mnemonic": "形容词，纯粹的；完全的。sheer luck 指纯属运气，sheer 强调完全依靠运气。它也可修饰陡直的悬崖或轻薄透明的布料；通过各自的搭配记忆不同词义。",
+      "relatives": [
+        "sheerly",
+        "sheerness"
+      ],
+      "synonyms": [
+        "pure",
+        "utter"
+      ],
+      "antonyms": [
+        "partial",
+        "mixed"
+      ],
+      "sources": [
+        {
+          "title": "American Heritage Dictionary · sheer",
+          "url": "https://ahdictionary.com/word/search.html?q=sheer"
+        }
+      ]
+    },
+    {
+      "wordId": "v000302",
+      "reviewed": true,
+      "parts": [
+        {
+          "text": "sheer",
+          "kind": "whole",
+          "meaning": "几乎垂直的、陡峭的"
+        }
+      ],
+      "etymology": "词典追溯至表示明亮、清澈的古英语 scīr 等形式。",
+      "mnemonic": "陡峭的；垂直的。sheer cliff 表示陡峭悬崖。",
+      "relatives": [
+        "sheerly",
+        "sheerness"
+      ],
+      "synonyms": [
+        "steep",
+        "precipitous"
+      ],
+      "antonyms": [
+        "gentle",
+        "gradual"
+      ],
+      "sources": [
+        {
+          "title": "American Heritage Dictionary · sheer",
+          "url": "https://ahdictionary.com/word/search.html?q=sheer"
+        }
+      ]
+    },
+    {
+      "wordId": "v000303",
+      "reviewed": true,
+      "parts": [
+        {
+          "text": "sheer",
+          "kind": "whole",
+          "meaning": "轻薄透明的"
+        }
+      ],
+      "etymology": "词典追溯至表示明亮、清澈的古英语 scīr 等形式。",
+      "mnemonic": "轻薄透明的。sheer fabric 表示轻薄透明的布料。",
+      "relatives": [
+        "sheerly",
+        "sheerness"
+      ],
+      "synonyms": [
+        "translucent",
+        "diaphanous"
+      ],
+      "antonyms": [
+        "opaque",
+        "thick"
+      ],
+      "sources": [
+        {
+          "title": "American Heritage Dictionary · sheer",
+          "url": "https://ahdictionary.com/word/search.html?q=sheer"
+        }
+      ]
+    },
+    {
+      "wordId": "v000304",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "Mediterranean",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "地中海的。Mediterranean 可作形容词和名词。作形容词修饰 climate、coast，作名词时常与 the 连用，指地中海。用一幅沿岸橄榄树与蓝色海面的画面，分别联系气候和海域。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000305",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "Mediterranean",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "地中海。the Mediterranean Sea 表示地中海。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000306",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "calorie",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "卡路里；热量单位。营养和运动语境中的 calorie 通常指千卡（kilocalorie），相当于一千小卡。calories 常用于表示食物热量，burn calories 是消耗热量，calorie intake 是热量摄入。caloric 表示热量的。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000307",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "cracker",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "薄脆饼干。可联系 crack（发出清脆声）和 -er 的词形，联想咬下去脆响的饼干。Christmas cracker 则是节庆餐桌上的纸质拉炮，拉开会发出响声，里面常放小礼物。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000308",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "cracker",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "拉炮；爆响物（本条搭配指圣诞纸质拉炮）。Christmas cracker 表示圣诞拉炮。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000309",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "fry",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "油炸；煎。动词表示煎炸，过去式 fried，把 y 改为 i 加 ed；现在分词 frying 保留 y。另一个名词义 fish fry 指鱼苗，外形与熟食完全不同。用平底锅与育苗池两个画面分开记忆。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000310",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "fry",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "鱼苗；幼鱼。fish fry 表示鱼苗。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000311",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "sour",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "酸的；酸味的。sour 可描述柠檬的酸味，也可作动词表示变酸或关系恶化。sourness 表示酸味或不快。relations soured 表示双方关系恶化；可以用酸涩的感受帮助记忆不愉快的关系。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000312",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "sour",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "变坏；恶化。relations sour 表示关系恶化。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000313",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "bamboo",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "竹子。bamboo 指竹子。常用 bamboo forest 竹林、bamboo furniture 竹制家具。记住末尾 oo 的长元音，把一节节竹竿的画面与拼写联系。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000314",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "bare",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "裸露的；光秃的。bare 是完整词，表示没有覆盖，也可强调只剩最低限度。bare feet 是赤脚，bare minimum 是最低限度。barely 表示仅仅、几乎不，是相关派生形式；不要仅凭中文相近就把 barely 换成 bare。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000315",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "bare",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "最基本的；仅有的。bare minimum 表示最低限度。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000316",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "bud",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "花蕾；芽。bud 是短小整词，名词是芽或花蕾，动词是发芽。budding 中双写 d 再加 ing。把枝头鼓起的小芽与随后开始萌发的动作连起来，分别记住 flower bud 和 begin to bud。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000317",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "bud",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "发芽。begin to bud 表示开始发芽。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000318",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "cane",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "手杖；藤条。walking cane 是走路支撑用的手杖，sugar cane 是甘蔗，cane furniture 可指藤制家具。它们都能联系细长杆状的外形。结合修饰词判断具体指什么。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000319",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "cane",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "甘蔗。sugar cane 表示甘蔗。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000320",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "hay",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "干草。hay 指晒干、常作饲料的草，通常不可数，计量时用 a bale of hay。对比 straw 是谷物收割后留下的秆，二者不能处处互换。想象农夫把一捆干草搬进谷仓，记住 bale 和 hay 的组合。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000321",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "knot",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "结；绳结。knot 的词首 k 不发音，和 not 同音。名词是结，动词是打结，过去式 knotted 与现在分词 knotting 都双写 t。记住一段绳子打结成圈，再把 tie a knot 与 knot two ropes together 配成两个动作。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000322",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "knot",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "打结；缠结。knot together 表示系在一起。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000323",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "lily",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "百合花。lily 指百合花，复数 lilies 把结尾 y 改为 ies。white lily 是白百合，water lily 是睡莲，不把相关名称当成相同植物。用花瓶中的白花记忆单数，再数几朵花练习复数。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000324",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "pine",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "松树。pine 可表示松树或思念。pine tree 是松树，pine for home 是思念家乡；pining 去掉词尾 e 再加 ing。可想象离乡的人望着一张故乡松林照片作为记忆联想。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000325",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "pine",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "思念；渴望。pine for 表示渴望；思念……。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000326",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "ripe",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "成熟的；熟透的。ripe 表示果实成熟可吃；相关动词 ripen 是使成熟或变熟，ripeness 是成熟状态。这里 en 可作为动词构成线索。用硬青桃与柔软香甜的熟桃对比，记住 ripe fruit 和 ripe and ready to eat。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000327",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "scent",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "气味；香味。scent 作为名词是气味，作为动词是嗅到或察觉。scented 表示有香味的，scentless 表示无气味的。它与 sent 同音，但拼写和意思不同。把闻到花香与动物嗅到危险分别联系名词和动词用法。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000328",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "scent",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "闻到；察觉。scent danger 表示察觉危险。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000329",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "sow",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "播种。sow 必须按词性分发音记忆。动词播种读美式 /soʊ/，过去式 sowed，过去分词可用 sown 或 sowed；散布怀疑用 sow doubt。名词母猪读 /saʊ/，复数 sows。不要因拼写相同就把两种读音合并。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000330",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "sow",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "散布；播下（祸根等）。sow doubt 表示散布怀疑。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000331",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "sow",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "母猪。breeding sow 表示繁殖母猪。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000332",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "stem",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "茎；梗。stem 的名词义是植物的茎，动词义可表示遏制。动词过去式 stemmed、现在分词 stemming 双写 m。另有 stem from 表示源于，与 stem the spread 遏制传播不同，要连同后面的结构一起判断含义。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000333",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "stem",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "阻止；遏制。stem the spread of 表示遏制……的传播。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000334",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "straw",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "稻草；麦秆。straw 是整词，指麦秆稻草时通常不可数；指饮料吸管时可数。a straw bale 是一捆稻草，a paper straw 是一根纸吸管。想象空心细杆分别出现在谷仓与饮料杯里，作为区分两个义项的学习联想。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000335",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "straw",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "吸管。drinking straw 表示饮料吸管。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000336",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "timber",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "木材；原木。timber 指用于建筑等用途的木材，通常不可数。timber industry 是木材工业，timber supply 是木材供应。用锯木厂的原木和加工木板建立画面，与泛指树木的 tree 区分。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000337",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "weed",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "杂草。weed 名词是杂草，动词是除草。weed out 可以引申为剔除不需要的人或东西。weeding 是除草动作。把拔去影响花苗生长的草，与筛掉差方案并列成两个画面，记住具体义与引申义。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000338",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "weed",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "除草；淘汰。weed out 表示淘汰；剔除。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000339",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "herd",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "兽群；畜群。herd 名词是畜群，动词是驱赶成群动物；herder 加 er 指放牧或驱赶动物的人。a herd of cattle 是一群牛，herd cattle 是赶牛。用围栏外的一群牛和牧人带它们进门的动作区分词性。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000340",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "herd",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "放牧；驱赶。herd cattle 表示赶牛。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000341",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "fluctuate",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "波动；起伏。fluctuate 是动词。相关名词 fluctuation 是波动。常与 widely 大幅地、between 在两值之间搭配。用上下起伏的价格曲线记住它，与只朝一个方向变化的 rise 或 fall 区别。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000342",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "recession",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "经济衰退。recession 表示经济衰退时常见 economic recession、enter a recession。可以联系经济活动减弱、招聘减少的语境。词尾 ion 提示常见名词形式。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000343",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "junk",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "废旧物；垃圾。junk 通常指废旧杂物，也常放在另一个名词前作修饰语。junk mail 是垃圾邮件，junk food 是低营养的垃圾食品。把杂物箱、垃圾邮箱和快餐托盘分开联想，避免把 mail 理解为实体垃圾。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000344",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "junk",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "垃圾的；低质量的。junk food 表示垃圾食品。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000345",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "brass",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "黄铜。brass 是黄铜，也可集合地指铜管乐器。brass fitting 是黄铜配件，brass section 是乐队的铜管组。用金黄色金属管件与同样光亮的小号建立联想，但材料名称和演奏分组要依上下文区分。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000346",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "brass",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "铜管乐器；铜管乐器组。brass section 表示铜管乐器组。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000347",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "drum",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "鼓。drum 名词可指鼓或圆桶。drummer 加 er 且双写 m，表示鼓手；drumming 是敲鼓或敲打。drum something into someone 是反复灌输，联想一遍遍敲击来记忆。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000348",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "drum",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "圆桶；滚筒。oil drum 表示油桶。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000349",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "drum",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "敲打；反复灌输。drum into 表示反复灌输……。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000350",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "opera",
+          "kind": "whole",
+          "meaning": "整体词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "歌剧。operatic 是形容词，表示歌剧的。opera house 是歌剧院，an opera 是一部歌剧。联想演员以歌唱推动剧情的舞台表演，与以说话为主的 spoken play 区分。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "list07-dialogue",
+      "title": "The Museum on the Cliff / 悬崖博物馆",
+      "setting": "Ruth 策划海岸博物馆的新展，Sam 负责安装。七段连续场景从办公室到海岸步道，再到开幕之夜，反复区分 sheer 的三个形容词义项。",
+      "characters": [
+        {
+          "speaker": "1",
+          "name": "Ruth",
+          "role": "海岸博物馆项目经理"
+        },
+        {
+          "speaker": "2",
+          "name": "Sam",
+          "role": "展览安装师"
+        }
+      ],
+      "lines": [
+        {
+          "id": "list07-scene01-line00",
+          "speaker": "1",
+          "en": "Our supplier says the sheer curtains will arrive at four. Can the team finish before the guests come?",
+          "zh": "供应商说轻薄窗帘四点到。团队能在客人到场前完成吗？",
+          "wordIds": [
+            "v000303"
+          ],
+          "scene": "The delivery deadline / 交付期限"
+        },
+        {
+          "id": "list07-scene01-line01",
+          "speaker": "2",
+          "en": "If the van reaches this sheer coastal road before the storm, we can. Finishing today would be partly sheer luck.",
+          "zh": "如果货车在风暴前通过这条陡峭的海岸公路，就可以。今天能完工，多少也有纯属运气的成分。",
+          "wordIds": [
+            "v000301",
+            "v000302"
+          ],
+          "scene": "The delivery deadline / 交付期限"
+        },
+        {
+          "id": "list07-scene01-line02",
+          "speaker": "1",
+          "en": "Then I will confirm the delivery time in writing and keep a safer route ready.",
+          "zh": "那我会书面确认交货时间，并准备一条更安全的路线。",
+          "wordIds": [],
+          "scene": "The delivery deadline / 交付期限"
+        },
+        {
+          "id": "list07-scene02-line00",
+          "speaker": "1",
+          "en": "The path beside the sheer cliff gives visitors a wonderful view, but we must keep them behind the barrier.",
+          "zh": "陡峭悬崖旁的小路视野极佳，但我们必须让游客留在护栏以内。",
+          "wordIds": [
+            "v000302"
+          ],
+          "scene": "A walk above the sea / 海边步道"
+        },
+        {
+          "id": "list07-scene02-line01",
+          "speaker": "2",
+          "en": "Yes. It would be sheer foolishness to move the barrier for a better photograph.",
+          "zh": "对。为了拍更好的照片而挪护栏，简直是彻头彻尾的愚蠢。",
+          "wordIds": [
+            "v000301"
+          ],
+          "scene": "A walk above the sea / 海边步道"
+        },
+        {
+          "id": "list07-scene02-line02",
+          "speaker": "1",
+          "en": "The sheer screen in the information booth will soften the glare without hiding the route map.",
+          "zh": "问讯亭里的轻薄遮帘可以柔化强光，又不遮住路线图。",
+          "wordIds": [
+            "v000303"
+          ],
+          "scene": "A walk above the sea / 海边步道"
+        },
+        {
+          "id": "list07-scene03-line00",
+          "speaker": "1",
+          "en": "Hold this sheer fabric against the window. The light passes through it, so the room still feels open.",
+          "zh": "把这块轻薄透明的布放到窗前，光能透过它，房间仍显得通透。",
+          "wordIds": [
+            "v000303"
+          ],
+          "scene": "Testing the light / 测试光线"
+        },
+        {
+          "id": "list07-scene03-line01",
+          "speaker": "2",
+          "en": "The photograph of the sheer rock face will hang on the other wall. Its vertical lines contrast with the soft fabric.",
+          "zh": "陡峭岩壁的照片会挂在另一面墙上，垂直线条与柔软布料形成对比。",
+          "wordIds": [
+            "v000302"
+          ],
+          "scene": "Testing the light / 测试光线"
+        },
+        {
+          "id": "list07-scene03-line02",
+          "speaker": "1",
+          "en": "Finding both pieces in one afternoon was sheer good fortune, although the design itself took weeks.",
+          "zh": "一个下午就找到这两样东西纯属好运，不过设计本身花了好几周。",
+          "wordIds": [
+            "v000301"
+          ],
+          "scene": "Testing the light / 测试光线"
+        },
+        {
+          "id": "list07-scene04-line00",
+          "speaker": "1",
+          "en": "The survey drone has recorded the sheer side of the cliff. No worker needs to climb down it.",
+          "zh": "勘测无人机已经拍下悬崖陡直的一面，工人不必爬下去。",
+          "wordIds": [
+            "v000302"
+          ],
+          "scene": "The drone survey / 无人机勘测"
+        },
+        {
+          "id": "list07-scene04-line01",
+          "speaker": "2",
+          "en": "That is a relief. The sheer effort of carrying equipment down there would have delayed us.",
+          "zh": "那就让人放心了。光是把设备搬下去所需的大量力气，就会耽误我们。",
+          "wordIds": [
+            "v000301"
+          ],
+          "scene": "The drone survey / 无人机勘测"
+        },
+        {
+          "id": "list07-scene04-line02",
+          "speaker": "1",
+          "en": "We can project the footage through a sheer display cloth inside the gallery.",
+          "zh": "我们可以在展厅里通过轻薄的展示布投射影像。",
+          "wordIds": [
+            "v000303"
+          ],
+          "scene": "The drone survey / 无人机勘测"
+        },
+        {
+          "id": "list07-scene05-line00",
+          "speaker": "1",
+          "en": "The storm has hidden the sheer cliff from view. We should move the outdoor talk into the gallery.",
+          "zh": "风暴让陡峭悬崖从视野中消失了。我们应该把室外讲解移进展厅。",
+          "wordIds": [
+            "v000302"
+          ],
+          "scene": "A change in the weather / 天气突变"
+        },
+        {
+          "id": "list07-scene05-line01",
+          "speaker": "2",
+          "en": "The sheer curtains are secured, but sheer determination will not make that path safe in heavy rain.",
+          "zh": "轻薄窗帘已经固定好，但光靠决心可不能让暴雨中的小路变安全。",
+          "wordIds": [
+            "v000301",
+            "v000303"
+          ],
+          "scene": "A change in the weather / 天气突变"
+        },
+        {
+          "id": "list07-scene05-line02",
+          "speaker": "1",
+          "en": "Agreed. We will use the survey photographs and explain the closure to the visitors.",
+          "zh": "同意。我们会用勘测照片来讲解，并向游客说明封路原因。",
+          "wordIds": [],
+          "scene": "A change in the weather / 天气突变"
+        },
+        {
+          "id": "list07-scene06-line00",
+          "speaker": "1",
+          "en": "The actors will stand behind the sheer curtain for the first scene, so their outlines should remain visible.",
+          "zh": "第一幕演员会站在轻薄透明的帘幕后，因此仍应看得见他们的轮廓。",
+          "wordIds": [
+            "v000303"
+          ],
+          "scene": "Before the curtain rises / 开幕前夕"
+        },
+        {
+          "id": "list07-scene06-line01",
+          "speaker": "2",
+          "en": "The painted background shows a sheer drop into the sea. We must make clear that it is only scenery.",
+          "zh": "背景画的是直落海面的陡崖，我们必须让人知道那只是布景。",
+          "wordIds": [
+            "v000302"
+          ],
+          "scene": "Before the curtain rises / 开幕前夕"
+        },
+        {
+          "id": "list07-scene06-line02",
+          "speaker": "1",
+          "en": "The sheer number of last-minute changes is surprising, but the team is still calm.",
+          "zh": "最后一刻的改动数量之多令人惊讶，不过团队仍很冷静。",
+          "wordIds": [
+            "v000301"
+          ],
+          "scene": "Before the curtain rises / 开幕前夕"
+        },
+        {
+          "id": "list07-scene07-line00",
+          "speaker": "1",
+          "en": "The guests liked the sheer fabric and the pictures of the sheer cliffs. Which detail will your report lead with?",
+          "zh": "客人很喜欢轻薄布料和陡崖照片。你的报道会先写哪个细节？",
+          "wordIds": [
+            "v000302",
+            "v000303"
+          ],
+          "scene": "The opening evening / 开幕之夜"
+        },
+        {
+          "id": "list07-scene07-line01",
+          "speaker": "2",
+          "en": "I will lead with the team's work. Calling the opening sheer luck would ignore all that planning.",
+          "zh": "我会先写团队的工作。若把开幕说成纯属运气，就忽略了所有筹备。",
+          "wordIds": [
+            "v000301"
+          ],
+          "scene": "The opening evening / 开幕之夜"
+        },
+        {
+          "id": "list07-scene07-line02",
+          "speaker": "1",
+          "en": "Then we have told the story honestly: a little luck, careful preparation, and a view worth protecting.",
+          "zh": "那我们就如实讲出了故事：一点好运、认真筹备，以及值得保护的景色。",
+          "wordIds": [],
+          "scene": "The opening evening / 开幕之夜"
+        },
+        {
+          "id": "list07-scene08-line00",
+          "speaker": "1",
+          "en": "Our visitors crossed the Mediterranean to learn how a Mediterranean climate shapes local food and farming.",
+          "zh": "访客们横渡地中海，来了解地中海气候如何影响当地饮食和农业。",
+          "wordIds": [
+            "v000304",
+            "v000305"
+          ],
+          "scene": "A coastal welcome / 海岸迎新"
+        },
+        {
+          "id": "list07-scene08-line01",
+          "speaker": "2",
+          "en": "Before the museum tour, we will jog along the harbour to burn a few calories, then serve cheese and crackers in the cafe.",
+          "zh": "参观博物馆前，我们会沿港口慢跑以消耗一些热量，然后在咖啡馆供应奶酪和薄脆饼干。",
+          "wordIds": [
+            "v000306",
+            "v000307"
+          ],
+          "scene": "A coastal welcome / 海岸迎新"
+        },
+        {
+          "id": "list07-scene08-line02",
+          "speaker": "1",
+          "en": "The winter group will pull Christmas crackers at dinner. Today's cook will fry eggs for the early arrivals.",
+          "zh": "冬季参访团会在晚餐时拉开圣诞拉炮，今天厨师则给早到的人煎蛋。",
+          "wordIds": [
+            "v000308",
+            "v000309"
+          ],
+          "scene": "A coastal welcome / 海岸迎新"
+        },
+        {
+          "id": "list07-scene08-line03",
+          "speaker": "2",
+          "en": "The fish farm next door raises fry, not food for frying. Please make that distinction clear on the tour.",
+          "zh": "隔壁养鱼场饲养的是鱼苗，而不是待炸的食物，请在导览中讲清区别。",
+          "wordIds": [
+            "v000310"
+          ],
+          "scene": "A coastal welcome / 海岸迎新"
+        },
+        {
+          "id": "list07-scene08-line04",
+          "speaker": "1",
+          "en": "A sour lemon drink is refreshing, but late invoices could sour our relations with the caterer. I will confirm payment today.",
+          "zh": "酸柠檬饮料令人清爽，但延迟付款可能恶化我们与餐饮供应商的关系。我今天会确认付款。",
+          "wordIds": [
+            "v000311",
+            "v000312"
+          ],
+          "scene": "A coastal welcome / 海岸迎新"
+        },
+        {
+          "id": "list07-scene09-line00",
+          "speaker": "1",
+          "en": "The path through the bamboo forest is open, but visitors must not enter with bare feet.",
+          "zh": "穿过竹林的小路开放了，但访客不得赤脚进入。",
+          "wordIds": [
+            "v000313",
+            "v000314"
+          ],
+          "scene": "The growing garden / 生长中的花园"
+        },
+        {
+          "id": "list07-scene09-line01",
+          "speaker": "2",
+          "en": "The bare minimum is sturdy footwear. We can watch each flower bud without stepping off the path.",
+          "zh": "最低要求是穿结实的鞋。我们不离开小路也能观察每个花蕾。",
+          "wordIds": [
+            "v000315",
+            "v000316"
+          ],
+          "scene": "The growing garden / 生长中的花园"
+        },
+        {
+          "id": "list07-scene09-line02",
+          "speaker": "1",
+          "en": "The trees began to bud after the warm week, and the first white lilies are already in a vase at reception.",
+          "zh": "温暖的一周过后树木开始发芽，第一批白百合已经放在接待处的花瓶里。",
+          "wordIds": [
+            "v000317",
+            "v000323"
+          ],
+          "scene": "The growing garden / 生长中的花园"
+        },
+        {
+          "id": "list07-scene09-line03",
+          "speaker": "2",
+          "en": "The guide with the walking cane will explain the difference between that tool and the sugar cane grown near the coast.",
+          "zh": "拄手杖的向导会解释手杖和沿海种植的甘蔗之间的区别。",
+          "wordIds": [
+            "v000318",
+            "v000319"
+          ],
+          "scene": "The growing garden / 生长中的花园"
+        },
+        {
+          "id": "list07-scene09-line04",
+          "speaker": "1",
+          "en": "Pine trees cover the hill. One guide says their scent makes him pine for his childhood home.",
+          "zh": "松树覆盖着山坡。一位向导说松树的气味使他思念童年的家。",
+          "wordIds": [
+            "v000324",
+            "v000325"
+          ],
+          "scene": "The growing garden / 生长中的花园"
+        },
+        {
+          "id": "list07-scene10-line00",
+          "speaker": "1",
+          "en": "Please move this bale of hay into the barn and tie a secure knot around the cover.",
+          "zh": "请把这捆干草搬进谷仓，并在覆盖物上打一个牢固的结。",
+          "wordIds": [
+            "v000320",
+            "v000321"
+          ],
+          "scene": "A working farm / 农场的一天"
+        },
+        {
+          "id": "list07-scene10-line01",
+          "speaker": "2",
+          "en": "I have knotted the two ropes together. We can carry the ripe peaches in the basket beside them.",
+          "zh": "我已经把两根绳子系在一起了。我们可以用旁边的篮子装熟桃子。",
+          "wordIds": [
+            "v000322",
+            "v000326"
+          ],
+          "scene": "A working farm / 农场的一天"
+        },
+        {
+          "id": "list07-scene10-line02",
+          "speaker": "1",
+          "en": "A pleasant scent comes from the orchard. The animals can also scent danger when a strange dog approaches.",
+          "zh": "果园传来宜人的香味。陌生狗接近时，动物也能嗅到危险。",
+          "wordIds": [
+            "v000327",
+            "v000328"
+          ],
+          "scene": "A working farm / 农场的一天"
+        },
+        {
+          "id": "list07-scene10-line03",
+          "speaker": "2",
+          "en": "In spring we sow seeds here. We never let rumours sow doubt about how the animals are treated.",
+          "zh": "春天我们在这里播种。我们绝不让谣言在人们心里散布对动物饲养方式的怀疑。",
+          "wordIds": [
+            "v000329",
+            "v000330"
+          ],
+          "scene": "A working farm / 农场的一天"
+        },
+        {
+          "id": "list07-scene10-line04",
+          "speaker": "1",
+          "en": "The sow and her piglets have a quiet shelter, away from the herd of cattle in the next field.",
+          "zh": "母猪和小猪有一个安静的棚舍，与旁边田里的牛群分开。",
+          "wordIds": [
+            "v000331",
+            "v000339"
+          ],
+          "scene": "A working farm / 农场的一天"
+        },
+        {
+          "id": "list07-scene10-line05",
+          "speaker": "2",
+          "en": "Before closing the gate, we will herd the cattle back into the enclosure.",
+          "zh": "关门前，我们会把牛赶回围栏里。",
+          "wordIds": [
+            "v000340"
+          ],
+          "scene": "A working farm / 农场的一天"
+        },
+        {
+          "id": "list07-scene11-line00",
+          "speaker": "1",
+          "en": "Our classroom display shows water moving through a plant stem. The health display next to it explains how to stem the spread of disease.",
+          "zh": "课堂展台展示水如何通过植物的茎运输。旁边的健康展台则解释如何遏制疾病传播。",
+          "wordIds": [
+            "v000332",
+            "v000333"
+          ],
+          "scene": "Care and prevention / 照护与预防"
+        },
+        {
+          "id": "list07-scene11-line01",
+          "speaker": "2",
+          "en": "That contrast will help visitors remember the word. Straw bales support the outdoor demonstration, but drinks use clean paper straws.",
+          "zh": "这种对照能帮助访客记住这个词。室外演示用稻草捆支撑，但饮料使用干净的纸吸管。",
+          "wordIds": [
+            "v000334",
+            "v000335"
+          ],
+          "scene": "Care and prevention / 照护与预防"
+        },
+        {
+          "id": "list07-scene11-line02",
+          "speaker": "1",
+          "en": "The timber for the display came from a certified supplier. The volunteers will pull the weeds around its base.",
+          "zh": "展台木材来自认证供应商。志愿者会拔掉底座周围的杂草。",
+          "wordIds": [
+            "v000336",
+            "v000337"
+          ],
+          "scene": "Care and prevention / 照护与预防"
+        },
+        {
+          "id": "list07-scene11-line03",
+          "speaker": "2",
+          "en": "We should also weed out any safety proposals that fail to protect children near the equipment.",
+          "zh": "我们还应该淘汰那些不能保护设备附近儿童安全的方案。",
+          "wordIds": [
+            "v000338"
+          ],
+          "scene": "Care and prevention / 照护与预防"
+        },
+        {
+          "id": "list07-scene12-line00",
+          "speaker": "1",
+          "en": "Energy costs fluctuate, so our budget needs a reserve. A recession could also reduce ticket sales.",
+          "zh": "能源成本会波动，所以预算需要预留资金。经济衰退也可能减少门票销售。",
+          "wordIds": [
+            "v000341",
+            "v000342"
+          ],
+          "scene": "A cautious budget / 谨慎的预算"
+        },
+        {
+          "id": "list07-scene12-line01",
+          "speaker": "2",
+          "en": "The team receives too much junk mail to spot every invoice. I will create a separate supplier folder.",
+          "zh": "团队收到太多垃圾邮件，可能漏看发票。我会创建一个单独的供应商文件夹。",
+          "wordIds": [
+            "v000343"
+          ],
+          "scene": "A cautious budget / 谨慎的预算"
+        },
+        {
+          "id": "list07-scene12-line02",
+          "speaker": "1",
+          "en": "Please order a balanced lunch rather than junk food. We need everyone alert for the afternoon rehearsal.",
+          "zh": "请订均衡的午餐，而不是垃圾食品。下午排练需要大家保持精神。",
+          "wordIds": [
+            "v000344"
+          ],
+          "scene": "A cautious budget / 谨慎的预算"
+        },
+        {
+          "id": "list07-scene12-line03",
+          "speaker": "2",
+          "en": "The plumber will fit the brass connector before lunch, so the cafe can reopen on time.",
+          "zh": "水管工会在午餐前装好黄铜连接件，这样咖啡馆就能按时重新开放。",
+          "wordIds": [
+            "v000345"
+          ],
+          "scene": "A cautious budget / 谨慎的预算"
+        },
+        {
+          "id": "list07-scene13-line00",
+          "speaker": "1",
+          "en": "The brass section will enter after the drums. Our young drummer has practised the rhythm all week.",
+          "zh": "铜管乐器组会在鼓声之后进入。年轻的鼓手整周都在练习节奏。",
+          "wordIds": [
+            "v000346",
+            "v000347"
+          ],
+          "scene": "The rehearsal begins / 排练开始"
+        },
+        {
+          "id": "list07-scene13-line01",
+          "speaker": "2",
+          "en": "Those empty oil drums belong in the warehouse, not beside the stage. I will ask the crew to move them.",
+          "zh": "那些空油桶应该放在仓库里，而不是舞台旁。我会请工作人员搬走它们。",
+          "wordIds": [
+            "v000348"
+          ],
+          "scene": "The rehearsal begins / 排练开始"
+        },
+        {
+          "id": "list07-scene13-line02",
+          "speaker": "1",
+          "en": "The coach drummed the safety rules into the team before anyone lifted the heavy equipment.",
+          "zh": "在任何人搬重设备之前，教练向团队反复强调了安全规则。",
+          "wordIds": [
+            "v000349"
+          ],
+          "scene": "The rehearsal begins / 排练开始"
+        },
+        {
+          "id": "list07-scene13-line03",
+          "speaker": "2",
+          "en": "Then we can watch the visiting opera company perform a short scene for the community.",
+          "zh": "之后我们可以观看来访歌剧团为社区演出一个短场景。",
+          "wordIds": [
+            "v000350"
+          ],
+          "scene": "The rehearsal begins / 排练开始"
+        },
+        {
+          "id": "list07-scene14-line00",
+          "speaker": "1",
+          "en": "The opera visitors enjoyed the Mediterranean menu and the walk past the bamboo garden.",
+          "zh": "歌剧访客喜欢地中海风味菜单，也喜欢经过竹园的步行路线。",
+          "wordIds": [
+            "v000350",
+            "v000304",
+            "v000313"
+          ],
+          "scene": "A successful opening / 顺利开幕"
+        },
+        {
+          "id": "list07-scene14-line01",
+          "speaker": "2",
+          "en": "The farm team had already herded the cattle inside, so the evening tour was calm and safe.",
+          "zh": "农场团队已经把牛赶回了里面，因此傍晚的游览平静又安全。",
+          "wordIds": [
+            "v000340"
+          ],
+          "scene": "A successful opening / 顺利开幕"
+        },
+        {
+          "id": "list07-scene14-line02",
+          "speaker": "1",
+          "en": "We kept the bare minimum of barriers in place without blocking the view of the pine trees.",
+          "zh": "我们保留了最低必要数量的护栏，又没有挡住松树景色。",
+          "wordIds": [
+            "v000315",
+            "v000324"
+          ],
+          "scene": "A successful opening / 顺利开幕"
+        },
+        {
+          "id": "list07-scene14-line03",
+          "speaker": "2",
+          "en": "Thank you. Tomorrow I will compare the energy invoices and update the reserve if prices fluctuate again.",
+          "zh": "谢谢。明天我会对比能源发票，如果价格再次波动就调整预留资金。",
+          "wordIds": [
+            "v000341"
+          ],
+          "scene": "A successful opening / 顺利开幕"
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "list07-scene01",
+      "title": "The delivery deadline / 交付期限",
+      "kind": "TOEIC 商务项目",
+      "image": "images/list07/v000301.webp",
+      "lines": [
+        {
+          "id": "list07-scene01-line00",
+          "speaker": "1",
+          "en": "Our supplier says the sheer curtains will arrive at four. Can the team finish before the guests come?",
+          "zh": "供应商说轻薄窗帘四点到。团队能在客人到场前完成吗？",
+          "wordIds": [
+            "v000303"
+          ],
+          "scene": "The delivery deadline / 交付期限"
+        },
+        {
+          "id": "list07-scene01-line01",
+          "speaker": "2",
+          "en": "If the van reaches this sheer coastal road before the storm, we can. Finishing today would be partly sheer luck.",
+          "zh": "如果货车在风暴前通过这条陡峭的海岸公路，就可以。今天能完工，多少也有纯属运气的成分。",
+          "wordIds": [
+            "v000301",
+            "v000302"
+          ],
+          "scene": "The delivery deadline / 交付期限"
+        },
+        {
+          "id": "list07-scene01-line02",
+          "speaker": "1",
+          "en": "Then I will confirm the delivery time in writing and keep a safer route ready.",
+          "zh": "那我会书面确认交货时间，并准备一条更安全的路线。",
+          "wordIds": [],
+          "scene": "The delivery deadline / 交付期限"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000303",
+          "text": "轻薄透明的。常用搭配 sheer fabric，对应 轻薄透明的布料。"
+        },
+        {
+          "wordId": "v000301",
+          "text": "纯粹的；完全的。常用搭配 sheer luck，对应 纯属运气。"
+        },
+        {
+          "wordId": "v000302",
+          "text": "陡峭的；垂直的。常用搭配 sheer cliff，对应 陡峭悬崖。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What should Ruth confirm in writing?",
+          "options": [
+            "The delivery time.",
+            "The guests' shoe sizes.",
+            "The name of a mountain."
+          ],
+          "answer": 0,
+          "explanation": "Ruth 要书面确认交货时间。"
+        }
+      ]
+    },
+    {
+      "id": "list07-scene02",
+      "title": "A walk above the sea / 海边步道",
+      "kind": "旅游与安全",
+      "image": "images/list07/v000302.webp",
+      "lines": [
+        {
+          "id": "list07-scene02-line00",
+          "speaker": "1",
+          "en": "The path beside the sheer cliff gives visitors a wonderful view, but we must keep them behind the barrier.",
+          "zh": "陡峭悬崖旁的小路视野极佳，但我们必须让游客留在护栏以内。",
+          "wordIds": [
+            "v000302"
+          ],
+          "scene": "A walk above the sea / 海边步道"
+        },
+        {
+          "id": "list07-scene02-line01",
+          "speaker": "2",
+          "en": "Yes. It would be sheer foolishness to move the barrier for a better photograph.",
+          "zh": "对。为了拍更好的照片而挪护栏，简直是彻头彻尾的愚蠢。",
+          "wordIds": [
+            "v000301"
+          ],
+          "scene": "A walk above the sea / 海边步道"
+        },
+        {
+          "id": "list07-scene02-line02",
+          "speaker": "1",
+          "en": "The sheer screen in the information booth will soften the glare without hiding the route map.",
+          "zh": "问讯亭里的轻薄遮帘可以柔化强光，又不遮住路线图。",
+          "wordIds": [
+            "v000303"
+          ],
+          "scene": "A walk above the sea / 海边步道"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000302",
+          "text": "陡峭的；垂直的。常用搭配 sheer cliff，对应 陡峭悬崖。"
+        },
+        {
+          "wordId": "v000301",
+          "text": "纯粹的；完全的。常用搭配 sheer luck，对应 纯属运气。"
+        },
+        {
+          "wordId": "v000303",
+          "text": "轻薄透明的。常用搭配 sheer fabric，对应 轻薄透明的布料。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why must the barrier remain in place?",
+          "options": [
+            "The cliff is very steep.",
+            "The curtain is too dark.",
+            "The map has been sold."
+          ],
+          "answer": 0,
+          "explanation": "sheer cliff 指陡崖，因此护栏是重要的安全设施。"
+        }
+      ]
+    },
+    {
+      "id": "list07-scene03",
+      "title": "Testing the light / 测试光线",
+      "kind": "设计与家居",
+      "image": "images/list07/v000303.webp",
+      "lines": [
+        {
+          "id": "list07-scene03-line00",
+          "speaker": "1",
+          "en": "Hold this sheer fabric against the window. The light passes through it, so the room still feels open.",
+          "zh": "把这块轻薄透明的布放到窗前，光能透过它，房间仍显得通透。",
+          "wordIds": [
+            "v000303"
+          ],
+          "scene": "Testing the light / 测试光线"
+        },
+        {
+          "id": "list07-scene03-line01",
+          "speaker": "2",
+          "en": "The photograph of the sheer rock face will hang on the other wall. Its vertical lines contrast with the soft fabric.",
+          "zh": "陡峭岩壁的照片会挂在另一面墙上，垂直线条与柔软布料形成对比。",
+          "wordIds": [
+            "v000302"
+          ],
+          "scene": "Testing the light / 测试光线"
+        },
+        {
+          "id": "list07-scene03-line02",
+          "speaker": "1",
+          "en": "Finding both pieces in one afternoon was sheer good fortune, although the design itself took weeks.",
+          "zh": "一个下午就找到这两样东西纯属好运，不过设计本身花了好几周。",
+          "wordIds": [
+            "v000301"
+          ],
+          "scene": "Testing the light / 测试光线"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000303",
+          "text": "轻薄透明的。常用搭配 sheer fabric，对应 轻薄透明的布料。"
+        },
+        {
+          "wordId": "v000302",
+          "text": "陡峭的；垂直的。常用搭配 sheer cliff，对应 陡峭悬崖。"
+        },
+        {
+          "wordId": "v000301",
+          "text": "纯粹的；完全的。常用搭配 sheer luck，对应 纯属运气。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What does the sheer fabric allow?",
+          "options": [
+            "Light to pass through.",
+            "The cliff to move.",
+            "The room to become completely dark."
+          ],
+          "answer": 0,
+          "explanation": "表示布料时，sheer 强调轻薄、透光。"
+        }
+      ]
+    },
+    {
+      "id": "list07-scene04",
+      "title": "The drone survey / 无人机勘测",
+      "kind": "科技与地理",
+      "image": "images/list04/v000199.webp",
+      "lines": [
+        {
+          "id": "list07-scene04-line00",
+          "speaker": "1",
+          "en": "The survey drone has recorded the sheer side of the cliff. No worker needs to climb down it.",
+          "zh": "勘测无人机已经拍下悬崖陡直的一面，工人不必爬下去。",
+          "wordIds": [
+            "v000302"
+          ],
+          "scene": "The drone survey / 无人机勘测"
+        },
+        {
+          "id": "list07-scene04-line01",
+          "speaker": "2",
+          "en": "That is a relief. The sheer effort of carrying equipment down there would have delayed us.",
+          "zh": "那就让人放心了。光是把设备搬下去所需的大量力气，就会耽误我们。",
+          "wordIds": [
+            "v000301"
+          ],
+          "scene": "The drone survey / 无人机勘测"
+        },
+        {
+          "id": "list07-scene04-line02",
+          "speaker": "1",
+          "en": "We can project the footage through a sheer display cloth inside the gallery.",
+          "zh": "我们可以在展厅里通过轻薄的展示布投射影像。",
+          "wordIds": [
+            "v000303"
+          ],
+          "scene": "The drone survey / 无人机勘测"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000302",
+          "text": "陡峭的；垂直的。常用搭配 sheer cliff，对应 陡峭悬崖。"
+        },
+        {
+          "wordId": "v000301",
+          "text": "纯粹的；完全的。常用搭配 sheer luck，对应 纯属运气。"
+        },
+        {
+          "wordId": "v000303",
+          "text": "轻薄透明的。常用搭配 sheer fabric，对应 轻薄透明的布料。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why is the drone useful?",
+          "options": [
+            "It removes the need for a risky climb.",
+            "It replaces the gallery's doors.",
+            "It makes the curtains opaque."
+          ],
+          "answer": 0,
+          "explanation": "无人机避免工人进行危险攀爬。"
+        }
+      ]
+    },
+    {
+      "id": "list07-scene05",
+      "title": "A change in the weather / 天气突变",
+      "kind": "天气与应急",
+      "image": "images/list05/v000235.webp",
+      "lines": [
+        {
+          "id": "list07-scene05-line00",
+          "speaker": "1",
+          "en": "The storm has hidden the sheer cliff from view. We should move the outdoor talk into the gallery.",
+          "zh": "风暴让陡峭悬崖从视野中消失了。我们应该把室外讲解移进展厅。",
+          "wordIds": [
+            "v000302"
+          ],
+          "scene": "A change in the weather / 天气突变"
+        },
+        {
+          "id": "list07-scene05-line01",
+          "speaker": "2",
+          "en": "The sheer curtains are secured, but sheer determination will not make that path safe in heavy rain.",
+          "zh": "轻薄窗帘已经固定好，但光靠决心可不能让暴雨中的小路变安全。",
+          "wordIds": [
+            "v000301",
+            "v000303"
+          ],
+          "scene": "A change in the weather / 天气突变"
+        },
+        {
+          "id": "list07-scene05-line02",
+          "speaker": "1",
+          "en": "Agreed. We will use the survey photographs and explain the closure to the visitors.",
+          "zh": "同意。我们会用勘测照片来讲解，并向游客说明封路原因。",
+          "wordIds": [],
+          "scene": "A change in the weather / 天气突变"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000302",
+          "text": "陡峭的；垂直的。常用搭配 sheer cliff，对应 陡峭悬崖。"
+        },
+        {
+          "wordId": "v000301",
+          "text": "纯粹的；完全的。常用搭配 sheer luck，对应 纯属运气。"
+        },
+        {
+          "wordId": "v000303",
+          "text": "轻薄透明的。常用搭配 sheer fabric，对应 轻薄透明的布料。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Where will the talk take place?",
+          "options": [
+            "Inside the gallery.",
+            "At the edge of the cliff.",
+            "In the delivery van."
+          ],
+          "answer": 0,
+          "explanation": "天气恶化后，讲解活动移入展厅。"
+        }
+      ]
+    },
+    {
+      "id": "list07-scene06",
+      "title": "Before the curtain rises / 开幕前夕",
+      "kind": "艺术与舞台",
+      "image": "images/list06/v000256.webp",
+      "lines": [
+        {
+          "id": "list07-scene06-line00",
+          "speaker": "1",
+          "en": "The actors will stand behind the sheer curtain for the first scene, so their outlines should remain visible.",
+          "zh": "第一幕演员会站在轻薄透明的帘幕后，因此仍应看得见他们的轮廓。",
+          "wordIds": [
+            "v000303"
+          ],
+          "scene": "Before the curtain rises / 开幕前夕"
+        },
+        {
+          "id": "list07-scene06-line01",
+          "speaker": "2",
+          "en": "The painted background shows a sheer drop into the sea. We must make clear that it is only scenery.",
+          "zh": "背景画的是直落海面的陡崖，我们必须让人知道那只是布景。",
+          "wordIds": [
+            "v000302"
+          ],
+          "scene": "Before the curtain rises / 开幕前夕"
+        },
+        {
+          "id": "list07-scene06-line02",
+          "speaker": "1",
+          "en": "The sheer number of last-minute changes is surprising, but the team is still calm.",
+          "zh": "最后一刻的改动数量之多令人惊讶，不过团队仍很冷静。",
+          "wordIds": [
+            "v000301"
+          ],
+          "scene": "Before the curtain rises / 开幕前夕"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000303",
+          "text": "轻薄透明的。常用搭配 sheer fabric，对应 轻薄透明的布料。"
+        },
+        {
+          "wordId": "v000302",
+          "text": "陡峭的；垂直的。常用搭配 sheer cliff，对应 陡峭悬崖。"
+        },
+        {
+          "wordId": "v000301",
+          "text": "纯粹的；完全的。常用搭配 sheer luck，对应 纯属运气。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What should remain visible through the curtain?",
+          "options": [
+            "The actors' outlines.",
+            "The supplier's invoice only.",
+            "Nothing at all."
+          ],
+          "answer": 0,
+          "explanation": "轻薄透明的幕布仍能透出演员轮廓。"
+        }
+      ]
+    },
+    {
+      "id": "list07-scene07",
+      "title": "The opening evening / 开幕之夜",
+      "kind": "新闻与社区",
+      "image": "images/list01/v000049.webp",
+      "lines": [
+        {
+          "id": "list07-scene07-line00",
+          "speaker": "1",
+          "en": "The guests liked the sheer fabric and the pictures of the sheer cliffs. Which detail will your report lead with?",
+          "zh": "客人很喜欢轻薄布料和陡崖照片。你的报道会先写哪个细节？",
+          "wordIds": [
+            "v000302",
+            "v000303"
+          ],
+          "scene": "The opening evening / 开幕之夜"
+        },
+        {
+          "id": "list07-scene07-line01",
+          "speaker": "2",
+          "en": "I will lead with the team's work. Calling the opening sheer luck would ignore all that planning.",
+          "zh": "我会先写团队的工作。若把开幕说成纯属运气，就忽略了所有筹备。",
+          "wordIds": [
+            "v000301"
+          ],
+          "scene": "The opening evening / 开幕之夜"
+        },
+        {
+          "id": "list07-scene07-line02",
+          "speaker": "1",
+          "en": "Then we have told the story honestly: a little luck, careful preparation, and a view worth protecting.",
+          "zh": "那我们就如实讲出了故事：一点好运、认真筹备，以及值得保护的景色。",
+          "wordIds": [],
+          "scene": "The opening evening / 开幕之夜"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000302",
+          "text": "陡峭的；垂直的。常用搭配 sheer cliff，对应 陡峭悬崖。"
+        },
+        {
+          "wordId": "v000303",
+          "text": "轻薄透明的。常用搭配 sheer fabric，对应 轻薄透明的布料。"
+        },
+        {
+          "wordId": "v000301",
+          "text": "纯粹的；完全的。常用搭配 sheer luck，对应 纯属运气。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why does Sam avoid calling the opening sheer luck?",
+          "options": [
+            "It would ignore the team's preparation.",
+            "The museum never opened.",
+            "The visitors disliked the view."
+          ],
+          "answer": 0,
+          "explanation": "结尾避免把全部成果归为运气。"
+        }
+      ]
+    },
+    {
+      "id": "list07-scene08",
+      "title": "A coastal welcome / 海岸迎新",
+      "kind": "TOEIC 商务接待",
+      "image": "images/list07/v000304.webp",
+      "lines": [
+        {
+          "id": "list07-scene08-line00",
+          "speaker": "1",
+          "en": "Our visitors crossed the Mediterranean to learn how a Mediterranean climate shapes local food and farming.",
+          "zh": "访客们横渡地中海，来了解地中海气候如何影响当地饮食和农业。",
+          "wordIds": [
+            "v000304",
+            "v000305"
+          ],
+          "scene": "A coastal welcome / 海岸迎新"
+        },
+        {
+          "id": "list07-scene08-line01",
+          "speaker": "2",
+          "en": "Before the museum tour, we will jog along the harbour to burn a few calories, then serve cheese and crackers in the cafe.",
+          "zh": "参观博物馆前，我们会沿港口慢跑以消耗一些热量，然后在咖啡馆供应奶酪和薄脆饼干。",
+          "wordIds": [
+            "v000306",
+            "v000307"
+          ],
+          "scene": "A coastal welcome / 海岸迎新"
+        },
+        {
+          "id": "list07-scene08-line02",
+          "speaker": "1",
+          "en": "The winter group will pull Christmas crackers at dinner. Today's cook will fry eggs for the early arrivals.",
+          "zh": "冬季参访团会在晚餐时拉开圣诞拉炮，今天厨师则给早到的人煎蛋。",
+          "wordIds": [
+            "v000308",
+            "v000309"
+          ],
+          "scene": "A coastal welcome / 海岸迎新"
+        },
+        {
+          "id": "list07-scene08-line03",
+          "speaker": "2",
+          "en": "The fish farm next door raises fry, not food for frying. Please make that distinction clear on the tour.",
+          "zh": "隔壁养鱼场饲养的是鱼苗，而不是待炸的食物，请在导览中讲清区别。",
+          "wordIds": [
+            "v000310"
+          ],
+          "scene": "A coastal welcome / 海岸迎新"
+        },
+        {
+          "id": "list07-scene08-line04",
+          "speaker": "1",
+          "en": "A sour lemon drink is refreshing, but late invoices could sour our relations with the caterer. I will confirm payment today.",
+          "zh": "酸柠檬饮料令人清爽，但延迟付款可能恶化我们与餐饮供应商的关系。我今天会确认付款。",
+          "wordIds": [
+            "v000311",
+            "v000312"
+          ],
+          "scene": "A coastal welcome / 海岸迎新"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000304",
+          "text": "地中海的。常用搭配 Mediterranean climate，对应 地中海气候。"
+        },
+        {
+          "wordId": "v000305",
+          "text": "地中海。常用搭配 the Mediterranean Sea，对应 地中海。"
+        },
+        {
+          "wordId": "v000306",
+          "text": "卡路里；热量单位。常用搭配 burn calories，对应 消耗卡路里。"
+        },
+        {
+          "wordId": "v000307",
+          "text": "薄脆饼干。常用搭配 cheese and crackers，对应 奶酪配饼干。"
+        },
+        {
+          "wordId": "v000308",
+          "text": "爆竹；鞭炮（英式）。常用搭配 Christmas cracker，对应 圣诞拉炮。"
+        },
+        {
+          "wordId": "v000309",
+          "text": "油炸；煎。常用搭配 fry an egg，对应 煎鸡蛋。"
+        },
+        {
+          "wordId": "v000310",
+          "text": "鱼苗；幼鱼。常用搭配 fish fry，对应 鱼苗。"
+        },
+        {
+          "wordId": "v000311",
+          "text": "酸的；酸味的。常用搭配 sour taste，对应 酸味。"
+        },
+        {
+          "wordId": "v000312",
+          "text": "变坏；恶化。常用搭配 relations sour，对应 关系恶化。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What will the organiser confirm today?",
+          "options": [
+            "Payment to the caterer.",
+            "A winter skiing route.",
+            "An airline cancellation."
+          ],
+          "answer": 0,
+          "explanation": "组织者最后明确说今天确认付款，以免关系恶化。"
+        }
+      ]
+    },
+    {
+      "id": "list07-scene09",
+      "title": "The growing garden / 生长中的花园",
+      "kind": "生活与植物观察",
+      "image": "images/list07/v000313.webp",
+      "lines": [
+        {
+          "id": "list07-scene09-line00",
+          "speaker": "1",
+          "en": "The path through the bamboo forest is open, but visitors must not enter with bare feet.",
+          "zh": "穿过竹林的小路开放了，但访客不得赤脚进入。",
+          "wordIds": [
+            "v000313",
+            "v000314"
+          ],
+          "scene": "The growing garden / 生长中的花园"
+        },
+        {
+          "id": "list07-scene09-line01",
+          "speaker": "2",
+          "en": "The bare minimum is sturdy footwear. We can watch each flower bud without stepping off the path.",
+          "zh": "最低要求是穿结实的鞋。我们不离开小路也能观察每个花蕾。",
+          "wordIds": [
+            "v000315",
+            "v000316"
+          ],
+          "scene": "The growing garden / 生长中的花园"
+        },
+        {
+          "id": "list07-scene09-line02",
+          "speaker": "1",
+          "en": "The trees began to bud after the warm week, and the first white lilies are already in a vase at reception.",
+          "zh": "温暖的一周过后树木开始发芽，第一批白百合已经放在接待处的花瓶里。",
+          "wordIds": [
+            "v000317",
+            "v000323"
+          ],
+          "scene": "The growing garden / 生长中的花园"
+        },
+        {
+          "id": "list07-scene09-line03",
+          "speaker": "2",
+          "en": "The guide with the walking cane will explain the difference between that tool and the sugar cane grown near the coast.",
+          "zh": "拄手杖的向导会解释手杖和沿海种植的甘蔗之间的区别。",
+          "wordIds": [
+            "v000318",
+            "v000319"
+          ],
+          "scene": "The growing garden / 生长中的花园"
+        },
+        {
+          "id": "list07-scene09-line04",
+          "speaker": "1",
+          "en": "Pine trees cover the hill. One guide says their scent makes him pine for his childhood home.",
+          "zh": "松树覆盖着山坡。一位向导说松树的气味使他思念童年的家。",
+          "wordIds": [
+            "v000324",
+            "v000325"
+          ],
+          "scene": "The growing garden / 生长中的花园"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000313",
+          "text": "竹子。常用搭配 bamboo forest，对应 竹林。"
+        },
+        {
+          "wordId": "v000314",
+          "text": "裸露的；光秃的。常用搭配 bare feet，对应 赤脚。"
+        },
+        {
+          "wordId": "v000315",
+          "text": "最基本的；仅有的。常用搭配 bare minimum，对应 最低限度。"
+        },
+        {
+          "wordId": "v000316",
+          "text": "花蕾；芽。常用搭配 flower bud，对应 花蕾。"
+        },
+        {
+          "wordId": "v000317",
+          "text": "发芽。常用搭配 begin to bud，对应 开始发芽。"
+        },
+        {
+          "wordId": "v000323",
+          "text": "百合花。常用搭配 white lily，对应 白百合。"
+        },
+        {
+          "wordId": "v000318",
+          "text": "手杖；藤条。常用搭配 walking cane，对应 手杖。"
+        },
+        {
+          "wordId": "v000319",
+          "text": "甘蔗。常用搭配 sugar cane，对应 甘蔗。"
+        },
+        {
+          "wordId": "v000324",
+          "text": "松树。常用搭配 pine tree，对应 松树。"
+        },
+        {
+          "wordId": "v000325",
+          "text": "思念；渴望。常用搭配 pine for，对应 渴望；思念……。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What must visitors wear on the forest path?",
+          "options": [
+            "Sturdy footwear.",
+            "No shoes.",
+            "A stage costume."
+          ],
+          "answer": 0,
+          "explanation": "对话要求穿结实的鞋，并明确禁止赤脚进入。"
+        }
+      ]
+    },
+    {
+      "id": "list07-scene10",
+      "title": "A working farm / 农场的一天",
+      "kind": "乡村体验",
+      "image": "images/list07/v000320.webp",
+      "lines": [
+        {
+          "id": "list07-scene10-line00",
+          "speaker": "1",
+          "en": "Please move this bale of hay into the barn and tie a secure knot around the cover.",
+          "zh": "请把这捆干草搬进谷仓，并在覆盖物上打一个牢固的结。",
+          "wordIds": [
+            "v000320",
+            "v000321"
+          ],
+          "scene": "A working farm / 农场的一天"
+        },
+        {
+          "id": "list07-scene10-line01",
+          "speaker": "2",
+          "en": "I have knotted the two ropes together. We can carry the ripe peaches in the basket beside them.",
+          "zh": "我已经把两根绳子系在一起了。我们可以用旁边的篮子装熟桃子。",
+          "wordIds": [
+            "v000322",
+            "v000326"
+          ],
+          "scene": "A working farm / 农场的一天"
+        },
+        {
+          "id": "list07-scene10-line02",
+          "speaker": "1",
+          "en": "A pleasant scent comes from the orchard. The animals can also scent danger when a strange dog approaches.",
+          "zh": "果园传来宜人的香味。陌生狗接近时，动物也能嗅到危险。",
+          "wordIds": [
+            "v000327",
+            "v000328"
+          ],
+          "scene": "A working farm / 农场的一天"
+        },
+        {
+          "id": "list07-scene10-line03",
+          "speaker": "2",
+          "en": "In spring we sow seeds here. We never let rumours sow doubt about how the animals are treated.",
+          "zh": "春天我们在这里播种。我们绝不让谣言在人们心里散布对动物饲养方式的怀疑。",
+          "wordIds": [
+            "v000329",
+            "v000330"
+          ],
+          "scene": "A working farm / 农场的一天"
+        },
+        {
+          "id": "list07-scene10-line04",
+          "speaker": "1",
+          "en": "The sow and her piglets have a quiet shelter, away from the herd of cattle in the next field.",
+          "zh": "母猪和小猪有一个安静的棚舍，与旁边田里的牛群分开。",
+          "wordIds": [
+            "v000331",
+            "v000339"
+          ],
+          "scene": "A working farm / 农场的一天"
+        },
+        {
+          "id": "list07-scene10-line05",
+          "speaker": "2",
+          "en": "Before closing the gate, we will herd the cattle back into the enclosure.",
+          "zh": "关门前，我们会把牛赶回围栏里。",
+          "wordIds": [
+            "v000340"
+          ],
+          "scene": "A working farm / 农场的一天"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000320",
+          "text": "干草。常用搭配 a bale of hay，对应 一捆干草。"
+        },
+        {
+          "wordId": "v000321",
+          "text": "结；绳结。常用搭配 tie a knot，对应 打结。"
+        },
+        {
+          "wordId": "v000322",
+          "text": "打结；缠结。常用搭配 knot together，对应 系在一起。"
+        },
+        {
+          "wordId": "v000326",
+          "text": "成熟的；熟透的。常用搭配 ripe fruit，对应 成熟水果。"
+        },
+        {
+          "wordId": "v000327",
+          "text": "气味；香味。常用搭配 pleasant scent，对应 怡人的香味。"
+        },
+        {
+          "wordId": "v000328",
+          "text": "闻到；察觉。常用搭配 scent danger，对应 察觉危险。"
+        },
+        {
+          "wordId": "v000329",
+          "text": "播种。常用搭配 sow seeds，对应 播种。"
+        },
+        {
+          "wordId": "v000330",
+          "text": "散布；播下（祸根等）。常用搭配 sow doubt，对应 散布怀疑。"
+        },
+        {
+          "wordId": "v000331",
+          "text": "母猪。常用搭配 breeding sow，对应 繁殖母猪。"
+        },
+        {
+          "wordId": "v000339",
+          "text": "兽群；畜群。常用搭配 a herd of cattle，对应 一群牛。"
+        },
+        {
+          "wordId": "v000340",
+          "text": "放牧；驱赶。常用搭配 herd cattle，对应 赶牛。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What will happen before the gate is closed?",
+          "options": [
+            "The cattle will be herded inside.",
+            "The orchard will be sold.",
+            "The ropes will be thrown away."
+          ],
+          "answer": 0,
+          "explanation": "最后一句明确说关门之前把牛群赶进围栏。"
+        }
+      ]
+    },
+    {
+      "id": "list07-scene11",
+      "title": "Care and prevention / 照护与预防",
+      "kind": "科学与公共服务",
+      "image": "images/list07/v000332.webp",
+      "lines": [
+        {
+          "id": "list07-scene11-line00",
+          "speaker": "1",
+          "en": "Our classroom display shows water moving through a plant stem. The health display next to it explains how to stem the spread of disease.",
+          "zh": "课堂展台展示水如何通过植物的茎运输。旁边的健康展台则解释如何遏制疾病传播。",
+          "wordIds": [
+            "v000332",
+            "v000333"
+          ],
+          "scene": "Care and prevention / 照护与预防"
+        },
+        {
+          "id": "list07-scene11-line01",
+          "speaker": "2",
+          "en": "That contrast will help visitors remember the word. Straw bales support the outdoor demonstration, but drinks use clean paper straws.",
+          "zh": "这种对照能帮助访客记住这个词。室外演示用稻草捆支撑，但饮料使用干净的纸吸管。",
+          "wordIds": [
+            "v000334",
+            "v000335"
+          ],
+          "scene": "Care and prevention / 照护与预防"
+        },
+        {
+          "id": "list07-scene11-line02",
+          "speaker": "1",
+          "en": "The timber for the display came from a certified supplier. The volunteers will pull the weeds around its base.",
+          "zh": "展台木材来自认证供应商。志愿者会拔掉底座周围的杂草。",
+          "wordIds": [
+            "v000336",
+            "v000337"
+          ],
+          "scene": "Care and prevention / 照护与预防"
+        },
+        {
+          "id": "list07-scene11-line03",
+          "speaker": "2",
+          "en": "We should also weed out any safety proposals that fail to protect children near the equipment.",
+          "zh": "我们还应该淘汰那些不能保护设备附近儿童安全的方案。",
+          "wordIds": [
+            "v000338"
+          ],
+          "scene": "Care and prevention / 照护与预防"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000332",
+          "text": "茎；梗。常用搭配 plant stem，对应 植物茎。"
+        },
+        {
+          "wordId": "v000333",
+          "text": "阻止；遏制。常用搭配 stem the spread of，对应 遏制……的传播。"
+        },
+        {
+          "wordId": "v000334",
+          "text": "稻草；麦秆。常用搭配 straw bale，对应 稻草捆。"
+        },
+        {
+          "wordId": "v000335",
+          "text": "吸管。常用搭配 drinking straw，对应 饮料吸管。"
+        },
+        {
+          "wordId": "v000336",
+          "text": "木材；原木。常用搭配 timber industry，对应 木材工业。"
+        },
+        {
+          "wordId": "v000337",
+          "text": "杂草。常用搭配 pull weeds，对应 拔草。"
+        },
+        {
+          "wordId": "v000338",
+          "text": "除草；淘汰。常用搭配 weed out，对应 淘汰；剔除。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Which proposals should the team remove?",
+          "options": [
+            "Those that do not protect children.",
+            "Every proposal from volunteers.",
+            "Only the proposals about music."
+          ],
+          "answer": 0,
+          "explanation": "最后一句强调淘汰不能保护儿童安全的方案。"
+        }
+      ]
+    },
+    {
+      "id": "list07-scene12",
+      "title": "A cautious budget / 谨慎的预算",
+      "kind": "TOEIC 商务采购",
+      "image": "images/list07/v000341.webp",
+      "lines": [
+        {
+          "id": "list07-scene12-line00",
+          "speaker": "1",
+          "en": "Energy costs fluctuate, so our budget needs a reserve. A recession could also reduce ticket sales.",
+          "zh": "能源成本会波动，所以预算需要预留资金。经济衰退也可能减少门票销售。",
+          "wordIds": [
+            "v000341",
+            "v000342"
+          ],
+          "scene": "A cautious budget / 谨慎的预算"
+        },
+        {
+          "id": "list07-scene12-line01",
+          "speaker": "2",
+          "en": "The team receives too much junk mail to spot every invoice. I will create a separate supplier folder.",
+          "zh": "团队收到太多垃圾邮件，可能漏看发票。我会创建一个单独的供应商文件夹。",
+          "wordIds": [
+            "v000343"
+          ],
+          "scene": "A cautious budget / 谨慎的预算"
+        },
+        {
+          "id": "list07-scene12-line02",
+          "speaker": "1",
+          "en": "Please order a balanced lunch rather than junk food. We need everyone alert for the afternoon rehearsal.",
+          "zh": "请订均衡的午餐，而不是垃圾食品。下午排练需要大家保持精神。",
+          "wordIds": [
+            "v000344"
+          ],
+          "scene": "A cautious budget / 谨慎的预算"
+        },
+        {
+          "id": "list07-scene12-line03",
+          "speaker": "2",
+          "en": "The plumber will fit the brass connector before lunch, so the cafe can reopen on time.",
+          "zh": "水管工会在午餐前装好黄铜连接件，这样咖啡馆就能按时重新开放。",
+          "wordIds": [
+            "v000345"
+          ],
+          "scene": "A cautious budget / 谨慎的预算"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000341",
+          "text": "波动；起伏。常用搭配 fluctuate widely，对应 大幅波动。"
+        },
+        {
+          "wordId": "v000342",
+          "text": "经济衰退。常用搭配 economic recession，对应 经济衰退。"
+        },
+        {
+          "wordId": "v000343",
+          "text": "废旧物；垃圾。常用搭配 junk mail，对应 垃圾邮件。"
+        },
+        {
+          "wordId": "v000344",
+          "text": "垃圾的；低质量的。常用搭配 junk food，对应 垃圾食品。"
+        },
+        {
+          "wordId": "v000345",
+          "text": "黄铜。常用搭配 brass fitting，对应 黄铜配件。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why does the budget need a reserve?",
+          "options": [
+            "Energy costs fluctuate.",
+            "Every invoice has been cancelled.",
+            "The cafe has stopped serving lunch permanently."
+          ],
+          "answer": 0,
+          "explanation": "开头明确指出能源成本波动，因此预算需要预留资金。"
+        }
+      ]
+    },
+    {
+      "id": "list07-scene13",
+      "title": "The rehearsal begins / 排练开始",
+      "kind": "音乐与社区",
+      "image": "images/list07/v000346.webp",
+      "lines": [
+        {
+          "id": "list07-scene13-line00",
+          "speaker": "1",
+          "en": "The brass section will enter after the drums. Our young drummer has practised the rhythm all week.",
+          "zh": "铜管乐器组会在鼓声之后进入。年轻的鼓手整周都在练习节奏。",
+          "wordIds": [
+            "v000346",
+            "v000347"
+          ],
+          "scene": "The rehearsal begins / 排练开始"
+        },
+        {
+          "id": "list07-scene13-line01",
+          "speaker": "2",
+          "en": "Those empty oil drums belong in the warehouse, not beside the stage. I will ask the crew to move them.",
+          "zh": "那些空油桶应该放在仓库里，而不是舞台旁。我会请工作人员搬走它们。",
+          "wordIds": [
+            "v000348"
+          ],
+          "scene": "The rehearsal begins / 排练开始"
+        },
+        {
+          "id": "list07-scene13-line02",
+          "speaker": "1",
+          "en": "The coach drummed the safety rules into the team before anyone lifted the heavy equipment.",
+          "zh": "在任何人搬重设备之前，教练向团队反复强调了安全规则。",
+          "wordIds": [
+            "v000349"
+          ],
+          "scene": "The rehearsal begins / 排练开始"
+        },
+        {
+          "id": "list07-scene13-line03",
+          "speaker": "2",
+          "en": "Then we can watch the visiting opera company perform a short scene for the community.",
+          "zh": "之后我们可以观看来访歌剧团为社区演出一个短场景。",
+          "wordIds": [
+            "v000350"
+          ],
+          "scene": "The rehearsal begins / 排练开始"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000346",
+          "text": "铜管乐器；铜管乐器组。常用搭配 brass section，对应 铜管乐器组。"
+        },
+        {
+          "wordId": "v000347",
+          "text": "鼓。常用搭配 play the drums，对应 打鼓。"
+        },
+        {
+          "wordId": "v000348",
+          "text": "圆桶；滚筒。常用搭配 oil drum，对应 油桶。"
+        },
+        {
+          "wordId": "v000349",
+          "text": "敲打；反复灌输。常用搭配 drum into，对应 反复灌输……。"
+        },
+        {
+          "wordId": "v000350",
+          "text": "歌剧。常用搭配 opera house，对应 歌剧院。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Where should the empty oil drums go?",
+          "options": [
+            "Into the warehouse.",
+            "In front of the audience.",
+            "On the musicians' chairs."
+          ],
+          "answer": 0,
+          "explanation": "对话明确说空油桶属于仓库，不应放在舞台旁。"
+        }
+      ]
+    },
+    {
+      "id": "list07-scene14",
+      "title": "A successful opening / 顺利开幕",
+      "kind": "TOEIC 活动复盘",
+      "image": "images/list07/v000350.webp",
+      "lines": [
+        {
+          "id": "list07-scene14-line00",
+          "speaker": "1",
+          "en": "The opera visitors enjoyed the Mediterranean menu and the walk past the bamboo garden.",
+          "zh": "歌剧访客喜欢地中海风味菜单，也喜欢经过竹园的步行路线。",
+          "wordIds": [
+            "v000350",
+            "v000304",
+            "v000313"
+          ],
+          "scene": "A successful opening / 顺利开幕"
+        },
+        {
+          "id": "list07-scene14-line01",
+          "speaker": "2",
+          "en": "The farm team had already herded the cattle inside, so the evening tour was calm and safe.",
+          "zh": "农场团队已经把牛赶回了里面，因此傍晚的游览平静又安全。",
+          "wordIds": [
+            "v000340"
+          ],
+          "scene": "A successful opening / 顺利开幕"
+        },
+        {
+          "id": "list07-scene14-line02",
+          "speaker": "1",
+          "en": "We kept the bare minimum of barriers in place without blocking the view of the pine trees.",
+          "zh": "我们保留了最低必要数量的护栏，又没有挡住松树景色。",
+          "wordIds": [
+            "v000315",
+            "v000324"
+          ],
+          "scene": "A successful opening / 顺利开幕"
+        },
+        {
+          "id": "list07-scene14-line03",
+          "speaker": "2",
+          "en": "Thank you. Tomorrow I will compare the energy invoices and update the reserve if prices fluctuate again.",
+          "zh": "谢谢。明天我会对比能源发票，如果价格再次波动就调整预留资金。",
+          "wordIds": [
+            "v000341"
+          ],
+          "scene": "A successful opening / 顺利开幕"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000350",
+          "text": "歌剧。常用搭配 opera house，对应 歌剧院。"
+        },
+        {
+          "wordId": "v000304",
+          "text": "地中海的。常用搭配 Mediterranean climate，对应 地中海气候。"
+        },
+        {
+          "wordId": "v000313",
+          "text": "竹子。常用搭配 bamboo forest，对应 竹林。"
+        },
+        {
+          "wordId": "v000340",
+          "text": "放牧；驱赶。常用搭配 herd cattle，对应 赶牛。"
+        },
+        {
+          "wordId": "v000315",
+          "text": "最基本的；仅有的。常用搭配 bare minimum，对应 最低限度。"
+        },
+        {
+          "wordId": "v000324",
+          "text": "松树。常用搭配 pine tree，对应 松树。"
+        },
+        {
+          "wordId": "v000341",
+          "text": "波动；起伏。常用搭配 fluctuate widely，对应 大幅波动。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What will the organiser do tomorrow?",
+          "options": [
+            "Review energy invoices and update the reserve if needed.",
+            "Remove every barrier before checking safety.",
+            "Replace the garden with a car park."
+          ],
+          "answer": 0,
+          "explanation": "最后一句说明明天比较能源发票，并按价格变化调整预留资金。"
+        }
+      ]
+    }
+  ],
+  "toeic": [
+    {
+      "id": "v000301-p5",
+      "part": 5,
+      "prompt": "Finishing on time was partly ____ luck.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "negotiate",
+        "carefully",
+        "sheer"
+      ],
+      "answer": 3,
+      "translation": "我们能够按时完成，某种程度上纯属运气。",
+      "explanation": "原句中的 sheer 对应 sheer（adj.，纯粹的；完全的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000301"
+      ],
+      "testedWordIds": [
+        "v000301"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 sheer 对应 sheer（adj.，纯粹的；完全的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": true
+    },
+    {
+      "id": "v000302-p5",
+      "part": 5,
+      "prompt": "The path runs along a ____ cliff.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "carefully",
+        "sheer",
+        "appointment"
+      ],
+      "answer": 2,
+      "translation": "小路沿着陡峭的悬崖延伸。",
+      "explanation": "原句中的 sheer 对应 sheer（adj.，陡峭的；垂直的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000302"
+      ],
+      "testedWordIds": [
+        "v000302"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 sheer 对应 sheer（adj.，陡峭的；垂直的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": true
+    },
+    {
+      "id": "v000303-p5",
+      "part": 5,
+      "prompt": "The curtain is made of ____ fabric.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "sheer",
+        "appointment",
+        "negotiate"
+      ],
+      "answer": 1,
+      "translation": "这件窗帘是用轻薄透明的布料做的。",
+      "explanation": "原句中的 sheer 对应 sheer（adj.，轻薄透明的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000303"
+      ],
+      "testedWordIds": [
+        "v000303"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 sheer 对应 sheer（adj.，轻薄透明的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": true
+    },
+    {
+      "id": "v000304-p5",
+      "part": 5,
+      "prompt": "The region has a typical ____ climate.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "Mediterranean",
+        "appointment",
+        "negotiate",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "这个地区属于典型的地中海气候。",
+      "explanation": "原句中的 Mediterranean 对应 Mediterranean（adj.，地中海的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000304"
+      ],
+      "testedWordIds": [
+        "v000304"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 Mediterranean 对应 Mediterranean（adj.，地中海的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000305-p5",
+      "part": 5,
+      "prompt": "They crossed the ____ by ship.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "Mediterranean"
+      ],
+      "answer": 3,
+      "translation": "他们乘船横渡了地中海。",
+      "explanation": "原句中的 Mediterranean 对应 Mediterranean（n.，地中海）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000305"
+      ],
+      "testedWordIds": [
+        "v000305"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 Mediterranean 对应 Mediterranean（n.，地中海）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000306-p5",
+      "part": 5,
+      "prompt": "Jogging helps burn ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "calories",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "慢跑有助于消耗卡路里。",
+      "explanation": "原句中的 calories 对应 calorie（n.，卡路里；热量单位）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000306"
+      ],
+      "testedWordIds": [
+        "v000306"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 calories 对应 calorie（n.，卡路里；热量单位）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000307-p5",
+      "part": 5,
+      "prompt": "We prepared cheese and ____ as a snack.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "crackers",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "我们准备了奶酪和薄脆饼干作为小吃。",
+      "explanation": "原句中的 crackers 对应 cracker（n.，薄脆饼干）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000307"
+      ],
+      "testedWordIds": [
+        "v000307"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 crackers 对应 cracker（n.，薄脆饼干）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000308-p5",
+      "part": 5,
+      "prompt": "The children pulled Christmas ____ at dinner.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "crackers",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "孩子们在晚餐时打开了圣诞拉炮。",
+      "explanation": "原句中的 crackers 对应 cracker（n.，爆竹；鞭炮（英式））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000308"
+      ],
+      "testedWordIds": [
+        "v000308"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 crackers 对应 cracker（n.，爆竹；鞭炮（英式））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000309-p5",
+      "part": 5,
+      "prompt": "I ____ an egg for breakfast.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "annual",
+        "carefully",
+        "fried"
+      ],
+      "answer": 3,
+      "translation": "我早餐煎了一个鸡蛋。",
+      "explanation": "原句中的 fried 对应 fry（v.，油炸；煎）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000309"
+      ],
+      "testedWordIds": [
+        "v000309"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 fried 对应 fry（v.，油炸；煎）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000310-p5",
+      "part": 5,
+      "prompt": "The farm released a large number of fish ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "fry",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "养殖场投放了大量鱼苗。",
+      "explanation": "原句中的 fry 对应 fry（n.，鱼苗；幼鱼）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000310"
+      ],
+      "testedWordIds": [
+        "v000310"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 fry 对应 fry（n.，鱼苗；幼鱼）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000311-p5",
+      "part": 5,
+      "prompt": "This lemon has a very ____ taste.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "sour",
+        "appointment",
+        "negotiate"
+      ],
+      "answer": 1,
+      "translation": "这个柠檬味道很酸。",
+      "explanation": "原句中的 sour 对应 sour（adj.，酸的；酸味的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000311"
+      ],
+      "testedWordIds": [
+        "v000311"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 sour 对应 sour（adj.，酸的；酸味的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000312-p5",
+      "part": 5,
+      "prompt": "Relations between the two companies gradually ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "soured",
+        "appointment",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "两家公司之间的关系逐渐恶化。",
+      "explanation": "原句中的 soured 对应 sour（v.，变坏；恶化）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000312"
+      ],
+      "testedWordIds": [
+        "v000312"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 soured 对应 sour（v.，变坏；恶化）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000313-p5",
+      "part": 5,
+      "prompt": "There is a ____ forest at the foot of the mountain.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "bamboo"
+      ],
+      "answer": 3,
+      "translation": "山脚下有一片竹林。",
+      "explanation": "原句中的 bamboo 对应 bamboo（n.，竹子）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000313"
+      ],
+      "testedWordIds": [
+        "v000313"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 bamboo 对应 bamboo（n.，竹子）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000314-p5",
+      "part": 5,
+      "prompt": "The children ran on the beach with ____ feet.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "carefully",
+        "bare",
+        "appointment"
+      ],
+      "answer": 2,
+      "translation": "孩子们赤脚在沙滩上跑。",
+      "explanation": "原句中的 bare 对应 bare（adj.，裸露的；光秃的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000314"
+      ],
+      "testedWordIds": [
+        "v000314"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 bare 对应 bare（adj.，裸露的；光秃的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000315-p5",
+      "part": 5,
+      "prompt": "We must meet the ____ minimum safety requirements.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "bare",
+        "appointment",
+        "negotiate"
+      ],
+      "answer": 1,
+      "translation": "我们至少要满足最低安全要求。",
+      "explanation": "原句中的 bare 对应 bare（adj.，最基本的；仅有的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000315"
+      ],
+      "testedWordIds": [
+        "v000315"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 bare 对应 bare（adj.，最基本的；仅有的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000316-p5",
+      "part": 5,
+      "prompt": "New flower ____ appeared on the branches in spring.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "buds",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "春天树枝上长出了新的花蕾。",
+      "explanation": "原句中的 buds 对应 bud（n.，花蕾；芽）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000316"
+      ],
+      "testedWordIds": [
+        "v000316"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 buds 对应 bud（n.，花蕾；芽）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000317-p5",
+      "part": 5,
+      "prompt": "The trees began to ____ as the temperature rose.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "annual",
+        "carefully",
+        "bud"
+      ],
+      "answer": 3,
+      "translation": "气温升高后树木开始发芽。",
+      "explanation": "原句中的 bud 对应 bud（v.，发芽）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000317"
+      ],
+      "testedWordIds": [
+        "v000317"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 bud 对应 bud（v.，发芽）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000318-p5",
+      "part": 5,
+      "prompt": "The elderly man uses a walking ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "cane",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "老人走路时使用手杖。",
+      "explanation": "原句中的 cane 对应 cane（n.，手杖；藤条）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000318"
+      ],
+      "testedWordIds": [
+        "v000318"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 cane 对应 cane（n.，手杖；藤条）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000319-p5",
+      "part": 5,
+      "prompt": "Sugar ____ is widely grown in this region.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "cane",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "这个地区大量种植甘蔗。",
+      "explanation": "原句中的 cane 对应 cane（n.，甘蔗）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000319"
+      ],
+      "testedWordIds": [
+        "v000319"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 cane 对应 cane（n.，甘蔗）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000320-p5",
+      "part": 5,
+      "prompt": "The farmer moved a bale of ____ into the barn.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "hay",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "农夫把一捆干草搬进了仓库。",
+      "explanation": "原句中的 hay 对应 hay（n.，干草）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000320"
+      ],
+      "testedWordIds": [
+        "v000320"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 hay 对应 hay（n.，干草）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000321-p5",
+      "part": 5,
+      "prompt": "Please tie a secure ____ in the rope.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "knot"
+      ],
+      "answer": 3,
+      "translation": "请把绳子打一个牢固的结。",
+      "explanation": "原句中的 knot 对应 knot（n.，结；绳结）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000321"
+      ],
+      "testedWordIds": [
+        "v000321"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 knot 对应 knot（n.，结；绳结）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000322-p5",
+      "part": 5,
+      "prompt": "He ____ the two ropes together.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "knotted",
+        "appointment"
+      ],
+      "answer": 2,
+      "translation": "他把两根绳子打结连在一起。",
+      "explanation": "原句中的 knotted 对应 knot（v.，打结；缠结）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000322"
+      ],
+      "testedWordIds": [
+        "v000322"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 knotted 对应 knot（v.，打结；缠结）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000323-p5",
+      "part": 5,
+      "prompt": "There are several white ____ in the vase.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "lilies",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "花瓶里插着几朵白百合。",
+      "explanation": "原句中的 lilies 对应 lily（n.，百合花）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000323"
+      ],
+      "testedWordIds": [
+        "v000323"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 lilies 对应 lily（n.，百合花）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000324-p5",
+      "part": 5,
+      "prompt": "The hillside is covered with ____ trees.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "pine",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "山坡上长满了松树。",
+      "explanation": "原句中的 pine 对应 pine（n.，松树）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000324"
+      ],
+      "testedWordIds": [
+        "v000324"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 pine 对应 pine（n.，松树）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000325-p5",
+      "part": 5,
+      "prompt": "He has been ____ for his hometown.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "annual",
+        "carefully",
+        "pining"
+      ],
+      "answer": 3,
+      "translation": "他一直思念故乡。",
+      "explanation": "原句中的 pining 对应 pine（v.，思念；渴望）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000325"
+      ],
+      "testedWordIds": [
+        "v000325"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 pining 对应 pine（v.，思念；渴望）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000326-p5",
+      "part": 5,
+      "prompt": "These peaches are ____ and ready to eat.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "carefully",
+        "ripe",
+        "appointment"
+      ],
+      "answer": 2,
+      "translation": "这些桃子已经熟了，可以吃。",
+      "explanation": "原句中的 ripe 对应 ripe（adj.，成熟的；熟透的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000326"
+      ],
+      "testedWordIds": [
+        "v000326"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 ripe 对应 ripe（adj.，成熟的；熟透的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000327-p5",
+      "part": 5,
+      "prompt": "A pleasant floral ____ filled the garden.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "scent",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "花园里弥漫着怡人的花香。",
+      "explanation": "原句中的 scent 对应 scent（n.，气味；香味）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000327"
+      ],
+      "testedWordIds": [
+        "v000327"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 scent 对应 scent（n.，气味；香味）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000328-p5",
+      "part": 5,
+      "prompt": "Animals can quickly ____ danger.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "scent",
+        "appointment",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "动物能够迅速察觉危险。",
+      "explanation": "原句中的 scent 对应 scent（v.，闻到；察觉）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000328"
+      ],
+      "testedWordIds": [
+        "v000328"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 scent 对应 scent（v.，闻到；察觉）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000329-p5",
+      "part": 5,
+      "prompt": "Farmers ____ wheat seeds in spring.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "annual",
+        "carefully",
+        "sow"
+      ],
+      "answer": 3,
+      "translation": "农民春天播种小麦。",
+      "explanation": "原句中的 sow 对应 sow（v.，播种）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000329"
+      ],
+      "testedWordIds": [
+        "v000329"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 sow 对应 sow（v.，播种）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000330-p5",
+      "part": 5,
+      "prompt": "The rumor ____ doubt within the team.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "sowed",
+        "appointment"
+      ],
+      "answer": 2,
+      "translation": "谣言在团队中引发了怀疑。",
+      "explanation": "原句中的 sowed 对应 sow（v.，散布；播下（祸根等））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000330"
+      ],
+      "testedWordIds": [
+        "v000330"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 sowed 对应 sow（v.，散布；播下（祸根等））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000331-p5",
+      "part": 5,
+      "prompt": "The farm keeps several breeding ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "sows",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "农场饲养了几头繁殖母猪。",
+      "explanation": "原句中的 sows 对应 sow（n.，母猪）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000331"
+      ],
+      "testedWordIds": [
+        "v000331"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 sows 对应 sow（n.，母猪）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000332-p5",
+      "part": 5,
+      "prompt": "Water moves upward through the plant ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "stem",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "水通过植物的茎向上运输。",
+      "explanation": "原句中的 stem 对应 stem（n.，茎；梗）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000332"
+      ],
+      "testedWordIds": [
+        "v000332"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 stem 对应 stem（n.，茎；梗）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000333-p5",
+      "part": 5,
+      "prompt": "The government took measures to ____ the spread of the disease.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "annual",
+        "carefully",
+        "stem"
+      ],
+      "answer": 3,
+      "translation": "政府采取措施遏制疫情传播。",
+      "explanation": "原句中的 stem 对应 stem（v.，阻止；遏制）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000333"
+      ],
+      "testedWordIds": [
+        "v000333"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 stem 对应 stem（v.，阻止；遏制）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000334-p5",
+      "part": 5,
+      "prompt": "Several ____ bales were stacked in the barn.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "straw",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "谷仓里堆着几捆稻草。",
+      "explanation": "原句中的 straw 对应 straw（n.，稻草；麦秆）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000334"
+      ],
+      "testedWordIds": [
+        "v000334"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 straw 对应 straw（n.，稻草；麦秆）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000335-p5",
+      "part": 5,
+      "prompt": "The shop provides paper drinking ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "straws",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "这家店提供纸质吸管。",
+      "explanation": "原句中的 straws 对应 straw（n.，吸管）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000335"
+      ],
+      "testedWordIds": [
+        "v000335"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 straws 对应 straw（n.，吸管）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000336-p5",
+      "part": 5,
+      "prompt": "The local economy depends on the ____ industry.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "timber",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "这个地区的经济依赖木材工业。",
+      "explanation": "原句中的 timber 对应 timber（n.，木材；原木）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000336"
+      ],
+      "testedWordIds": [
+        "v000336"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 timber 对应 timber（n.，木材；原木）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000337-p5",
+      "part": 5,
+      "prompt": "I pulled the ____ in the garden at the weekend.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "weeds"
+      ],
+      "answer": 3,
+      "translation": "周末我把花园里的杂草拔掉了。",
+      "explanation": "原句中的 weeds 对应 weed（n.，杂草）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000337"
+      ],
+      "testedWordIds": [
+        "v000337"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 weeds 对应 weed（n.，杂草）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000338-p5",
+      "part": 5,
+      "prompt": "We need to ____ out the poorly performing options.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "weed",
+        "appointment"
+      ],
+      "answer": 2,
+      "translation": "我们需要淘汰表现不佳的方案。",
+      "explanation": "原句中的 weed 对应 weed（v.，除草；淘汰）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000338"
+      ],
+      "testedWordIds": [
+        "v000338"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 weed 对应 weed（v.，除草；淘汰）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000339-p5",
+      "part": 5,
+      "prompt": "A ____ of cattle is grazing in the field.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "herd",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "一群牛正在草地上吃草。",
+      "explanation": "原句中的 herd 对应 herd（n.，兽群；畜群）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000339"
+      ],
+      "testedWordIds": [
+        "v000339"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 herd 对应 herd（n.，兽群；畜群）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000340-p5",
+      "part": 5,
+      "prompt": "The worker ____ the cattle back into the enclosure.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "herded",
+        "appointment",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "工人把牛群赶回了围栏。",
+      "explanation": "原句中的 herded 对应 herd（v.，放牧；驱赶）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000340"
+      ],
+      "testedWordIds": [
+        "v000340"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 herded 对应 herd（v.，放牧；驱赶）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000341-p5",
+      "part": 5,
+      "prompt": "Energy prices have ____ widely recently.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "annual",
+        "carefully",
+        "fluctuated"
+      ],
+      "answer": 3,
+      "translation": "能源价格最近大幅波动。",
+      "explanation": "原句中的 fluctuated 对应 fluctuate（v.，波动；起伏）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000341"
+      ],
+      "testedWordIds": [
+        "v000341"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 fluctuated 对应 fluctuate（v.，波动；起伏）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000342-p5",
+      "part": 5,
+      "prompt": "The economic ____ led to higher unemployment.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "recession",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "经济衰退导致失业率上升。",
+      "explanation": "原句中的 recession 对应 recession（n.，经济衰退）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000342"
+      ],
+      "testedWordIds": [
+        "v000342"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 recession 对应 recession（n.，经济衰退）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000343-p5",
+      "part": 5,
+      "prompt": "My inbox receives a lot of ____ mail every day.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "junk",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "我的邮箱每天都会收到很多垃圾邮件。",
+      "explanation": "原句中的 junk 对应 junk（n.，废旧物；垃圾）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000343"
+      ],
+      "testedWordIds": [
+        "v000343"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 junk 对应 junk（n.，废旧物；垃圾）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000344-p5",
+      "part": 5,
+      "prompt": "Eating ____ food frequently is unhealthy.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "junk",
+        "appointment",
+        "negotiate",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "经常吃垃圾食品不利于健康。",
+      "explanation": "原句中的 junk 对应 junk（adj.，垃圾的；低质量的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000344"
+      ],
+      "testedWordIds": [
+        "v000344"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 junk 对应 junk（adj.，垃圾的；低质量的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000345-p5",
+      "part": 5,
+      "prompt": "The pipe is connected with a ____ fitting.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "brass"
+      ],
+      "answer": 3,
+      "translation": "这个管道使用黄铜配件连接。",
+      "explanation": "原句中的 brass 对应 brass（n.，黄铜）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000345"
+      ],
+      "testedWordIds": [
+        "v000345"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 brass 对应 brass（n.，黄铜）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000346-p5",
+      "part": 5,
+      "prompt": "The ____ section plays powerfully in this passage.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "brass",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "铜管乐器组在这一段演奏得很有力量。",
+      "explanation": "原句中的 brass 对应 brass（n.，铜管乐器；铜管乐器组）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000346"
+      ],
+      "testedWordIds": [
+        "v000346"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 brass 对应 brass（n.，铜管乐器；铜管乐器组）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000347-p5",
+      "part": 5,
+      "prompt": "He has played the ____ since childhood.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "drums",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "他从小就学习打鼓。",
+      "explanation": "原句中的 drums 对应 drum（n.，鼓）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000347"
+      ],
+      "testedWordIds": [
+        "v000347"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 drums 对应 drum（n.，鼓）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000348-p5",
+      "part": 5,
+      "prompt": "Several empty oil ____ are stored in the warehouse.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "drums",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "仓库里放着几个空油桶。",
+      "explanation": "原句中的 drums 对应 drum（n.，圆桶；滚筒）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000348"
+      ],
+      "testedWordIds": [
+        "v000348"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 drums 对应 drum（n.，圆桶；滚筒）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000349-p5",
+      "part": 5,
+      "prompt": "The coach ____ the safety rules into the team.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "annual",
+        "carefully",
+        "drummed"
+      ],
+      "answer": 3,
+      "translation": "教练反复强调安全规则。",
+      "explanation": "原句中的 drummed 对应 drum（v.，敲打；反复灌输）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000349"
+      ],
+      "testedWordIds": [
+        "v000349"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 drummed 对应 drum（v.，敲打；反复灌输）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000350-p5",
+      "part": 5,
+      "prompt": "We watched an ____ at the opera house last night.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "opera",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "我们昨晚在歌剧院看了一场歌剧。",
+      "explanation": "原句中的 opera 对应 opera（n.，歌剧）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000350"
+      ],
+      "testedWordIds": [
+        "v000350"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 opera 对应 opera（n.，歌剧）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "list07-p1",
+      "part": 1,
+      "prompt": "Which statement best describes the photograph?",
+      "transcript": [
+        {
+          "id": "list07-photo-audio-0",
+          "speaker": "1",
+          "en": "A. A woman is touching a sheer curtain.",
+          "zh": "",
+          "wordIds": [
+            "v000303"
+          ]
+        },
+        {
+          "id": "list07-photo-audio-1",
+          "speaker": "1",
+          "en": "B. A person is climbing a rock face.",
+          "zh": "",
+          "wordIds": []
+        },
+        {
+          "id": "list07-photo-audio-2",
+          "speaker": "1",
+          "en": "C. The window has no covering.",
+          "zh": "",
+          "wordIds": []
+        },
+        {
+          "id": "list07-photo-audio-3",
+          "speaker": "1",
+          "en": "D. A man is repairing a car.",
+          "zh": "",
+          "wordIds": []
+        }
+      ],
+      "passage": "",
+      "options": [
+        "A woman is touching a sheer curtain.",
+        "A person is climbing a rock face.",
+        "The window has no covering.",
+        "A man is repairing a car."
+      ],
+      "answer": 0,
+      "translation": "选择最符合照片的陈述。",
+      "explanation": "照片中的活动与 sheer（轻薄透明的）相符。其他选项描述了画面中没有的主要活动。",
+      "wordIds": [
+        "v000303"
+      ],
+      "testedWordIds": [
+        "v000303"
+      ],
+      "difficulty": "B1",
+      "application": "照片中的活动与 sheer（轻薄透明的）相符。其他选项描述了画面中没有的主要活动。",
+      "reviewed": true,
+      "image": "images/list07/v000303.webp"
+    },
+    {
+      "id": "list07-p2",
+      "part": 2,
+      "prompt": "Choose the best response to the spoken question.",
+      "transcript": [
+        {
+          "id": "list07-response-question",
+          "speaker": "1",
+          "en": "Will these sheer curtains let daylight through?",
+          "zh": "这些轻薄窗帘能透过日光吗？",
+          "wordIds": [
+            "v000303"
+          ]
+        },
+        {
+          "id": "list07-response-0",
+          "speaker": "2",
+          "en": "A. Yes, the fabric is translucent.",
+          "zh": "",
+          "wordIds": []
+        },
+        {
+          "id": "list07-response-1",
+          "speaker": "2",
+          "en": "B. The cliff is far away.",
+          "zh": "",
+          "wordIds": []
+        },
+        {
+          "id": "list07-response-2",
+          "speaker": "2",
+          "en": "C. The shipment left yesterday.",
+          "zh": "",
+          "wordIds": []
+        }
+      ],
+      "passage": "",
+      "options": [
+        "Yes, the fabric is translucent.",
+        "The cliff is far away.",
+        "The shipment left yesterday."
+      ],
+      "answer": 0,
+      "translation": "这些轻薄窗帘能透过日光吗？",
+      "explanation": "布料义 sheer 表示轻薄透明，故肯定透光的回应正确。",
+      "wordIds": [
+        "v000303"
+      ],
+      "testedWordIds": [
+        "v000303"
+      ],
+      "difficulty": "B1",
+      "application": "布料义 sheer 表示轻薄透明，故肯定透光的回应正确。",
+      "reviewed": true
+    },
+    {
+      "id": "list07-p3",
+      "part": 3,
+      "prompt": "What should Ruth confirm in writing?",
+      "transcript": [
+        {
+          "id": "list07-scene01-line00",
+          "speaker": "1",
+          "en": "Our supplier says the sheer curtains will arrive at four. Can the team finish before the guests come?",
+          "zh": "供应商说轻薄窗帘四点到。团队能在客人到场前完成吗？",
+          "wordIds": [
+            "v000303"
+          ],
+          "scene": "The delivery deadline / 交付期限"
+        },
+        {
+          "id": "list07-scene01-line01",
+          "speaker": "2",
+          "en": "If the van reaches this sheer coastal road before the storm, we can. Finishing today would be partly sheer luck.",
+          "zh": "如果货车在风暴前通过这条陡峭的海岸公路，就可以。今天能完工，多少也有纯属运气的成分。",
+          "wordIds": [
+            "v000301",
+            "v000302"
+          ],
+          "scene": "The delivery deadline / 交付期限"
+        },
+        {
+          "id": "list07-scene01-line02",
+          "speaker": "1",
+          "en": "Then I will confirm the delivery time in writing and keep a safer route ready.",
+          "zh": "那我会书面确认交货时间，并准备一条更安全的路线。",
+          "wordIds": [],
+          "scene": "The delivery deadline / 交付期限"
+        }
+      ],
+      "passage": "",
+      "options": [
+        "The delivery time.",
+        "The guests' shoe sizes.",
+        "The name of a mountain.",
+        "None of these arrangements is mentioned."
+      ],
+      "answer": 0,
+      "translation": "供应商说轻薄窗帘四点到。团队能在客人到场前完成吗？ 如果货车在风暴前通过这条陡峭的海岸公路，就可以。今天能完工，多少也有纯属运气的成分。 那我会书面确认交货时间，并准备一条更安全的路线。",
+      "explanation": "Ruth 要书面确认交货时间。",
+      "wordIds": [
+        "v000303",
+        "v000301",
+        "v000302"
+      ],
+      "testedWordIds": [],
+      "difficulty": "B1",
+      "application": "Ruth 要书面确认交货时间。",
+      "reviewed": true
+    },
+    {
+      "id": "list07-p4",
+      "part": 4,
+      "prompt": "Why has the outdoor talk moved inside?",
+      "transcript": [
+        {
+          "id": "list07-announcement",
+          "speaker": "1",
+          "en": "Visitor notice. Heavy rain has made the path beside the sheer cliff unsafe. Today's outdoor talk will take place inside the gallery. Please remain behind the barriers.",
+          "zh": "游客通知。暴雨使陡崖旁的小路变得不安全。今天的室外讲解将改在展厅举行，请留在护栏以内。",
+          "wordIds": [
+            "v000302"
+          ]
+        }
+      ],
+      "passage": "",
+      "options": [
+        "The path beside the cliff is unsafe.",
+        "The curtains have been sold.",
+        "The gallery has closed.",
+        "The visitors requested a longer hike."
+      ],
+      "answer": 0,
+      "translation": "游客通知。暴雨使陡崖旁的小路变得不安全。今天的室外讲解将改在展厅举行，请留在护栏以内。",
+      "explanation": "根据通知中的明确说明选择，注意所给词汇在实际安排中的含义。",
+      "wordIds": [
+        "v000302"
+      ],
+      "testedWordIds": [
+        "v000302"
+      ],
+      "difficulty": "B1",
+      "application": "根据通知中的明确说明选择，注意所给词汇在实际安排中的含义。",
+      "reviewed": true
+    },
+    {
+      "id": "list07-p6",
+      "part": 6,
+      "prompt": "Choose the word that completes this meeting record.",
+      "transcript": [],
+      "passage": "Internal meeting record\nRuth: Our supplier says the ____ curtains will arrive at four. Can the team finish before the guests come?\nSam: If the van reaches this sheer coastal road before the storm, we can. Finishing today would be partly sheer luck.\nRuth: Then I will confirm the delivery time in writing and keep a safer route ready.",
+      "options": [
+        "sheer",
+        "appointment",
+        "negotiate",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "供应商说轻薄窗帘四点到。团队能在客人到场前完成吗？ 如果货车在风暴前通过这条陡峭的海岸公路，就可以。今天能完工，多少也有纯属运气的成分。 那我会书面确认交货时间，并准备一条更安全的路线。",
+      "explanation": "此处需要 sheer，结合上下文理解 轻薄透明的。",
+      "wordIds": [
+        "v000303",
+        "v000301",
+        "v000302"
+      ],
+      "testedWordIds": [
+        "v000303"
+      ],
+      "difficulty": "B1",
+      "application": "此处需要 sheer，结合上下文理解 轻薄透明的。",
+      "reviewed": true
+    },
+    {
+      "id": "list07-p7",
+      "part": 7,
+      "prompt": "What will the organiser do tomorrow?",
+      "transcript": [],
+      "passage": "Team chat\nRuth: The opera visitors enjoyed the Mediterranean menu and the walk past the bamboo garden.\nSam: The farm team had already herded the cattle inside, so the evening tour was calm and safe.\nRuth: We kept the bare minimum of barriers in place without blocking the view of the pine trees.\nSam: Thank you. Tomorrow I will compare the energy invoices and update the reserve if prices fluctuate again.",
+      "options": [
+        "Review energy invoices and update the reserve if needed.",
+        "Remove every barrier before checking safety.",
+        "Replace the garden with a car park.",
+        "The message gives no relevant information."
+      ],
+      "answer": 0,
+      "translation": "歌剧访客喜欢地中海风味菜单，也喜欢经过竹园的步行路线。 农场团队已经把牛赶回了里面，因此傍晚的游览平静又安全。 我们保留了最低必要数量的护栏，又没有挡住松树景色。 谢谢。明天我会对比能源发票，如果价格再次波动就调整预留资金。",
+      "explanation": "最后一句说明明天比较能源发票，并按价格变化调整预留资金。",
+      "wordIds": [
+        "v000350",
+        "v000304",
+        "v000313",
+        "v000340",
+        "v000315",
+        "v000324",
+        "v000341"
+      ],
+      "testedWordIds": [],
+      "difficulty": "B1",
+      "application": "最后一句说明明天比较能源发票，并按价格变化调整预留资金。",
+      "reviewed": true
+    }
+  ],
+  "notes": [
+    "对话、场景及理解题为本项目原创内容，配图复用现有词汇图片。",
+    "自动 Part 5 补句题使用原始例句和实际词形，已做结构与覆盖校验，仍需教学编辑校审。",
+    "已核查词源 3/50，其余提供例句联想并明确显示待校审。",
+    "覆盖以稳定 wordId 关联，词形计数只检查英语正文，TOEIC 实际考查单独统计 testedWordIds。"
+  ]
+}

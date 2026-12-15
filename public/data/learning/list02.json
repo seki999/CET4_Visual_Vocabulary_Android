@@ -1,0 +1,3290 @@
+{
+  "schemaVersion": 1,
+  "listId": "list02",
+  "reviewed": true,
+  "roots": [
+    {
+      "wordId": "v000051",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "worthwhile",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "形容词，值得的；有价值的。worth 表示值得，while 指一段时间，合起来是值得花时间或精力。相关形式 worthy 是值得的，worthless 是毫无价值的。联想需要花一个周末但收获很大的工作。 常用搭配：worthwhile investment（值得的投资）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000052",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "mill",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，磨坊；工厂。原本可想到研磨设备或场所；钢铁厂的 mill 强调加工设施；动词指用设备碾磨。相关词 milling 是碾磨或加工，millstone 是磨盘。用机器和动作分别巩固两个词性。 常用搭配：steel mill（钢铁厂）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000053",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "mill",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "碾磨；磨碎。mill grain 表示磨谷物。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000054",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "brake",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，刹车；制动器。名词是刹车装置，动词是主动制动。相关词 braking 是制动，brake pedal 是刹车踏板。注意和同音的 break 区别：brake 让车停下，break 可以是弄坏。 常用搭配：apply the brakes（踩刹车）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000055",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "brake",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "刹车；制动。brake sharply 表示急刹车。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000056",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "deck",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，甲板。deck 的名词常指船上的甲板，deck out 则是给人或物装饰。相关词 decking 是铺板，sun deck 是日光甲板。用船上的开阔平台和庆典前布置场地两个画面分别记。 常用搭配：upper deck（上层甲板）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000057",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "deck",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "装饰。deck out 表示装饰；打扮。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000058",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "hatch",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，舱口；小门。名词 hatch 可以是舱口，动词 hatch 指蛋孵化，也可说构思计划。相关词 hatchling 是刚孵出的幼体，hatchery 是孵化场。把计划像小鸟一样“孵出来”当作记忆联想。 常用搭配：open the hatch（打开舱口）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000059",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "hatch",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "孵化。eggs hatch 表示蛋孵化。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000060",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "hatch",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "策划；密谋。hatch a plan 表示策划计划。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000061",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "saddle",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，马鞍；车座。先记压在马背上的马鞍，再想自行车车座；saddle someone with 表示把责任压到某人身上。相关词 saddlebags 是挂在鞍旁的袋子，burden 是负担，两者不要混作同根。 常用搭配：bicycle saddle（自行车座）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000062",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "saddle",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "使承担（责任、债务）。saddle someone with 表示使某人背负……。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000063",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "trunk",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，树干。整词区分三幅画：树的主干、车后放行李的空间、象脸前的长鼻。相关词 boot 在英式英语也可指汽车后备箱，bark 是树皮。不要只背一个中文对应词。 常用搭配：tree trunk（树干）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000064",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "trunk",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "汽车后备箱（美）。car trunk 表示汽车后备箱。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000065",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "trunk",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "象鼻。elephant's trunk 表示象鼻。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000066",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "tyre",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，轮胎（英式拼写）。tyre 是英式拼写，美式常写 tire。相关词有 tyre pressure，胎压；spare tyre，备用轮胎。想象仪表显示气压偏低，把车轮橡胶和表示疲劳的 tire 分开。 常用搭配：flat tyre（爆胎；瘪胎）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000067",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "cope",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "动词，应付；处理。整词重点是 cope with 加问题，意思是想办法应付，不保证彻底解决。相关表达 coping strategy 是应对策略，manage 是设法处理。想象任务突然加倍，但你重新排序撑过去。 常用搭配：cope with（应付……）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000068",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "beam",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，梁；横梁。横梁、光束可用“长条形”联想；笑容满面则想象脸像亮了起来。相关表达 high beam 是远光灯，support beam 是承重梁。实际含义要看名词前后搭配。 常用搭配：steel beam（钢梁）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000069",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "beam",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "光束。beam of light 表示一束光。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000070",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "beam",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "喜笑颜开；传送。beam with pride 表示自豪地笑容满面。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000071",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "grin",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "动词，咧嘴笑。常指露齿咧嘴笑。既可表示动作，也可表示这个表情。grinning 是笑着的，smile 是一般的微笑。想象拍照的人忍不住把嘴笑得更开。 常用搭配：grin broadly（咧嘴大笑）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000072",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "grin",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "咧嘴笑；露齿笑。with a grin 表示咧嘴笑着。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000073",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "madden",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "动词，使非常生气；使发狂。mad 在这里表示愤怒或发狂，动词后缀 en 表示使变得。用法类似 sadden 使伤心、harden 使变硬。记住 maddening 是令人恼火的，不表示被惹恼的人本身。 常用搭配：madden someone（使某人恼火）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000074",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "weep",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "动词，哭泣；流泪。weep 是哭泣，过去式和过去分词都是 wept。相关形式 weeping 是哭泣的，tear 是眼泪。想象不一定大声哭，但眼泪不断掉下来的一幕。 常用搭配：weep for（为……哭泣）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000075",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "yell",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "动词，大喊；吼叫。核心是很响的喊声。动词可接 at 指冲某人喊，名词可以数一次叫喊；shout 是常见近义词，whisper 是耳语。想象在嘈杂的看台上，正常音量根本压不过人声。 常用搭配：yell at（冲……大喊）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000076",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "yell",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "喊叫声。give a yell 表示大喊一声。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000077",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "frown",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "动词，皱眉。动词是皱眉，名词是皱眉的表情，frown on 或 upon 还可指不赞成。相关词 scowl 指更凶的皱眉。用眉头收紧的动作把姿势和态度串起来。 常用搭配：frown at（对……皱眉）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000078",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "frown",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "皱眉的表情。with a frown 表示皱着眉。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000079",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "hatred",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，仇恨；憎恶。和 hate 放在一个词族记，hate 常作“恨”的动作，hatred 强调憎恨这种情绪。相关词 hateful 是可憎的，dislike 是较温和的不喜欢。注意 hatred 常搭配 of 或 for。 常用搭配：hatred of（对……的仇恨）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000080",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "spite",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，恶意；怨恨。单用名词可指恶意；out of spite 指出于恶意；in spite of 是固定的让步结构，等于尽管，与恶意无关。spiteful 表示怀有恶意的。用不同短语把两类意义分开。 常用搭配：out of spite（出于恶意）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000081",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "spite",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "故意刁难；使恼怒。spite someone 表示故意刁难某人。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000082",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "clap",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "动词，鼓掌；拍手。用两掌碰撞记动作和声音。clapping 是拍手，applause 是掌声整体；a clap 可以指一次拍手或类似的响声。一连串 clap 可形成 applause，但单词并不完全等义。 常用搭配：clap one's hands（拍手）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000083",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "clap",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "拍手声；掌声。a round of applause 表示一阵掌声。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000084",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "clown",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，小丑；滑稽的人。既可以是表演小丑，也可引申为举止滑稽的人。相关表达 clown around 是胡闹，clownish 是滑稽夸张的。把舞台角色和日常评价分成两格。 常用搭配：circus clown（马戏团小丑）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000085",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "principal",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，校长；负责人。抓住“居主要地位”联想：校长是学校主要负责人，形容词则可修饰原因等。principal 和 principle 同音，后者是原则。记金融语境中的 principal 也可表示本金。 常用搭配：school principal（学校校长）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000086",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "principal",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "主要的；最重要的。principal reason 表示主要原因。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000087",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "pace",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，步速；速度；节奏。名词是移动或进展的速度，动词可指来回走或控制节奏。相关词 pacemaker 是起搏器或领跑者，paced 指按一定节奏进行。想象脚步先快后慢，步幅或节拍都能帮你回忆。 常用搭配：at a steady pace（以稳定的速度）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000088",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "pace",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "来回踱步；调整节奏。pace back and forth 表示来回踱步。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000089",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "canteen",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，食堂；餐厅。这里是学校或单位的食堂，也可指随身水壶，不能离开语境翻译。相关词 cafeteria 是自助式餐厅，dining hall 是公共餐厅。先想午餐排队，再区别户外用法。 常用搭配：school canteen（学校食堂）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000090",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "diploma",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，毕业文凭；证书。diploma 强调证书或文凭，degree 是学位，certificate 是更一般的证明文件。想象毕业典礼递来的纸质文件就是 diploma，而学位本身另有称呼。 常用搭配：receive a diploma（获得文凭）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000091",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "dorm",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，宿舍（非正式）。dorm 是 dormitory 的口语缩略形式。dorm room 是宿舍房间，college dorm 是大学宿舍，roommate 是室友。把这些词联系到学生共同居住的宿舍楼。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000092",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "dropout",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，辍学者；退出者。来自短语 drop out，表示退出，而合写名词 dropout 表示退出者或辍学者。相关表达 drop out of school 是辍学，dropout rate 是辍学率。记住人、动作、比例对应三种表达。 常用搭配：school dropout（辍学者）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000093",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "gymnasium",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，体育馆；健身房。gym 是 gymnasium 的缩略形式，后者多指体育馆或室内运动场。相关词 gymnastics 是体操，gymnast 是体操运动员。用学校里有木地板的体育馆来联系词族。 常用搭配：school gymnasium（学校体育馆）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000094",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "recite",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "动词，背诵；朗诵。recite 可以指凭记忆背出内容，也可指公开朗读诗文或逐项叙述。recitation 表示背诵、朗诵；recital 可指独奏会、独唱会，也可指逐项叙述。recite a poem 表示背诵或朗诵一首诗。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000095",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "semester",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，学期。semester 是一学年中的一个学期，许多学校一年两个；term 更泛，trimester 指三学期制中的一个学期。想象秋季报到与春季返校两个日历页面。 常用搭配：spring semester（春季学期）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000096",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "bound",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "形容词，一定会；必然的。形容词 bound to 指很可能或一定发生；地点加 bound 表示朝某处去；动词 bound 表示跳跃，别硬当作同一个含义。另注意 bind 的过去式也是 bound，句型可帮你区分。 常用搭配：be bound to（一定会……）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000097",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "bound",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "开往……的。Tokyo-bound train 表示开往东京的列车。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000098",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "bound",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "跳跃；快速前进。bound up the stairs 表示跳着上楼。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000099",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "undertake",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "动词，承担；着手做。under 与 take 的组合已形成固定词义，不能逐字译成“在下面拿”。记成郑重接下并着手处理的事。相关词 undertaking 是任务或承诺，undertaken 是过去分词。 常用搭配：undertake a project（承担项目）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000100",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "bachelor",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，单身男子；学士。bachelor 可指未婚男子；在学历用语中 bachelor’s degree 指学士学位。前者描述婚姻状态，后者表示学历，依据搭配区分。undergraduate 指本科生。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "list02-dialogue",
+      "title": "The College Open-Day Journey / 开放日之旅",
+      "setting": "Mia 策划学院开放日，Tom 开车带志愿者参观港口遗产区和校园。途中小故障与误会不断，他们最终把开放日办成一场互相支持的活动。",
+      "characters": [
+        {
+          "speaker": "1",
+          "name": "Mia",
+          "role": "学院活动策划人"
+        },
+        {
+          "speaker": "2",
+          "name": "Tom",
+          "role": "学生志愿者与司机"
+        }
+      ],
+      "lines": [
+        {
+          "id": "list02-scene01-line00",
+          "speaker": "1",
+          "en": "A visit to the old steel mill is a worthwhile addition to our college open day.",
+          "zh": "参观旧钢铁厂是学院开放日一项值得增加的活动。",
+          "wordIds": [
+            "v000051",
+            "v000052"
+          ],
+          "scene": "A worthwhile detour / 值得绕行"
+        },
+        {
+          "id": "list02-scene01-line01",
+          "speaker": "2",
+          "en": "The guide will show how a waterwheel once helped workers mill grain beside the river.",
+          "zh": "导游会展示水轮当年如何帮助工人在河边磨谷物。",
+          "wordIds": [
+            "v000053"
+          ],
+          "scene": "A worthwhile detour / 值得绕行"
+        },
+        {
+          "id": "list02-scene01-line02",
+          "speaker": "1",
+          "en": "Please check the brake before we leave. I had to brake sharply at the crossing yesterday.",
+          "zh": "出发前请检查一下刹车。昨天到路口时我不得不急刹车。",
+          "wordIds": [
+            "v000054",
+            "v000055"
+          ],
+          "scene": "A worthwhile detour / 值得绕行"
+        },
+        {
+          "id": "list02-scene02-line00",
+          "speaker": "1",
+          "en": "The ferry's upper deck offers a good view, and the hall on shore is decked out for the festival.",
+          "zh": "渡轮上层甲板视野很好，岸上的会堂也为节庆装饰好了。",
+          "wordIds": [
+            "v000056",
+            "v000057"
+          ],
+          "scene": "The ferry plan / 渡轮计划"
+        },
+        {
+          "id": "list02-scene02-line01",
+          "speaker": "2",
+          "en": "Before boarding, note the emergency hatch. Its sign must remain visible throughout the trip.",
+          "zh": "登船前请留意应急舱口，航程中标志必须始终清楚可见。",
+          "wordIds": [
+            "v000058"
+          ],
+          "scene": "The ferry plan / 渡轮计划"
+        },
+        {
+          "id": "list02-scene02-line02",
+          "speaker": "1",
+          "en": "The farm stop is where the chicks hatch, but we still need to hatch a plan for getting everyone back on time.",
+          "zh": "农场站是小鸡孵化的地方，但我们还得想个办法让大家准时回来。",
+          "wordIds": [
+            "v000059",
+            "v000060"
+          ],
+          "scene": "The ferry plan / 渡轮计划"
+        },
+        {
+          "id": "list02-scene03-line00",
+          "speaker": "1",
+          "en": "The riding instructor will check the saddle, then saddle the calmest pony for the demonstration.",
+          "zh": "骑术老师会先检查马鞍，再给最温顺的小马备鞍做演示。",
+          "wordIds": [
+            "v000061",
+            "v000062"
+          ],
+          "scene": "At the animal centre / 动物中心"
+        },
+        {
+          "id": "list02-scene03-line01",
+          "speaker": "2",
+          "en": "Our bags are in the car trunk beneath that old tree. Look at the width of its trunk.",
+          "zh": "行李在那棵老树下面的汽车后备箱里。你看树干有多粗。",
+          "wordIds": [
+            "v000063",
+            "v000064"
+          ],
+          "scene": "At the animal centre / 动物中心"
+        },
+        {
+          "id": "list02-scene03-line02",
+          "speaker": "1",
+          "en": "The rescued elephant can lift fruit with its trunk. We can watch while the mechanic changes our damaged tyre.",
+          "zh": "获救的大象能用鼻子卷起水果。修理工更换我们受损的轮胎时，我们可以在旁边观看。",
+          "wordIds": [
+            "v000065",
+            "v000066"
+          ],
+          "scene": "At the animal centre / 动物中心"
+        },
+        {
+          "id": "list02-scene04-line00",
+          "speaker": "1",
+          "en": "Can you cope with the delay? It is maddening the students who have been waiting in the rain.",
+          "zh": "你能应对这次延误吗？那些一直在雨中等待的学生快被急坏了。",
+          "wordIds": [
+            "v000067",
+            "v000073"
+          ],
+          "scene": "Keeping the team together / 稳住团队"
+        },
+        {
+          "id": "list02-scene04-line01",
+          "speaker": "2",
+          "en": "I will point out the sunbeam and the roof beam while they shelter here. One student has already begun to beam at the elephant.",
+          "zh": "避雨时我给他们指出那束阳光和屋顶横梁。已有一名学生看见大象后喜笑颜开了。",
+          "wordIds": [
+            "v000068",
+            "v000069",
+            "v000070"
+          ],
+          "scene": "Keeping the team together / 稳住团队"
+        },
+        {
+          "id": "list02-scene04-line02",
+          "speaker": "1",
+          "en": "Your grin helps. Please grin for the group photograph before anyone begins to weep over the schedule.",
+          "zh": "你的笑容真有帮助。大家还没为行程难过落泪之前，请先对合影镜头笑一笑。",
+          "wordIds": [
+            "v000071",
+            "v000072",
+            "v000074"
+          ],
+          "scene": "Keeping the team together / 稳住团队"
+        },
+        {
+          "id": "list02-scene04-line03",
+          "speaker": "2",
+          "en": "I will not yell at anyone. A yell would only make the delay feel worse.",
+          "zh": "我不会对任何人吼叫。大喊一声只会让这次延误更难受。",
+          "wordIds": [
+            "v000075",
+            "v000076"
+          ],
+          "scene": "Keeping the team together / 稳住团队"
+        },
+        {
+          "id": "list02-scene05-line00",
+          "speaker": "1",
+          "en": "I can see you frown at that message. Is the frown about the timetable or yesterday's argument?",
+          "zh": "我看到你看着消息皱眉。是因为时间表，还是昨天的争执？",
+          "wordIds": [
+            "v000077",
+            "v000078"
+          ],
+          "scene": "A small disagreement / 一个小分歧"
+        },
+        {
+          "id": "list02-scene05-line01",
+          "speaker": "2",
+          "en": "The argument left some hatred in the group. I do not want spite to spoil the open day.",
+          "zh": "昨天的争执让团队中出现了一些怨恨。我不想让恶意毁掉开放日。",
+          "wordIds": [
+            "v000079",
+            "v000080"
+          ],
+          "scene": "A small disagreement / 一个小分歧"
+        },
+        {
+          "id": "list02-scene05-line02",
+          "speaker": "1",
+          "en": "Then do not change the seating just to spite your classmate. Let us ask everyone what would help.",
+          "zh": "那就别为了故意气同学而调换座位。我们问问大家需要什么帮助吧。",
+          "wordIds": [
+            "v000081"
+          ],
+          "scene": "A small disagreement / 一个小分歧"
+        },
+        {
+          "id": "list02-scene06-line00",
+          "speaker": "1",
+          "en": "Please clap for the clown. His final bow should receive one cheerful clap from each child.",
+          "zh": "请给小丑鼓掌。他最后鞠躬时，希望每个孩子都高高兴兴拍一下手。",
+          "wordIds": [
+            "v000082",
+            "v000083",
+            "v000084"
+          ],
+          "scene": "The campus welcome / 校园欢迎会"
+        },
+        {
+          "id": "list02-scene06-line01",
+          "speaker": "2",
+          "en": "The principal says the principal aim today is to welcome students who might otherwise leave education.",
+          "zh": "校长说，今天最主要的目标是欢迎那些可能离开教育体系的学生。",
+          "wordIds": [
+            "v000085",
+            "v000086"
+          ],
+          "scene": "The campus welcome / 校园欢迎会"
+        },
+        {
+          "id": "list02-scene06-line02",
+          "speaker": "1",
+          "en": "At this pace we can still eat in the canteen. Stop pacing outside the office and come with me.",
+          "zh": "照这个速度，我们还来得及去食堂吃饭。别在办公室外来回踱步了，跟我来。",
+          "wordIds": [
+            "v000087",
+            "v000088",
+            "v000089"
+          ],
+          "scene": "The campus welcome / 校园欢迎会"
+        },
+        {
+          "id": "list02-scene06-line03",
+          "speaker": "2",
+          "en": "A student who left school early will receive a diploma here. Another dropout is returning next term and will stay in the dorm.",
+          "zh": "一位曾提前离校的学生将在这里获得文凭；另一位辍学者下学期也会回来，住进宿舍。",
+          "wordIds": [
+            "v000090",
+            "v000091",
+            "v000092"
+          ],
+          "scene": "The campus welcome / 校园欢迎会"
+        },
+        {
+          "id": "list02-scene07-line00",
+          "speaker": "1",
+          "en": "The gymnasium is ready, and a student will recite a short poem before the semester welcome talk.",
+          "zh": "体育馆已经准备好，一名学生会在学期欢迎致辞前背诵一首短诗。",
+          "wordIds": [
+            "v000093",
+            "v000094",
+            "v000095"
+          ],
+          "scene": "A new beginning / 新的开始"
+        },
+        {
+          "id": "list02-scene07-line01",
+          "speaker": "2",
+          "en": "With support, they are bound to improve. Afterward I must catch the Tokyo-bound train.",
+          "zh": "有支持，他们一定会进步。活动结束后，我还得赶开往东京的列车。",
+          "wordIds": [
+            "v000096",
+            "v000097"
+          ],
+          "scene": "A new beginning / 新的开始"
+        },
+        {
+          "id": "list02-scene07-line02",
+          "speaker": "1",
+          "en": "Then do not bound up the stairs with all those bags. We still need to undertake the visitor survey.",
+          "zh": "那就别提着那么多包蹦着上楼了。我们还得承担来访者调查工作。",
+          "wordIds": [
+            "v000098",
+            "v000099"
+          ],
+          "scene": "A new beginning / 新的开始"
+        },
+        {
+          "id": "list02-scene07-line03",
+          "speaker": "2",
+          "en": "I will help. As a bachelor of engineering, I ought to be able to organize a simple survey without losing the results.",
+          "zh": "我来帮忙。作为工学学士，我应该能组织一次简单调查，还不把结果弄丢。",
+          "wordIds": [
+            "v000100"
+          ],
+          "scene": "A new beginning / 新的开始"
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "list02-scene01",
+      "title": "A worthwhile detour / 值得绕行",
+      "kind": "TOEIC 商务与行程",
+      "image": "images/list02/v000052.webp",
+      "lines": [
+        {
+          "id": "list02-scene01-line00",
+          "speaker": "1",
+          "en": "A visit to the old steel mill is a worthwhile addition to our college open day.",
+          "zh": "参观旧钢铁厂是学院开放日一项值得增加的活动。",
+          "wordIds": [
+            "v000051",
+            "v000052"
+          ],
+          "scene": "A worthwhile detour / 值得绕行"
+        },
+        {
+          "id": "list02-scene01-line01",
+          "speaker": "2",
+          "en": "The guide will show how a waterwheel once helped workers mill grain beside the river.",
+          "zh": "导游会展示水轮当年如何帮助工人在河边磨谷物。",
+          "wordIds": [
+            "v000053"
+          ],
+          "scene": "A worthwhile detour / 值得绕行"
+        },
+        {
+          "id": "list02-scene01-line02",
+          "speaker": "1",
+          "en": "Please check the brake before we leave. I had to brake sharply at the crossing yesterday.",
+          "zh": "出发前请检查一下刹车。昨天到路口时我不得不急刹车。",
+          "wordIds": [
+            "v000054",
+            "v000055"
+          ],
+          "scene": "A worthwhile detour / 值得绕行"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000051",
+          "text": "值得的；有价值的。常用搭配 worthwhile investment，对应 值得的投资。"
+        },
+        {
+          "wordId": "v000052",
+          "text": "磨坊；工厂。常用搭配 steel mill，对应 钢铁厂。"
+        },
+        {
+          "wordId": "v000053",
+          "text": "碾磨；磨碎。常用搭配 mill grain，对应 磨谷物。"
+        },
+        {
+          "wordId": "v000054",
+          "text": "刹车；制动器。常用搭配 apply the brakes，对应 踩刹车。"
+        },
+        {
+          "wordId": "v000055",
+          "text": "刹车；制动。常用搭配 brake sharply，对应 急刹车。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What will the guide explain?",
+          "options": [
+            "How grain was milled.",
+            "How to apply for a diploma.",
+            "How to train an elephant."
+          ],
+          "answer": 0,
+          "explanation": "参观包括水轮磨谷物的历史演示。"
+        }
+      ]
+    },
+    {
+      "id": "list02-scene02",
+      "title": "The ferry plan / 渡轮计划",
+      "kind": "旅游与安全",
+      "image": "images/list02/v000056.webp",
+      "lines": [
+        {
+          "id": "list02-scene02-line00",
+          "speaker": "1",
+          "en": "The ferry's upper deck offers a good view, and the hall on shore is decked out for the festival.",
+          "zh": "渡轮上层甲板视野很好，岸上的会堂也为节庆装饰好了。",
+          "wordIds": [
+            "v000056",
+            "v000057"
+          ],
+          "scene": "The ferry plan / 渡轮计划"
+        },
+        {
+          "id": "list02-scene02-line01",
+          "speaker": "2",
+          "en": "Before boarding, note the emergency hatch. Its sign must remain visible throughout the trip.",
+          "zh": "登船前请留意应急舱口，航程中标志必须始终清楚可见。",
+          "wordIds": [
+            "v000058"
+          ],
+          "scene": "The ferry plan / 渡轮计划"
+        },
+        {
+          "id": "list02-scene02-line02",
+          "speaker": "1",
+          "en": "The farm stop is where the chicks hatch, but we still need to hatch a plan for getting everyone back on time.",
+          "zh": "农场站是小鸡孵化的地方，但我们还得想个办法让大家准时回来。",
+          "wordIds": [
+            "v000059",
+            "v000060"
+          ],
+          "scene": "The ferry plan / 渡轮计划"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000056",
+          "text": "甲板。常用搭配 upper deck，对应 上层甲板。"
+        },
+        {
+          "wordId": "v000057",
+          "text": "装饰。常用搭配 deck out，对应 装饰；打扮。"
+        },
+        {
+          "wordId": "v000058",
+          "text": "舱口；小门。常用搭配 open the hatch，对应 打开舱口。"
+        },
+        {
+          "wordId": "v000059",
+          "text": "孵化。常用搭配 eggs hatch，对应 蛋孵化。"
+        },
+        {
+          "wordId": "v000060",
+          "text": "策划；密谋。常用搭配 hatch a plan，对应 策划计划。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Which sign must remain visible?",
+          "options": [
+            "The café menu.",
+            "The emergency hatch sign.",
+            "The hall's decoration notice."
+          ],
+          "answer": 1,
+          "explanation": "Tom 提醒应急舱口的标志不能被遮挡。"
+        }
+      ]
+    },
+    {
+      "id": "list02-scene03",
+      "title": "At the animal centre / 动物中心",
+      "kind": "自然与生活",
+      "image": "images/list02/v000065.webp",
+      "lines": [
+        {
+          "id": "list02-scene03-line00",
+          "speaker": "1",
+          "en": "The riding instructor will check the saddle, then saddle the calmest pony for the demonstration.",
+          "zh": "骑术老师会先检查马鞍，再给最温顺的小马备鞍做演示。",
+          "wordIds": [
+            "v000061",
+            "v000062"
+          ],
+          "scene": "At the animal centre / 动物中心"
+        },
+        {
+          "id": "list02-scene03-line01",
+          "speaker": "2",
+          "en": "Our bags are in the car trunk beneath that old tree. Look at the width of its trunk.",
+          "zh": "行李在那棵老树下面的汽车后备箱里。你看树干有多粗。",
+          "wordIds": [
+            "v000063",
+            "v000064"
+          ],
+          "scene": "At the animal centre / 动物中心"
+        },
+        {
+          "id": "list02-scene03-line02",
+          "speaker": "1",
+          "en": "The rescued elephant can lift fruit with its trunk. We can watch while the mechanic changes our damaged tyre.",
+          "zh": "获救的大象能用鼻子卷起水果。修理工更换我们受损的轮胎时，我们可以在旁边观看。",
+          "wordIds": [
+            "v000065",
+            "v000066"
+          ],
+          "scene": "At the animal centre / 动物中心"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000061",
+          "text": "马鞍；车座。常用搭配 bicycle saddle，对应 自行车座。"
+        },
+        {
+          "wordId": "v000062",
+          "text": "使承担（责任、债务）。常用搭配 saddle someone with，对应 使某人背负……。"
+        },
+        {
+          "wordId": "v000063",
+          "text": "树干。常用搭配 tree trunk，对应 树干。"
+        },
+        {
+          "wordId": "v000064",
+          "text": "汽车后备箱（美）。常用搭配 car trunk，对应 汽车后备箱。"
+        },
+        {
+          "wordId": "v000065",
+          "text": "象鼻。常用搭配 elephant's trunk，对应 象鼻。"
+        },
+        {
+          "wordId": "v000066",
+          "text": "轮胎（英式拼写）。常用搭配 flat tyre，对应 爆胎；瘪胎。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why are they waiting at the centre?",
+          "options": [
+            "A mechanic is changing their tyre.",
+            "The ferry has disappeared.",
+            "The pony has no name."
+          ],
+          "answer": 0,
+          "explanation": "车辆轮胎受损，大家在等待更换。"
+        }
+      ]
+    },
+    {
+      "id": "list02-scene04",
+      "title": "Keeping the team together / 稳住团队",
+      "kind": "人际与情绪",
+      "image": "images/list02/v000070.webp",
+      "lines": [
+        {
+          "id": "list02-scene04-line00",
+          "speaker": "1",
+          "en": "Can you cope with the delay? It is maddening the students who have been waiting in the rain.",
+          "zh": "你能应对这次延误吗？那些一直在雨中等待的学生快被急坏了。",
+          "wordIds": [
+            "v000067",
+            "v000073"
+          ],
+          "scene": "Keeping the team together / 稳住团队"
+        },
+        {
+          "id": "list02-scene04-line01",
+          "speaker": "2",
+          "en": "I will point out the sunbeam and the roof beam while they shelter here. One student has already begun to beam at the elephant.",
+          "zh": "避雨时我给他们指出那束阳光和屋顶横梁。已有一名学生看见大象后喜笑颜开了。",
+          "wordIds": [
+            "v000068",
+            "v000069",
+            "v000070"
+          ],
+          "scene": "Keeping the team together / 稳住团队"
+        },
+        {
+          "id": "list02-scene04-line02",
+          "speaker": "1",
+          "en": "Your grin helps. Please grin for the group photograph before anyone begins to weep over the schedule.",
+          "zh": "你的笑容真有帮助。大家还没为行程难过落泪之前，请先对合影镜头笑一笑。",
+          "wordIds": [
+            "v000071",
+            "v000072",
+            "v000074"
+          ],
+          "scene": "Keeping the team together / 稳住团队"
+        },
+        {
+          "id": "list02-scene04-line03",
+          "speaker": "2",
+          "en": "I will not yell at anyone. A yell would only make the delay feel worse.",
+          "zh": "我不会对任何人吼叫。大喊一声只会让这次延误更难受。",
+          "wordIds": [
+            "v000075",
+            "v000076"
+          ],
+          "scene": "Keeping the team together / 稳住团队"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000067",
+          "text": "应付；处理。常用搭配 cope with，对应 应付……。"
+        },
+        {
+          "wordId": "v000073",
+          "text": "使非常生气；使发狂。常用搭配 madden someone，对应 使某人恼火。"
+        },
+        {
+          "wordId": "v000068",
+          "text": "梁；横梁。常用搭配 steel beam，对应 钢梁。"
+        },
+        {
+          "wordId": "v000069",
+          "text": "光束。常用搭配 beam of light，对应 一束光。"
+        },
+        {
+          "wordId": "v000070",
+          "text": "喜笑颜开；传送。常用搭配 beam with pride，对应 自豪地笑容满面。"
+        },
+        {
+          "wordId": "v000071",
+          "text": "咧嘴笑。常用搭配 grin broadly，对应 咧嘴大笑。"
+        },
+        {
+          "wordId": "v000072",
+          "text": "咧嘴笑；露齿笑。常用搭配 with a grin，对应 咧嘴笑着。"
+        },
+        {
+          "wordId": "v000074",
+          "text": "哭泣；流泪。常用搭配 weep for，对应 为……哭泣。"
+        },
+        {
+          "wordId": "v000075",
+          "text": "大喊；吼叫。常用搭配 yell at，对应 冲……大喊。"
+        },
+        {
+          "wordId": "v000076",
+          "text": "喊叫声。常用搭配 give a yell，对应 大喊一声。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "How does Tom try to improve morale?",
+          "options": [
+            "By shouting at the students.",
+            "By offering interesting things to notice.",
+            "By blaming the guide."
+          ],
+          "answer": 1,
+          "explanation": "Tom 用眼前有趣的事物转移大家对延误的注意。"
+        }
+      ]
+    },
+    {
+      "id": "list02-scene05",
+      "title": "A small disagreement / 一个小分歧",
+      "kind": "同伴沟通",
+      "image": "images/list02/v000081.webp",
+      "lines": [
+        {
+          "id": "list02-scene05-line00",
+          "speaker": "1",
+          "en": "I can see you frown at that message. Is the frown about the timetable or yesterday's argument?",
+          "zh": "我看到你看着消息皱眉。是因为时间表，还是昨天的争执？",
+          "wordIds": [
+            "v000077",
+            "v000078"
+          ],
+          "scene": "A small disagreement / 一个小分歧"
+        },
+        {
+          "id": "list02-scene05-line01",
+          "speaker": "2",
+          "en": "The argument left some hatred in the group. I do not want spite to spoil the open day.",
+          "zh": "昨天的争执让团队中出现了一些怨恨。我不想让恶意毁掉开放日。",
+          "wordIds": [
+            "v000079",
+            "v000080"
+          ],
+          "scene": "A small disagreement / 一个小分歧"
+        },
+        {
+          "id": "list02-scene05-line02",
+          "speaker": "1",
+          "en": "Then do not change the seating just to spite your classmate. Let us ask everyone what would help.",
+          "zh": "那就别为了故意气同学而调换座位。我们问问大家需要什么帮助吧。",
+          "wordIds": [
+            "v000081"
+          ],
+          "scene": "A small disagreement / 一个小分歧"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000077",
+          "text": "皱眉。常用搭配 frown at，对应 对……皱眉。"
+        },
+        {
+          "wordId": "v000078",
+          "text": "皱眉的表情。常用搭配 with a frown，对应 皱着眉。"
+        },
+        {
+          "wordId": "v000079",
+          "text": "仇恨；憎恶。常用搭配 hatred of，对应 对……的仇恨。"
+        },
+        {
+          "wordId": "v000080",
+          "text": "恶意；怨恨。常用搭配 in spite of，对应 尽管；不管。"
+        },
+        {
+          "wordId": "v000081",
+          "text": "故意刁难；使恼怒。常用搭配 spite someone，对应 故意刁难某人。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What does Mia discourage?",
+          "options": [
+            "A change made purely to annoy someone.",
+            "Asking classmates for help.",
+            "Sharing the timetable."
+          ],
+          "answer": 0,
+          "explanation": "她反对仅为了气别人而采取行动。"
+        }
+      ]
+    },
+    {
+      "id": "list02-scene06",
+      "title": "The campus welcome / 校园欢迎会",
+      "kind": "教育与活动",
+      "image": "images/list02/v000093.webp",
+      "lines": [
+        {
+          "id": "list02-scene06-line00",
+          "speaker": "1",
+          "en": "Please clap for the clown. His final bow should receive one cheerful clap from each child.",
+          "zh": "请给小丑鼓掌。他最后鞠躬时，希望每个孩子都高高兴兴拍一下手。",
+          "wordIds": [
+            "v000082",
+            "v000083",
+            "v000084"
+          ],
+          "scene": "The campus welcome / 校园欢迎会"
+        },
+        {
+          "id": "list02-scene06-line01",
+          "speaker": "2",
+          "en": "The principal says the principal aim today is to welcome students who might otherwise leave education.",
+          "zh": "校长说，今天最主要的目标是欢迎那些可能离开教育体系的学生。",
+          "wordIds": [
+            "v000085",
+            "v000086"
+          ],
+          "scene": "The campus welcome / 校园欢迎会"
+        },
+        {
+          "id": "list02-scene06-line02",
+          "speaker": "1",
+          "en": "At this pace we can still eat in the canteen. Stop pacing outside the office and come with me.",
+          "zh": "照这个速度，我们还来得及去食堂吃饭。别在办公室外来回踱步了，跟我来。",
+          "wordIds": [
+            "v000087",
+            "v000088",
+            "v000089"
+          ],
+          "scene": "The campus welcome / 校园欢迎会"
+        },
+        {
+          "id": "list02-scene06-line03",
+          "speaker": "2",
+          "en": "A student who left school early will receive a diploma here. Another dropout is returning next term and will stay in the dorm.",
+          "zh": "一位曾提前离校的学生将在这里获得文凭；另一位辍学者下学期也会回来，住进宿舍。",
+          "wordIds": [
+            "v000090",
+            "v000091",
+            "v000092"
+          ],
+          "scene": "The campus welcome / 校园欢迎会"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000082",
+          "text": "鼓掌；拍手。常用搭配 clap one's hands，对应 拍手。"
+        },
+        {
+          "wordId": "v000083",
+          "text": "拍手声；掌声。常用搭配 a round of applause，对应 一阵掌声。"
+        },
+        {
+          "wordId": "v000084",
+          "text": "小丑；滑稽的人。常用搭配 circus clown，对应 马戏团小丑。"
+        },
+        {
+          "wordId": "v000085",
+          "text": "校长；负责人。常用搭配 school principal，对应 学校校长。"
+        },
+        {
+          "wordId": "v000086",
+          "text": "主要的；最重要的。常用搭配 principal reason，对应 主要原因。"
+        },
+        {
+          "wordId": "v000087",
+          "text": "步速；速度；节奏。常用搭配 at a steady pace，对应 以稳定的速度。"
+        },
+        {
+          "wordId": "v000088",
+          "text": "来回踱步；调整节奏。常用搭配 pace back and forth，对应 来回踱步。"
+        },
+        {
+          "wordId": "v000089",
+          "text": "食堂；餐厅。常用搭配 school canteen，对应 学校食堂。"
+        },
+        {
+          "wordId": "v000090",
+          "text": "毕业文凭；证书。常用搭配 receive a diploma，对应 获得文凭。"
+        },
+        {
+          "wordId": "v000091",
+          "text": "宿舍（非正式）。常用搭配 college dorm，对应 大学宿舍。"
+        },
+        {
+          "wordId": "v000092",
+          "text": "辍学者；退出者。常用搭配 school dropout，对应 辍学者。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What is the principal aim of the open day?",
+          "options": [
+            "To sell the ferry.",
+            "To welcome potential students.",
+            "To replace the canteen."
+          ],
+          "answer": 1,
+          "explanation": "校长强调开放日的主要目标是欢迎学生。"
+        }
+      ]
+    },
+    {
+      "id": "list02-scene07",
+      "title": "A new beginning / 新的开始",
+      "kind": "校园与未来规划",
+      "image": "images/list02/v000094.webp",
+      "lines": [
+        {
+          "id": "list02-scene07-line00",
+          "speaker": "1",
+          "en": "The gymnasium is ready, and a student will recite a short poem before the semester welcome talk.",
+          "zh": "体育馆已经准备好，一名学生会在学期欢迎致辞前背诵一首短诗。",
+          "wordIds": [
+            "v000093",
+            "v000094",
+            "v000095"
+          ],
+          "scene": "A new beginning / 新的开始"
+        },
+        {
+          "id": "list02-scene07-line01",
+          "speaker": "2",
+          "en": "With support, they are bound to improve. Afterward I must catch the Tokyo-bound train.",
+          "zh": "有支持，他们一定会进步。活动结束后，我还得赶开往东京的列车。",
+          "wordIds": [
+            "v000096",
+            "v000097"
+          ],
+          "scene": "A new beginning / 新的开始"
+        },
+        {
+          "id": "list02-scene07-line02",
+          "speaker": "1",
+          "en": "Then do not bound up the stairs with all those bags. We still need to undertake the visitor survey.",
+          "zh": "那就别提着那么多包蹦着上楼了。我们还得承担来访者调查工作。",
+          "wordIds": [
+            "v000098",
+            "v000099"
+          ],
+          "scene": "A new beginning / 新的开始"
+        },
+        {
+          "id": "list02-scene07-line03",
+          "speaker": "2",
+          "en": "I will help. As a bachelor of engineering, I ought to be able to organize a simple survey without losing the results.",
+          "zh": "我来帮忙。作为工学学士，我应该能组织一次简单调查，还不把结果弄丢。",
+          "wordIds": [
+            "v000100"
+          ],
+          "scene": "A new beginning / 新的开始"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000093",
+          "text": "体育馆；健身房。常用搭配 school gymnasium，对应 学校体育馆。"
+        },
+        {
+          "wordId": "v000094",
+          "text": "背诵；朗诵。常用搭配 recite a poem，对应 背诵诗歌。"
+        },
+        {
+          "wordId": "v000095",
+          "text": "学期。常用搭配 spring semester，对应 春季学期。"
+        },
+        {
+          "wordId": "v000096",
+          "text": "一定会；必然的。常用搭配 be bound to，对应 一定会……。"
+        },
+        {
+          "wordId": "v000097",
+          "text": "开往……的。常用搭配 Tokyo-bound train，对应 开往东京的列车。"
+        },
+        {
+          "wordId": "v000098",
+          "text": "跳跃；快速前进。常用搭配 bound up the stairs，对应 跳着上楼。"
+        },
+        {
+          "wordId": "v000099",
+          "text": "承担；着手做。常用搭配 undertake a project，对应 承担项目。"
+        },
+        {
+          "wordId": "v000100",
+          "text": "单身男子；学士。常用搭配 bachelor's degree，对应 学士学位。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What do they still need to undertake?",
+          "options": [
+            "A visitor survey.",
+            "A new railway.",
+            "A medical operation."
+          ],
+          "answer": 0,
+          "explanation": "两人最后还要完成来访者调查。"
+        }
+      ]
+    }
+  ],
+  "toeic": [
+    {
+      "id": "v000051-p5",
+      "part": 5,
+      "prompt": "Learning English is a ____ long-term investment.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "worthwhile",
+        "appointment",
+        "negotiate"
+      ],
+      "answer": 1,
+      "translation": "学习英语是一项值得的长期投资。",
+      "explanation": "原句中的 worthwhile 对应 worthwhile（adj.，值得的；有价值的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000051"
+      ],
+      "testedWordIds": [
+        "v000051"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 worthwhile 对应 worthwhile（adj.，值得的；有价值的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000052-p5",
+      "part": 5,
+      "prompt": "The city used to have many steel ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "mills",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "这座城市过去有很多钢铁厂。",
+      "explanation": "原句中的 mills 对应 mill（n.，磨坊；工厂）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000052"
+      ],
+      "testedWordIds": [
+        "v000052"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 mills 对应 mill（n.，磨坊；工厂）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000053-p5",
+      "part": 5,
+      "prompt": "People used watermills to ____ grain.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "annual",
+        "carefully",
+        "mill"
+      ],
+      "answer": 3,
+      "translation": "过去人们用水磨来磨谷物。",
+      "explanation": "原句中的 mill 对应 mill（v.，碾磨；磨碎）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000053"
+      ],
+      "testedWordIds": [
+        "v000053"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 mill 对应 mill（v.，碾磨；磨碎）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000054-p5",
+      "part": 5,
+      "prompt": "The driver suddenly applied the ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "brakes",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "司机突然踩下刹车。",
+      "explanation": "原句中的 brakes 对应 brake（n.，刹车；制动器）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000054"
+      ],
+      "testedWordIds": [
+        "v000054"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 brakes 对应 brake（n.，刹车；制动器）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000055-p5",
+      "part": 5,
+      "prompt": "He ____ sharply to avoid the pedestrian.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "braked",
+        "appointment",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "为了避开行人，他猛地刹车。",
+      "explanation": "原句中的 braked 对应 brake（v.，刹车；制动）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000055"
+      ],
+      "testedWordIds": [
+        "v000055"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 braked 对应 brake（v.，刹车；制动）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000056-p5",
+      "part": 5,
+      "prompt": "The passengers stood on the upper ____ to enjoy the sea view.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "deck",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "乘客们站在上层甲板看海景。",
+      "explanation": "原句中的 deck 对应 deck（n.，甲板）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000056"
+      ],
+      "testedWordIds": [
+        "v000056"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 deck 对应 deck（n.，甲板）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000057-p5",
+      "part": 5,
+      "prompt": "The hall was ____ out beautifully for the festival.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "annual",
+        "carefully",
+        "decked"
+      ],
+      "answer": 3,
+      "translation": "大厅为节日装饰得十分漂亮。",
+      "explanation": "原句中的 decked 对应 deck（v.，装饰）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000057"
+      ],
+      "testedWordIds": [
+        "v000057"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 decked 对应 deck（v.，装饰）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000058-p5",
+      "part": 5,
+      "prompt": "The crew opened the ____ to inspect the cargo hold.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "hatch",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "船员打开舱口检查货舱。",
+      "explanation": "原句中的 hatch 对应 hatch（n.，舱口；小门）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000058"
+      ],
+      "testedWordIds": [
+        "v000058"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 hatch 对应 hatch（n.，舱口；小门）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000059-p5",
+      "part": 5,
+      "prompt": "The eggs will ____ in about two weeks.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "hatch",
+        "appointment",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "这些蛋将在大约两周后孵化。",
+      "explanation": "原句中的 hatch 对应 hatch（v.，孵化）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000059"
+      ],
+      "testedWordIds": [
+        "v000059"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 hatch 对应 hatch（v.，孵化）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000060-p5",
+      "part": 5,
+      "prompt": "They secretly ____ a new business plan.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "hatched",
+        "appointment",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "他们秘密策划了一个新的商业计划。",
+      "explanation": "原句中的 hatched 对应 hatch（v.，策划；密谋）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000060"
+      ],
+      "testedWordIds": [
+        "v000060"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 hatched 对应 hatch（v.，策划；密谋）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000061-p5",
+      "part": 5,
+      "prompt": "The bicycle ____ needs to be raised slightly.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "saddle"
+      ],
+      "answer": 3,
+      "translation": "这个自行车座需要调高一点。",
+      "explanation": "原句中的 saddle 对应 saddle（n.，马鞍；车座）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000061"
+      ],
+      "testedWordIds": [
+        "v000061"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 saddle 对应 saddle（n.，马鞍；车座）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000062-p5",
+      "part": 5,
+      "prompt": "The company should not ____ young employees with too much responsibility.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "saddle",
+        "appointment"
+      ],
+      "answer": 2,
+      "translation": "公司不应该让年轻员工背负过多责任。",
+      "explanation": "原句中的 saddle 对应 saddle（v.，使承担（责任、债务））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000062"
+      ],
+      "testedWordIds": [
+        "v000062"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 saddle 对应 saddle（v.，使承担（责任、债务））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000063-p5",
+      "part": 5,
+      "prompt": "The ____ of the old tree is very thick.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "trunk",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "这棵老树的树干非常粗。",
+      "explanation": "原句中的 trunk 对应 trunk（n.，树干）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000063"
+      ],
+      "testedWordIds": [
+        "v000063"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 trunk 对应 trunk（n.，树干）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000064-p5",
+      "part": 5,
+      "prompt": "Please put the luggage in the car ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "trunk",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "请把行李放进后备箱。",
+      "explanation": "原句中的 trunk 对应 trunk（n.，汽车后备箱（美））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000064"
+      ],
+      "testedWordIds": [
+        "v000064"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 trunk 对应 trunk（n.，汽车后备箱（美））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000065-p5",
+      "part": 5,
+      "prompt": "The elephant picked up the food with its ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "trunk"
+      ],
+      "answer": 3,
+      "translation": "大象用鼻子卷起了食物。",
+      "explanation": "原句中的 trunk 对应 trunk（n.，象鼻）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000065"
+      ],
+      "testedWordIds": [
+        "v000065"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 trunk 对应 trunk（n.，象鼻）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000066-p5",
+      "part": 5,
+      "prompt": "We got a flat ____ on the expressway.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "tyre",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "我们在高速公路上遇到了爆胎。",
+      "explanation": "原句中的 tyre 对应 tyre（n.，轮胎（英式拼写））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000066"
+      ],
+      "testedWordIds": [
+        "v000066"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 tyre 对应 tyre（n.，轮胎（英式拼写））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000067-p5",
+      "part": 5,
+      "prompt": "The team must learn to ____ with unexpected problems.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "cope",
+        "appointment",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "团队必须学会应对突发问题。",
+      "explanation": "原句中的 cope 对应 cope（v.，应付；处理）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000067"
+      ],
+      "testedWordIds": [
+        "v000067"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 cope 对应 cope（v.，应付；处理）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000068-p5",
+      "part": 5,
+      "prompt": "The bridge is supported by large steel ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "beams",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "这座桥由大型钢梁支撑。",
+      "explanation": "原句中的 beams 对应 beam（n.，梁；横梁）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000068"
+      ],
+      "testedWordIds": [
+        "v000068"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 beams 对应 beam（n.，梁；横梁）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000069-p5",
+      "part": 5,
+      "prompt": "A ____ of light entered the room through the window.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "beam"
+      ],
+      "answer": 3,
+      "translation": "一束光从窗户照进房间。",
+      "explanation": "原句中的 beam 对应 beam（n.，光束）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000069"
+      ],
+      "testedWordIds": [
+        "v000069"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 beam 对应 beam（n.，光束）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000070-p5",
+      "part": 5,
+      "prompt": "He ____ with pride after hearing the good news.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "beamed",
+        "appointment"
+      ],
+      "answer": 2,
+      "translation": "听到这个好消息后，他高兴得满脸笑容。",
+      "explanation": "原句中的 beamed 对应 beam（v.，喜笑颜开；传送）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000070"
+      ],
+      "testedWordIds": [
+        "v000070"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 beamed 对应 beam（v.，喜笑颜开；传送）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000071-p5",
+      "part": 5,
+      "prompt": "He ____ broadly after hearing the good news.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "grinned",
+        "appointment",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "听到好消息后，他咧嘴笑了。",
+      "explanation": "原句中的 grinned 对应 grin（v.，咧嘴笑）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000071"
+      ],
+      "testedWordIds": [
+        "v000071"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 grinned 对应 grin（v.，咧嘴笑）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000072-p5",
+      "part": 5,
+      "prompt": "She waved to everyone with a ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "grin",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "她咧嘴笑着向大家挥手。",
+      "explanation": "原句中的 grin 对应 grin（n.，咧嘴笑；露齿笑）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000072"
+      ],
+      "testedWordIds": [
+        "v000072"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 grin 对应 grin（n.，咧嘴笑；露齿笑）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000073-p5",
+      "part": 5,
+      "prompt": "The constant noise is ____ me.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "annual",
+        "carefully",
+        "maddening"
+      ],
+      "answer": 3,
+      "translation": "不断的噪音快把我逼疯了。",
+      "explanation": "原句中的 maddening 对应 madden（v.，使非常生气；使发狂）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000073"
+      ],
+      "testedWordIds": [
+        "v000073"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 maddening 对应 madden（v.，使非常生气；使发狂）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000074-p5",
+      "part": 5,
+      "prompt": "She began to ____ after hearing the news.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "weep",
+        "appointment"
+      ],
+      "answer": 2,
+      "translation": "她听到这个消息后哭了起来。",
+      "explanation": "原句中的 weep 对应 weep（v.，哭泣；流泪）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000074"
+      ],
+      "testedWordIds": [
+        "v000074"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 weep 对应 weep（v.，哭泣；流泪）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000075-p5",
+      "part": 5,
+      "prompt": "Do not ____ at the children.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "yell",
+        "appointment",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "不要对孩子大喊大叫。",
+      "explanation": "原句中的 yell 对应 yell（v.，大喊；吼叫）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000075"
+      ],
+      "testedWordIds": [
+        "v000075"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 yell 对应 yell（v.，大喊；吼叫）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000076-p5",
+      "part": 5,
+      "prompt": "He suddenly gave a ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "yell",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "他突然发出一声喊叫。",
+      "explanation": "原句中的 yell 对应 yell（n.，喊叫声）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000076"
+      ],
+      "testedWordIds": [
+        "v000076"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 yell 对应 yell（n.，喊叫声）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000077-p5",
+      "part": 5,
+      "prompt": "She ____ at the mistake.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "annual",
+        "carefully",
+        "frowned"
+      ],
+      "answer": 3,
+      "translation": "她看到错误后皱起了眉头。",
+      "explanation": "原句中的 frowned 对应 frown（v.，皱眉）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000077"
+      ],
+      "testedWordIds": [
+        "v000077"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 frowned 对应 frown（v.，皱眉）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000078-p5",
+      "part": 5,
+      "prompt": "He looked at the report with a ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "frown",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "他皱着眉看着报告。",
+      "explanation": "原句中的 frown 对应 frown（n.，皱眉的表情）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000078"
+      ],
+      "testedWordIds": [
+        "v000078"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 frown 对应 frown（n.，皱眉的表情）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000079-p5",
+      "part": 5,
+      "prompt": "The conflict deepened the ____ between the two sides.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "hatred",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "这场冲突加深了双方的仇恨。",
+      "explanation": "原句中的 hatred 对应 hatred（n.，仇恨；憎恶）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000079"
+      ],
+      "testedWordIds": [
+        "v000079"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 hatred 对应 hatred（n.，仇恨；憎恶）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000080-p5",
+      "part": 5,
+      "prompt": "In ____ of the rain, we left as planned.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "spite",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "尽管下雨，我们还是按计划出发了。",
+      "explanation": "原句中的 spite 对应 spite（n.，恶意；怨恨）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000080"
+      ],
+      "testedWordIds": [
+        "v000080"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 spite 对应 spite（n.，恶意；怨恨）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000081-p5",
+      "part": 5,
+      "prompt": "He did it simply to ____ the other person.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "annual",
+        "carefully",
+        "spite"
+      ],
+      "answer": 3,
+      "translation": "他这样做只是为了故意气对方。",
+      "explanation": "原句中的 spite 对应 spite（v.，故意刁难；使恼怒）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000081"
+      ],
+      "testedWordIds": [
+        "v000081"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 spite 对应 spite（v.，故意刁难；使恼怒）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000082-p5",
+      "part": 5,
+      "prompt": "The audience ____ enthusiastically after the performance.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "clapped",
+        "appointment"
+      ],
+      "answer": 2,
+      "translation": "演出结束后观众热烈鼓掌。",
+      "explanation": "原句中的 clapped 对应 clap（v.，鼓掌；拍手）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000082"
+      ],
+      "testedWordIds": [
+        "v000082"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 clapped 对应 clap（v.，鼓掌；拍手）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000083-p5",
+      "part": 5,
+      "prompt": "A single ____ broke the silence after the speech.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "clap",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "演讲结束后，一声拍手打破了寂静。",
+      "explanation": "原句中的 clap 对应 clap（n.，拍手声；掌声）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000083"
+      ],
+      "testedWordIds": [
+        "v000083"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 clap 对应 clap（n.，拍手声；掌声）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000084-p5",
+      "part": 5,
+      "prompt": "The circus ____ made the children laugh.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "clown",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "孩子们被马戏团小丑逗得哈哈大笑。",
+      "explanation": "原句中的 clown 对应 clown（n.，小丑；滑稽的人）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000084"
+      ],
+      "testedWordIds": [
+        "v000084"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 clown 对应 clown（n.，小丑；滑稽的人）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000085-p5",
+      "part": 5,
+      "prompt": "The school ____ gave a speech at the graduation ceremony.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "principal"
+      ],
+      "answer": 3,
+      "translation": "校长在毕业典礼上发表了讲话。",
+      "explanation": "原句中的 principal 对应 principal（n.，校长；负责人）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000085"
+      ],
+      "testedWordIds": [
+        "v000085"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 principal 对应 principal（n.，校长；负责人）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000086-p5",
+      "part": 5,
+      "prompt": "Rising costs were the ____ reason for the project delay.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "carefully",
+        "principal",
+        "appointment"
+      ],
+      "answer": 2,
+      "translation": "成本上升是项目延期的主要原因。",
+      "explanation": "原句中的 principal 对应 principal（adj.，主要的；最重要的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000086"
+      ],
+      "testedWordIds": [
+        "v000086"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 principal 对应 principal（adj.，主要的；最重要的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000087-p5",
+      "part": 5,
+      "prompt": "The team is moving the project forward at a steady ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "pace",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "团队正以稳定的速度推进项目。",
+      "explanation": "原句中的 pace 对应 pace（n.，步速；速度；节奏）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000087"
+      ],
+      "testedWordIds": [
+        "v000087"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 pace 对应 pace（n.，步速；速度；节奏）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000088-p5",
+      "part": 5,
+      "prompt": "He ____ back and forth outside the meeting room.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "paced",
+        "appointment",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "他在会议室外来回踱步。",
+      "explanation": "原句中的 paced 对应 pace（v.，来回踱步；调整节奏）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000088"
+      ],
+      "testedWordIds": [
+        "v000088"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 paced 对应 pace（v.，来回踱步；调整节奏）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000089-p5",
+      "part": 5,
+      "prompt": "The students have lunch in the school ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "canteen"
+      ],
+      "answer": 3,
+      "translation": "学生们中午在学校食堂吃饭。",
+      "explanation": "原句中的 canteen 对应 canteen（n.，食堂；餐厅）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000089"
+      ],
+      "testedWordIds": [
+        "v000089"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 canteen 对应 canteen（n.，食堂；餐厅）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000090-p5",
+      "part": 5,
+      "prompt": "She received a ____ after completing the course.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "diploma",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "她完成课程后获得了毕业文凭。",
+      "explanation": "原句中的 diploma 对应 diploma（n.，毕业文凭；证书）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000090"
+      ],
+      "testedWordIds": [
+        "v000090"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 diploma 对应 diploma（n.，毕业文凭；证书）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000091-p5",
+      "part": 5,
+      "prompt": "He lived in a college ____ during his first year.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "dorm",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "他大学第一年住在宿舍。",
+      "explanation": "原句中的 dorm 对应 dorm（n.，宿舍（非正式））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000091"
+      ],
+      "testedWordIds": [
+        "v000091"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 dorm 对应 dorm（n.，宿舍（非正式））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000092-p5",
+      "part": 5,
+      "prompt": "The program aims to help school ____ return to education.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "dropouts",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "这个项目旨在帮助辍学青年重返教育。",
+      "explanation": "原句中的 dropouts 对应 dropout（n.，辍学者；退出者）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000092"
+      ],
+      "testedWordIds": [
+        "v000092"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 dropouts 对应 dropout（n.，辍学者；退出者）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000093-p5",
+      "part": 5,
+      "prompt": "The graduation ceremony was held in the school ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "gymnasium"
+      ],
+      "answer": 3,
+      "translation": "毕业典礼在学校体育馆举行。",
+      "explanation": "原句中的 gymnasium 对应 gymnasium（n.，体育馆；健身房）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000093"
+      ],
+      "testedWordIds": [
+        "v000093"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 gymnasium 对应 gymnasium（n.，体育馆；健身房）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000094-p5",
+      "part": 5,
+      "prompt": "The student ____ a poem in class.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "recited",
+        "appointment"
+      ],
+      "answer": 2,
+      "translation": "学生在课堂上背诵了一首诗。",
+      "explanation": "原句中的 recited 对应 recite（v.，背诵；朗诵）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000094"
+      ],
+      "testedWordIds": [
+        "v000094"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 recited 对应 recite（v.，背诵；朗诵）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000095-p5",
+      "part": 5,
+      "prompt": "The spring ____ will begin in April.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "semester",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "春季学期将在四月开始。",
+      "explanation": "原句中的 semester 对应 semester（n.，学期）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000095"
+      ],
+      "testedWordIds": [
+        "v000095"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 semester 对应 semester（n.，学期）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000096-p5",
+      "part": 5,
+      "prompt": "If you keep working hard, you are ____ to improve.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "bound",
+        "appointment",
+        "negotiate",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "如果继续努力，你一定会进步。",
+      "explanation": "原句中的 bound 对应 bound（adj.，一定会；必然的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000096"
+      ],
+      "testedWordIds": [
+        "v000096"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 bound 对应 bound（adj.，一定会；必然的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000097-p5",
+      "part": 5,
+      "prompt": "We boarded a Tokyo-____ train.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "negotiate",
+        "carefully",
+        "bound"
+      ],
+      "answer": 3,
+      "translation": "我们乘上了开往东京的列车。",
+      "explanation": "原句中的 bound 对应 bound（adj.，开往……的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000097"
+      ],
+      "testedWordIds": [
+        "v000097"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 bound 对应 bound（adj.，开往……的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000098-p5",
+      "part": 5,
+      "prompt": "The child ____ up the stairs excitedly.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "bounded",
+        "appointment"
+      ],
+      "answer": 2,
+      "translation": "孩子兴奋地跑上楼梯。",
+      "explanation": "原句中的 bounded 对应 bound（v.，跳跃；快速前进）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000098"
+      ],
+      "testedWordIds": [
+        "v000098"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 bounded 对应 bound（v.，跳跃；快速前进）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000099-p5",
+      "part": 5,
+      "prompt": "The team will ____ a new cloud migration project.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "undertake",
+        "appointment",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "团队将承担一项新的云迁移项目。",
+      "explanation": "原句中的 undertake 对应 undertake（v.，承担；着手做）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000099"
+      ],
+      "testedWordIds": [
+        "v000099"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 undertake 对应 undertake（v.，承担；着手做）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000100-p5",
+      "part": 5,
+      "prompt": "He has a ____'s degree in computer science.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "bachelor",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "他拥有计算机科学学士学位。",
+      "explanation": "原句中的 bachelor 对应 bachelor（n.，单身男子；学士）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000100"
+      ],
+      "testedWordIds": [
+        "v000100"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 bachelor 对应 bachelor（n.，单身男子；学士）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "list02-p1",
+      "part": 1,
+      "prompt": "Which statement best describes the photograph?",
+      "transcript": [
+        {
+          "id": "list02-photo-audio-0",
+          "speaker": "1",
+          "en": "A. The mill contains industrial equipment.",
+          "zh": "",
+          "wordIds": [
+            "v000052"
+          ]
+        },
+        {
+          "id": "list02-photo-audio-1",
+          "speaker": "1",
+          "en": "B. A child is riding a pony.",
+          "zh": "",
+          "wordIds": []
+        },
+        {
+          "id": "list02-photo-audio-2",
+          "speaker": "1",
+          "en": "C. A chef is cutting fruit.",
+          "zh": "",
+          "wordIds": []
+        },
+        {
+          "id": "list02-photo-audio-3",
+          "speaker": "1",
+          "en": "D. The room contains only beds.",
+          "zh": "",
+          "wordIds": []
+        }
+      ],
+      "passage": "",
+      "options": [
+        "The mill contains industrial equipment.",
+        "A child is riding a pony.",
+        "A chef is cutting fruit.",
+        "The room contains only beds."
+      ],
+      "answer": 0,
+      "translation": "选择最符合照片的陈述。",
+      "explanation": "照片中的活动与 mill（磨坊；工厂）相符。其他选项描述了画面中没有的主要活动。",
+      "wordIds": [
+        "v000052"
+      ],
+      "testedWordIds": [
+        "v000052"
+      ],
+      "difficulty": "B1",
+      "application": "照片中的活动与 mill（磨坊；工厂）相符。其他选项描述了画面中没有的主要活动。",
+      "reviewed": true,
+      "image": "images/list02/v000052.webp"
+    },
+    {
+      "id": "list02-p2",
+      "part": 2,
+      "prompt": "Choose the best response to the spoken question.",
+      "transcript": [
+        {
+          "id": "list02-response-question",
+          "speaker": "1",
+          "en": "When will she receive her diploma?",
+          "zh": "她什么时候会获得文凭？",
+          "wordIds": [
+            "v000090"
+          ]
+        },
+        {
+          "id": "list02-response-0",
+          "speaker": "2",
+          "en": "A. At the ceremony tomorrow.",
+          "zh": "",
+          "wordIds": []
+        },
+        {
+          "id": "list02-response-1",
+          "speaker": "2",
+          "en": "B. Under the spare tyre.",
+          "zh": "",
+          "wordIds": []
+        },
+        {
+          "id": "list02-response-2",
+          "speaker": "2",
+          "en": "C. It is a steel factory.",
+          "zh": "",
+          "wordIds": []
+        }
+      ],
+      "passage": "",
+      "options": [
+        "At the ceremony tomorrow.",
+        "Under the spare tyre.",
+        "It is a steel factory."
+      ],
+      "answer": 0,
+      "translation": "她什么时候会获得文凭？",
+      "explanation": "diploma 指毕业文凭，when 要求时间回答。",
+      "wordIds": [
+        "v000090"
+      ],
+      "testedWordIds": [
+        "v000090"
+      ],
+      "difficulty": "B1",
+      "application": "diploma 指毕业文凭，when 要求时间回答。",
+      "reviewed": true
+    },
+    {
+      "id": "list02-p3",
+      "part": 3,
+      "prompt": "What will the guide explain?",
+      "transcript": [
+        {
+          "id": "list02-scene01-line00",
+          "speaker": "1",
+          "en": "A visit to the old steel mill is a worthwhile addition to our college open day.",
+          "zh": "参观旧钢铁厂是学院开放日一项值得增加的活动。",
+          "wordIds": [
+            "v000051",
+            "v000052"
+          ],
+          "scene": "A worthwhile detour / 值得绕行"
+        },
+        {
+          "id": "list02-scene01-line01",
+          "speaker": "2",
+          "en": "The guide will show how a waterwheel once helped workers mill grain beside the river.",
+          "zh": "导游会展示水轮当年如何帮助工人在河边磨谷物。",
+          "wordIds": [
+            "v000053"
+          ],
+          "scene": "A worthwhile detour / 值得绕行"
+        },
+        {
+          "id": "list02-scene01-line02",
+          "speaker": "1",
+          "en": "Please check the brake before we leave. I had to brake sharply at the crossing yesterday.",
+          "zh": "出发前请检查一下刹车。昨天到路口时我不得不急刹车。",
+          "wordIds": [
+            "v000054",
+            "v000055"
+          ],
+          "scene": "A worthwhile detour / 值得绕行"
+        }
+      ],
+      "passage": "",
+      "options": [
+        "How grain was milled.",
+        "How to apply for a diploma.",
+        "How to train an elephant.",
+        "None of these arrangements is mentioned."
+      ],
+      "answer": 0,
+      "translation": "参观旧钢铁厂是学院开放日一项值得增加的活动。 导游会展示水轮当年如何帮助工人在河边磨谷物。 出发前请检查一下刹车。昨天到路口时我不得不急刹车。",
+      "explanation": "参观包括水轮磨谷物的历史演示。",
+      "wordIds": [
+        "v000051",
+        "v000052",
+        "v000053",
+        "v000054",
+        "v000055"
+      ],
+      "testedWordIds": [],
+      "difficulty": "B1",
+      "application": "参观包括水轮磨谷物的历史演示。",
+      "reviewed": true
+    },
+    {
+      "id": "list02-p4",
+      "part": 4,
+      "prompt": "What caused the delay?",
+      "transcript": [
+        {
+          "id": "list02-announcement",
+          "speaker": "1",
+          "en": "Travel update. Our driver is replacing a damaged tyre. While we wait, the animal centre guide will lead a short visit. We expect to resume the journey in twenty minutes.",
+          "zh": "行程更新。司机正在更换受损轮胎。等候时，动物中心导游将带大家作短暂参观。预计二十分钟后继续出发。",
+          "wordIds": [
+            "v000066"
+          ]
+        }
+      ],
+      "passage": "",
+      "options": [
+        "A damaged tyre.",
+        "A cancelled diploma.",
+        "An empty canteen.",
+        "A missing poem."
+      ],
+      "answer": 0,
+      "translation": "行程更新。司机正在更换受损轮胎。等候时，动物中心导游将带大家作短暂参观。预计二十分钟后继续出发。",
+      "explanation": "根据通知中的明确说明选择，注意所给词汇在实际安排中的含义。",
+      "wordIds": [
+        "v000066"
+      ],
+      "testedWordIds": [
+        "v000066"
+      ],
+      "difficulty": "B1",
+      "application": "根据通知中的明确说明选择，注意所给词汇在实际安排中的含义。",
+      "reviewed": true
+    },
+    {
+      "id": "list02-p6",
+      "part": 6,
+      "prompt": "Choose the word that completes this meeting record.",
+      "transcript": [],
+      "passage": "Internal meeting record\nMia: A visit to the old steel mill is a ____ addition to our college open day.\nTom: The guide will show how a waterwheel once helped workers mill grain beside the river.\nMia: Please check the brake before we leave. I had to brake sharply at the crossing yesterday.",
+      "options": [
+        "worthwhile",
+        "appointment",
+        "negotiate",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "参观旧钢铁厂是学院开放日一项值得增加的活动。 导游会展示水轮当年如何帮助工人在河边磨谷物。 出发前请检查一下刹车。昨天到路口时我不得不急刹车。",
+      "explanation": "此处需要 worthwhile，结合上下文理解 值得的；有价值的。",
+      "wordIds": [
+        "v000051",
+        "v000052",
+        "v000053",
+        "v000054",
+        "v000055"
+      ],
+      "testedWordIds": [
+        "v000051"
+      ],
+      "difficulty": "B1",
+      "application": "此处需要 worthwhile，结合上下文理解 值得的；有价值的。",
+      "reviewed": true
+    },
+    {
+      "id": "list02-p7",
+      "part": 7,
+      "prompt": "What do they still need to undertake?",
+      "transcript": [],
+      "passage": "Team chat\nMia: The gymnasium is ready, and a student will recite a short poem before the semester welcome talk.\nTom: With support, they are bound to improve. Afterward I must catch the Tokyo-bound train.\nMia: Then do not bound up the stairs with all those bags. We still need to undertake the visitor survey.\nTom: I will help. As a bachelor of engineering, I ought to be able to organize a simple survey without losing the results.",
+      "options": [
+        "A visitor survey.",
+        "A new railway.",
+        "A medical operation.",
+        "The message gives no relevant information."
+      ],
+      "answer": 0,
+      "translation": "体育馆已经准备好，一名学生会在学期欢迎致辞前背诵一首短诗。 有支持，他们一定会进步。活动结束后，我还得赶开往东京的列车。 那就别提着那么多包蹦着上楼了。我们还得承担来访者调查工作。 我来帮忙。作为工学学士，我应该能组织一次简单调查，还不把结果弄丢。",
+      "explanation": "两人最后还要完成来访者调查。",
+      "wordIds": [
+        "v000093",
+        "v000094",
+        "v000095",
+        "v000096",
+        "v000097",
+        "v000098",
+        "v000099",
+        "v000100"
+      ],
+      "testedWordIds": [],
+      "difficulty": "B1",
+      "application": "两人最后还要完成来访者调查。",
+      "reviewed": true
+    }
+  ],
+  "notes": [
+    "对话、场景及理解题为本项目原创内容，配图复用现有词汇图片。",
+    "自动 Part 5 补句题使用原始例句和实际词形，已做结构与覆盖校验，仍需教学编辑校审。",
+    "已核查词源 0/50，其余提供例句联想并明确显示待校审。",
+    "覆盖以稳定 wordId 关联，词形计数只检查英语正文，TOEIC 实际考查单独统计 testedWordIds。"
+  ]
+}

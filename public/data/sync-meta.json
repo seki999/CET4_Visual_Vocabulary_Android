@@ -1,0 +1,22 @@
+{
+  "sourceRepository": "https://github.com/seki999/cet4-visual-vocabulary",
+  "sourceBranch": "main",
+  "sourceCommitSha": "e5436a2afbcaa31db1bc8976c13931c4b3c2937e",
+  "syncedAt": "2026-12-15T02:23:01.569Z",
+  "summary": {
+    "lists": 8,
+    "words": 387,
+    "images": 387,
+    "learningFiles": 8,
+    "memoryFiles": 32,
+    "visualFiles": 8
+  },
+  "changes": {
+    "addedCount": 0,
+    "updatedCount": 0,
+    "removedCount": 0,
+    "added": [],
+    "updated": [],
+    "removed": []
+  }
+}

@@ -1,0 +1,3335 @@
+{
+  "schemaVersion": 1,
+  "listId": "list01",
+  "reviewed": true,
+  "roots": [
+    {
+      "wordId": "v000001",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "strive",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "动词，努力；奋斗。strive to do 表示努力做某事，strive for 表示为某个目标奋斗。striving 可表示努力的过程。可以联想逆风跑步仍一步步向终点靠近。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000002",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "tonne",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，公吨（1000千克）。按单位整记。tonne 固定指一千千克；ton 在不同制度中不一定等量。相关词有 kilogram，千克；metric ton，公吨。把装满货物的整托盘与过磅读数联系起来。 常用搭配：a tonne of（一公吨……）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000003",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "peculiar",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "形容词，奇怪的；独特的。形容词可指怪异的，也可指某处或某群体独有的。相关形式 peculiarity 表示奇特之处，peculiarly 表示特别地。看到 to 别急着理解为古怪，可以先想“只在这里才有”。 常用搭配：peculiar to（为……所特有）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000004",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "farm",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，农场。名词是经营农业的地方；作动词时，地点的含义转到耕种、养殖的活动上。相关词 farmer 是农民，farming 是农业经营。把农场招牌看成地点，把田里工作的动作看成动词。 常用搭配：dairy farm（奶牛场）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000005",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "farm",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "耕种；养殖。farm the land 表示耕种土地。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000006",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "bay",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，海湾。海湾是海岸向内弯进的水域，建筑里的隔间则是专供某项用途的一块空间。这里用形状和功能帮助联想。相关表达有 harbor，港湾；loading dock，装卸平台。 常用搭配：Tokyo Bay（东京湾）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000007",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "bay",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "隔间；机位；装卸区。loading bay 表示装卸区。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000008",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "gulf",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，海湾。先记海岸之间开阔的水面，再想两方观点之间难以跨越的距离。相关词 gap 是差距，chasm 是深沟或巨大分歧。用地图和会议桌两个画面区分地理义与抽象义。 常用搭配：Persian Gulf（波斯湾）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000009",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "gulf",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "巨大差距；鸿沟。a gulf between 表示……之间的巨大差距。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000010",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "spray",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，喷雾；喷剂。按“液体散成细小水滴”记。名词可表示喷雾或喷剂，动词指这种喷洒动作。相关词 sprayer 是喷雾器，mist 是细雾。把喷瓶本身、按压动作和空气中的小水珠分开想。 常用搭配：insect spray（杀虫喷雾）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000011",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "spray",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "喷洒；喷射。spray with 表示用……喷洒。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000012",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "submerge",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "动词，浸没；潜入水中。来自拉丁语 sub-（在下）和 mergere（浸入），可联想潜水艇没入水面下。submerged 表示没入水中的，submersion 表示浸没。submerge in water 表示浸入水中。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000013",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "bait",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，诱饵；鱼饵。按“用东西把目标引过来”记。名词叫诱饵，动词可指装饵或设法激怒对方。相关词 lure 是引诱，decoy 是诱饵或诱骗物。先想鱼钩上的饵，再想故意挑起争执的人。 常用搭配：use as bait（用作诱饵）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000014",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "bait",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "装饵；故意激怒。bait a hook 表示给鱼钩装饵。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000015",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "shell",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，壳；外壳。硬壳包在外面是最直观的用法；弹体也是另外一种 shell。动词的意思要看宾语，豌豆对应去壳。相关形式 shelled 可指去壳的，shellfish 指贝类等水产，别把所有语义都套进同一句。 常用搭配：egg shell（蛋壳）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000016",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "shell",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "炮弹。artillery shell 表示炮弹。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000017",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "shell",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "去壳；炮击。shell peas 表示剥豌豆。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000018",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "imitate",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "动词，模仿；仿效。相关词有 imitate、imitation 和 imitator：分别是模仿、模仿或仿制品、模仿者。想象孩子用父母的动作和说话方式演小剧场。 常用搭配：imitate someone's style（模仿某人的风格）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000019",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "berry",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，浆果。blueberry 蓝莓、blackberry 黑莓是 berry 参与构成的复合词。先看到灌木上的小果实，再加颜色或来源来记具体品种，别把 berry 等同于所有水果。 常用搭配：wild berries（野生浆果）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000020",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "cereal",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，谷类食品；早餐麦片。可指谷类作物，也可指早餐吃的谷物制品。cereal crop 指谷类作物，cereal bar 是谷物棒。记忆时从农田里的谷穗切换到桌上加牛奶的那碗麦片。 常用搭配：breakfast cereal（早餐麦片）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000021",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "chop",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "动词，切碎；砍。动词常让人想到刀起刀落；名词在食物中通常指切好的一块肉排。chopping board 是砧板，chopped vegetables 是切好的蔬菜。用同一个厨房画面区分准备动作和摆到盘里的成品。 常用搭配：chop vegetables（切蔬菜）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000022",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "chop",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "排骨；肉排。lamb chop 表示羊排。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000023",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "crust",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，面包皮；外壳。核心画面是较硬的外层。面包外面的硬皮和地球外面的地壳拥有相似的空间关系。crusty 常形容外皮硬脆；mantle 地幔是相关术语，不是同根词。 常用搭配：bread crust（面包皮）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000024",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "crust",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "地壳。Earth's crust 表示地壳。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000025",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "flour",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，面粉。flour 与 flower（花）同音。wholemeal flour 是全麦面粉，wheat flour 是小麦面粉，dough 是面团。联想把面粉倒进盆里加水，揉成面团的过程。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000026",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "garlic",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，大蒜。garlic 指大蒜，要数瓣用 clove，完整一头可用 bulb。相关表达 minced garlic 是蒜末，garlic bread 是蒜香面包。记忆时从一整头掰开一瓣，分辨三个词。 常用搭配：clove of garlic（一瓣大蒜）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000027",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "grain",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，谷物；粮食。谷粒、沙粒都能借“一颗小而有形的东西”联系。木材的 grain 则指顺着材料可见的纹理。相关词 granular 表示颗粒状的，wholegrain 表示全谷物制的。 常用搭配：whole grain（全谷物）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000028",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "grain",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "颗粒；纹理。a grain of sand 表示一粒沙。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000029",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "lamb",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，羔羊；羊羔肉。同一个整词可指活的羔羊，也可指供烹调的羊羔肉；mutton 通常是成年羊肉，sheep 是羊这一动物名称。用牧场上的小羊和餐桌上的羊肉两个画面区分。 常用搭配：roast lamb（烤羊肉）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000030",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "loaf",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，一条面包。名词指一个成形的面包，复数是 loaves。相关词 slice 是一片，bun 是小圆面包。想象把整条面包摆在案板上，再切成一片片，区分计量单位。 常用搭配：a loaf of bread（一条面包）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000031",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "pea",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，豌豆。pea 是一粒豌豆，peas 是多粒，pea pod 是豌豆荚。相关词 bean 是豆类一般名称之一。把豆荚剥开再指着每一粒说 pea，比只背“豆”更容易记准。 常用搭配：green peas（青豌豆）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000032",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "pepper",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，胡椒；辣椒。同形有调味用胡椒和辣椒等用法。peppercorn 是一粒胡椒，bell pepper 是甜椒，不一定辣。想象餐桌上的磨胡椒器与市场摊位上的彩椒，注意上下文。 常用搭配：black pepper（黑胡椒）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000033",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "sausage",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，香肠。sausage meat 是制作香肠的肉馅，sausage roll 是香肠馅酥卷，grilled sausage 是烤香肠。把烤架上的香肠与酥皮包着肉馅的点心分别联系起来记忆。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000034",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "vinegar",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，醋。可以把米醋、苹果醋和沙拉里的酸味联起来。相关词 rice vinegar 是米醋，apple cider vinegar 是苹果醋，vinaigrette 是一种油醋汁。 常用搭配：rice vinegar（米醋）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000035",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "sympathetic",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "形容词，同情的；体谅的。可以与 sympathy 同情、sympathize 表示同情一起记。英语 sympathetic 说的是能体谅，并不等于人讨喜。想象朋友讲完难处，你先听完再表达理解。 常用搭配：be sympathetic to（同情；理解……）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000036",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "expressway",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，高速公路。express 有快行、直达的意思，way 是道路，两部分合成高速公路。可对照 express train 特快列车、motorway 高速公路。记住收费与否要看具体道路，不由单词决定。 常用搭配：take the expressway（走高速公路）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000037",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "aquaculture",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，水产养殖。aqua 表示水，culture 在这里指培育，合起来指在水环境中养殖生物。相关词 aquatic 是水生的，agriculture 是农业。想象海湾里的养鱼网箱，别和捕捞野生鱼混淆。 常用搭配：aquaculture industry（水产养殖业）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000038",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "salmon",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，鲑鱼；三文鱼。常见读法不读字母 l。相关表达有 salmon fillet 三文鱼片、salmon roe 鲑鱼卵。记忆时用逆流游回产卵地的鲑鱼和餐桌上的切片串起来。 常用搭配：smoked salmon（烟熏三文鱼）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000039",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "clash",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，冲突；争执。先记两样东西碰在一起，发出不协调的声响；人或观点冲撞就是冲突，日程重叠也可以 clash。相关词 conflict 指冲突，mismatch 指不相配。把“冲撞”当作记忆图像。 常用搭配：a clash of opinions（意见冲突）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000040",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "clash",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "冲突；不协调。clash with 表示与……冲突/不协调。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000041",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "dull",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "形容词，乏味的；无聊的。dull lecture 指乏味的讲座。dull 也可描述刀刃钝、光线暗淡，并可作动词表示使变钝或使减弱；dulled 是其过去式和过去分词。dullness 表示乏味、迟钝或暗淡。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000042",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "dull",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "钝的；不锋利的。dull knife 表示钝刀。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000043",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "hollow",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "形容词，空心的；中空的。按“外面有形、里面缺东西”记。字面可以是中空管子，比喻可形容没有兑现依据的承诺。相关词 hollow out 是挖空，emptiness 是空虚；后者是相关词。 常用搭配：hollow tube（空心管）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000044",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "hollow",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "空洞的；虚伪的。hollow promise 表示空洞承诺。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000045",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "overhear",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "动词，无意中听到。hear 是听到，整个词表示偶然听到，不是打听或故意偷听。动词变化是 overheard。对照 eavesdrop，故意偷听；overlook，另一种 over 加动词的组合，含义不必相同。 常用搭配：overhear a conversation（无意听到谈话）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000046",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "pitch",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "名词，投球；球场。整词有多义，球场、投球和推介要分别联到语境。可记 pitcher 投手，sales pitch 销售推介，pitch an idea 推介点子。想象推销员把点子“抛”给听众。 常用搭配：football pitch（足球场）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000047",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "pitch",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "推销说辞；提案。sales pitch 表示销售推介。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000048",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "pitch",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "投掷；推销。pitch an idea 表示推销一个想法。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000049",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "roar",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "动词，吼叫；轰鸣。核心是持续而响亮的声音；狮吼、车流轰鸣和放声大笑都可用。相关形式 roaring 是咆哮的或轰鸣的，rumble 是隆隆作响。用耳朵里的声音分辨。 常用搭配：roar with laughter（放声大笑）。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000050",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "roar",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "吼声；轰鸣声。roar of traffic 表示交通轰鸣声。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "list01-dialogue",
+      "title": "The Bay Market Opens / 海湾市集开张",
+      "setting": "Anna 负责海湾农场市集，Ben 负责物流。两人要把一次有分歧的筹备会变成让邻里满意的开幕活动。",
+      "characters": [
+        {
+          "speaker": "1",
+          "name": "Anna",
+          "role": "市集策划人"
+        },
+        {
+          "speaker": "2",
+          "name": "Ben",
+          "role": "农场物流负责人"
+        }
+      ],
+      "lines": [
+        {
+          "id": "list01-scene01-line00",
+          "speaker": "1",
+          "en": "We must strive to unload a tonne of produce before the expressway closes for maintenance.",
+          "zh": "高速公路封路检修前，我们必须努力卸下一公吨农产品。",
+          "wordIds": [
+            "v000001",
+            "v000002",
+            "v000036"
+          ],
+          "scene": "The delivery arrives / 货物抵达"
+        },
+        {
+          "id": "list01-scene01-line01",
+          "speaker": "2",
+          "en": "My family has farmed here for years, but the farm has never handled an event this large.",
+          "zh": "我家在这里耕作多年，但农场从未承办过这么大的活动。",
+          "wordIds": [
+            "v000004",
+            "v000005"
+          ],
+          "scene": "The delivery arrives / 货物抵达"
+        },
+        {
+          "id": "list01-scene01-line02",
+          "speaker": "1",
+          "en": "The loading bay is clear. Beyond our little bay, the fishing boats are already crossing the gulf.",
+          "zh": "装卸区空出来了。在我们的小海湾外，渔船已经穿行于大海湾之中。",
+          "wordIds": [
+            "v000006",
+            "v000007",
+            "v000008"
+          ],
+          "scene": "The delivery arrives / 货物抵达"
+        },
+        {
+          "id": "list01-scene01-line03",
+          "speaker": "2",
+          "en": "The gulf between the older growers and the students worries me. Our bowl-sharing custom is peculiar to this village.",
+          "zh": "老种植户与学生之间的观念鸿沟让我担心；共用食物碗的习俗又是这个村子特有的。",
+          "wordIds": [
+            "v000003",
+            "v000009"
+          ],
+          "scene": "The delivery arrives / 货物抵达"
+        },
+        {
+          "id": "list01-scene02-line00",
+          "speaker": "1",
+          "en": "The aquaculture team has brought salmon for the demonstration. Please do not submerge the electric pump.",
+          "zh": "水产养殖团队带来了演示用的鲑鱼。请不要把电泵浸入水中。",
+          "wordIds": [
+            "v000012",
+            "v000037",
+            "v000038"
+          ],
+          "scene": "A lesson beside the tanks / 养殖池旁的演示"
+        },
+        {
+          "id": "list01-scene02-line01",
+          "speaker": "2",
+          "en": "I will spray the seedlings first. Is this fine spray gentle enough for the youngest plants?",
+          "zh": "我先给幼苗喷水。这种细密的水雾对最小的幼苗够温和吗？",
+          "wordIds": [
+            "v000010",
+            "v000011"
+          ],
+          "scene": "A lesson beside the tanks / 养殖池旁的演示"
+        },
+        {
+          "id": "list01-scene02-line02",
+          "speaker": "1",
+          "en": "Yes. Later the fishing instructor will bait a hook, and the children can imitate his hand movements with string.",
+          "zh": "够温和。稍后钓鱼老师会给鱼钩上饵，孩子们可以用绳子模仿他的手部动作。",
+          "wordIds": [
+            "v000014",
+            "v000018"
+          ],
+          "scene": "A lesson beside the tanks / 养殖池旁的演示"
+        },
+        {
+          "id": "list01-scene02-line03",
+          "speaker": "2",
+          "en": "Then I will label the bait box and keep the hooks away from the food tables.",
+          "zh": "那我就给鱼饵盒贴标签，并把鱼钩放在远离食品桌的地方。",
+          "wordIds": [
+            "v000013"
+          ],
+          "scene": "A lesson beside the tanks / 养殖池旁的演示"
+        },
+        {
+          "id": "list01-scene03-line00",
+          "speaker": "1",
+          "en": "The museum has lent us a sea shell and a rock sample to explain the Earth's crust.",
+          "zh": "博物馆借给我们一枚贝壳和一块岩石样本，用来讲解地壳。",
+          "wordIds": [
+            "v000015",
+            "v000024"
+          ],
+          "scene": "The history corner / 历史展角"
+        },
+        {
+          "id": "list01-scene03-line01",
+          "speaker": "2",
+          "en": "This empty artillery shell is for the separate history display. The curator has checked that it is safe.",
+          "zh": "这枚空炮弹壳用于另一个历史展区，馆员已检查过它的安全性。",
+          "wordIds": [
+            "v000016"
+          ],
+          "scene": "The history corner / 历史展角"
+        },
+        {
+          "id": "list01-scene03-line02",
+          "speaker": "1",
+          "en": "The stand is made from wood with a beautiful grain, and this hollow metal tube supports the sign.",
+          "zh": "展架的木材纹理很漂亮，这根空心金属管用来支撑标牌。",
+          "wordIds": [
+            "v000028",
+            "v000043"
+          ],
+          "scene": "The history corner / 历史展角"
+        },
+        {
+          "id": "list01-scene04-line00",
+          "speaker": "1",
+          "en": "I will shell the peas while you chop the garlic. This knife is too dull for the hard vegetables.",
+          "zh": "你切大蒜时，我来剥豌豆。这把刀太钝，切不了硬蔬菜。",
+          "wordIds": [
+            "v000017",
+            "v000021",
+            "v000026",
+            "v000031",
+            "v000042"
+          ],
+          "scene": "Lunch for the volunteers / 志愿者午餐"
+        },
+        {
+          "id": "list01-scene04-line01",
+          "speaker": "2",
+          "en": "Use the other knife. The lamb is ready, and I have saved one chop for the cook.",
+          "zh": "用另一把刀吧。羊肉已经做好，我给厨师留了一块带骨肉排。",
+          "wordIds": [
+            "v000022",
+            "v000029"
+          ],
+          "scene": "Lunch for the volunteers / 志愿者午餐"
+        },
+        {
+          "id": "list01-scene04-line02",
+          "speaker": "1",
+          "en": "We also need flour for a fresh loaf. Leave its crisp crust intact until the guests arrive.",
+          "zh": "我们还需要面粉来烤一条新面包。客人到之前，先别破坏它酥脆的面包皮。",
+          "wordIds": [
+            "v000023",
+            "v000025",
+            "v000030"
+          ],
+          "scene": "Lunch for the volunteers / 志愿者午餐"
+        },
+        {
+          "id": "list01-scene04-line03",
+          "speaker": "2",
+          "en": "The breakfast cereal is made from whole grain. A few berries will make each bowl more inviting.",
+          "zh": "早餐麦片由全谷物制成。加几颗浆果，每碗看起来都会更诱人。",
+          "wordIds": [
+            "v000019",
+            "v000020",
+            "v000027"
+          ],
+          "scene": "Lunch for the volunteers / 志愿者午餐"
+        },
+        {
+          "id": "list01-scene04-line04",
+          "speaker": "1",
+          "en": "Season the sausage with pepper, then add a little vinegar to the salad.",
+          "zh": "香肠用胡椒调味，再往沙拉里加一点醋。",
+          "wordIds": [
+            "v000032",
+            "v000033",
+            "v000034"
+          ],
+          "scene": "Lunch for the volunteers / 志愿者午餐"
+        },
+        {
+          "id": "list01-scene05-line00",
+          "speaker": "1",
+          "en": "I overhear another clash over the budget. The older growers say the new banner clashes with the hall's wallpaper.",
+          "zh": "我无意中听到大家又为预算起了争执。老种植户还说新横幅与会堂墙纸不协调。",
+          "wordIds": [
+            "v000039",
+            "v000040",
+            "v000045"
+          ],
+          "scene": "A difficult meeting / 一场艰难会议"
+        },
+        {
+          "id": "list01-scene05-line01",
+          "speaker": "2",
+          "en": "I am sympathetic to their concerns, but a dull presentation will not help us reach an agreement.",
+          "zh": "我理解他们的担忧，但乏味的演示也无助于我们达成一致。",
+          "wordIds": [
+            "v000035",
+            "v000041"
+          ],
+          "scene": "A difficult meeting / 一场艰难会议"
+        },
+        {
+          "id": "list01-scene05-line02",
+          "speaker": "1",
+          "en": "Agreed. Let us replace hollow promises with a simple list of costs and responsibilities.",
+          "zh": "同意。我们用一份简单的成本与责任清单，来代替空洞的承诺吧。",
+          "wordIds": [
+            "v000044"
+          ],
+          "scene": "A difficult meeting / 一场艰难会议"
+        },
+        {
+          "id": "list01-scene06-line00",
+          "speaker": "1",
+          "en": "The children can practise on the football pitch while we rehearse the sales pitch.",
+          "zh": "我们排练推销说辞时，孩子们可以在足球场上训练。",
+          "wordIds": [
+            "v000046",
+            "v000047"
+          ],
+          "scene": "Practice on the pitch / 球场上的排练"
+        },
+        {
+          "id": "list01-scene06-line01",
+          "speaker": "2",
+          "en": "I will pitch the shared-delivery idea first. If it works, both generations can save time.",
+          "zh": "我先推介共同配送的想法。如果可行，两代人都能节省时间。",
+          "wordIds": [
+            "v000048"
+          ],
+          "scene": "Practice on the pitch / 球场上的排练"
+        },
+        {
+          "id": "list01-scene06-line02",
+          "speaker": "1",
+          "en": "That is a clearer pitch than yesterday's speech, and it answers the growers' main question.",
+          "zh": "这比昨天的发言更有说服力，也回答了种植户最关心的问题。",
+          "wordIds": [
+            "v000047"
+          ],
+          "scene": "Practice on the pitch / 球场上的排练"
+        },
+        {
+          "id": "list01-scene07-line00",
+          "speaker": "1",
+          "en": "Listen to the roar of traffic outside. I hope our guests can hear the welcome speech.",
+          "zh": "听外面车流的轰鸣声，希望客人能听清欢迎辞。",
+          "wordIds": [
+            "v000050"
+          ],
+          "scene": "Opening evening / 开幕之夜"
+        },
+        {
+          "id": "list01-scene07-line01",
+          "speaker": "2",
+          "en": "They can, and that little joke has made the whole front row roar with laughter.",
+          "zh": "他们能听清，而且那个小笑话让前排所有人都放声大笑了。",
+          "wordIds": [
+            "v000049"
+          ],
+          "scene": "Opening evening / 开幕之夜"
+        },
+        {
+          "id": "list01-scene07-line02",
+          "speaker": "1",
+          "en": "Then our efforts to strive for a friendlier market have paid off. Let us invite the growers to speak.",
+          "zh": "看来，我们努力营造更友好市集的付出得到了回报。请种植户们上来发言吧。",
+          "wordIds": [
+            "v000001"
+          ],
+          "scene": "Opening evening / 开幕之夜"
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "list01-scene01",
+      "title": "The delivery arrives / 货物抵达",
+      "kind": "TOEIC 商务物流",
+      "image": "images/list01/v000007.webp",
+      "lines": [
+        {
+          "id": "list01-scene01-line00",
+          "speaker": "1",
+          "en": "We must strive to unload a tonne of produce before the expressway closes for maintenance.",
+          "zh": "高速公路封路检修前，我们必须努力卸下一公吨农产品。",
+          "wordIds": [
+            "v000001",
+            "v000002",
+            "v000036"
+          ],
+          "scene": "The delivery arrives / 货物抵达"
+        },
+        {
+          "id": "list01-scene01-line01",
+          "speaker": "2",
+          "en": "My family has farmed here for years, but the farm has never handled an event this large.",
+          "zh": "我家在这里耕作多年，但农场从未承办过这么大的活动。",
+          "wordIds": [
+            "v000004",
+            "v000005"
+          ],
+          "scene": "The delivery arrives / 货物抵达"
+        },
+        {
+          "id": "list01-scene01-line02",
+          "speaker": "1",
+          "en": "The loading bay is clear. Beyond our little bay, the fishing boats are already crossing the gulf.",
+          "zh": "装卸区空出来了。在我们的小海湾外，渔船已经穿行于大海湾之中。",
+          "wordIds": [
+            "v000006",
+            "v000007",
+            "v000008"
+          ],
+          "scene": "The delivery arrives / 货物抵达"
+        },
+        {
+          "id": "list01-scene01-line03",
+          "speaker": "2",
+          "en": "The gulf between the older growers and the students worries me. Our bowl-sharing custom is peculiar to this village.",
+          "zh": "老种植户与学生之间的观念鸿沟让我担心；共用食物碗的习俗又是这个村子特有的。",
+          "wordIds": [
+            "v000003",
+            "v000009"
+          ],
+          "scene": "The delivery arrives / 货物抵达"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000001",
+          "text": "努力；奋斗。常用搭配 strive to do，对应 努力做……。"
+        },
+        {
+          "wordId": "v000002",
+          "text": "公吨（1000千克）。常用搭配 a tonne of，对应 一公吨……。"
+        },
+        {
+          "wordId": "v000036",
+          "text": "高速公路。常用搭配 take the expressway，对应 走高速公路。"
+        },
+        {
+          "wordId": "v000004",
+          "text": "农场。常用搭配 dairy farm，对应 奶牛场。"
+        },
+        {
+          "wordId": "v000005",
+          "text": "耕种；养殖。常用搭配 farm the land，对应 耕种土地。"
+        },
+        {
+          "wordId": "v000006",
+          "text": "海湾。常用搭配 Tokyo Bay，对应 东京湾。"
+        },
+        {
+          "wordId": "v000007",
+          "text": "隔间；机位；装卸区。常用搭配 loading bay，对应 装卸区。"
+        },
+        {
+          "wordId": "v000008",
+          "text": "海湾。常用搭配 Persian Gulf，对应 波斯湾。"
+        },
+        {
+          "wordId": "v000003",
+          "text": "奇怪的；独特的。常用搭配 peculiar to，对应 为……所特有。"
+        },
+        {
+          "wordId": "v000009",
+          "text": "巨大差距；鸿沟。常用搭配 a gulf between，对应 ……之间的巨大差距。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why is unloading urgent?",
+          "options": [
+            "The expressway will close for maintenance.",
+            "The farm is being sold.",
+            "The fishing boats have no fuel."
+          ],
+          "answer": 0,
+          "explanation": "两人必须赶在高速公路封路检修前卸货。"
+        }
+      ]
+    },
+    {
+      "id": "list01-scene02",
+      "title": "A lesson beside the tanks / 养殖池旁的演示",
+      "kind": "农业与科技",
+      "image": "images/list01/v000037.webp",
+      "lines": [
+        {
+          "id": "list01-scene02-line00",
+          "speaker": "1",
+          "en": "The aquaculture team has brought salmon for the demonstration. Please do not submerge the electric pump.",
+          "zh": "水产养殖团队带来了演示用的鲑鱼。请不要把电泵浸入水中。",
+          "wordIds": [
+            "v000012",
+            "v000037",
+            "v000038"
+          ],
+          "scene": "A lesson beside the tanks / 养殖池旁的演示"
+        },
+        {
+          "id": "list01-scene02-line01",
+          "speaker": "2",
+          "en": "I will spray the seedlings first. Is this fine spray gentle enough for the youngest plants?",
+          "zh": "我先给幼苗喷水。这种细密的水雾对最小的幼苗够温和吗？",
+          "wordIds": [
+            "v000010",
+            "v000011"
+          ],
+          "scene": "A lesson beside the tanks / 养殖池旁的演示"
+        },
+        {
+          "id": "list01-scene02-line02",
+          "speaker": "1",
+          "en": "Yes. Later the fishing instructor will bait a hook, and the children can imitate his hand movements with string.",
+          "zh": "够温和。稍后钓鱼老师会给鱼钩上饵，孩子们可以用绳子模仿他的手部动作。",
+          "wordIds": [
+            "v000014",
+            "v000018"
+          ],
+          "scene": "A lesson beside the tanks / 养殖池旁的演示"
+        },
+        {
+          "id": "list01-scene02-line03",
+          "speaker": "2",
+          "en": "Then I will label the bait box and keep the hooks away from the food tables.",
+          "zh": "那我就给鱼饵盒贴标签，并把鱼钩放在远离食品桌的地方。",
+          "wordIds": [
+            "v000013"
+          ],
+          "scene": "A lesson beside the tanks / 养殖池旁的演示"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000012",
+          "text": "浸没；潜入水中。常用搭配 submerge in water，对应 浸入水中。"
+        },
+        {
+          "wordId": "v000037",
+          "text": "水产养殖。常用搭配 aquaculture industry，对应 水产养殖业。"
+        },
+        {
+          "wordId": "v000038",
+          "text": "鲑鱼；三文鱼。常用搭配 smoked salmon，对应 烟熏三文鱼。"
+        },
+        {
+          "wordId": "v000010",
+          "text": "喷雾；喷剂。常用搭配 insect spray，对应 杀虫喷雾。"
+        },
+        {
+          "wordId": "v000011",
+          "text": "喷洒；喷射。常用搭配 spray with，对应 用……喷洒。"
+        },
+        {
+          "wordId": "v000014",
+          "text": "装饵；故意激怒。常用搭配 bait a hook，对应 给鱼钩装饵。"
+        },
+        {
+          "wordId": "v000018",
+          "text": "模仿；仿效。常用搭配 imitate someone's style，对应 模仿某人的风格。"
+        },
+        {
+          "wordId": "v000013",
+          "text": "诱饵；鱼饵。常用搭配 use as bait，对应 用作诱饵。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What must stay out of the water?",
+          "options": [
+            "The seedlings.",
+            "The electric pump.",
+            "The string."
+          ],
+          "answer": 1,
+          "explanation": "Anna 明确提醒不要将电泵浸入水中。"
+        }
+      ]
+    },
+    {
+      "id": "list01-scene03",
+      "title": "The history corner / 历史展角",
+      "kind": "科学与地方历史",
+      "image": "images/list01/v000024.webp",
+      "lines": [
+        {
+          "id": "list01-scene03-line00",
+          "speaker": "1",
+          "en": "The museum has lent us a sea shell and a rock sample to explain the Earth's crust.",
+          "zh": "博物馆借给我们一枚贝壳和一块岩石样本，用来讲解地壳。",
+          "wordIds": [
+            "v000015",
+            "v000024"
+          ],
+          "scene": "The history corner / 历史展角"
+        },
+        {
+          "id": "list01-scene03-line01",
+          "speaker": "2",
+          "en": "This empty artillery shell is for the separate history display. The curator has checked that it is safe.",
+          "zh": "这枚空炮弹壳用于另一个历史展区，馆员已检查过它的安全性。",
+          "wordIds": [
+            "v000016"
+          ],
+          "scene": "The history corner / 历史展角"
+        },
+        {
+          "id": "list01-scene03-line02",
+          "speaker": "1",
+          "en": "The stand is made from wood with a beautiful grain, and this hollow metal tube supports the sign.",
+          "zh": "展架的木材纹理很漂亮，这根空心金属管用来支撑标牌。",
+          "wordIds": [
+            "v000028",
+            "v000043"
+          ],
+          "scene": "The history corner / 历史展角"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000015",
+          "text": "壳；外壳。常用搭配 egg shell，对应 蛋壳。"
+        },
+        {
+          "wordId": "v000024",
+          "text": "地壳。常用搭配 Earth's crust，对应 地壳。"
+        },
+        {
+          "wordId": "v000016",
+          "text": "炮弹。常用搭配 artillery shell，对应 炮弹。"
+        },
+        {
+          "wordId": "v000028",
+          "text": "颗粒；纹理。常用搭配 a grain of sand，对应 一粒沙。"
+        },
+        {
+          "wordId": "v000043",
+          "text": "空心的；中空的。常用搭配 hollow tube，对应 空心管。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What is the hollow tube used for?",
+          "options": [
+            "Cooking the food.",
+            "Holding bait.",
+            "Supporting a sign."
+          ],
+          "answer": 2,
+          "explanation": "空心金属管是标牌支架的一部分。"
+        }
+      ]
+    },
+    {
+      "id": "list01-scene04",
+      "title": "Lunch for the volunteers / 志愿者午餐",
+      "kind": "生活与烹饪",
+      "image": "images/list01/v000029.webp",
+      "lines": [
+        {
+          "id": "list01-scene04-line00",
+          "speaker": "1",
+          "en": "I will shell the peas while you chop the garlic. This knife is too dull for the hard vegetables.",
+          "zh": "你切大蒜时，我来剥豌豆。这把刀太钝，切不了硬蔬菜。",
+          "wordIds": [
+            "v000017",
+            "v000021",
+            "v000026",
+            "v000031",
+            "v000042"
+          ],
+          "scene": "Lunch for the volunteers / 志愿者午餐"
+        },
+        {
+          "id": "list01-scene04-line01",
+          "speaker": "2",
+          "en": "Use the other knife. The lamb is ready, and I have saved one chop for the cook.",
+          "zh": "用另一把刀吧。羊肉已经做好，我给厨师留了一块带骨肉排。",
+          "wordIds": [
+            "v000022",
+            "v000029"
+          ],
+          "scene": "Lunch for the volunteers / 志愿者午餐"
+        },
+        {
+          "id": "list01-scene04-line02",
+          "speaker": "1",
+          "en": "We also need flour for a fresh loaf. Leave its crisp crust intact until the guests arrive.",
+          "zh": "我们还需要面粉来烤一条新面包。客人到之前，先别破坏它酥脆的面包皮。",
+          "wordIds": [
+            "v000023",
+            "v000025",
+            "v000030"
+          ],
+          "scene": "Lunch for the volunteers / 志愿者午餐"
+        },
+        {
+          "id": "list01-scene04-line03",
+          "speaker": "2",
+          "en": "The breakfast cereal is made from whole grain. A few berries will make each bowl more inviting.",
+          "zh": "早餐麦片由全谷物制成。加几颗浆果，每碗看起来都会更诱人。",
+          "wordIds": [
+            "v000019",
+            "v000020",
+            "v000027"
+          ],
+          "scene": "Lunch for the volunteers / 志愿者午餐"
+        },
+        {
+          "id": "list01-scene04-line04",
+          "speaker": "1",
+          "en": "Season the sausage with pepper, then add a little vinegar to the salad.",
+          "zh": "香肠用胡椒调味，再往沙拉里加一点醋。",
+          "wordIds": [
+            "v000032",
+            "v000033",
+            "v000034"
+          ],
+          "scene": "Lunch for the volunteers / 志愿者午餐"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000017",
+          "text": "去壳；炮击。常用搭配 shell peas，对应 剥豌豆。"
+        },
+        {
+          "wordId": "v000021",
+          "text": "切碎；砍。常用搭配 chop vegetables，对应 切蔬菜。"
+        },
+        {
+          "wordId": "v000026",
+          "text": "大蒜。常用搭配 clove of garlic，对应 一瓣大蒜。"
+        },
+        {
+          "wordId": "v000031",
+          "text": "豌豆。常用搭配 green peas，对应 青豌豆。"
+        },
+        {
+          "wordId": "v000042",
+          "text": "钝的；不锋利的。常用搭配 dull knife，对应 钝刀。"
+        },
+        {
+          "wordId": "v000022",
+          "text": "排骨；肉排。常用搭配 lamb chop，对应 羊排。"
+        },
+        {
+          "wordId": "v000029",
+          "text": "羔羊；羊羔肉。常用搭配 roast lamb，对应 烤羊肉。"
+        },
+        {
+          "wordId": "v000023",
+          "text": "面包皮；外壳。常用搭配 bread crust，对应 面包皮。"
+        },
+        {
+          "wordId": "v000025",
+          "text": "面粉。常用搭配 wheat flour，对应 小麦面粉。"
+        },
+        {
+          "wordId": "v000030",
+          "text": "一条面包。常用搭配 a loaf of bread，对应 一条面包。"
+        },
+        {
+          "wordId": "v000019",
+          "text": "浆果。常用搭配 wild berries，对应 野生浆果。"
+        },
+        {
+          "wordId": "v000020",
+          "text": "谷类食品；早餐麦片。常用搭配 breakfast cereal，对应 早餐麦片。"
+        },
+        {
+          "wordId": "v000027",
+          "text": "谷物；粮食。常用搭配 whole grain，对应 全谷物。"
+        },
+        {
+          "wordId": "v000032",
+          "text": "胡椒；辣椒。常用搭配 black pepper，对应 黑胡椒。"
+        },
+        {
+          "wordId": "v000033",
+          "text": "香肠。常用搭配 grilled sausage，对应 烤香肠。"
+        },
+        {
+          "wordId": "v000034",
+          "text": "醋。常用搭配 rice vinegar，对应 米醋。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why do they switch knives?",
+          "options": [
+            "The first knife is too dull.",
+            "They have finished cooking.",
+            "The second knife is decorative."
+          ],
+          "answer": 0,
+          "explanation": "第一把刀太钝，因此需要换刀。"
+        }
+      ]
+    },
+    {
+      "id": "list01-scene05",
+      "title": "A difficult meeting / 一场艰难会议",
+      "kind": "职场沟通",
+      "image": "images/list01/v000039.webp",
+      "lines": [
+        {
+          "id": "list01-scene05-line00",
+          "speaker": "1",
+          "en": "I overhear another clash over the budget. The older growers say the new banner clashes with the hall's wallpaper.",
+          "zh": "我无意中听到大家又为预算起了争执。老种植户还说新横幅与会堂墙纸不协调。",
+          "wordIds": [
+            "v000039",
+            "v000040",
+            "v000045"
+          ],
+          "scene": "A difficult meeting / 一场艰难会议"
+        },
+        {
+          "id": "list01-scene05-line01",
+          "speaker": "2",
+          "en": "I am sympathetic to their concerns, but a dull presentation will not help us reach an agreement.",
+          "zh": "我理解他们的担忧，但乏味的演示也无助于我们达成一致。",
+          "wordIds": [
+            "v000035",
+            "v000041"
+          ],
+          "scene": "A difficult meeting / 一场艰难会议"
+        },
+        {
+          "id": "list01-scene05-line02",
+          "speaker": "1",
+          "en": "Agreed. Let us replace hollow promises with a simple list of costs and responsibilities.",
+          "zh": "同意。我们用一份简单的成本与责任清单，来代替空洞的承诺吧。",
+          "wordIds": [
+            "v000044"
+          ],
+          "scene": "A difficult meeting / 一场艰难会议"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000039",
+          "text": "冲突；争执。常用搭配 clash with，对应 与……发生冲突。"
+        },
+        {
+          "wordId": "v000040",
+          "text": "冲突；不协调。常用搭配 clash with，对应 与……冲突/不协调。"
+        },
+        {
+          "wordId": "v000045",
+          "text": "无意中听到。常用搭配 overhear a conversation，对应 无意听到谈话。"
+        },
+        {
+          "wordId": "v000035",
+          "text": "同情的；体谅的。常用搭配 be sympathetic to，对应 同情；理解……。"
+        },
+        {
+          "wordId": "v000041",
+          "text": "乏味的；无聊的。常用搭配 dull lecture，对应 乏味的讲座。"
+        },
+        {
+          "wordId": "v000044",
+          "text": "空洞的；虚伪的。常用搭配 hollow promise，对应 空洞承诺。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "How will they improve the discussion?",
+          "options": [
+            "By cancelling the event.",
+            "By listing costs and responsibilities.",
+            "By hiding the budget."
+          ],
+          "answer": 1,
+          "explanation": "两人决定用具体清单代替空洞承诺。"
+        }
+      ]
+    },
+    {
+      "id": "list01-scene06",
+      "title": "Practice on the pitch / 球场上的排练",
+      "kind": "体育与提案",
+      "image": "images/list01/v000046.webp",
+      "lines": [
+        {
+          "id": "list01-scene06-line00",
+          "speaker": "1",
+          "en": "The children can practise on the football pitch while we rehearse the sales pitch.",
+          "zh": "我们排练推销说辞时，孩子们可以在足球场上训练。",
+          "wordIds": [
+            "v000046",
+            "v000047"
+          ],
+          "scene": "Practice on the pitch / 球场上的排练"
+        },
+        {
+          "id": "list01-scene06-line01",
+          "speaker": "2",
+          "en": "I will pitch the shared-delivery idea first. If it works, both generations can save time.",
+          "zh": "我先推介共同配送的想法。如果可行，两代人都能节省时间。",
+          "wordIds": [
+            "v000048"
+          ],
+          "scene": "Practice on the pitch / 球场上的排练"
+        },
+        {
+          "id": "list01-scene06-line02",
+          "speaker": "1",
+          "en": "That is a clearer pitch than yesterday's speech, and it answers the growers' main question.",
+          "zh": "这比昨天的发言更有说服力，也回答了种植户最关心的问题。",
+          "wordIds": [
+            "v000047"
+          ],
+          "scene": "Practice on the pitch / 球场上的排练"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000046",
+          "text": "投球；球场。常用搭配 football pitch，对应 足球场。"
+        },
+        {
+          "wordId": "v000047",
+          "text": "推销说辞；提案。常用搭配 sales pitch，对应 销售推介。"
+        },
+        {
+          "wordId": "v000048",
+          "text": "投掷；推销。常用搭配 pitch an idea，对应 推销一个想法。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What idea will Ben present?",
+          "options": [
+            "Shared delivery.",
+            "A new football team.",
+            "Closing the farm."
+          ],
+          "answer": 0,
+          "explanation": "Ben 准备推介共同配送方案。"
+        }
+      ]
+    },
+    {
+      "id": "list01-scene07",
+      "title": "Opening evening / 开幕之夜",
+      "kind": "社区与庆祝",
+      "image": "images/list01/v000049.webp",
+      "lines": [
+        {
+          "id": "list01-scene07-line00",
+          "speaker": "1",
+          "en": "Listen to the roar of traffic outside. I hope our guests can hear the welcome speech.",
+          "zh": "听外面车流的轰鸣声，希望客人能听清欢迎辞。",
+          "wordIds": [
+            "v000050"
+          ],
+          "scene": "Opening evening / 开幕之夜"
+        },
+        {
+          "id": "list01-scene07-line01",
+          "speaker": "2",
+          "en": "They can, and that little joke has made the whole front row roar with laughter.",
+          "zh": "他们能听清，而且那个小笑话让前排所有人都放声大笑了。",
+          "wordIds": [
+            "v000049"
+          ],
+          "scene": "Opening evening / 开幕之夜"
+        },
+        {
+          "id": "list01-scene07-line02",
+          "speaker": "1",
+          "en": "Then our efforts to strive for a friendlier market have paid off. Let us invite the growers to speak.",
+          "zh": "看来，我们努力营造更友好市集的付出得到了回报。请种植户们上来发言吧。",
+          "wordIds": [
+            "v000001"
+          ],
+          "scene": "Opening evening / 开幕之夜"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000050",
+          "text": "吼声；轰鸣声。常用搭配 roar of traffic，对应 交通轰鸣声。"
+        },
+        {
+          "wordId": "v000049",
+          "text": "吼叫；轰鸣。常用搭配 roar with laughter，对应 放声大笑。"
+        },
+        {
+          "wordId": "v000001",
+          "text": "努力；奋斗。常用搭配 strive to do，对应 努力做……。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What suggests the opening is going well?",
+          "options": [
+            "The audience is laughing warmly.",
+            "No growers have arrived.",
+            "The welcome speech has been cancelled."
+          ],
+          "answer": 0,
+          "explanation": "观众放声大笑，表现出积极热情的反应。"
+        }
+      ]
+    }
+  ],
+  "toeic": [
+    {
+      "id": "v000001-p5",
+      "part": 5,
+      "prompt": "We should ____ to improve our skills continuously.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "annual",
+        "carefully",
+        "strive"
+      ],
+      "answer": 3,
+      "translation": "我们应该努力不断提高自己的技能。",
+      "explanation": "原句中的 strive 对应 strive（v.，努力；奋斗）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000001"
+      ],
+      "testedWordIds": [
+        "v000001"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 strive 对应 strive（v.，努力；奋斗）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000002-p5",
+      "part": 5,
+      "prompt": "The truck can carry a ____ of goods.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "tonne",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "这辆卡车可以运载一公吨货物。",
+      "explanation": "原句中的 tonne 对应 tonne（n.，公吨（1000千克））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000002"
+      ],
+      "testedWordIds": [
+        "v000002"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 tonne 对应 tonne（n.，公吨（1000千克））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000003-p5",
+      "part": 5,
+      "prompt": "This custom is ____ to the region.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "peculiar",
+        "appointment",
+        "negotiate"
+      ],
+      "answer": 1,
+      "translation": "这种习俗是该地区特有的。",
+      "explanation": "原句中的 peculiar 对应 peculiar（adj.，奇怪的；独特的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000003"
+      ],
+      "testedWordIds": [
+        "v000003"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 peculiar 对应 peculiar（adj.，奇怪的；独特的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000004-p5",
+      "part": 5,
+      "prompt": "The dairy ____ produces a large amount of milk every day.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "farm",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "这家奶牛场每天生产大量牛奶。",
+      "explanation": "原句中的 farm 对应 farm（n.，农场）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000004"
+      ],
+      "testedWordIds": [
+        "v000004"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 farm 对应 farm（n.，农场）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000005-p5",
+      "part": 5,
+      "prompt": "The family has ____ the land for generations.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "annual",
+        "carefully",
+        "farmed"
+      ],
+      "answer": 3,
+      "translation": "这个家庭世代耕种这片土地。",
+      "explanation": "原句中的 farmed 对应 farm（v.，耕种；养殖）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000005"
+      ],
+      "testedWordIds": [
+        "v000005"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 farmed 对应 farm（v.，耕种；养殖）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000006-p5",
+      "part": 5,
+      "prompt": "The ship is entering Tokyo ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "Bay",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "这艘船正在驶入东京湾。",
+      "explanation": "原句中的 Bay 对应 bay（n.，海湾）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000006"
+      ],
+      "testedWordIds": [
+        "v000006"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 Bay 对应 bay（n.，海湾）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000007-p5",
+      "part": 5,
+      "prompt": "The truck is unloading goods in the loading ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "bay",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "卡车正在装卸区卸货。",
+      "explanation": "原句中的 bay 对应 bay（n.，隔间；机位；装卸区）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000007"
+      ],
+      "testedWordIds": [
+        "v000007"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 bay 对应 bay（n.，隔间；机位；装卸区）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000008-p5",
+      "part": 5,
+      "prompt": "Large amounts of oil are transported through the Persian ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "Gulf",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "大量石油经由波斯湾运输。",
+      "explanation": "原句中的 Gulf 对应 gulf（n.，海湾）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000008"
+      ],
+      "testedWordIds": [
+        "v000008"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 Gulf 对应 gulf（n.，海湾）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000009-p5",
+      "part": 5,
+      "prompt": "There is a clear ____ between the two generations.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "gulf"
+      ],
+      "answer": 3,
+      "translation": "两代人之间存在明显的观念差距。",
+      "explanation": "原句中的 gulf 对应 gulf（n.，巨大差距；鸿沟）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000009"
+      ],
+      "testedWordIds": [
+        "v000009"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 gulf 对应 gulf（n.，巨大差距；鸿沟）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000010-p5",
+      "part": 5,
+      "prompt": "He used insect ____ in the room.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "spray",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "他用杀虫喷雾处理了房间。",
+      "explanation": "原句中的 spray 对应 spray（n.，喷雾；喷剂）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000010"
+      ],
+      "testedWordIds": [
+        "v000010"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 spray 对应 spray（n.，喷雾；喷剂）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000011-p5",
+      "part": 5,
+      "prompt": "The gardener ____ the plants with water.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "sprayed",
+        "appointment",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "园丁给植物喷了水。",
+      "explanation": "原句中的 sprayed 对应 spray（v.，喷洒；喷射）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000011"
+      ],
+      "testedWordIds": [
+        "v000011"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 sprayed 对应 spray（v.，喷洒；喷射）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000012-p5",
+      "part": 5,
+      "prompt": "Do not ____ the device completely in water.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "submerge",
+        "appointment",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "不要把这个设备完全浸入水中。",
+      "explanation": "原句中的 submerge 对应 submerge（v.，浸没；潜入水中）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000012"
+      ],
+      "testedWordIds": [
+        "v000012"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 submerge 对应 submerge（v.，浸没；潜入水中）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000013-p5",
+      "part": 5,
+      "prompt": "The fisherman used small fish as ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "bait"
+      ],
+      "answer": 3,
+      "translation": "渔民用小鱼作诱饵。",
+      "explanation": "原句中的 bait 对应 bait（n.，诱饵；鱼饵）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000013"
+      ],
+      "testedWordIds": [
+        "v000013"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 bait 对应 bait（n.，诱饵；鱼饵）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000014-p5",
+      "part": 5,
+      "prompt": "He ____ the hook with a worm.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "baited",
+        "appointment"
+      ],
+      "answer": 2,
+      "translation": "他把虫子装到鱼钩上。",
+      "explanation": "原句中的 baited 对应 bait（v.，装饵；故意激怒）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000014"
+      ],
+      "testedWordIds": [
+        "v000014"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 baited 对应 bait（v.，装饵；故意激怒）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000015-p5",
+      "part": 5,
+      "prompt": "The egg ____ fell onto the table.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "shell",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "蛋壳掉在了桌子上。",
+      "explanation": "原句中的 shell 对应 shell（n.，壳；外壳）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000015"
+      ],
+      "testedWordIds": [
+        "v000015"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 shell 对应 shell（n.，壳；外壳）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000016-p5",
+      "part": 5,
+      "prompt": "The museum displays an old artillery ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "shell",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "博物馆展出了一枚旧炮弹。",
+      "explanation": "原句中的 shell 对应 shell（n.，炮弹）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000016"
+      ],
+      "testedWordIds": [
+        "v000016"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 shell 对应 shell（n.，炮弹）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000017-p5",
+      "part": 5,
+      "prompt": "She is ____ peas in the kitchen.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "annual",
+        "carefully",
+        "shelling"
+      ],
+      "answer": 3,
+      "translation": "她正在厨房里剥豌豆。",
+      "explanation": "原句中的 shelling 对应 shell（v.，去壳；炮击）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000017"
+      ],
+      "testedWordIds": [
+        "v000017"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 shelling 对应 shell（v.，去壳；炮击）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000018-p5",
+      "part": 5,
+      "prompt": "Do not simply ____ someone else's writing style.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "imitate",
+        "appointment"
+      ],
+      "answer": 2,
+      "translation": "不要一味模仿别人的写作风格。",
+      "explanation": "原句中的 imitate 对应 imitate（v.，模仿；仿效）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000018"
+      ],
+      "testedWordIds": [
+        "v000018"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 imitate 对应 imitate（v.，模仿；仿效）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000019-p5",
+      "part": 5,
+      "prompt": "These wild ____ should not be eaten casually.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "berries",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "这些野生浆果不能随便吃。",
+      "explanation": "原句中的 berries 对应 berry（n.，浆果）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000019"
+      ],
+      "testedWordIds": [
+        "v000019"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 berries 对应 berry（n.，浆果）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000020-p5",
+      "part": 5,
+      "prompt": "I usually have ____ and milk for breakfast.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "cereal",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "我早餐通常吃麦片和牛奶。",
+      "explanation": "原句中的 cereal 对应 cereal（n.，谷类食品；早餐麦片）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000020"
+      ],
+      "testedWordIds": [
+        "v000020"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 cereal 对应 cereal（n.，谷类食品；早餐麦片）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000021-p5",
+      "part": 5,
+      "prompt": "Please ____ the onions and carrots.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "annual",
+        "carefully",
+        "chop"
+      ],
+      "answer": 3,
+      "translation": "请把洋葱和胡萝卜切碎。",
+      "explanation": "原句中的 chop 对应 chop（v.，切碎；砍）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000021"
+      ],
+      "testedWordIds": [
+        "v000021"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 chop 对应 chop（v.，切碎；砍）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000022-p5",
+      "part": 5,
+      "prompt": "The restaurant's grilled lamb ____ are very popular.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "chops",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "这家餐厅的烤羊排很受欢迎。",
+      "explanation": "原句中的 chops 对应 chop（n.，排骨；肉排）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000022"
+      ],
+      "testedWordIds": [
+        "v000022"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 chops 对应 chop（n.，排骨；肉排）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000023-p5",
+      "part": 5,
+      "prompt": "He does not like eating bread ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "crust",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "他不喜欢吃面包皮。",
+      "explanation": "原句中的 crust 对应 crust（n.，面包皮；外壳）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000023"
+      ],
+      "testedWordIds": [
+        "v000023"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 crust 对应 crust（n.，面包皮；外壳）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000024-p5",
+      "part": 5,
+      "prompt": "Earthquakes occur within the Earth's ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "crust",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "地震发生在地壳内部。",
+      "explanation": "原句中的 crust 对应 crust（n.，地壳）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000024"
+      ],
+      "testedWordIds": [
+        "v000024"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 crust 对应 crust（n.，地壳）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000025-p5",
+      "part": 5,
+      "prompt": "This bread is made from wheat ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "flour"
+      ],
+      "answer": 3,
+      "translation": "这块面包是用小麦面粉做的。",
+      "explanation": "原句中的 flour 对应 flour（n.，面粉）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000025"
+      ],
+      "testedWordIds": [
+        "v000025"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 flour 对应 flour（n.，面粉）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000026-p5",
+      "part": 5,
+      "prompt": "Please add two cloves of ____ to the soup.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "garlic",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "请在汤里加两瓣大蒜。",
+      "explanation": "原句中的 garlic 对应 garlic（n.，大蒜）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000026"
+      ],
+      "testedWordIds": [
+        "v000026"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 garlic 对应 garlic（n.，大蒜）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000027-p5",
+      "part": 5,
+      "prompt": "Whole ____ are rich in dietary fiber.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "grains",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "全谷物含有丰富的膳食纤维。",
+      "explanation": "原句中的 grains 对应 grain（n.，谷物；粮食）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000027"
+      ],
+      "testedWordIds": [
+        "v000027"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 grains 对应 grain（n.，谷物；粮食）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000028-p5",
+      "part": 5,
+      "prompt": "A ____ of sand got into his shoe.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "grain",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "他的鞋里进了一粒沙。",
+      "explanation": "原句中的 grain 对应 grain（n.，颗粒；纹理）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000028"
+      ],
+      "testedWordIds": [
+        "v000028"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 grain 对应 grain（n.，颗粒；纹理）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000029-p5",
+      "part": 5,
+      "prompt": "The main course for dinner is roast ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "lamb"
+      ],
+      "answer": 3,
+      "translation": "晚餐的主菜是烤羊肉。",
+      "explanation": "原句中的 lamb 对应 lamb（n.，羔羊；羊羔肉）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000029"
+      ],
+      "testedWordIds": [
+        "v000029"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 lamb 对应 lamb（n.，羔羊；羊羔肉）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000030-p5",
+      "part": 5,
+      "prompt": "I bought a ____ of bread at the bakery.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "loaf",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "我在面包店买了一条面包。",
+      "explanation": "原句中的 loaf 对应 loaf（n.，一条面包）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000030"
+      ],
+      "testedWordIds": [
+        "v000030"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 loaf 对应 loaf（n.，一条面包）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000031-p5",
+      "part": 5,
+      "prompt": "There are some green ____ in the soup.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "peas",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "汤里放了一些青豌豆。",
+      "explanation": "原句中的 peas 对应 pea（n.，豌豆）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000031"
+      ],
+      "testedWordIds": [
+        "v000031"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 peas 对应 pea（n.，豌豆）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000032-p5",
+      "part": 5,
+      "prompt": "Please add a little black ____ to the steak.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "pepper",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "请在牛排上撒一点黑胡椒。",
+      "explanation": "原句中的 pepper 对应 pepper（n.，胡椒；辣椒）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000032"
+      ],
+      "testedWordIds": [
+        "v000032"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 pepper 对应 pepper（n.，胡椒；辣椒）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000033-p5",
+      "part": 5,
+      "prompt": "Breakfast includes eggs and grilled ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "sausage"
+      ],
+      "answer": 3,
+      "translation": "早餐包括鸡蛋和烤香肠。",
+      "explanation": "原句中的 sausage 对应 sausage（n.，香肠）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000033"
+      ],
+      "testedWordIds": [
+        "v000033"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 sausage 对应 sausage（n.，香肠）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000034-p5",
+      "part": 5,
+      "prompt": "This dish requires a small amount of rice ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "vinegar",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "这道菜需要少量米醋。",
+      "explanation": "原句中的 vinegar 对应 vinegar（n.，醋）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000034"
+      ],
+      "testedWordIds": [
+        "v000034"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 vinegar 对应 vinegar（n.，醋）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000035-p5",
+      "part": 5,
+      "prompt": "The manager was ____ to the employee's difficulties.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "sympathetic",
+        "appointment",
+        "negotiate"
+      ],
+      "answer": 1,
+      "translation": "经理很体谅员工遇到的困难。",
+      "explanation": "原句中的 sympathetic 对应 sympathetic（adj.，同情的；体谅的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000035"
+      ],
+      "testedWordIds": [
+        "v000035"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 sympathetic 对应 sympathetic（adj.，同情的；体谅的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000036-p5",
+      "part": 5,
+      "prompt": "It is faster to take the ____ to the airport.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "expressway",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "走高速公路去机场会更快。",
+      "explanation": "原句中的 expressway 对应 expressway（n.，高速公路）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000036"
+      ],
+      "testedWordIds": [
+        "v000036"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 expressway 对应 expressway（n.，高速公路）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000037-p5",
+      "part": 5,
+      "prompt": "The ____ industry has grown rapidly in recent years.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "aquaculture"
+      ],
+      "answer": 3,
+      "translation": "水产养殖业近年来增长迅速。",
+      "explanation": "原句中的 aquaculture 对应 aquaculture（n.，水产养殖）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000037"
+      ],
+      "testedWordIds": [
+        "v000037"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 aquaculture 对应 aquaculture（n.，水产养殖）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000038-p5",
+      "part": 5,
+      "prompt": "The restaurant is famous for its smoked ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "salmon",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "这家餐厅的烟熏三文鱼很有名。",
+      "explanation": "原句中的 salmon 对应 salmon（n.，鲑鱼；三文鱼）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000038"
+      ],
+      "testedWordIds": [
+        "v000038"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 salmon 对应 salmon（n.，鲑鱼；三文鱼）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000039-p5",
+      "part": 5,
+      "prompt": "The two sides ____ over policy issues.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "clashed",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "双方在政策问题上发生了冲突。",
+      "explanation": "原句中的 clashed 对应 clash（n.，冲突；争执）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000039"
+      ],
+      "testedWordIds": [
+        "v000039"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 clashed 对应 clash（n.，冲突；争执）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000040-p5",
+      "part": 5,
+      "prompt": "This color ____ with the wallpaper.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "clashes",
+        "appointment",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "这个颜色和墙纸不太协调。",
+      "explanation": "原句中的 clashes 对应 clash（v.，冲突；不协调）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000040"
+      ],
+      "testedWordIds": [
+        "v000040"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 clashes 对应 clash（v.，冲突；不协调）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000041-p5",
+      "part": 5,
+      "prompt": "The lecture was very ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "negotiate",
+        "carefully",
+        "dull"
+      ],
+      "answer": 3,
+      "translation": "这场讲座内容很乏味。",
+      "explanation": "原句中的 dull 对应 dull（adj.，乏味的；无聊的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000041"
+      ],
+      "testedWordIds": [
+        "v000041"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 dull 对应 dull（adj.，乏味的；无聊的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000042-p5",
+      "part": 5,
+      "prompt": "This knife is too ____ to cut the meat.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "carefully",
+        "dull",
+        "appointment"
+      ],
+      "answer": 2,
+      "translation": "这把刀太钝了，切不动肉。",
+      "explanation": "原句中的 dull 对应 dull（adj.，钝的；不锋利的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000042"
+      ],
+      "testedWordIds": [
+        "v000042"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 dull 对应 dull（adj.，钝的；不锋利的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000043-p5",
+      "part": 5,
+      "prompt": "The metal tube is ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "hollow",
+        "appointment",
+        "negotiate"
+      ],
+      "answer": 1,
+      "translation": "这根金属管是中空的。",
+      "explanation": "原句中的 hollow 对应 hollow（adj.，空心的；中空的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000043"
+      ],
+      "testedWordIds": [
+        "v000043"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 hollow 对应 hollow（adj.，空心的；中空的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000044-p5",
+      "part": 5,
+      "prompt": "Everyone is tired of ____ promises.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "hollow",
+        "appointment",
+        "negotiate",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "大家已经厌倦了空洞的承诺。",
+      "explanation": "原句中的 hollow 对应 hollow（adj.，空洞的；虚伪的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000044"
+      ],
+      "testedWordIds": [
+        "v000044"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 hollow 对应 hollow（adj.，空洞的；虚伪的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000045-p5",
+      "part": 5,
+      "prompt": "I ____ their conversation.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "annual",
+        "carefully",
+        "overheard"
+      ],
+      "answer": 3,
+      "translation": "我无意中听到了他们的谈话。",
+      "explanation": "原句中的 overheard 对应 overhear（v.，无意中听到）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000045"
+      ],
+      "testedWordIds": [
+        "v000045"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 overheard 对应 overhear（v.，无意中听到）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000046-p5",
+      "part": 5,
+      "prompt": "The children are training on the football ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "pitch",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "孩子们正在足球场上训练。",
+      "explanation": "原句中的 pitch 对应 pitch（n.，投球；球场）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000046"
+      ],
+      "testedWordIds": [
+        "v000046"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 pitch 对应 pitch（n.，投球；球场）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000047-p5",
+      "part": 5,
+      "prompt": "His sales ____ was very persuasive.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "pitch",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "他的销售推介非常有说服力。",
+      "explanation": "原句中的 pitch 对应 pitch（n.，推销说辞；提案）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000047"
+      ],
+      "testedWordIds": [
+        "v000047"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 pitch 对应 pitch（n.，推销说辞；提案）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000048-p5",
+      "part": 5,
+      "prompt": "She ____ a new idea to management.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "pitched",
+        "appointment",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "她向管理层推销了一个新想法。",
+      "explanation": "原句中的 pitched 对应 pitch（v.，投掷；推销）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000048"
+      ],
+      "testedWordIds": [
+        "v000048"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 pitched 对应 pitch（v.，投掷；推销）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000049-p5",
+      "part": 5,
+      "prompt": "Everyone ____ with laughter after hearing the joke.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "annual",
+        "carefully",
+        "roared"
+      ],
+      "answer": 3,
+      "translation": "听到这个笑话后大家都大笑起来。",
+      "explanation": "原句中的 roared 对应 roar（v.，吼叫；轰鸣）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000049"
+      ],
+      "testedWordIds": [
+        "v000049"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 roared 对应 roar（v.，吼叫；轰鸣）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000050-p5",
+      "part": 5,
+      "prompt": "There was a constant ____ of traffic outside the window.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "roar",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "窗外传来持续不断的交通轰鸣声。",
+      "explanation": "原句中的 roar 对应 roar（n.，吼声；轰鸣声）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000050"
+      ],
+      "testedWordIds": [
+        "v000050"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 roar 对应 roar（n.，吼声；轰鸣声）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "list01-p1",
+      "part": 1,
+      "prompt": "Which statement best describes the photograph?",
+      "transcript": [
+        {
+          "id": "list01-photo-audio-0",
+          "speaker": "1",
+          "en": "A. Goods are being unloaded in a loading bay.",
+          "zh": "",
+          "wordIds": [
+            "v000007"
+          ]
+        },
+        {
+          "id": "list01-photo-audio-1",
+          "speaker": "1",
+          "en": "B. A boat is sinking.",
+          "zh": "",
+          "wordIds": []
+        },
+        {
+          "id": "list01-photo-audio-2",
+          "speaker": "1",
+          "en": "C. People are planting trees.",
+          "zh": "",
+          "wordIds": []
+        },
+        {
+          "id": "list01-photo-audio-3",
+          "speaker": "1",
+          "en": "D. An office is empty.",
+          "zh": "",
+          "wordIds": []
+        }
+      ],
+      "passage": "",
+      "options": [
+        "Goods are being unloaded in a loading bay.",
+        "A boat is sinking.",
+        "People are planting trees.",
+        "An office is empty."
+      ],
+      "answer": 0,
+      "translation": "选择最符合照片的陈述。",
+      "explanation": "照片中的活动与 bay（隔间；机位；装卸区）相符。其他选项描述了画面中没有的主要活动。",
+      "wordIds": [
+        "v000007"
+      ],
+      "testedWordIds": [
+        "v000007"
+      ],
+      "difficulty": "B1",
+      "application": "照片中的活动与 bay（隔间；机位；装卸区）相符。其他选项描述了画面中没有的主要活动。",
+      "reviewed": true,
+      "image": "images/list01/v000007.webp"
+    },
+    {
+      "id": "list01-p2",
+      "part": 2,
+      "prompt": "Choose the best response to the spoken question.",
+      "transcript": [
+        {
+          "id": "list01-response-question",
+          "speaker": "1",
+          "en": "Where should I put the fresh loaf?",
+          "zh": "新鲜面包应该放在哪里？",
+          "wordIds": [
+            "v000030"
+          ]
+        },
+        {
+          "id": "list01-response-0",
+          "speaker": "2",
+          "en": "A. On the table beside the bread knife.",
+          "zh": "",
+          "wordIds": []
+        },
+        {
+          "id": "list01-response-1",
+          "speaker": "2",
+          "en": "B. At three o'clock.",
+          "zh": "",
+          "wordIds": []
+        },
+        {
+          "id": "list01-response-2",
+          "speaker": "2",
+          "en": "C. Yes, I drove there.",
+          "zh": "",
+          "wordIds": []
+        }
+      ],
+      "passage": "",
+      "options": [
+        "On the table beside the bread knife.",
+        "At three o'clock.",
+        "Yes, I drove there."
+      ],
+      "answer": 0,
+      "translation": "新鲜面包应该放在哪里？",
+      "explanation": "loaf 指一条面包，询问地点时应选择面包的放置位置。",
+      "wordIds": [
+        "v000030"
+      ],
+      "testedWordIds": [
+        "v000030"
+      ],
+      "difficulty": "B1",
+      "application": "loaf 指一条面包，询问地点时应选择面包的放置位置。",
+      "reviewed": true
+    },
+    {
+      "id": "list01-p3",
+      "part": 3,
+      "prompt": "Why is unloading urgent?",
+      "transcript": [
+        {
+          "id": "list01-scene01-line00",
+          "speaker": "1",
+          "en": "We must strive to unload a tonne of produce before the expressway closes for maintenance.",
+          "zh": "高速公路封路检修前，我们必须努力卸下一公吨农产品。",
+          "wordIds": [
+            "v000001",
+            "v000002",
+            "v000036"
+          ],
+          "scene": "The delivery arrives / 货物抵达"
+        },
+        {
+          "id": "list01-scene01-line01",
+          "speaker": "2",
+          "en": "My family has farmed here for years, but the farm has never handled an event this large.",
+          "zh": "我家在这里耕作多年，但农场从未承办过这么大的活动。",
+          "wordIds": [
+            "v000004",
+            "v000005"
+          ],
+          "scene": "The delivery arrives / 货物抵达"
+        },
+        {
+          "id": "list01-scene01-line02",
+          "speaker": "1",
+          "en": "The loading bay is clear. Beyond our little bay, the fishing boats are already crossing the gulf.",
+          "zh": "装卸区空出来了。在我们的小海湾外，渔船已经穿行于大海湾之中。",
+          "wordIds": [
+            "v000006",
+            "v000007",
+            "v000008"
+          ],
+          "scene": "The delivery arrives / 货物抵达"
+        },
+        {
+          "id": "list01-scene01-line03",
+          "speaker": "2",
+          "en": "The gulf between the older growers and the students worries me. Our bowl-sharing custom is peculiar to this village.",
+          "zh": "老种植户与学生之间的观念鸿沟让我担心；共用食物碗的习俗又是这个村子特有的。",
+          "wordIds": [
+            "v000003",
+            "v000009"
+          ],
+          "scene": "The delivery arrives / 货物抵达"
+        }
+      ],
+      "passage": "",
+      "options": [
+        "The expressway will close for maintenance.",
+        "The farm is being sold.",
+        "The fishing boats have no fuel.",
+        "None of these arrangements is mentioned."
+      ],
+      "answer": 0,
+      "translation": "高速公路封路检修前，我们必须努力卸下一公吨农产品。 我家在这里耕作多年，但农场从未承办过这么大的活动。 装卸区空出来了。在我们的小海湾外，渔船已经穿行于大海湾之中。 老种植户与学生之间的观念鸿沟让我担心；共用食物碗的习俗又是这个村子特有的。",
+      "explanation": "两人必须赶在高速公路封路检修前卸货。",
+      "wordIds": [
+        "v000001",
+        "v000002",
+        "v000036",
+        "v000004",
+        "v000005",
+        "v000006",
+        "v000007",
+        "v000008",
+        "v000003",
+        "v000009"
+      ],
+      "testedWordIds": [],
+      "difficulty": "B1",
+      "application": "两人必须赶在高速公路封路检修前卸货。",
+      "reviewed": true
+    },
+    {
+      "id": "list01-p4",
+      "part": 4,
+      "prompt": "Why should unloading finish before noon?",
+      "transcript": [
+        {
+          "id": "list01-announcement",
+          "speaker": "1",
+          "en": "Delivery notice. The expressway will close for maintenance at noon. Please unload the produce before then and keep the loading bay clear.",
+          "zh": "送货通知。高速公路中午封闭检修。请在此之前卸下农产品，并保持装卸区畅通。",
+          "wordIds": [
+            "v000036"
+          ]
+        }
+      ],
+      "passage": "",
+      "options": [
+        "The expressway will close.",
+        "The event has been cancelled.",
+        "The farm has no produce.",
+        "The visitors are leaving by sea."
+      ],
+      "answer": 0,
+      "translation": "送货通知。高速公路中午封闭检修。请在此之前卸下农产品，并保持装卸区畅通。",
+      "explanation": "根据通知中的明确说明选择，注意所给词汇在实际安排中的含义。",
+      "wordIds": [
+        "v000036"
+      ],
+      "testedWordIds": [
+        "v000036"
+      ],
+      "difficulty": "B1",
+      "application": "根据通知中的明确说明选择，注意所给词汇在实际安排中的含义。",
+      "reviewed": true
+    },
+    {
+      "id": "list01-p6",
+      "part": 6,
+      "prompt": "Choose the word that completes this meeting record.",
+      "transcript": [],
+      "passage": "Internal meeting record\nAnna: We must ____ to unload a tonne of produce before the expressway closes for maintenance.\nBen: My family has farmed here for years, but the farm has never handled an event this large.\nAnna: The loading bay is clear. Beyond our little bay, the fishing boats are already crossing the gulf.\nBen: The gulf between the older growers and the students worries me. Our bowl-sharing custom is peculiar to this village.",
+      "options": [
+        "strive",
+        "appointment",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "高速公路封路检修前，我们必须努力卸下一公吨农产品。 我家在这里耕作多年，但农场从未承办过这么大的活动。 装卸区空出来了。在我们的小海湾外，渔船已经穿行于大海湾之中。 老种植户与学生之间的观念鸿沟让我担心；共用食物碗的习俗又是这个村子特有的。",
+      "explanation": "此处需要 strive，结合上下文理解 努力；奋斗。",
+      "wordIds": [
+        "v000001",
+        "v000002",
+        "v000036",
+        "v000004",
+        "v000005",
+        "v000006",
+        "v000007",
+        "v000008",
+        "v000003",
+        "v000009"
+      ],
+      "testedWordIds": [
+        "v000001"
+      ],
+      "difficulty": "B1",
+      "application": "此处需要 strive，结合上下文理解 努力；奋斗。",
+      "reviewed": true
+    },
+    {
+      "id": "list01-p7",
+      "part": 7,
+      "prompt": "What suggests the opening is going well?",
+      "transcript": [],
+      "passage": "Team chat\nAnna: Listen to the roar of traffic outside. I hope our guests can hear the welcome speech.\nBen: They can, and that little joke has made the whole front row roar with laughter.\nAnna: Then our efforts to strive for a friendlier market have paid off. Let us invite the growers to speak.",
+      "options": [
+        "The audience is laughing warmly.",
+        "No growers have arrived.",
+        "The welcome speech has been cancelled.",
+        "The message gives no relevant information."
+      ],
+      "answer": 0,
+      "translation": "听外面车流的轰鸣声，希望客人能听清欢迎辞。 他们能听清，而且那个小笑话让前排所有人都放声大笑了。 看来，我们努力营造更友好市集的付出得到了回报。请种植户们上来发言吧。",
+      "explanation": "观众放声大笑，表现出积极热情的反应。",
+      "wordIds": [
+        "v000050",
+        "v000049",
+        "v000001"
+      ],
+      "testedWordIds": [],
+      "difficulty": "B1",
+      "application": "观众放声大笑，表现出积极热情的反应。",
+      "reviewed": true
+    }
+  ],
+  "notes": [
+    "对话、场景及理解题为本项目原创内容，配图复用现有词汇图片。",
+    "自动 Part 5 补句题使用原始例句和实际词形，已做结构与覆盖校验，仍需教学编辑校审。",
+    "已核查词源 0/50，其余提供例句联想并明确显示待校审。",
+    "覆盖以稳定 wordId 关联，词形计数只检查英语正文，TOEIC 实际考查单独统计 testedWordIds。"
+  ]
+}

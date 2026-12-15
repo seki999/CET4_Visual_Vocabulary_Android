@@ -1,0 +1,1807 @@
+{
+  "id": "list05",
+  "title": "List 05",
+  "description": "CET-4 Vocabulary",
+  "items": [
+    {
+      "word": "cornerstone",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈkɔːnəstəʊn/",
+        "us": "/ˈkɔːrnərstoʊn/"
+      },
+      "meaning": "基石；基础",
+      "collocation": {
+        "en": "cornerstone of",
+        "zh": "……的基石"
+      },
+      "example": {
+        "en": "Trust is the cornerstone of a good working relationship.",
+        "zh": "信任是良好合作关系的基石。"
+      },
+      "id": "v000201",
+      "images": [
+        {
+          "id": "generated-v000201",
+          "src": "images/list05/v000201.webp",
+          "alt": "cornerstone: Trust is the cornerstone of a good working relationship.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "be3abdf5ed4d299eeabf23e9cab1b933c0cd43fe3595595db072088a9b8aca01"
+    },
+    {
+      "word": "forestry",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈfɒrɪstri/",
+        "us": "/ˈfɔːrɪstri/"
+      },
+      "meaning": "林业；森林管理",
+      "collocation": {
+        "en": "forestry industry",
+        "zh": "林业"
+      },
+      "example": {
+        "en": "The forestry industry is important to the local economy.",
+        "zh": "林业对当地经济十分重要。"
+      },
+      "id": "v000202",
+      "images": [
+        {
+          "id": "generated-v000202",
+          "src": "images/list05/v000202.webp",
+          "alt": "forestry: The forestry industry is important to the local economy.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "4d7a2f61c4a5eb03b5ccd824d221ad1c941d368dc99f6599048c2178f468078e"
+    },
+    {
+      "word": "paddy",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈpædi/",
+        "us": "/ˈpædi/"
+      },
+      "meaning": "稻田；稻谷",
+      "collocation": {
+        "en": "paddy field",
+        "zh": "稻田"
+      },
+      "example": {
+        "en": "The paddy fields are bright green in summer.",
+        "zh": "夏天稻田一片翠绿。"
+      },
+      "id": "v000203",
+      "images": [
+        {
+          "id": "generated-v000203",
+          "src": "images/list05/v000203.webp",
+          "alt": "paddy: The paddy fields are bright green in summer.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "24d95778767e2f30800e87c00cba0686b2daa5796006298f2f88e9f73a1b7c27"
+    },
+    {
+      "word": "rotten",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ˈrɒtn/",
+        "us": "/ˈrɑːtn/"
+      },
+      "meaning": "腐烂的；变质的",
+      "collocation": {
+        "en": "rotten fruit",
+        "zh": "腐烂水果"
+      },
+      "example": {
+        "en": "The fruit has gone rotten.",
+        "zh": "这些水果已经腐烂了。"
+      },
+      "id": "v000204",
+      "images": [
+        {
+          "id": "generated-v000204",
+          "src": "images/list05/v000204.webp",
+          "alt": "rotten: The fruit has gone rotten.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "a8c4693466554632fca953fd7a84d6778d834d8d69b30a381ed1e06455d6850f"
+    },
+    {
+      "word": "rotten",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ˈrɒtn/",
+        "us": "/ˈrɑːtn/"
+      },
+      "meaning": "糟糕的；恶劣的（非正式）",
+      "collocation": {
+        "en": "rotten luck",
+        "zh": "倒霉透顶"
+      },
+      "example": {
+        "en": "He had rotten luck today.",
+        "zh": "他今天真是倒霉透顶。"
+      },
+      "id": "v000205",
+      "images": [
+        {
+          "id": "generated-v000205",
+          "src": "images/list05/v000205.webp",
+          "alt": "rotten: He had rotten luck today.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "99d59b2168436dec0186a42e15d3a49b9d218f3d8eacba54d949109c739dd434"
+    },
+    {
+      "word": "sew",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/səʊ/",
+        "us": "/soʊ/"
+      },
+      "meaning": "缝；缝制",
+      "collocation": {
+        "en": "sew by hand",
+        "zh": "手工缝制"
+      },
+      "example": {
+        "en": "She is sewing a cloth bag by hand.",
+        "zh": "她正在手工缝一个布袋。"
+      },
+      "id": "v000206",
+      "images": [
+        {
+          "id": "generated-v000206",
+          "src": "images/list05/v000206.webp",
+          "alt": "sew: She is sewing a cloth bag by hand.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "e17efe44f4f4aea392a40b3dbbf8145c7f1d4e134797c33a1ad626d373a57c95"
+    },
+    {
+      "word": "federation",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˌfedəˈreɪʃn/",
+        "us": "/ˌfedəˈreɪʃn/"
+      },
+      "meaning": "联邦；联合会",
+      "collocation": {
+        "en": "sports federation",
+        "zh": "体育联合会"
+      },
+      "example": {
+        "en": "The international sports federation announced new rules.",
+        "zh": "国际体育联合会公布了新规则。"
+      },
+      "id": "v000207",
+      "images": [
+        {
+          "id": "generated-v000207",
+          "src": "images/list05/v000207.webp",
+          "alt": "federation: The international sports federation announced new rules.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "82f7db66c5c6bab6ac1abcf029616158d4d7f6396614db712e5849a5fb4a1a82"
+    },
+    {
+      "word": "imperial",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ɪmˈpɪəriəl/",
+        "us": "/ɪmˈpɪriəl/"
+      },
+      "meaning": "帝国的；皇帝的",
+      "collocation": {
+        "en": "imperial palace",
+        "zh": "皇宫"
+      },
+      "example": {
+        "en": "Many tourists visited the imperial palace.",
+        "zh": "许多游客参观了皇宫。"
+      },
+      "id": "v000208",
+      "images": [
+        {
+          "id": "generated-v000208",
+          "src": "images/list05/v000208.webp",
+          "alt": "imperial: Many tourists visited the imperial palace.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "68953021a6d1dbfd9f4760de864dd0df1a34b22ac0c33e172fd73b6c8f92ce78"
+    },
+    {
+      "word": "hormone",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈhɔːməʊn/",
+        "us": "/ˈhɔːrmoʊn/"
+      },
+      "meaning": "激素；荷尔蒙",
+      "collocation": {
+        "en": "hormone level",
+        "zh": "激素水平"
+      },
+      "example": {
+        "en": "Stress can affect hormone levels in the body.",
+        "zh": "压力可能会影响体内激素水平。"
+      },
+      "id": "v000209",
+      "images": [
+        {
+          "id": "generated-v000209",
+          "src": "images/list05/v000209.webp",
+          "alt": "hormone: Stress can affect hormone levels in the body.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "d0071f45dd6621ebc928c3be63e0c987a97fe83046509c45145d19c608b83cf4"
+    },
+    {
+      "word": "haunt",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/hɔːnt/",
+        "us": "/hɔːnt/"
+      },
+      "meaning": "萦绕；困扰",
+      "collocation": {
+        "en": "be haunted by",
+        "zh": "被……困扰"
+      },
+      "example": {
+        "en": "He was haunted by the failure for years.",
+        "zh": "他多年一直被那次失败困扰。"
+      },
+      "id": "v000210",
+      "images": [
+        {
+          "id": "generated-v000210",
+          "src": "images/list05/v000210.webp",
+          "alt": "haunt: He was haunted by the failure for years.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "24af34b98d3ad8d159629e852b12a5d3be6ff2a2fc52f5c21c96c15dfa0ad4bc"
+    },
+    {
+      "word": "haunt",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/hɔːnt/",
+        "us": "/hɔːnt/"
+      },
+      "meaning": "常去的地方",
+      "collocation": {
+        "en": "favorite haunt",
+        "zh": "常去的地方"
+      },
+      "example": {
+        "en": "The cafe is a favorite haunt of local students.",
+        "zh": "这家咖啡馆是学生们常去的地方。"
+      },
+      "id": "v000211",
+      "images": [
+        {
+          "id": "generated-v000211",
+          "src": "images/list05/v000211.webp",
+          "alt": "haunt: The cafe is a favorite haunt of local students.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "2c939907143c4ebe336236310cc528ac3dbcc8155e9c86cf458849a25f3b297d"
+    },
+    {
+      "word": "notion",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈnəʊʃn/",
+        "us": "/ˈnoʊʃn/"
+      },
+      "meaning": "观念；想法",
+      "collocation": {
+        "en": "notion of",
+        "zh": "……的观念"
+      },
+      "example": {
+        "en": "We need to rethink our notion of success.",
+        "zh": "我们需要重新思考成功的概念。"
+      },
+      "id": "v000212",
+      "images": [
+        {
+          "id": "generated-v000212",
+          "src": "images/list05/v000212.webp",
+          "alt": "notion: We need to rethink our notion of success.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "0b30f81a237bf8bea5e9f3730411d378f496186a48b6c6f22acf9c568a20053c"
+    },
+    {
+      "word": "wit",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/wɪt/",
+        "us": "/wɪt/"
+      },
+      "meaning": "机智；风趣",
+      "collocation": {
+        "en": "quick wit",
+        "zh": "机智"
+      },
+      "example": {
+        "en": "He is known for his quick wit and humor.",
+        "zh": "他以机智和幽默闻名。"
+      },
+      "id": "v000213",
+      "images": [
+        {
+          "id": "generated-v000213",
+          "src": "images/list05/v000213.webp",
+          "alt": "wit: He is known for his quick wit and humor.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "c6751c2884668af63872d9a3c4c4d896ca09db37a9eaeec5e1a09d67ca81f673"
+    },
+    {
+      "word": "wit",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/wɪt/",
+        "us": "/wɪt/"
+      },
+      "meaning": "理智；头脑",
+      "collocation": {
+        "en": "at one's wits' end",
+        "zh": "束手无策"
+      },
+      "example": {
+        "en": "After several failures, he was at his wits' end.",
+        "zh": "连续几次故障后，他已经束手无策。"
+      },
+      "id": "v000214",
+      "images": [
+        {
+          "id": "generated-v000214",
+          "src": "images/list05/v000214.webp",
+          "alt": "wit: After several failures, he was at his wits' end.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "757fd556c04ec6ad6086d532cb8025d3ecf8322ae965bab8dfe4da4f3c4d82cf"
+    },
+    {
+      "word": "fraction",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈfrækʃn/",
+        "us": "/ˈfrækʃn/"
+      },
+      "meaning": "分数；小部分",
+      "collocation": {
+        "en": "a fraction of",
+        "zh": "……的一小部分"
+      },
+      "example": {
+        "en": "The repair cost was only a fraction of the replacement cost.",
+        "zh": "修复费用只是更换设备费用的一小部分。"
+      },
+      "id": "v000215",
+      "images": [
+        {
+          "id": "generated-v000215",
+          "src": "images/list05/v000215.webp",
+          "alt": "fraction: The repair cost was only a fraction of the replacement cost.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "205fc74822e6f3f737ce47957de5e87d624c70e590394dae86282465380643e2"
+    },
+    {
+      "word": "crude",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/kruːd/",
+        "us": "/kruːd/"
+      },
+      "meaning": "粗糙的；简陋的",
+      "collocation": {
+        "en": "crude method",
+        "zh": "粗糙的方法"
+      },
+      "example": {
+        "en": "They first built a prototype using a crude method.",
+        "zh": "他们先用一种简陋方法做了原型。"
+      },
+      "id": "v000216",
+      "images": [
+        {
+          "id": "generated-v000216",
+          "src": "images/list05/v000216.webp",
+          "alt": "crude: They first built a prototype using a crude method.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "4ffd51a381bf3799fd6ebca5fa112312e7640daab2a8d80d893802552142a5e6"
+    },
+    {
+      "word": "crude",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/kruːd/",
+        "us": "/kruːd/"
+      },
+      "meaning": "原油",
+      "collocation": {
+        "en": "crude oil",
+        "zh": "原油"
+      },
+      "example": {
+        "en": "International crude oil prices rose again.",
+        "zh": "国际原油价格再次上涨。"
+      },
+      "id": "v000217",
+      "images": [
+        {
+          "id": "generated-v000217",
+          "src": "images/list05/v000217.webp",
+          "alt": "crude: International crude oil prices rose again.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "ecea01a7d9e17a3cd2107d87412d5a94a16baf9e734c9e4579bcf80dbfcb8515"
+    },
+    {
+      "word": "decay",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/dɪˈkeɪ/",
+        "us": "/dɪˈkeɪ/"
+      },
+      "meaning": "腐烂；衰败",
+      "collocation": {
+        "en": "tooth decay",
+        "zh": "蛀牙"
+      },
+      "example": {
+        "en": "Eating sweets frequently increases the risk of tooth decay.",
+        "zh": "经常吃甜食会增加蛀牙风险。"
+      },
+      "id": "v000218",
+      "images": [
+        {
+          "id": "generated-v000218",
+          "src": "images/list05/v000218.webp",
+          "alt": "decay: Eating sweets frequently increases the risk of tooth decay.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "b8c61d63fc203a38fb6a421a07903b2c4bb0682b359b6961ddb733299718f5df"
+    },
+    {
+      "word": "decay",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/dɪˈkeɪ/",
+        "us": "/dɪˈkeɪ/"
+      },
+      "meaning": "腐烂；衰退",
+      "collocation": {
+        "en": "decay over time",
+        "zh": "随时间衰败"
+      },
+      "example": {
+        "en": "Wood will gradually decay if it remains damp.",
+        "zh": "木材如果受潮会逐渐腐烂。"
+      },
+      "id": "v000219",
+      "images": [
+        {
+          "id": "generated-v000219",
+          "src": "images/list05/v000219.webp",
+          "alt": "decay: Wood will gradually decay if it remains damp.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "098a5e568a5130e3a2fb6aafcff67b53b4b37b0eec2634d3547597e1f9b42169"
+    },
+    {
+      "word": "frost",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/frɒst/",
+        "us": "/frɔːst/"
+      },
+      "meaning": "霜；霜冻",
+      "collocation": {
+        "en": "heavy frost",
+        "zh": "严重霜冻"
+      },
+      "example": {
+        "en": "The heavy frost overnight damaged the crops.",
+        "zh": "夜间的严重霜冻损坏了农作物。"
+      },
+      "id": "v000220",
+      "images": [
+        {
+          "id": "generated-v000220",
+          "src": "images/list05/v000220.webp",
+          "alt": "frost: The heavy frost overnight damaged the crops.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "3197d909f87f42f8c0a298f5c8e892e86b59d226e6b4cea46d94b8e319a1b994"
+    },
+    {
+      "word": "habitat",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈhæbɪtæt/",
+        "us": "/ˈhæbɪtæt/"
+      },
+      "meaning": "栖息地",
+      "collocation": {
+        "en": "natural habitat",
+        "zh": "自然栖息地"
+      },
+      "example": {
+        "en": "Forests are the natural habitat of many wild animals.",
+        "zh": "森林是许多野生动物的自然栖息地。"
+      },
+      "id": "v000221",
+      "images": [
+        {
+          "id": "generated-v000221",
+          "src": "images/list05/v000221.webp",
+          "alt": "habitat: Forests are the natural habitat of many wild animals.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "1808dd7e145223becd2bbf9c512150f55a3ceb7d87bd5b7c984155b898df3c7d"
+    },
+    {
+      "word": "marsh",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/mɑːʃ/",
+        "us": "/mɑːrʃ/"
+      },
+      "meaning": "沼泽；湿地",
+      "collocation": {
+        "en": "salt marsh",
+        "zh": "盐沼"
+      },
+      "example": {
+        "en": "This bird often lives in coastal salt marshes.",
+        "zh": "这种鸟常生活在沿海盐沼中。"
+      },
+      "id": "v000222",
+      "images": [
+        {
+          "id": "generated-v000222",
+          "src": "images/list05/v000222.webp",
+          "alt": "marsh: This bird often lives in coastal salt marshes.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "e3087b67ad7ce297c79eac335aab1e84542a0b3ab42cd5d63d78b84060df5773"
+    },
+    {
+      "word": "ridge",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/rɪdʒ/",
+        "us": "/rɪdʒ/"
+      },
+      "meaning": "山脊；脊状部分",
+      "collocation": {
+        "en": "mountain ridge",
+        "zh": "山脊"
+      },
+      "example": {
+        "en": "The hikers continued along the mountain ridge.",
+        "zh": "登山者沿着山脊继续前进。"
+      },
+      "id": "v000223",
+      "images": [
+        {
+          "id": "generated-v000223",
+          "src": "images/list05/v000223.webp",
+          "alt": "ridge: The hikers continued along the mountain ridge.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "c0e66a8512752512b34eb989d0c2fadccad5e0814ecb7ce57ccd6771512632dd"
+    },
+    {
+      "word": "volcano",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/vɒlˈkeɪnəʊ/",
+        "us": "/vɑːlˈkeɪnoʊ/"
+      },
+      "meaning": "火山",
+      "collocation": {
+        "en": "active volcano",
+        "zh": "活火山"
+      },
+      "example": {
+        "en": "The active volcano erupted again recently.",
+        "zh": "这座活火山最近再次喷发。"
+      },
+      "id": "v000224",
+      "images": [
+        {
+          "id": "generated-v000224",
+          "src": "images/list05/v000224.webp",
+          "alt": "volcano: The active volcano erupted again recently.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "85c1daa3188c1a6eeed3d97658ef793f5332bc30bf4fc9bcded58110020fd386"
+    },
+    {
+      "word": "chorus",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈkɔːrəs/",
+        "us": "/ˈkɔːrəs/"
+      },
+      "meaning": "合唱；副歌",
+      "collocation": {
+        "en": "sing the chorus",
+        "zh": "唱副歌"
+      },
+      "example": {
+        "en": "Everyone sang the chorus together.",
+        "zh": "大家一起唱了歌曲的副歌部分。"
+      },
+      "id": "v000225",
+      "images": [
+        {
+          "id": "generated-v000225",
+          "src": "images/list05/v000225.webp",
+          "alt": "chorus: Everyone sang the chorus together.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "1736630f47e09578426e9ebcac8c1a33a7dd3c978fff431c238357cc82e13b6b"
+    },
+    {
+      "word": "chorus",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ˈkɔːrəs/",
+        "us": "/ˈkɔːrəs/"
+      },
+      "meaning": "齐声说；齐声唱",
+      "collocation": {
+        "en": "chorus in agreement",
+        "zh": "齐声表示赞同"
+      },
+      "example": {
+        "en": "The students chorused their answer to the teacher.",
+        "zh": "学生们齐声回答老师的问题。"
+      },
+      "id": "v000226",
+      "images": [
+        {
+          "id": "generated-v000226",
+          "src": "images/list05/v000226.webp",
+          "alt": "chorus: The students chorused their answer to the teacher.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "a771247882cca9667b93569dc0272d3ce4769eca959b72451c27f470af5bbe26"
+    },
+    {
+      "word": "holy",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ˈhəʊli/",
+        "us": "/ˈhoʊli/"
+      },
+      "meaning": "神圣的；圣洁的",
+      "collocation": {
+        "en": "holy place",
+        "zh": "圣地"
+      },
+      "example": {
+        "en": "The temple is regarded as a holy place.",
+        "zh": "这座寺庙被视为神圣之地。"
+      },
+      "id": "v000227",
+      "images": [
+        {
+          "id": "generated-v000227",
+          "src": "images/list05/v000227.webp",
+          "alt": "holy: The temple is regarded as a holy place.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "697794cce88eadbdde8f3686544f276a26cc2a343415ce889ae9d710b4c2ecbe"
+    },
+    {
+      "word": "Marxist",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ˈmɑːksɪst/",
+        "us": "/ˈmɑːrksɪst/"
+      },
+      "meaning": "马克思主义的",
+      "collocation": {
+        "en": "Marxist theory",
+        "zh": "马克思主义理论"
+      },
+      "example": {
+        "en": "The course introduces the basic ideas of Marxist theory.",
+        "zh": "课程介绍了马克思主义理论的基本观点。"
+      },
+      "id": "v000228",
+      "images": [
+        {
+          "id": "generated-v000228",
+          "src": "images/list05/v000228.webp",
+          "alt": "Marxist: The course introduces the basic ideas of Marxist theory.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "2233dcdcdfc2af58f1911cd9d79b15443006fb2ab311cb69b9666cf497ae42a7"
+    },
+    {
+      "word": "Marxist",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈmɑːksɪst/",
+        "us": "/ˈmɑːrksɪst/"
+      },
+      "meaning": "马克思主义者",
+      "collocation": {
+        "en": "a committed Marxist",
+        "zh": "坚定的马克思主义者"
+      },
+      "example": {
+        "en": "The scholar was a Marxist in his youth.",
+        "zh": "这位学者年轻时是一名马克思主义者。"
+      },
+      "id": "v000229",
+      "images": [
+        {
+          "id": "generated-v000229",
+          "src": "images/list05/v000229.webp",
+          "alt": "Marxist: The scholar was a Marxist in his youth.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "ce4c169747a2f71ab6d586c0b011f611edfb7227bb937fc2803dce0290dfb009"
+    },
+    {
+      "word": "saint",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/seɪnt/",
+        "us": "/seɪnt/"
+      },
+      "meaning": "圣人；圣徒",
+      "collocation": {
+        "en": "patron saint",
+        "zh": "守护圣人"
+      },
+      "example": {
+        "en": "The church is named after the local patron saint.",
+        "zh": "这座教堂以当地守护圣人命名。"
+      },
+      "id": "v000230",
+      "images": [
+        {
+          "id": "generated-v000230",
+          "src": "images/list05/v000230.webp",
+          "alt": "saint: The church is named after the local patron saint.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "c7ce6fed029be05e89ed6df7ff90457f227558516a9a22a509a40b79fd292016"
+    },
+    {
+      "word": "bulb",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/bʌlb/",
+        "us": "/bʌlb/"
+      },
+      "meaning": "灯泡",
+      "collocation": {
+        "en": "light bulb",
+        "zh": "灯泡"
+      },
+      "example": {
+        "en": "The light bulb in the living room has burned out.",
+        "zh": "客厅的灯泡坏了。"
+      },
+      "id": "v000231",
+      "images": [
+        {
+          "id": "generated-v000231",
+          "src": "images/list05/v000231.webp",
+          "alt": "bulb: The light bulb in the living room has burned out.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "27e56ef4c8605eef7a50fd872f2943731030e6eb22d706f6ec400fda29336bf3"
+    },
+    {
+      "word": "bulb",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/bʌlb/",
+        "us": "/bʌlb/"
+      },
+      "meaning": "球茎",
+      "collocation": {
+        "en": "flower bulb",
+        "zh": "花卉球茎"
+      },
+      "example": {
+        "en": "She planted tulip bulbs in the garden in autumn.",
+        "zh": "她秋天在花园里种下了郁金香球茎。"
+      },
+      "id": "v000232",
+      "images": [
+        {
+          "id": "generated-v000232",
+          "src": "images/list05/v000232.webp",
+          "alt": "bulb: She planted tulip bulbs in the garden in autumn.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "d18da72d072efdc36b2e21b8c3ef0d7b3029fd209b8de83d0960e4307fe06be6"
+    },
+    {
+      "word": "coil",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/kɔɪl/",
+        "us": "/kɔɪl/"
+      },
+      "meaning": "线圈；盘管",
+      "collocation": {
+        "en": "heating coil",
+        "zh": "加热线圈"
+      },
+      "example": {
+        "en": "The heating coil developed a fault.",
+        "zh": "加热线圈出现了故障。"
+      },
+      "id": "v000233",
+      "images": [
+        {
+          "id": "generated-v000233",
+          "src": "images/list05/v000233.webp",
+          "alt": "coil: The heating coil developed a fault.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "efbdcd939405dc9b083210e3b5e3db7769af2e22c8fc61a02d51bb7eb659d26f"
+    },
+    {
+      "word": "coil",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/kɔɪl/",
+        "us": "/kɔɪl/"
+      },
+      "meaning": "盘绕；卷起",
+      "collocation": {
+        "en": "coil a cable",
+        "zh": "把电缆盘起来"
+      },
+      "example": {
+        "en": "Please coil the unused cable neatly.",
+        "zh": "请把不用的电缆整齐盘好。"
+      },
+      "id": "v000234",
+      "images": [
+        {
+          "id": "generated-v000234",
+          "src": "images/list05/v000234.webp",
+          "alt": "coil: Please coil the unused cable neatly.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "f1371797fa7a46384b227f73419abceca7fd088a5181a40bf1d7765e1ad1273d"
+    },
+    {
+      "word": "pole",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/pəʊl/",
+        "us": "/poʊl/"
+      },
+      "meaning": "杆；柱",
+      "collocation": {
+        "en": "utility pole",
+        "zh": "电线杆"
+      },
+      "example": {
+        "en": "The storm knocked down a utility pole.",
+        "zh": "暴风雨刮倒了一根电线杆。"
+      },
+      "id": "v000235",
+      "images": [
+        {
+          "id": "generated-v000235",
+          "src": "images/list05/v000235.webp",
+          "alt": "pole: The storm knocked down a utility pole.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "70251c5c977c8fd607ed981489d7daf35af5025ceaf5193c98b1d75112d03b8b"
+    },
+    {
+      "word": "pole",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/pəʊl/",
+        "us": "/poʊl/"
+      },
+      "meaning": "地极",
+      "collocation": {
+        "en": "North Pole",
+        "zh": "北极"
+      },
+      "example": {
+        "en": "The expedition plans to travel to the North Pole.",
+        "zh": "探险队计划前往北极。"
+      },
+      "id": "v000236",
+      "images": [
+        {
+          "id": "generated-v000236",
+          "src": "images/list05/v000236.webp",
+          "alt": "pole: The expedition plans to travel to the North Pole.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "358a8da5883f8c3c75a45366f473f564abd01d549daa29623d23ac615f636dc7"
+    },
+    {
+      "word": "badminton",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈbædmɪntən/",
+        "us": "/ˈbædmɪntən/"
+      },
+      "meaning": "羽毛球运动",
+      "collocation": {
+        "en": "play badminton",
+        "zh": "打羽毛球"
+      },
+      "example": {
+        "en": "We often play badminton together at weekends.",
+        "zh": "我们周末经常一起打羽毛球。"
+      },
+      "id": "v000237",
+      "images": [
+        {
+          "id": "generated-v000237",
+          "src": "images/list05/v000237.webp",
+          "alt": "badminton: We often play badminton together at weekends.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "f5bdaef10196d77e07523ef9e02cfd2f889776cff61bdb2c4d53051a48be49f3"
+    },
+    {
+      "word": "leap",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/liːp/",
+        "us": "/liːp/"
+      },
+      "meaning": "跳跃；猛冲",
+      "collocation": {
+        "en": "leap over",
+        "zh": "跳过……"
+      },
+      "example": {
+        "en": "The dog easily leaped over the fence.",
+        "zh": "那只狗轻松跳过了围栏。"
+      },
+      "id": "v000238",
+      "images": [
+        {
+          "id": "generated-v000238",
+          "src": "images/list05/v000238.webp",
+          "alt": "leap: The dog easily leaped over the fence.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "8f31289d0d989a0d24d061c20b3d45c9a2e7a08b7645c6d344eb995ecc738a5f"
+    },
+    {
+      "word": "leap",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/liːp/",
+        "us": "/liːp/"
+      },
+      "meaning": "飞跃；大幅增长",
+      "collocation": {
+        "en": "a major leap",
+        "zh": "重大飞跃"
+      },
+      "example": {
+        "en": "The technology represents a major leap in performance.",
+        "zh": "这项技术代表了性能上的重大飞跃。"
+      },
+      "id": "v000239",
+      "images": [
+        {
+          "id": "generated-v000239",
+          "src": "images/list05/v000239.webp",
+          "alt": "leap: The technology represents a major leap in performance.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "ca98707394a5e4a64bd5742736f6f0f1a45c0d480d2e59e2a7cc4bf17b1b0b2a"
+    },
+    {
+      "word": "twist",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/twɪst/",
+        "us": "/twɪst/"
+      },
+      "meaning": "扭；拧；扭曲",
+      "collocation": {
+        "en": "twist one's ankle",
+        "zh": "扭伤脚踝"
+      },
+      "example": {
+        "en": "He twisted his ankle while running.",
+        "zh": "他跑步时扭伤了脚踝。"
+      },
+      "id": "v000240",
+      "images": [
+        {
+          "id": "generated-v000240",
+          "src": "images/list05/v000240.webp",
+          "alt": "twist: He twisted his ankle while running.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "ccf26993c452202d1fb5d3f3a333d196385f240ed79ee4efdd3c1958d1c9f4fb"
+    },
+    {
+      "word": "twist",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/twɪst/",
+        "us": "/twɪst/"
+      },
+      "meaning": "转折；意外变化",
+      "collocation": {
+        "en": "a surprising twist",
+        "zh": "令人意外的转折"
+      },
+      "example": {
+        "en": "The story had a surprising twist at the end.",
+        "zh": "故事结尾出现了令人意外的转折。"
+      },
+      "id": "v000241",
+      "images": [
+        {
+          "id": "generated-v000241",
+          "src": "images/list05/v000241.webp",
+          "alt": "twist: The story had a surprising twist at the end.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "724d00cdb26ed43b51e0bde6a7c9ac18a2096bc1149a7a406f29d4b10f58316f"
+    },
+    {
+      "word": "reap",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/riːp/",
+        "us": "/riːp/"
+      },
+      "meaning": "收割；获得",
+      "collocation": {
+        "en": "reap the benefits",
+        "zh": "获得益处"
+      },
+      "example": {
+        "en": "The company is beginning to reap the benefits of its investment in automation.",
+        "zh": "公司开始从自动化投资中获得收益。"
+      },
+      "id": "v000242",
+      "images": [
+        {
+          "id": "generated-v000242",
+          "src": "images/list05/v000242.webp",
+          "alt": "reap: The company is beginning to reap the benefits of its investment in automation.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "b5727f39379a3d67b6700afc6a2cce3bba37e8801fe702fff0896ced700980ad"
+    },
+    {
+      "word": "auxiliary",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ɔːɡˈzɪliəri/",
+        "us": "/ɔːɡˈzɪlieri/"
+      },
+      "meaning": "辅助的；备用的",
+      "collocation": {
+        "en": "auxiliary power",
+        "zh": "辅助电源"
+      },
+      "example": {
+        "en": "The auxiliary power system started automatically after the main supply failed.",
+        "zh": "主电源故障后辅助电源自动启动。"
+      },
+      "id": "v000243",
+      "images": [
+        {
+          "id": "generated-v000243",
+          "src": "images/list05/v000243.webp",
+          "alt": "auxiliary: The auxiliary power system started automatically after the main supply failed.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "7977a832316f1caf6c1c23da0dcb2e75f00adad65a81d30c65c9a68a02bc8d12"
+    },
+    {
+      "word": "auxiliary",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ɔːɡˈzɪliəri/",
+        "us": "/ɔːɡˈzɪlieri/"
+      },
+      "meaning": "辅助人员；辅助设备",
+      "collocation": {
+        "en": "an auxiliary unit",
+        "zh": "辅助装置"
+      },
+      "example": {
+        "en": "The system is equipped with an auxiliary unit.",
+        "zh": "系统配备了一个备用辅助装置。"
+      },
+      "id": "v000244",
+      "images": [
+        {
+          "id": "generated-v000244",
+          "src": "images/list05/v000244.webp",
+          "alt": "auxiliary: The system is equipped with an auxiliary unit.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "90c05d4783abbfce761e9112ed7e4781c4b8099b3d8636c08f4906f15408e9b0"
+    },
+    {
+      "word": "thereby",
+      "partOfSpeech": "adv.",
+      "ipa": {
+        "uk": "/ˌðeəˈbaɪ/",
+        "us": "/ˌðerˈbaɪ/"
+      },
+      "meaning": "从而；因此",
+      "collocation": {
+        "en": "thereby reducing",
+        "zh": "从而减少……"
+      },
+      "example": {
+        "en": "The system was automated, thereby reducing human error.",
+        "zh": "系统实现了自动化，从而减少了人工错误。"
+      },
+      "id": "v000245",
+      "images": [
+        {
+          "id": "generated-v000245",
+          "src": "images/list05/v000245.webp",
+          "alt": "thereby: The system was automated, thereby reducing human error.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "2abe0fcf820b6ced96aa5a9bd1732fd4d1b835e8d26b54dc683f138306bb7cd1"
+    },
+    {
+      "word": "therefore",
+      "partOfSpeech": "adv.",
+      "ipa": {
+        "uk": "/ˈðeəfɔː(r)/",
+        "us": "/ˈðerfɔːr/"
+      },
+      "meaning": "因此；所以",
+      "collocation": {
+        "en": "and therefore",
+        "zh": "因此"
+      },
+      "example": {
+        "en": "The server failed and therefore the service was temporarily unavailable.",
+        "zh": "服务器发生故障，因此服务暂时中断。"
+      },
+      "id": "v000246",
+      "images": [
+        {
+          "id": "generated-v000246",
+          "src": "images/list05/v000246.webp",
+          "alt": "therefore: The server failed and therefore the service was temporarily unavailable.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "b52a11741c11b9e212d8ab61c60f0c0a56271b498f57e8e0bdcd7d3a8737142f"
+    },
+    {
+      "word": "inn",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ɪn/",
+        "us": "/ɪn/"
+      },
+      "meaning": "小旅馆；客栈",
+      "collocation": {
+        "en": "country inn",
+        "zh": "乡村旅馆"
+      },
+      "example": {
+        "en": "We stayed overnight at a quiet country inn.",
+        "zh": "我们在一家安静的乡村旅馆住了一晚。"
+      },
+      "id": "v000247",
+      "images": [
+        {
+          "id": "generated-v000247",
+          "src": "images/list05/v000247.webp",
+          "alt": "inn: We stayed overnight at a quiet country inn.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "dc61faa4437cf5a06823c878536fa224ebca34908ddb1557e0e53bc7465ecaed"
+    },
+    {
+      "word": "deviance",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈdiːviəns/",
+        "us": "/ˈdiːviəns/"
+      },
+      "meaning": "偏差；越轨行为",
+      "collocation": {
+        "en": "social deviance",
+        "zh": "社会越轨行为"
+      },
+      "example": {
+        "en": "The study examines social deviance among teenagers.",
+        "zh": "这项研究分析了青少年中的社会越轨行为。"
+      },
+      "id": "v000248",
+      "images": [
+        {
+          "id": "generated-v000248",
+          "src": "images/list05/v000248.webp",
+          "alt": "deviance: The study examines social deviance among teenagers.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "cd721e743e085d2e9e02ef6ba04c170b234a2d18cb737f85566d324b05d30c98"
+    },
+    {
+      "word": "bail",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/beɪl/",
+        "us": "/beɪl/"
+      },
+      "meaning": "保释；保释金",
+      "collocation": {
+        "en": "be released on bail",
+        "zh": "获准保释"
+      },
+      "example": {
+        "en": "The suspect was released on bail while awaiting trial.",
+        "zh": "嫌疑人在等待审判期间获准保释。"
+      },
+      "id": "v000249",
+      "images": [
+        {
+          "id": "generated-v000249",
+          "src": "images/list05/v000249.webp",
+          "alt": "bail: The suspect was released on bail while awaiting trial.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "0c66d5c2164b32eb9d46a1c73a59d66d3924242d1afd5830032a15f36d5060cf"
+    },
+    {
+      "word": "bail",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/beɪl/",
+        "us": "/beɪl/"
+      },
+      "meaning": "保释；帮助脱困",
+      "collocation": {
+        "en": "bail someone out",
+        "zh": "保释某人；帮助某人摆脱困境"
+      },
+      "example": {
+        "en": "His family bailed him out.",
+        "zh": "家人支付保释金让他获释。"
+      },
+      "id": "v000250",
+      "images": [
+        {
+          "id": "generated-v000250",
+          "src": "images/list05/v000250.webp",
+          "alt": "bail: His family bailed him out.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "62e5b8087366672686461963333a31c8b176c5fc1d3e0141a41dabafdfbc0b99"
+    }
+  ]
+}

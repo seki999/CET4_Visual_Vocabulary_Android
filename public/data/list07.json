@@ -1,0 +1,1384 @@
+{
+  "id": "list07",
+  "title": "List 07",
+  "description": "CET-4 Vocabulary",
+  "items": [
+    {
+      "word": "sheer",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ʃɪə(r)/",
+        "us": "/ʃɪr/"
+      },
+      "meaning": "纯粹的；完全的",
+      "collocation": {
+        "en": "sheer luck",
+        "zh": "纯属运气"
+      },
+      "example": {
+        "en": "Finishing on time was partly sheer luck.",
+        "zh": "我们能够按时完成，某种程度上纯属运气。"
+      },
+      "id": "v000301",
+      "images": [
+        {
+          "id": "generated-v000301",
+          "src": "images/list07/v000301.webp",
+          "alt": "sheer: Finishing on time was partly sheer luck.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "6ec0a64bd7e13a3262ceeb8242292e3a337a0b3b0c5bb10eb1c7064423868d02"
+    },
+    {
+      "word": "sheer",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ʃɪə(r)/",
+        "us": "/ʃɪr/"
+      },
+      "meaning": "陡峭的；垂直的",
+      "collocation": {
+        "en": "sheer cliff",
+        "zh": "陡峭悬崖"
+      },
+      "example": {
+        "en": "The path runs along a sheer cliff.",
+        "zh": "小路沿着陡峭的悬崖延伸。"
+      },
+      "id": "v000302",
+      "images": [
+        {
+          "id": "generated-v000302",
+          "src": "images/list07/v000302.webp",
+          "alt": "sheer: The path runs along a sheer cliff.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "894fb5f364402ae40998ac0e6bbcb68562c263197689f48e5765e2c842d64e3c"
+    },
+    {
+      "word": "sheer",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ʃɪə(r)/",
+        "us": "/ʃɪr/"
+      },
+      "meaning": "轻薄透明的",
+      "collocation": {
+        "en": "sheer fabric",
+        "zh": "轻薄透明的布料"
+      },
+      "example": {
+        "en": "The curtain is made of sheer fabric.",
+        "zh": "这件窗帘是用轻薄透明的布料做的。"
+      },
+      "id": "v000303",
+      "images": [
+        {
+          "id": "generated-v000303",
+          "src": "images/list07/v000303.webp",
+          "alt": "sheer: The curtain is made of sheer fabric.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "3716288ffea67ac038c6a375de10ecc2d04bad97bf851453719e23581c390317"
+    },
+    {
+      "word": "Mediterranean",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ˌmedɪtəˈreɪniən/",
+        "us": "/ˌmedɪtəˈreɪniən/"
+      },
+      "meaning": "地中海的",
+      "collocation": {
+        "en": "Mediterranean climate",
+        "zh": "地中海气候"
+      },
+      "example": {
+        "en": "The region has a typical Mediterranean climate.",
+        "zh": "这个地区属于典型的地中海气候。"
+      },
+      "id": "v000304",
+      "images": [
+        {
+          "src": "images/list07/v000304.webp",
+          "alt": "Mediterranean: The region has a typical Mediterranean climate."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "85d9373dbd9d80312f53fcd9f18d78b734c6c1c2f8aed658ca2c4a0c21bae7d3"
+    },
+    {
+      "word": "Mediterranean",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˌmedɪtəˈreɪniən/",
+        "us": "/ˌmedɪtəˈreɪniən/"
+      },
+      "meaning": "地中海",
+      "collocation": {
+        "en": "the Mediterranean Sea",
+        "zh": "地中海"
+      },
+      "example": {
+        "en": "They crossed the Mediterranean by ship.",
+        "zh": "他们乘船横渡了地中海。"
+      },
+      "id": "v000305",
+      "images": [
+        {
+          "src": "images/list07/v000305.webp",
+          "alt": "Mediterranean: They crossed the Mediterranean by ship."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "534ef5304900cacfd3ef2743ea26ec6a09c7c06787b25bd7ed46c8a40c8fb752"
+    },
+    {
+      "word": "calorie",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈkæləri/",
+        "us": "/ˈkæləri/"
+      },
+      "meaning": "卡路里；热量单位",
+      "collocation": {
+        "en": "burn calories",
+        "zh": "消耗卡路里"
+      },
+      "example": {
+        "en": "Jogging helps burn calories.",
+        "zh": "慢跑有助于消耗卡路里。"
+      },
+      "id": "v000306",
+      "images": [
+        {
+          "src": "images/list07/v000306.webp",
+          "alt": "calorie: Jogging helps burn calories."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "401434f2cfc207b42549664b13cb29353d90cf897fa93d8e439a7dbd0dd96928"
+    },
+    {
+      "word": "cracker",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈkrækə(r)/",
+        "us": "/ˈkrækər/"
+      },
+      "meaning": "薄脆饼干",
+      "collocation": {
+        "en": "cheese and crackers",
+        "zh": "奶酪配饼干"
+      },
+      "example": {
+        "en": "We prepared cheese and crackers as a snack.",
+        "zh": "我们准备了奶酪和薄脆饼干作为小吃。"
+      },
+      "id": "v000307",
+      "images": [
+        {
+          "src": "images/list07/v000307.webp",
+          "alt": "cracker: We prepared cheese and crackers as a snack."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "0350cab1e503834fdea7fcb2422eec74872c983ad2d6429ce761a5f05a99e64a"
+    },
+    {
+      "word": "cracker",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈkrækə(r)/",
+        "us": "/ˈkrækər/"
+      },
+      "meaning": "爆竹；鞭炮（英式）",
+      "collocation": {
+        "en": "Christmas cracker",
+        "zh": "圣诞拉炮"
+      },
+      "example": {
+        "en": "The children pulled Christmas crackers at dinner.",
+        "zh": "孩子们在晚餐时打开了圣诞拉炮。"
+      },
+      "id": "v000308",
+      "images": [
+        {
+          "src": "images/list07/v000308.webp",
+          "alt": "cracker: The children pulled Christmas crackers at dinner."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "3659035979faaf65cbff8f6f8390ae20f4b4077bdd53073b23f7811eff1849ec"
+    },
+    {
+      "word": "fry",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/fraɪ/",
+        "us": "/fraɪ/"
+      },
+      "meaning": "油炸；煎",
+      "collocation": {
+        "en": "fry an egg",
+        "zh": "煎鸡蛋"
+      },
+      "example": {
+        "en": "I fried an egg for breakfast.",
+        "zh": "我早餐煎了一个鸡蛋。"
+      },
+      "id": "v000309",
+      "images": [
+        {
+          "src": "images/list07/v000309.webp",
+          "alt": "fry: I fried an egg for breakfast."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "9fa1a9325748edf0d7dd9d210dbad4fbfd6f912dcbebf7a37579d17aed28a34c"
+    },
+    {
+      "word": "fry",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/fraɪ/",
+        "us": "/fraɪ/"
+      },
+      "meaning": "鱼苗；幼鱼",
+      "collocation": {
+        "en": "fish fry",
+        "zh": "鱼苗"
+      },
+      "example": {
+        "en": "The farm released a large number of fish fry.",
+        "zh": "养殖场投放了大量鱼苗。"
+      },
+      "id": "v000310",
+      "images": [
+        {
+          "src": "images/list07/v000310.webp",
+          "alt": "fry: The farm released a large number of fish fry."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "6f35c5be09d50ee1174075cee2396a2a502ff0ef5c2de2c84118882d659c5d2e"
+    },
+    {
+      "word": "sour",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ˈsaʊə(r)/",
+        "us": "/ˈsaʊər/"
+      },
+      "meaning": "酸的；酸味的",
+      "collocation": {
+        "en": "sour taste",
+        "zh": "酸味"
+      },
+      "example": {
+        "en": "This lemon has a very sour taste.",
+        "zh": "这个柠檬味道很酸。"
+      },
+      "id": "v000311",
+      "images": [
+        {
+          "src": "images/list07/v000311.webp",
+          "alt": "sour: This lemon has a very sour taste."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "42bc85fb72fde2ba429487ff228d52c0099f87e0aa29d5e6718faa0af09a8c6c"
+    },
+    {
+      "word": "sour",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ˈsaʊə(r)/",
+        "us": "/ˈsaʊər/"
+      },
+      "meaning": "变坏；恶化",
+      "collocation": {
+        "en": "relations sour",
+        "zh": "关系恶化"
+      },
+      "example": {
+        "en": "Relations between the two companies gradually soured.",
+        "zh": "两家公司之间的关系逐渐恶化。"
+      },
+      "id": "v000312",
+      "images": [
+        {
+          "src": "images/list07/v000312.webp",
+          "alt": "sour: Relations between the two companies gradually soured."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "1951dc25243ec2c385cd5ae0d2cfbb1f33bf6ab4b43a638e1a0d2e8f953ed05e"
+    },
+    {
+      "word": "bamboo",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˌbæmˈbuː/",
+        "us": "/ˌbæmˈbuː/"
+      },
+      "meaning": "竹子",
+      "collocation": {
+        "en": "bamboo forest",
+        "zh": "竹林"
+      },
+      "example": {
+        "en": "There is a bamboo forest at the foot of the mountain.",
+        "zh": "山脚下有一片竹林。"
+      },
+      "id": "v000313",
+      "images": [
+        {
+          "src": "images/list07/v000313.webp",
+          "alt": "bamboo: There is a bamboo forest at the foot of the mountain."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "830e22fa2f5aaf9137edc597cbb8a6a46626bc0c778ff5b1028b19383bab406f"
+    },
+    {
+      "word": "bare",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/beə(r)/",
+        "us": "/ber/"
+      },
+      "meaning": "裸露的；光秃的",
+      "collocation": {
+        "en": "bare feet",
+        "zh": "赤脚"
+      },
+      "example": {
+        "en": "The children ran on the beach with bare feet.",
+        "zh": "孩子们赤脚在沙滩上跑。"
+      },
+      "id": "v000314",
+      "images": [
+        {
+          "src": "images/list07/v000314.webp",
+          "alt": "bare: The children ran on the beach with bare feet."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "ddc3841a269b737cc43f19a6639a9b283062c7d7ed27d137c0ccc528f6fd7bd8"
+    },
+    {
+      "word": "bare",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/beə(r)/",
+        "us": "/ber/"
+      },
+      "meaning": "最基本的；仅有的",
+      "collocation": {
+        "en": "bare minimum",
+        "zh": "最低限度"
+      },
+      "example": {
+        "en": "We must meet the bare minimum safety requirements.",
+        "zh": "我们至少要满足最低安全要求。"
+      },
+      "id": "v000315",
+      "images": [
+        {
+          "src": "images/list07/v000315.webp",
+          "alt": "bare: We must meet the bare minimum safety requirements."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "faa56c3280fc25f4cb3bd85ddc16ef0393b6077132479c9f446ad9f2b8963ae8"
+    },
+    {
+      "word": "bud",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/bʌd/",
+        "us": "/bʌd/"
+      },
+      "meaning": "花蕾；芽",
+      "collocation": {
+        "en": "flower bud",
+        "zh": "花蕾"
+      },
+      "example": {
+        "en": "New flower buds appeared on the branches in spring.",
+        "zh": "春天树枝上长出了新的花蕾。"
+      },
+      "id": "v000316",
+      "images": [
+        {
+          "src": "images/list07/v000316.webp",
+          "alt": "bud: New flower buds appeared on the branches in spring."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "34b24e61cea42b2f3d088df5e78c189872f98211a84fadc92dda1f9e51f67c22"
+    },
+    {
+      "word": "bud",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/bʌd/",
+        "us": "/bʌd/"
+      },
+      "meaning": "发芽",
+      "collocation": {
+        "en": "begin to bud",
+        "zh": "开始发芽"
+      },
+      "example": {
+        "en": "The trees began to bud as the temperature rose.",
+        "zh": "气温升高后树木开始发芽。"
+      },
+      "id": "v000317",
+      "images": [
+        {
+          "src": "images/list07/v000317.webp",
+          "alt": "bud: The trees began to bud as the temperature rose."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "ed9f24289c90567ac71f65ed0a18c363ce4b89a701bb60488d3c728a43d2fc40"
+    },
+    {
+      "word": "cane",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/keɪn/",
+        "us": "/keɪn/"
+      },
+      "meaning": "手杖；藤条",
+      "collocation": {
+        "en": "walking cane",
+        "zh": "手杖"
+      },
+      "example": {
+        "en": "The elderly man uses a walking cane.",
+        "zh": "老人走路时使用手杖。"
+      },
+      "id": "v000318",
+      "images": [
+        {
+          "src": "images/list07/v000318.webp",
+          "alt": "cane: The elderly man uses a walking cane."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "52a7e7c27b5b92f8d3279604a2582dda30dd000cff7986ee96bea8aaeccc7b5a"
+    },
+    {
+      "word": "cane",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/keɪn/",
+        "us": "/keɪn/"
+      },
+      "meaning": "甘蔗",
+      "collocation": {
+        "en": "sugar cane",
+        "zh": "甘蔗"
+      },
+      "example": {
+        "en": "Sugar cane is widely grown in this region.",
+        "zh": "这个地区大量种植甘蔗。"
+      },
+      "id": "v000319",
+      "images": [
+        {
+          "src": "images/list07/v000319.webp",
+          "alt": "cane: Sugar cane is widely grown in this region."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "43fe6f1a2a7ff5ba9be1b660067e042f3a4b8af3595cd48080fdd22b86e2fcde"
+    },
+    {
+      "word": "hay",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/heɪ/",
+        "us": "/heɪ/"
+      },
+      "meaning": "干草",
+      "collocation": {
+        "en": "a bale of hay",
+        "zh": "一捆干草"
+      },
+      "example": {
+        "en": "The farmer moved a bale of hay into the barn.",
+        "zh": "农夫把一捆干草搬进了仓库。"
+      },
+      "id": "v000320",
+      "images": [
+        {
+          "src": "images/list07/v000320.webp",
+          "alt": "hay: The farmer moved a bale of hay into the barn."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "07bfb864e8934f7ff5f536827907754eee2f3ed6c889f55bf09e784f2770494b"
+    },
+    {
+      "word": "knot",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/nɒt/",
+        "us": "/nɑːt/"
+      },
+      "meaning": "结；绳结",
+      "collocation": {
+        "en": "tie a knot",
+        "zh": "打结"
+      },
+      "example": {
+        "en": "Please tie a secure knot in the rope.",
+        "zh": "请把绳子打一个牢固的结。"
+      },
+      "id": "v000321",
+      "images": [
+        {
+          "src": "images/list07/v000321.webp",
+          "alt": "knot: Please tie a secure knot in the rope."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "70fcfb9eaa8a94521d19ffd7f1b03b1d4ac5a079397d4c59ad6dfd1fc98621e0"
+    },
+    {
+      "word": "knot",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/nɒt/",
+        "us": "/nɑːt/"
+      },
+      "meaning": "打结；缠结",
+      "collocation": {
+        "en": "knot together",
+        "zh": "系在一起"
+      },
+      "example": {
+        "en": "He knotted the two ropes together.",
+        "zh": "他把两根绳子打结连在一起。"
+      },
+      "id": "v000322",
+      "images": [
+        {
+          "src": "images/list07/v000322.webp",
+          "alt": "knot: He knotted the two ropes together."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "3b6224a4c76583bbd7cb8117c92eb2b21675cfa2b8118729f6b4f4e958122d60"
+    },
+    {
+      "word": "lily",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈlɪli/",
+        "us": "/ˈlɪli/"
+      },
+      "meaning": "百合花",
+      "collocation": {
+        "en": "white lily",
+        "zh": "白百合"
+      },
+      "example": {
+        "en": "There are several white lilies in the vase.",
+        "zh": "花瓶里插着几朵白百合。"
+      },
+      "id": "v000323",
+      "images": [
+        {
+          "src": "images/list07/v000323.webp",
+          "alt": "lily: There are several white lilies in the vase."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "349974b7cc4bcfef2d5f457400c8bae332282c4cba6e94362f7f1fde10fb079a"
+    },
+    {
+      "word": "pine",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/paɪn/",
+        "us": "/paɪn/"
+      },
+      "meaning": "松树",
+      "collocation": {
+        "en": "pine tree",
+        "zh": "松树"
+      },
+      "example": {
+        "en": "The hillside is covered with pine trees.",
+        "zh": "山坡上长满了松树。"
+      },
+      "id": "v000324",
+      "images": [
+        {
+          "src": "images/list07/v000324.webp",
+          "alt": "pine: The hillside is covered with pine trees."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "d5e66fd8e0eb8e8dee3a95cfd0fc0607f04af72094c8d6394ec3f641c7bdd5a5"
+    },
+    {
+      "word": "pine",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/paɪn/",
+        "us": "/paɪn/"
+      },
+      "meaning": "思念；渴望",
+      "collocation": {
+        "en": "pine for",
+        "zh": "渴望；思念……"
+      },
+      "example": {
+        "en": "He has been pining for his hometown.",
+        "zh": "他一直思念故乡。"
+      },
+      "id": "v000325",
+      "images": [
+        {
+          "src": "images/list07/v000325.webp",
+          "alt": "pine: He has been pining for his hometown."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "5968e0b02b736293be41f29c844f6bce71ec4d52d201fa3ffc760aa873f2318a"
+    },
+    {
+      "word": "ripe",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/raɪp/",
+        "us": "/raɪp/"
+      },
+      "meaning": "成熟的；熟透的",
+      "collocation": {
+        "en": "ripe fruit",
+        "zh": "成熟水果"
+      },
+      "example": {
+        "en": "These peaches are ripe and ready to eat.",
+        "zh": "这些桃子已经熟了，可以吃。"
+      },
+      "id": "v000326",
+      "images": [
+        {
+          "src": "images/list07/v000326.webp",
+          "alt": "ripe: These peaches are ripe and ready to eat."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "8be1df7ff0278678cba3a1c87744b70367bd6674b7c0a1b2cdd9c9570f92128b"
+    },
+    {
+      "word": "scent",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/sent/",
+        "us": "/sent/"
+      },
+      "meaning": "气味；香味",
+      "collocation": {
+        "en": "pleasant scent",
+        "zh": "怡人的香味"
+      },
+      "example": {
+        "en": "A pleasant floral scent filled the garden.",
+        "zh": "花园里弥漫着怡人的花香。"
+      },
+      "id": "v000327",
+      "images": [
+        {
+          "src": "images/list07/v000327.webp",
+          "alt": "scent: A pleasant floral scent filled the garden."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "f1bed9fca17d650bd3e13109e9560b05b49902d75156a6e53578408e97e9619b"
+    },
+    {
+      "word": "scent",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/sent/",
+        "us": "/sent/"
+      },
+      "meaning": "闻到；察觉",
+      "collocation": {
+        "en": "scent danger",
+        "zh": "察觉危险"
+      },
+      "example": {
+        "en": "Animals can quickly scent danger.",
+        "zh": "动物能够迅速察觉危险。"
+      },
+      "id": "v000328",
+      "images": [
+        {
+          "src": "images/list07/v000328-v2.webp",
+          "alt": "scent: Animals can quickly scent danger."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "3f7955fce3df695d8c01b00bb79de5cc15697ac8e11fb64c811f04c818d9e91a"
+    },
+    {
+      "word": "sow",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/səʊ/",
+        "us": "/soʊ/"
+      },
+      "meaning": "播种",
+      "collocation": {
+        "en": "sow seeds",
+        "zh": "播种"
+      },
+      "example": {
+        "en": "Farmers sow wheat seeds in spring.",
+        "zh": "农民春天播种小麦。"
+      },
+      "id": "v000329",
+      "images": [
+        {
+          "src": "images/list07/v000329.webp",
+          "alt": "sow: Farmers sow wheat seeds in spring."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "5f0d7522a6aaf99fde45abc1a77de0acef5d4f10449917aac1464f7f64251879"
+    },
+    {
+      "word": "sow",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/səʊ/",
+        "us": "/soʊ/"
+      },
+      "meaning": "散布；播下（祸根等）",
+      "collocation": {
+        "en": "sow doubt",
+        "zh": "散布怀疑"
+      },
+      "example": {
+        "en": "The rumor sowed doubt within the team.",
+        "zh": "谣言在团队中引发了怀疑。"
+      },
+      "id": "v000330",
+      "images": [
+        {
+          "src": "images/list07/v000330.webp",
+          "alt": "sow: The rumor sowed doubt within the team."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "985a60f1186e35049acb6718796c6723713b1fe1fbca0ca789f4632cb5752774"
+    },
+    {
+      "word": "sow",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/saʊ/",
+        "us": "/saʊ/"
+      },
+      "meaning": "母猪",
+      "collocation": {
+        "en": "breeding sow",
+        "zh": "繁殖母猪"
+      },
+      "example": {
+        "en": "The farm keeps several breeding sows.",
+        "zh": "农场饲养了几头繁殖母猪。"
+      },
+      "id": "v000331",
+      "images": [
+        {
+          "src": "images/list07/v000331.webp",
+          "alt": "sow: The farm keeps several breeding sows."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "8a0a3740e03838078162e926959f2aa28a504d382c0564c0df02f9a89e6014bf"
+    },
+    {
+      "word": "stem",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/stem/",
+        "us": "/stem/"
+      },
+      "meaning": "茎；梗",
+      "collocation": {
+        "en": "plant stem",
+        "zh": "植物茎"
+      },
+      "example": {
+        "en": "Water moves upward through the plant stem.",
+        "zh": "水通过植物的茎向上运输。"
+      },
+      "id": "v000332",
+      "images": [
+        {
+          "src": "images/list07/v000332.webp",
+          "alt": "stem: Water moves upward through the plant stem."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "c030767c645cc5a666270e8ddc2472b898c74ad07ef2d440037481d88b8c504e"
+    },
+    {
+      "word": "stem",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/stem/",
+        "us": "/stem/"
+      },
+      "meaning": "阻止；遏制",
+      "collocation": {
+        "en": "stem the spread of",
+        "zh": "遏制……的传播"
+      },
+      "example": {
+        "en": "The government took measures to stem the spread of the disease.",
+        "zh": "政府采取措施遏制疫情传播。"
+      },
+      "id": "v000333",
+      "images": [
+        {
+          "src": "images/list07/v000333.webp",
+          "alt": "stem: The government took measures to stem the spread of the disease."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "df6822509da6705ce1d22b8b55f6f356b35fb92bd8c2a0a4bfbe4bb2c1cb095a"
+    },
+    {
+      "word": "straw",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/strɔː/",
+        "us": "/strɔː/"
+      },
+      "meaning": "稻草；麦秆",
+      "collocation": {
+        "en": "straw bale",
+        "zh": "稻草捆"
+      },
+      "example": {
+        "en": "Several straw bales were stacked in the barn.",
+        "zh": "谷仓里堆着几捆稻草。"
+      },
+      "id": "v000334",
+      "images": [
+        {
+          "src": "images/list07/v000334.webp",
+          "alt": "straw: Several straw bales were stacked in the barn."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "f7a0fc8433bd69fd6054258d17efe7519cd790a104b99dd71a93af3102092250"
+    },
+    {
+      "word": "straw",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/strɔː/",
+        "us": "/strɔː/"
+      },
+      "meaning": "吸管",
+      "collocation": {
+        "en": "drinking straw",
+        "zh": "饮料吸管"
+      },
+      "example": {
+        "en": "The shop provides paper drinking straws.",
+        "zh": "这家店提供纸质吸管。"
+      },
+      "id": "v000335",
+      "images": [
+        {
+          "src": "images/list07/v000335.webp",
+          "alt": "straw: The shop provides paper drinking straws."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "0276679c9e0f5f132b6ecff562e3901dd045847dad41ae442b93a780ae5e03d1"
+    },
+    {
+      "word": "timber",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈtɪmbə(r)/",
+        "us": "/ˈtɪmbər/"
+      },
+      "meaning": "木材；原木",
+      "collocation": {
+        "en": "timber industry",
+        "zh": "木材工业"
+      },
+      "example": {
+        "en": "The local economy depends on the timber industry.",
+        "zh": "这个地区的经济依赖木材工业。"
+      },
+      "id": "v000336",
+      "images": [
+        {
+          "src": "images/list07/v000336.webp",
+          "alt": "timber: The local economy depends on the timber industry."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "6e14a5edb15c2afd041f040563d1b3a3edc7c3c978cf51aa3c5aae19a37854d2"
+    },
+    {
+      "word": "weed",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/wiːd/",
+        "us": "/wiːd/"
+      },
+      "meaning": "杂草",
+      "collocation": {
+        "en": "pull weeds",
+        "zh": "拔草"
+      },
+      "example": {
+        "en": "I pulled the weeds in the garden at the weekend.",
+        "zh": "周末我把花园里的杂草拔掉了。"
+      },
+      "id": "v000337",
+      "images": [
+        {
+          "src": "images/list07/v000337.webp",
+          "alt": "weed: I pulled the weeds in the garden at the weekend."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "00af53f4638de2e3cb03ddfa2c752dea7bcfe6e4ea743bfd9908ff3b917e0bd5"
+    },
+    {
+      "word": "weed",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/wiːd/",
+        "us": "/wiːd/"
+      },
+      "meaning": "除草；淘汰",
+      "collocation": {
+        "en": "weed out",
+        "zh": "淘汰；剔除"
+      },
+      "example": {
+        "en": "We need to weed out the poorly performing options.",
+        "zh": "我们需要淘汰表现不佳的方案。"
+      },
+      "id": "v000338",
+      "images": [
+        {
+          "src": "images/list07/v000338.webp",
+          "alt": "weed: We need to weed out the poorly performing options."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "76812881936dc512c85d1defc5387658bcf3d746ca039f2a45c25930c94928d2"
+    },
+    {
+      "word": "herd",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/hɜːd/",
+        "us": "/hɜːrd/"
+      },
+      "meaning": "兽群；畜群",
+      "collocation": {
+        "en": "a herd of cattle",
+        "zh": "一群牛"
+      },
+      "example": {
+        "en": "A herd of cattle is grazing in the field.",
+        "zh": "一群牛正在草地上吃草。"
+      },
+      "id": "v000339",
+      "images": [
+        {
+          "src": "images/list07/v000339.webp",
+          "alt": "herd: A herd of cattle is grazing in the field."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "6320172e2d1720bf50d3787042855de2a93dc5f0e53b431f95bbc59c3ba488d9"
+    },
+    {
+      "word": "herd",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/hɜːd/",
+        "us": "/hɜːrd/"
+      },
+      "meaning": "放牧；驱赶",
+      "collocation": {
+        "en": "herd cattle",
+        "zh": "赶牛"
+      },
+      "example": {
+        "en": "The herder drove the cattle back into the enclosure.",
+        "zh": "牧民把牛群赶回围栏。"
+      },
+      "id": "v000340",
+      "images": [
+        {
+          "src": "images/list07/v000340.webp",
+          "alt": "herd: The herder drove the cattle back into the enclosure."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "37fc9cfeb090cb96f37c39542a90f2f52f4e10c92d45b40485177bf7302018ab"
+    },
+    {
+      "word": "fluctuate",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ˈflʌktʃueɪt/",
+        "us": "/ˈflʌktʃueɪt/"
+      },
+      "meaning": "波动；起伏",
+      "collocation": {
+        "en": "fluctuate widely",
+        "zh": "大幅波动"
+      },
+      "example": {
+        "en": "Energy prices have fluctuated widely recently.",
+        "zh": "能源价格最近大幅波动。"
+      },
+      "id": "v000341",
+      "images": [
+        {
+          "src": "images/list07/v000341.webp",
+          "alt": "fluctuate: Energy prices have fluctuated widely recently."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "80ea6ca9e7d2dd4e660fb790a6e1cf55356065698d254bb6c3a3ad3777cab41e"
+    },
+    {
+      "word": "recession",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/rɪˈseʃn/",
+        "us": "/rɪˈseʃn/"
+      },
+      "meaning": "经济衰退",
+      "collocation": {
+        "en": "economic recession",
+        "zh": "经济衰退"
+      },
+      "example": {
+        "en": "The economic recession led to higher unemployment.",
+        "zh": "经济衰退导致失业率上升。"
+      },
+      "id": "v000342",
+      "images": [
+        {
+          "src": "images/list07/v000342.webp",
+          "alt": "recession: The economic recession led to higher unemployment."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "e5092b8cefc2e6714ff4d234cee7da523c8eca9ca4322198f7efe09c2f750838"
+    },
+    {
+      "word": "junk",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/dʒʌŋk/",
+        "us": "/dʒʌŋk/"
+      },
+      "meaning": "废旧物；垃圾",
+      "collocation": {
+        "en": "junk mail",
+        "zh": "垃圾邮件"
+      },
+      "example": {
+        "en": "My inbox receives a lot of junk mail every day.",
+        "zh": "我的邮箱每天都会收到很多垃圾邮件。"
+      },
+      "id": "v000343",
+      "images": [
+        {
+          "src": "images/list07/v000343.webp",
+          "alt": "junk: My inbox receives a lot of junk mail every day."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "971ddfed8a1103c3a5bbef711a5f7b1b49cd2f923857d8ad6e891a5a8982a729"
+    },
+    {
+      "word": "junk",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/dʒʌŋk/",
+        "us": "/dʒʌŋk/"
+      },
+      "meaning": "垃圾的；低质量的",
+      "collocation": {
+        "en": "junk food",
+        "zh": "垃圾食品"
+      },
+      "example": {
+        "en": "Eating junk food frequently is unhealthy.",
+        "zh": "经常吃垃圾食品不利于健康。"
+      },
+      "id": "v000344",
+      "images": [
+        {
+          "src": "images/list07/v000344.webp",
+          "alt": "junk: Eating junk food frequently is unhealthy."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "9ab973631559412b2be663337d762a509d72e950d4425ecbd74a9886affa06e6"
+    },
+    {
+      "word": "brass",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/brɑːs/",
+        "us": "/bræs/"
+      },
+      "meaning": "黄铜",
+      "collocation": {
+        "en": "brass fitting",
+        "zh": "黄铜配件"
+      },
+      "example": {
+        "en": "The pipe is connected with a brass fitting.",
+        "zh": "这个管道使用黄铜配件连接。"
+      },
+      "id": "v000345",
+      "images": [
+        {
+          "src": "images/list07/v000345.webp",
+          "alt": "brass: The pipe is connected with a brass fitting."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "b473a0226e1229bc3f77cb5d689e80de735ffea01f425666ee8b363e68511bd9"
+    },
+    {
+      "word": "brass",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/brɑːs/",
+        "us": "/bræs/"
+      },
+      "meaning": "铜管乐器；铜管乐器组",
+      "collocation": {
+        "en": "brass section",
+        "zh": "铜管乐器组"
+      },
+      "example": {
+        "en": "The brass section plays powerfully in this passage.",
+        "zh": "铜管乐器组在这一段演奏得很有力量。"
+      },
+      "id": "v000346",
+      "images": [
+        {
+          "src": "images/list07/v000346.webp",
+          "alt": "brass: The brass section plays powerfully in this passage."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "b4fb2f1f6904b77bda09efcf958a0cfaab49bf634e84fedd022363e7905cea35"
+    },
+    {
+      "word": "drum",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/drʌm/",
+        "us": "/drʌm/"
+      },
+      "meaning": "鼓",
+      "collocation": {
+        "en": "play the drums",
+        "zh": "打鼓"
+      },
+      "example": {
+        "en": "He has played the drums since childhood.",
+        "zh": "他从小就学习打鼓。"
+      },
+      "id": "v000347",
+      "images": [
+        {
+          "src": "images/list07/v000347.webp",
+          "alt": "drum: He has played the drums since childhood."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "34ba888d2779de6994cd33f0e5bb2b3f14d1e2a101bdca1bf10d042f05a6506d"
+    },
+    {
+      "word": "drum",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/drʌm/",
+        "us": "/drʌm/"
+      },
+      "meaning": "圆桶；滚筒",
+      "collocation": {
+        "en": "oil drum",
+        "zh": "油桶"
+      },
+      "example": {
+        "en": "Several empty oil drums are stored in the warehouse.",
+        "zh": "仓库里放着几个空油桶。"
+      },
+      "id": "v000348",
+      "images": [
+        {
+          "src": "images/list07/v000348-v2.webp",
+          "alt": "drum: Several empty oil drums are stored in the warehouse."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "0169bd499f13a1435c705581efc6b24219184659d0fde19af5681a00f6e0a5b5"
+    },
+    {
+      "word": "drum",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/drʌm/",
+        "us": "/drʌm/"
+      },
+      "meaning": "敲打；反复灌输",
+      "collocation": {
+        "en": "drum into",
+        "zh": "反复灌输……"
+      },
+      "example": {
+        "en": "The coach drummed the safety rules into the team.",
+        "zh": "教练反复强调安全规则。"
+      },
+      "id": "v000349",
+      "images": [
+        {
+          "src": "images/list07/v000349.webp",
+          "alt": "drum: The coach drummed the safety rules into the team."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "838e07ecaf9a03b78bd77d7da90a152d76cfd78ecf0f31767d68c182492d06b0"
+    },
+    {
+      "word": "opera",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈɒpərə/",
+        "us": "/ˈɑːpərə/"
+      },
+      "meaning": "歌剧",
+      "collocation": {
+        "en": "opera house",
+        "zh": "歌剧院"
+      },
+      "example": {
+        "en": "We watched an opera at the opera house last night.",
+        "zh": "我们昨晚在歌剧院看了一场歌剧。"
+      },
+      "id": "v000350",
+      "images": [
+        {
+          "src": "images/list07/v000350.webp",
+          "alt": "opera: We watched an opera at the opera house last night."
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "9378dec65a703de287916ea81b39789bc7bbac3c7092492312ff085ff71efb4d"
+    }
+  ]
+}
