@@ -21,9 +21,9 @@
 
 ### 构建产物信息
 
-- **最新版本**：`1.0.5`（`versionCode=6`）— 修复全屏纯图片与大图弹窗朗读时自动跟随切换下一词、修复轻触误停自动滚动及点击冒泡重播，并支持全屏纯图片左右滑动切词。
+- **最新版本**：`1.0.6`（`versionCode=7`）— 启用 Android 彻底沉浸全屏（隐藏顶部状态栏与底部导航栏、适配刘海屏并在恢复焦点时自动重隐），新增独立常驻全屏纯图片舞台（切词零闪烁、不露左边栏、预加载相邻图片、文字直接叠加在图片上、提供「铺满全屏 / 完整显示」「隐藏按钮」「退出全屏」）。
 - **Debug APK 路径**：`release/cet4-visual-vocabulary-Android-debug.apk`
-- **APK SHA-256**：`D5D43C04EB53A13FAEB9295F552B03852247EFF434C69166D2F39F83BBFF0C6E`（同步记录于 `release/SHA256.txt`）
+- **APK SHA-256**：`B6A4F3B03C8FD87BBE04C8C66E8D5683903BF0CC78B341038FD42A86898EF23B`（同步记录于 `release/SHA256.txt`）
 - **调试签名证书 SHA-256**：`3da6d225c23c9f41ea2ca5dc4a18e41a07fc8142e872db07b69edfdbaa3dce49`
 
 ## 2. 未执行的真机验证（明确列为未验证）

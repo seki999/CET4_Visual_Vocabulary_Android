@@ -194,7 +194,11 @@ function Reader() {
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const [lightboxOverlay, setLightboxOverlay] = useState(true);
   const [imageZoomed, setImageZoomed] = useState(false);
+  const [fsToolsVisible, setFsToolsVisible] = useState(true);
+  const [fsFillCover, setFsFillCover] = useState(false);
+  const [fsImgRatio, setFsImgRatio] = useState(2100 / 900);
   const touchStart = useRef<{ x: number; y: number } | null>(null);
+  const fsTouch = useRef<{ x: number; y: number } | null>(null);
   const [compactScreen, setCompactScreen] = useState(
     () => matchMedia("(max-width:1366px)").matches,
   );
@@ -235,6 +239,7 @@ function Reader() {
 
   // Android immersive fullscreen integration + web fullscreen fallback
   useEffect(() => {
+    if (fullscreen) setFsToolsVisible(true);
     if (!isAndroid) {
       const sync = () => setFullscreen(Boolean(document.fullscreenElement));
       document.addEventListener("fullscreenchange", sync);
@@ -245,6 +250,19 @@ function Reader() {
       void native.command({ action: "fullscreen", fullscreen: false });
     };
   }, [fullscreen]);
+
+  // Preload adjacent word images so fullscreen switching has zero flicker or blank frames.
+  useEffect(() => {
+    if (!items.length) return;
+    for (const offset of [1, 2, -1]) {
+      const neighbor = items[index + offset];
+      const src = neighbor?.images[0]?.src;
+      if (src) {
+        const img = new Image();
+        img.src = asset(src);
+      }
+    }
+  }, [items, index]);
 
   async function toggleFullscreen() {
     if (isAndroid) {
@@ -533,22 +551,19 @@ function Reader() {
 
   const totalWords = lists.reduce((sum, l) => sum + l.items.length, 0);
 
-  const imageFullscreen = fullscreen && c.mode === "image" && !panel && !query;
-  const imageFocus =
-    status !== "stopped" && c.mode === "image" && !panel && !query;
+  const imageFullscreen = fullscreen && c.mode === "image";
+  const imageFocus = false;
 
   useEffect(() => {
-    if (!imageFullscreen && !imageFocus) return;
-    const frame = requestAnimationFrame(() => {
-      document.querySelector("main")?.scrollTo({ top: 0, behavior: "instant" });
-      window.scrollTo({ top: 0, behavior: "instant" });
-    });
-    return () => cancelAnimationFrame(frame);
-  }, [imageFullscreen, imageFocus, index]);
+    if (fullscreen || !current) return;
+    if (c.autoScroll) {
+      requestAnimationFrame(() => scrollToWord(current.id));
+    }
+  }, [fullscreen]);
 
   return (
     <div
-      className={`app ${collapsed ? "collapsed" : ""} ${fullscreen ? "immersive-fullscreen" : ""} ${imageFullscreen ? "image-fullscreen" : ""} ${!controlsVisible ? "player-hidden" : ""} ${imageFocus ? "image-focus" : ""}`}
+      className={`app ${collapsed ? "collapsed" : ""} ${fullscreen ? "immersive-fullscreen" : ""} ${imageFullscreen ? "image-fullscreen" : ""} ${!controlsVisible ? "player-hidden" : ""}`}
       style={
         {
           "--reading-size": `${c.font}px`,
@@ -556,7 +571,7 @@ function Reader() {
         } as CSSProperties
       }
     >
-      {fullscreen && (
+      {fullscreen && !imageFullscreen && (
         <button
           className="exit-fullscreen"
           type="button"
@@ -565,6 +580,168 @@ function Reader() {
         >
           <Minimize2 size={18} />
         </button>
+      )}
+
+      {imageFullscreen && current && (
+        <section
+          className="fs-stage fullscreen"
+          role="dialog"
+          aria-modal="true"
+          aria-label="纯图片全屏学习"
+          onTouchStart={(e) => {
+            const t = e.touches[0];
+            if (t) fsTouch.current = { x: t.clientX, y: t.clientY };
+          }}
+          onTouchEnd={(e) => {
+            const t = e.changedTouches[0];
+            const start = fsTouch.current;
+            fsTouch.current = null;
+            if (!t || !start) return;
+            const dx = t.clientX - start.x;
+            const dy = t.clientY - start.y;
+            if (Math.abs(dx) > 60 && Math.abs(dy) < 50) {
+              jump(dx < 0 ? 1 : -1);
+            }
+          }}
+          onClick={() => {
+            if (c.reveal && !revealed.has(current.id)) {
+              setRevealed((prev) => new Set(prev).add(current.id));
+            } else {
+              setFsToolsVisible((v) => !v);
+            }
+          }}
+        >
+          {fsToolsVisible && (
+            <div
+              className="fs-tools"
+              onClick={(e) => e.stopPropagation()}
+            >
+              <button
+                type="button"
+                onClick={() => setFsFillCover((v) => !v)}
+              >
+                {fsFillCover ? "完整显示" : "铺满全屏"}
+              </button>
+              <button
+                type="button"
+                onClick={() => setFsToolsVisible(false)}
+              >
+                隐藏按钮
+              </button>
+              <button
+                type="button"
+                className="fs-exit-btn"
+                onClick={() => void toggleFullscreen()}
+              >
+                退出全屏
+              </button>
+            </div>
+          )}
+
+          <div
+            className={`fs-picture-frame ${fsFillCover ? "fill-cover" : ""}`}
+            style={{ "--img-ratio": String(fsImgRatio) } as CSSProperties}
+          >
+            {current.images[0] ? (
+              <img
+                className="fs-img"
+                src={asset(current.images[0].src)}
+                alt={current.images[0].alt || current.word}
+                loading="eager"
+                decoding="sync"
+                onLoad={(e) => {
+                  const nw = e.currentTarget.naturalWidth;
+                  const nh = e.currentTarget.naturalHeight;
+                  if (nw > 0 && nh > 0) setFsImgRatio(nw / nh);
+                }}
+              />
+            ) : (
+              <div className="fs-empty">此词暂无图片 · 仍可正常朗读</div>
+            )}
+
+            {(!c.reveal || revealed.has(current.id)) && (
+              <div
+                className={`fs-overlay pos-${c.overlayPosition}`}
+                style={{
+                  color: c.overlayColor,
+                  fontSize: `${c.overlaySize}px`,
+                  background: `rgba(0, 0, 0, ${c.overlayBackground})`,
+                }}
+              >
+                <ImageOverlayContent
+                  word={current}
+                  selected={c.overlay}
+                  showIpa={c.imageIpa}
+                />
+              </div>
+            )}
+
+            {c.reveal && !revealed.has(current.id) && (
+              <button
+                type="button"
+                className="reveal-button"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  setRevealed((prev) => new Set(prev).add(current.id));
+                }}
+              >
+                点击显示单词与释义
+              </button>
+            )}
+          </div>
+
+          {fsToolsVisible && (
+            <div
+              className="fs-player"
+              onClick={(e) => e.stopPropagation()}
+            >
+              <span className="fs-progress">
+                {list?.title} · {index + 1} / {items.length}
+              </span>
+              <div className="fs-player-buttons">
+                <button
+                  type="button"
+                  aria-label="上一词"
+                  onClick={() => jump(-1)}
+                >
+                  <SkipBack size={18} />
+                </button>
+                <button
+                  type="button"
+                  className="play-button"
+                  aria-label={
+                    status === "playing"
+                      ? "暂停"
+                      : status === "paused"
+                        ? "恢复播放"
+                        : "播放"
+                  }
+                  onClick={toggle}
+                >
+                  {status === "playing" ? (
+                    <Pause size={20} />
+                  ) : (
+                    <Play size={20} />
+                  )}
+                </button>
+                <button
+                  type="button"
+                  aria-label="停止"
+                  onClick={stopPlayback}
+                >
+                  <Square size={16} />
+                </button>
+                <button
+                  type="button"
+                  aria-label="下一词"
+                  onClick={() => jump(1)}
+                >
+                  <SkipForward size={18} />
+                </button>
+              </div>
+            </div>
+          )}
+        </section>
       )}
 
       <aside className={drawer ? "sidebar open" : "sidebar"}>
