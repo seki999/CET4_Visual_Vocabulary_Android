@@ -1276,66 +1276,64 @@ header .breadcrumb button {
   }
   .app.image-focus main {
     height: calc(100dvh - var(--player-space) - env(safe-area-inset-bottom));
-    padding: 0 8px;
+    padding: 0;
+    overflow: hidden;
     scrollbar-gutter: auto;
+    background: #121c19;
   }
   .app.image-focus main > .notice,
   .app.image-focus main > .hint,
   .app.image-focus main > header,
   .app.image-focus .intro,
-  .app.image-focus .toolbar {
+  .app.image-focus .toolbar,
+  .app.image-focus .learning-entrances {
     display: none;
   }
   .app.image-focus .cards {
     height: 100%;
+    padding-bottom: 0;
     gap: 0;
   }
-  .app.image-focus .card:not(.current) {
+  .app.image-focus .card:not(.active):not(.current) {
     display: none;
   }
+  .app.image-focus .card.active,
   .app.image-focus .card.current {
     height: 100%;
+    width: 100%;
     border: 0;
     border-radius: 0;
     box-shadow: none;
+    background: #121c19;
     scroll-margin: 0;
   }
-  .app.image-focus .card-top {
-    display: none;
-  }
-  .app.image-focus .card-body {
+  .app.image-focus .card-image {
+    width: 100%;
     height: 100%;
-  }
-  .app.image-focus .image-area {
+    min-height: 0;
     padding: 6px;
+    background: #121c19;
   }
-  .app.image-focus .picture img {
+  .app.image-focus .card-image img {
+    width: 100% !important;
+    height: 100% !important;
+    max-width: 100%;
     max-height: calc(
       100dvh - var(--player-space) - 12px - env(safe-area-inset-bottom)
     );
-  }
-  .app.image-focus .overlay {
-    font-size: 18px !important;
-    padding: 6px 10px;
-  }
-  .app.image-focus .expand {
-    top: 6px;
-    right: 6px;
-    width: 36px;
-    min-height: 36px;
-    padding: 6px;
+    object-fit: contain !important;
   }
 }
 
 /* Always keep an exit control reachable even when image-focus hides the header. */
 .exit-fullscreen {
   position: fixed;
-  top: max(8px, env(safe-area-inset-top));
-  right: max(8px, env(safe-area-inset-right));
-  z-index: 110;
+  top: max(10px, env(safe-area-inset-top));
+  right: max(10px, env(safe-area-inset-right));
+  z-index: 120;
   color: white;
-  background: rgba(15, 35, 31, 0.72);
-  border-radius: 10px;
+  background: rgba(15, 35, 31, 0.78);
+  border-radius: 50%;
   min-width: 42px;
   min-height: 42px;
 }
@@ -1355,14 +1353,13 @@ header .breadcrumb button {
   overflow-wrap: anywhere;
 }
 
-/* Desktop fullscreen playback uses a single uncropped slide. */
+/* Desktop & Android fullscreen pure-image playback uses a single uncropped slide. */
 :fullscreen .app.image-focus .sidebar,
-:fullscreen
-  .app.image-focus
-  main
-  > :not(.cards):not(.player-bar):not(.restore-controls),
-:fullscreen .app.image-focus .card:not(.current),
-:fullscreen .app.image-focus .card-top {
+:fullscreen .app.image-focus main > header,
+:fullscreen .app.image-focus .intro,
+:fullscreen .app.image-focus .toolbar,
+:fullscreen .app.image-focus .learning-entrances,
+:fullscreen .app.image-focus .card:not(.active):not(.current) {
   display: none;
 }
 :fullscreen .app.image-focus main {
@@ -1376,13 +1373,12 @@ header .breadcrumb button {
   background: #15211d;
 }
 :fullscreen .app.image-focus .cards,
+:fullscreen .app.image-focus .card.active,
 :fullscreen .app.image-focus .card.current,
-:fullscreen .app.image-focus .card-body,
-:fullscreen .app.image-focus .image-area,
-:fullscreen .app.image-focus .picture-wrap,
-:fullscreen .app.image-focus .picture {
+:fullscreen .app.image-focus .card-image {
   width: 100%;
   height: 100%;
+  min-height: 0;
   max-width: none;
   margin: 0;
   padding: 0;
@@ -1390,10 +1386,7 @@ header .breadcrumb button {
   border-radius: 0;
   background: #15211d;
 }
-:fullscreen .app.image-focus .cards {
-  display: block;
-}
-:fullscreen .app.image-focus .picture img {
+:fullscreen .app.image-focus .card-image img {
   width: 100% !important;
   height: 100% !important;
   max-height: 100dvh;
@@ -1402,13 +1395,6 @@ header .breadcrumb button {
   object-fit: contain !important;
   object-position: center !important;
   transform: none !important;
-}
-:fullscreen .app.image-focus .player-bar {
-  left: 50%;
-  right: auto;
-  transform: translateX(-50%);
-  width: min(960px, calc(100% - 32px));
-  bottom: 16px;
 }
 
 .overlay-row {
@@ -1797,6 +1783,9 @@ header .breadcrumb button {
 
 .app.immersive-fullscreen main {
   margin-left: 0;
+  width: 100%;
+  height: 100dvh;
+  overflow-y: auto;
   padding: 12px 16px 100px;
 }
 
@@ -1805,30 +1794,61 @@ header .breadcrumb button {
   right: 16px;
 }
 
+.app.immersive-fullscreen.image-fullscreen main,
+.app.immersive-fullscreen.image-focus main {
+  padding: 0;
+  height: 100dvh;
+  overflow: hidden;
+  background: #121c19;
+}
+
+.app.immersive-fullscreen.image-fullscreen .cards,
+.app.immersive-fullscreen.image-focus .cards {
+  height: 100dvh;
+  padding-bottom: 0;
+  gap: 0;
+}
+
+.app.immersive-fullscreen.image-fullscreen .card:not(.active),
 .app.immersive-fullscreen.image-focus .card:not(.active) {
   display: none;
 }
 
+.app.immersive-fullscreen.image-fullscreen .card.active,
 .app.immersive-fullscreen.image-focus .card.active {
+  width: 100%;
+  height: 100dvh;
   border: 0;
   border-radius: 0;
+  box-shadow: none;
   background: #121c19;
-  min-height: calc(100dvh - 24px);
 }
 
+.app.immersive-fullscreen.image-fullscreen .card-image,
 .app.immersive-fullscreen.image-focus .card-image {
-  min-height: calc(100dvh - 24px);
+  width: 100%;
+  height: 100dvh;
+  min-height: 0;
+  padding: 0;
+  background: #121c19;
 }
 
+.app.immersive-fullscreen.image-fullscreen .card-image img,
 .app.immersive-fullscreen.image-focus .card-image img {
-  max-height: calc(100dvh - 28px);
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100%;
+  max-height: 100dvh;
+  object-fit: contain !important;
+  object-position: center !important;
+  border-radius: 0;
 }
 
 .exit-fullscreen {
   position: fixed;
-  top: 14px;
-  right: 14px;
-  z-index: 55;
+  top: max(12px, env(safe-area-inset-top));
+  right: max(12px, env(safe-area-inset-right));
+  z-index: 120;
   width: 42px;
   height: 42px;
   border-radius: 50%;

@@ -21,9 +21,9 @@
 
 ### 构建产物信息
 
+- **最新版本**：`1.0.1`（`versionCode=2`）— 修复全屏与横屏纯图片播放时因 `.current` 类名不匹配导致图片卡片被隐藏的问题，并启用当前词与大图即时加载及滚顶复位。
 - **Debug APK 路径**：`release/cet4-visual-vocabulary-Android-debug.apk`
-- **APK 大小**：`89,469,903` 字节（约 85.3 MB）
-- **APK SHA-256**：`7ADA03D0CDD94BF8F1D58221497646A7B3EE35D9AB48AF077C9817C91C18C281`（同步记录于 `release/SHA256.txt`）
+- **APK SHA-256**：`ED6606B8016D3DEB099FCA2BB05B4A2D71C143E7398F69C1AF96C13916E62178`（同步记录于 `release/SHA256.txt`）
 - **调试签名证书 SHA-256**：`3da6d225c23c9f41ea2ca5dc4a18e41a07fc8142e872db07b69edfdbaa3dce49`
 
 ## 2. 未执行的真机验证（明确列为未验证）

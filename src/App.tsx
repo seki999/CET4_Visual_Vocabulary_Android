@@ -54,9 +54,13 @@ const LearningRouter = lazy(() => import("./learning/LearningRouter"));
 function PictureView({
   picture,
   onOpen,
+  eager = false,
+  fit = false,
 }: {
   picture: Picture;
   onOpen: () => void;
+  eager?: boolean;
+  fit?: boolean;
 }) {
   const [failed, setFailed] = useState(false);
   useEffect(() => {
@@ -69,28 +73,43 @@ function PictureView({
   return (
     <img
       className={
-        picture.heightMode === "fixed" ? "fixed-height" : "auto-height"
+        fit
+          ? "fit-image"
+          : picture.heightMode === "fixed"
+            ? "fixed-height"
+            : "auto-height"
       }
-      loading="lazy"
+      loading={eager ? "eager" : "lazy"}
       onDoubleClick={onOpen}
       onClick={onOpen}
       onError={() => setFailed(true)}
       src={asset(picture.src)}
       alt={picture.alt}
-      style={{
-        width: `${picture.widthPercent}%`,
-        height:
-          picture.heightMode === "fixed" ? (picture.height ?? 300) : "auto",
-        aspectRatio:
-          picture.heightMode === "fixed" ||
-          !picture.aspectRatio ||
-          picture.aspectRatio === "original"
-            ? undefined
-            : picture.aspectRatio,
-        objectFit: "contain",
-        objectPosition: picture.objectPosition,
-        transform: `rotate(${picture.rotation}deg) scale(${picture.zoom ?? 1})`,
-      }}
+      style={
+        fit
+          ? {
+              width: "100%",
+              height: "100%",
+              objectFit: "contain",
+              objectPosition: "center",
+            }
+          : {
+              width: `${picture.widthPercent}%`,
+              height:
+                picture.heightMode === "fixed"
+                  ? (picture.height ?? 300)
+                  : "auto",
+              aspectRatio:
+                picture.heightMode === "fixed" ||
+                !picture.aspectRatio ||
+                picture.aspectRatio === "original"
+                  ? undefined
+                  : picture.aspectRatio,
+              objectFit: "contain",
+              objectPosition: picture.objectPosition,
+              transform: `rotate(${picture.rotation}deg) scale(${picture.zoom ?? 1})`,
+            }
+      }
     />
   );
 }
@@ -502,9 +521,22 @@ function Reader() {
 
   const totalWords = lists.reduce((sum, l) => sum + l.items.length, 0);
 
+  const imageFullscreen = fullscreen && c.mode === "image" && !panel && !query;
+  const imageFocus =
+    status !== "stopped" && c.mode === "image" && !panel && !query;
+
+  useEffect(() => {
+    if (!imageFullscreen && !imageFocus) return;
+    const frame = requestAnimationFrame(() => {
+      document.querySelector("main")?.scrollTo({ top: 0, behavior: "instant" });
+      window.scrollTo({ top: 0, behavior: "instant" });
+    });
+    return () => cancelAnimationFrame(frame);
+  }, [imageFullscreen, imageFocus, index]);
+
   return (
     <div
-      className={`app ${collapsed ? "collapsed" : ""} ${fullscreen ? "immersive-fullscreen" : ""} ${!controlsVisible ? "player-hidden" : ""} ${status !== "stopped" && c.mode === "image" && !panel && !query ? "image-focus" : ""}`}
+      className={`app ${collapsed ? "collapsed" : ""} ${fullscreen ? "immersive-fullscreen" : ""} ${imageFullscreen ? "image-fullscreen" : ""} ${!controlsVisible ? "player-hidden" : ""} ${imageFocus ? "image-focus" : ""}`}
       style={
         {
           "--reading-size": `${c.font}px`,
@@ -1264,7 +1296,7 @@ function Reader() {
                 ref={(el) => {
                   refs.current[w.id] = el;
                 }}
-                className={`card ${active ? "active" : ""} word-transition`}
+                className={`card ${active ? "active current" : ""} word-transition`}
                 onClick={() => selectWord(i)}
               >
                 {c.mode !== "image" && (
@@ -1308,6 +1340,8 @@ function Reader() {
                         <PictureView
                           key={pic.id}
                           picture={pic}
+                          eager={active}
+                          fit={active && (imageFullscreen || imageFocus)}
                           onOpen={() => {
                             if (c.reveal && !isRevealed) {
                               setRevealed((prev) => new Set(prev).add(w.id));
@@ -1474,6 +1508,8 @@ function Reader() {
                 zoom: 1,
                 rotation: 0,
               }}
+              eager
+              fit={!imageZoomed}
               onOpen={() => setImageZoomed((z) => !z)}
             />
           </div>
