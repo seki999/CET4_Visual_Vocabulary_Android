@@ -21,9 +21,9 @@
 
 ### 构建产物信息
 
-- **最新版本**：`1.0.4`（`versionCode=5`）— 引入紧贴图片边界的 `.picture-box` 容器，保证竖屏、横屏、纯图片全屏及大图弹窗下覆盖文字均直接叠加显示在图片画面上。
+- **最新版本**：`1.0.5`（`versionCode=6`）— 修复全屏纯图片与大图弹窗朗读时自动跟随切换下一词、修复轻触误停自动滚动及点击冒泡重播，并支持全屏纯图片左右滑动切词。
 - **Debug APK 路径**：`release/cet4-visual-vocabulary-Android-debug.apk`
-- **APK SHA-256**：`BA5C8A51395D9E7F64ED8C1DC54D8C30879FC66A772B04895BEB6BFF1030FC34`（同步记录于 `release/SHA256.txt`）
+- **APK SHA-256**：`D5D43C04EB53A13FAEB9295F552B03852247EFF434C69166D2F39F83BBFF0C6E`（同步记录于 `release/SHA256.txt`）
 - **调试签名证书 SHA-256**：`3da6d225c23c9f41ea2ca5dc4a18e41a07fc8142e872db07b69edfdbaa3dce49`
 
 ## 2. 未执行的真机验证（明确列为未验证）

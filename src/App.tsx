@@ -80,8 +80,14 @@ function PictureView({
             : "auto-height"
       }
       loading={eager ? "eager" : "lazy"}
-      onDoubleClick={onOpen}
-      onClick={onOpen}
+      onDoubleClick={(e) => {
+        e.stopPropagation();
+        onOpen();
+      }}
+      onClick={(e) => {
+        e.stopPropagation();
+        onOpen();
+      }}
       onError={() => setFailed(true)}
       src={asset(picture.src)}
       alt={picture.alt}
@@ -185,9 +191,10 @@ function Reader() {
   const [error, setError] = useState("");
   const [revealed, setRevealed] = useState<Set<string>>(new Set());
   const [following, setFollowing] = useState(true);
-  const [lightbox, setLightbox] = useState<{ pic: Picture; word: Word }>();
+  const [lightboxOpen, setLightboxOpen] = useState(false);
   const [lightboxOverlay, setLightboxOverlay] = useState(true);
   const [imageZoomed, setImageZoomed] = useState(false);
+  const touchStart = useRef<{ x: number; y: number } | null>(null);
   const [compactScreen, setCompactScreen] = useState(
     () => matchMedia("(max-width:1366px)").matches,
   );
@@ -282,7 +289,7 @@ function Reader() {
   useEffect(() => {
     const close = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
-        if (lightbox) setLightbox(undefined);
+        if (lightboxOpen) setLightboxOpen(false);
         else if (panel) setPanel(null);
         else if (drawer) setDrawer(false);
         else if (fullscreen) setFullscreen(false);
@@ -290,17 +297,17 @@ function Reader() {
     };
     window.addEventListener("keydown", close);
     return () => window.removeEventListener("keydown", close);
-  }, [lightbox, panel, drawer, fullscreen]);
+  }, [lightboxOpen, panel, drawer, fullscreen]);
 
   useEffect(() => {
     setImageZoomed(false);
-    if (!lightbox) return;
+    if (!lightboxOpen) return;
     const previous = document.body.style.overflow;
     document.body.style.overflow = "hidden";
     return () => {
       document.body.style.overflow = previous;
     };
-  }, [lightbox]);
+  }, [lightboxOpen]);
 
   // Voices list (offline Android voices or desktop Web Speech voices)
   useEffect(() => {
@@ -1288,8 +1295,35 @@ function Reader() {
           onWheel={() => {
             if (c.pauseFollow && status === "playing") setFollowing(false);
           }}
-          onTouchMove={() => {
-            if (c.pauseFollow && status === "playing") setFollowing(false);
+          onTouchStart={(e) => {
+            const t = e.touches[0];
+            if (t) touchStart.current = { x: t.clientX, y: t.clientY };
+          }}
+          onTouchMove={(e) => {
+            const t = e.touches[0];
+            const start = touchStart.current;
+            if (
+              t &&
+              start &&
+              !imageFullscreen &&
+              !imageFocus &&
+              c.pauseFollow &&
+              status === "playing" &&
+              Math.abs(t.clientY - start.y) > 32
+            ) {
+              setFollowing(false);
+            }
+          }}
+          onTouchEnd={(e) => {
+            const t = e.changedTouches[0];
+            const start = touchStart.current;
+            touchStart.current = null;
+            if (!t || !start || (!imageFullscreen && !imageFocus)) return;
+            const dx = t.clientX - start.x;
+            const dy = t.clientY - start.y;
+            if (Math.abs(dx) > 60 && Math.abs(dy) < 50) {
+              jump(dx < 0 ? 1 : -1);
+            }
           }}
         >
           {items.map((w, i) => {
@@ -1361,7 +1395,8 @@ function Reader() {
                               if (c.reveal && !isRevealed) {
                                 setRevealed((prev) => new Set(prev).add(w.id));
                               } else {
-                                setLightbox({ pic, word: w });
+                                selectWord(i);
+                                setLightboxOpen(true);
                               }
                             }}
                           />
@@ -1503,19 +1538,30 @@ function Reader() {
         </div>
       </main>
 
-      {lightbox && (
+      {lightboxOpen && current && current.images[0] && (
         <div
           className="lightbox"
           role="dialog"
           aria-modal="true"
           aria-label="图片大图"
-          onClick={() => setLightbox(undefined)}
+          onClick={() => setLightboxOpen(false)}
         >
           <div
             className="lightbox-toolbar"
             onClick={(e) => e.stopPropagation()}
           >
-            <span>{lightbox.word.word}</span>
+            <span>
+              {current.word} · {index + 1}/{items.length}
+            </span>
+            <button onClick={() => jump(-1)} aria-label="上一词">
+              <SkipBack size={16} />
+            </button>
+            <button onClick={toggle} aria-label={status === "playing" ? "暂停" : "播放"}>
+              {status === "playing" ? <Pause size={16} /> : <Play size={16} />}
+            </button>
+            <button onClick={() => jump(1)} aria-label="下一词">
+              <SkipForward size={16} />
+            </button>
             <button onClick={() => setLightboxOverlay((v) => !v)}>
               {lightboxOverlay ? "隐藏文字" : "显示文字"}
             </button>
@@ -1524,7 +1570,7 @@ function Reader() {
             </button>
             <button
               aria-label="关闭大图"
-              onClick={() => setLightbox(undefined)}
+              onClick={() => setLightboxOpen(false)}
             >
               <X />
             </button>
@@ -1533,10 +1579,10 @@ function Reader() {
             className={imageZoomed ? "lightbox-stage zoomed" : "lightbox-stage"}
             onClick={(e) => e.stopPropagation()}
           >
-            <div className="picture-box">
+            <div className="picture-box" key={current.id}>
               <PictureView
                 picture={{
-                  ...lightbox.pic,
+                  ...current.images[0],
                   heightMode: "auto",
                   aspectRatio: "original",
                   widthPercent: 100,
@@ -1558,7 +1604,7 @@ function Reader() {
                   }}
                 >
                   <ImageOverlayContent
-                    word={lightbox.word}
+                    word={current}
                     selected={c.overlay}
                     showIpa={c.imageIpa}
                   />
@@ -1567,7 +1613,7 @@ function Reader() {
             </div>
           </div>
           <div className="lightbox-caption">
-            {imageZoomed ? "滑动查看画面细节" : "完整显示原图 · 点击或按钮放大"}
+            {imageZoomed ? "滑动查看画面细节" : "完整显示原图 · 朗读时自动切换下一词"}
           </div>
         </div>
       )}
