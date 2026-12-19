@@ -183,3 +183,68 @@ Speaker 1: "tragedy","tragedy","tragedy"
 Speaker 2: 悲剧；惨剧。常见搭配：personal tragedy，个人悲剧。
 Speaker 2: 这场事故对那个家庭来说是一场巨大悲剧。
 Speaker 1: The accident was a terrible tragedy for the family.
+Speaker 1: /ˈbaʊəl/ ,/ˈbaʊəl/
+Speaker 1: "bowel","bowel","bowel"
+Speaker 2: 肠；肠道。常见搭配：bowel movement，排便。
+Speaker 2: 医生询问了他的排便情况。
+Speaker 1: The doctor asked about his bowel movements.
+Speaker 1: /brest/ ,/brest/
+Speaker 1: "breast","breast","breast"
+Speaker 2: 乳房；胸部。常见搭配：breast cancer，乳腺癌。
+Speaker 2: 定期检查有助于早期发现乳腺癌。
+Speaker 1: Regular screening can help detect breast cancer early.
+Speaker 1: /brest/ ,/brest/
+Speaker 1: "breast","breast","breast"
+Speaker 2: 禽类胸肉。常见搭配：chicken breast，鸡胸肉。
+Speaker 2: 午饭我吃了烤鸡胸肉。
+Speaker 1: I had grilled chicken breast for lunch.
+Speaker 1: /braʊ/ ,/braʊ/
+Speaker 1: "brow","brow","brow"
+Speaker 2: 额头；眉部。常见搭配：furrow one's brow，皱起眉头。
+Speaker 2: 他思考问题时皱起了眉头。
+Speaker 1: He furrowed his brow while thinking.
+Speaker 1: /tʃest/ ,/tʃest/
+Speaker 1: "chest","chest","chest"
+Speaker 2: 胸部；胸腔。常见搭配：chest pain，胸痛。
+Speaker 2: 他因为胸痛去了医院。
+Speaker 1: He went to the hospital because of chest pain.
+Speaker 1: /tʃest/ ,/tʃest/
+Speaker 1: "chest","chest","chest"
+Speaker 2: 箱子；柜子。常见搭配：wooden chest，木箱。
+Speaker 2: 阁楼里有一个旧木箱。
+Speaker 1: There is an old wooden chest in the attic.
+Speaker 1: /kɜːl/ ,/kɜːrl/
+Speaker 1: "curl","curl","curl"
+Speaker 2: 卷曲；蜷缩。常见搭配：curl up，蜷缩起来。
+Speaker 2: 猫蜷缩在沙发上睡着了。
+Speaker 1: The cat curled up on the sofa and fell asleep.
+Speaker 1: /kɜːl/ ,/kɜːrl/
+Speaker 1: "curl","curl","curl"
+Speaker 2: 卷发；卷曲物。常见搭配：a curl of hair，一缕卷发。
+Speaker 2: 一缕卷发垂在她的额头上。
+Speaker 1: A curl of hair fell across her forehead.
+Speaker 1: /ˈelbəʊ/ ,/ˈelboʊ/
+Speaker 1: "elbow","elbow","elbow"
+Speaker 2: 肘；肘部。常见搭配：elbow joint，肘关节。
+Speaker 2: 他在训练中伤到了肘关节。
+Speaker 1: He injured his elbow joint during training.
+Speaker 1: /ˈelbəʊ/ ,/ˈelboʊ/
+Speaker 1: "elbow","elbow","elbow"
+Speaker 2: 用肘推挤。常见搭配：elbow one's way through，用肘挤过。
+Speaker 2: 他挤过拥挤的人群。
+Speaker 1: He elbowed his way through the crowd.
+Speaker 1: /ˈaɪbraʊ/ ,/ˈaɪbraʊ/
+Speaker 1: "eyebrow","eyebrow","eyebrow"
+Speaker 2: 眉毛。常见搭配：raise an eyebrow，扬起眉毛；表示惊讶。
+Speaker 2: 听到这个价格，她惊讶地扬起眉毛。
+Speaker 1: She raised an eyebrow when she heard the price.
+Speaker 1: /fleʃ/ ,/fleʃ/
+Speaker 1: "flesh","flesh","flesh"
+Speaker 2: 肉；肌肉组织。常见搭配：flesh and blood，有血有肉的人；亲人。
+Speaker 2: 员工也是有血有肉的人，需要休息。
+Speaker 1: Employees are flesh and blood and need rest.
+Speaker 1: /ɡʌt/ ,/ɡʌt/
+Speaker 1: "gut","gut","gut"
+Speaker 2: 肠；内脏。常见搭配：gut health，肠道健康。
+Speaker 2: 均衡饮食有助于维持肠道健康。
+Speaker 1: A balanced diet helps maintain gut health.

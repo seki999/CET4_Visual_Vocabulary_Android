@@ -1001,6 +1001,474 @@
       "tags": [],
       "notes": "",
       "sourceKey": "b272219d74554cbc459274e0d85a9176f265368761a82cc0fd6891ac87bc5eef"
+    },
+    {
+      "word": "bowel",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈbaʊəl/",
+        "us": "/ˈbaʊəl/"
+      },
+      "meaning": "肠；肠道",
+      "collocation": {
+        "en": "bowel movement",
+        "zh": "排便"
+      },
+      "example": {
+        "en": "The doctor asked about his bowel movements.",
+        "zh": "医生询问了他的排便情况。"
+      },
+      "id": "v000388",
+      "images": [
+        {
+          "id": "generated-v000388",
+          "src": "images/list08/v000388.webp",
+          "alt": "The doctor asked about his bowel movements.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "58dbcb21e1899925ee03c2fd73ff02222684b510a0acf3d4db2871db0565b312"
+    },
+    {
+      "word": "breast",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/brest/",
+        "us": "/brest/"
+      },
+      "meaning": "乳房；胸部",
+      "collocation": {
+        "en": "breast cancer",
+        "zh": "乳腺癌"
+      },
+      "example": {
+        "en": "Regular screening can help detect breast cancer early.",
+        "zh": "定期检查有助于早期发现乳腺癌。"
+      },
+      "id": "v000389",
+      "images": [
+        {
+          "id": "generated-v000389",
+          "src": "images/list08/v000389.webp",
+          "alt": "Regular screening can help detect breast cancer early.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "b16c4e423ad1b4742d950b8fd7c81aa18caf09a1cc035ab93036f5f829d5be30"
+    },
+    {
+      "word": "breast",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/brest/",
+        "us": "/brest/"
+      },
+      "meaning": "禽类胸肉",
+      "collocation": {
+        "en": "chicken breast",
+        "zh": "鸡胸肉"
+      },
+      "example": {
+        "en": "I had grilled chicken breast for lunch.",
+        "zh": "午饭我吃了烤鸡胸肉。"
+      },
+      "id": "v000390",
+      "images": [
+        {
+          "id": "generated-v000390",
+          "src": "images/list08/v000390.webp",
+          "alt": "I had grilled chicken breast for lunch.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "daba598fca48a87b527d5e46874b7d1fe0639b0e7f61e48b941fdfa0b1b49d32"
+    },
+    {
+      "word": "brow",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/braʊ/",
+        "us": "/braʊ/"
+      },
+      "meaning": "额头；眉部",
+      "collocation": {
+        "en": "furrow one's brow",
+        "zh": "皱起眉头"
+      },
+      "example": {
+        "en": "He furrowed his brow while thinking.",
+        "zh": "他思考问题时皱起了眉头。"
+      },
+      "id": "v000391",
+      "images": [
+        {
+          "id": "generated-v000391",
+          "src": "images/list08/v000391.webp",
+          "alt": "He furrowed his brow while thinking.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "edff9f32385964d058198eaa61a22984e515b2fb8399a0ad48978e3c94ec8b11"
+    },
+    {
+      "word": "chest",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/tʃest/",
+        "us": "/tʃest/"
+      },
+      "meaning": "胸部；胸腔",
+      "collocation": {
+        "en": "chest pain",
+        "zh": "胸痛"
+      },
+      "example": {
+        "en": "He went to the hospital because of chest pain.",
+        "zh": "他因为胸痛去了医院。"
+      },
+      "id": "v000392",
+      "images": [
+        {
+          "id": "generated-v000392",
+          "src": "images/list08/v000392.webp",
+          "alt": "He went to the hospital because of chest pain.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "a493fc5456cff81a336db97d16e69e3e9a78097ac4fcc1027ad65ee1211b82da"
+    },
+    {
+      "word": "chest",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/tʃest/",
+        "us": "/tʃest/"
+      },
+      "meaning": "箱子；柜子",
+      "collocation": {
+        "en": "wooden chest",
+        "zh": "木箱"
+      },
+      "example": {
+        "en": "There is an old wooden chest in the attic.",
+        "zh": "阁楼里有一个旧木箱。"
+      },
+      "id": "v000393",
+      "images": [
+        {
+          "id": "generated-v000393",
+          "src": "images/list08/v000393.webp",
+          "alt": "There is an old wooden chest in the attic.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "e251ea670da1f2d9aa3ba951481eda8df17ae6ecc8025976748d68263257179a"
+    },
+    {
+      "word": "curl",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/kɜːl/",
+        "us": "/kɜːrl/"
+      },
+      "meaning": "卷曲；蜷缩",
+      "collocation": {
+        "en": "curl up",
+        "zh": "蜷缩起来"
+      },
+      "example": {
+        "en": "The cat curled up on the sofa and fell asleep.",
+        "zh": "猫蜷缩在沙发上睡着了。"
+      },
+      "id": "v000394",
+      "images": [
+        {
+          "id": "generated-v000394",
+          "src": "images/list08/v000394.webp",
+          "alt": "The cat curled up on the sofa and fell asleep.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "2cda1b1a7690e39f0aff02500f5142dfc3e861fffd01ad86bbf712f66e78bbe6"
+    },
+    {
+      "word": "curl",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/kɜːl/",
+        "us": "/kɜːrl/"
+      },
+      "meaning": "卷发；卷曲物",
+      "collocation": {
+        "en": "a curl of hair",
+        "zh": "一缕卷发"
+      },
+      "example": {
+        "en": "A curl of hair fell across her forehead.",
+        "zh": "一缕卷发垂在她的额头上。"
+      },
+      "id": "v000395",
+      "images": [
+        {
+          "id": "generated-v000395",
+          "src": "images/list08/v000395.webp",
+          "alt": "A curl of hair fell across her forehead.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "340fb02bcae7fcdabb113c40d51978f4bfe42c0a3775cd0bd6772b019c668e5d"
+    },
+    {
+      "word": "elbow",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈelbəʊ/",
+        "us": "/ˈelboʊ/"
+      },
+      "meaning": "肘；肘部",
+      "collocation": {
+        "en": "elbow joint",
+        "zh": "肘关节"
+      },
+      "example": {
+        "en": "He injured his elbow joint during training.",
+        "zh": "他在训练中伤到了肘关节。"
+      },
+      "id": "v000396",
+      "images": [
+        {
+          "id": "generated-v000396",
+          "src": "images/list08/v000396.webp",
+          "alt": "He injured his elbow joint during training.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "c31870a374b54d3632f5f77de90835e028f5c896972fef0959a73d40f135412c"
+    },
+    {
+      "word": "elbow",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ˈelbəʊ/",
+        "us": "/ˈelboʊ/"
+      },
+      "meaning": "用肘推挤",
+      "collocation": {
+        "en": "elbow one's way through",
+        "zh": "用肘挤过"
+      },
+      "example": {
+        "en": "He elbowed his way through the crowd.",
+        "zh": "他挤过拥挤的人群。"
+      },
+      "id": "v000397",
+      "images": [
+        {
+          "id": "generated-v000397",
+          "src": "images/list08/v000397.webp",
+          "alt": "He elbowed his way through the crowd.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "17905d3b4fadd29efdfc4396645b3a62dda46ce336782cdaae9cc67f104d698b"
+    },
+    {
+      "word": "eyebrow",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈaɪbraʊ/",
+        "us": "/ˈaɪbraʊ/"
+      },
+      "meaning": "眉毛",
+      "collocation": {
+        "en": "raise an eyebrow",
+        "zh": "扬起眉毛；表示惊讶"
+      },
+      "example": {
+        "en": "She raised an eyebrow when she heard the price.",
+        "zh": "听到这个价格，她惊讶地扬起眉毛。"
+      },
+      "id": "v000398",
+      "images": [
+        {
+          "id": "generated-v000398",
+          "src": "images/list08/v000398.webp",
+          "alt": "She raised an eyebrow when she heard the price.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "b5faacfc39290c0e602007feef9d8687ddec1557c2512892380ff5e0157c8877"
+    },
+    {
+      "word": "flesh",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/fleʃ/",
+        "us": "/fleʃ/"
+      },
+      "meaning": "肉；肌肉组织",
+      "collocation": {
+        "en": "flesh and blood",
+        "zh": "有血有肉的人；亲人"
+      },
+      "example": {
+        "en": "Employees are flesh and blood and need rest.",
+        "zh": "员工也是有血有肉的人，需要休息。"
+      },
+      "id": "v000399",
+      "images": [
+        {
+          "id": "generated-v000399",
+          "src": "images/list08/v000399.webp",
+          "alt": "Employees are flesh and blood and need rest.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "bd21febca58932bdd2c01804451629535019eb520c6be9e97966738b5d87525f"
+    },
+    {
+      "word": "gut",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ɡʌt/",
+        "us": "/ɡʌt/"
+      },
+      "meaning": "肠；内脏",
+      "collocation": {
+        "en": "gut health",
+        "zh": "肠道健康"
+      },
+      "example": {
+        "en": "A balanced diet helps maintain gut health.",
+        "zh": "均衡饮食有助于维持肠道健康。"
+      },
+      "id": "v000400",
+      "images": [
+        {
+          "id": "generated-v000400",
+          "src": "images/list08/v000400.webp",
+          "alt": "A balanced diet helps maintain gut health.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "61af8018c1c70798efc701342f06e139a7dae0fcb420d91f0d1f659e29deec47"
     }
   ]
 }

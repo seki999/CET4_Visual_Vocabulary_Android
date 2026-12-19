@@ -688,3 +688,273 @@ Speaker 2: 场景7：安全与应对，安装新的安全护栏是为了防止�
 Speaker 1: The new safety barrier was installed to prevent a similar tragedy.
 Speaker 2: 安装新的安全护栏是为了防止类似的惨剧。
 Speaker 1: The new safety barrier was installed to prevent a similar tragedy.
+Speaker 1: "bowel"
+Speaker 2: 肠；肠道。
+Speaker 2: 场景1：TOEIC 商务应用，诊所接待员向新员工说明了肠道问诊表。
+Speaker 1: The clinic's receptionist explained the bowel questionnaire to a new employee.
+Speaker 2: 诊所接待员向新员工说明了肠道问诊表。
+Speaker 1: The clinic's receptionist explained the bowel questionnaire to a new employee.
+Speaker 2: 场景2：日常生活，他向医生说明了排便情况的变化。
+Speaker 1: He told his doctor about changes in his bowel movements.
+Speaker 2: 他向医生说明了排便情况的变化。
+Speaker 1: He told his doctor about changes in his bowel movements.
+Speaker 2: 场景3：旅行见闻，旅行前，她装好了自己的肠道用药。
+Speaker 1: She packed her bowel medication before the journey.
+Speaker 2: 旅行前，她装好了自己的肠道用药。
+Speaker 1: She packed her bowel medication before the journey.
+Speaker 2: 场景4：校园学习，学生们在解剖模型上找到了肠道。
+Speaker 1: The students located the bowel on an anatomical model.
+Speaker 2: 学生们在解剖模型上找到了肠道。
+Speaker 1: The students located the bowel on an anatomical model.
+Speaker 2: 场景5：科技观察，研究团队研究了肠道肌肉如何运动。
+Speaker 1: The research team studied how bowel muscles move.
+Speaker 2: 研究团队研究了肠道肌肉如何运动。
+Speaker 1: The research team studied how bowel muscles move.
+Speaker 2: 场景6：故事与文化，回忆录中，护士描述了一次困难的肠道检查。
+Speaker 1: In the memoir, the nurse described a difficult bowel examination.
+Speaker 2: 回忆录中，护士描述了一次困难的肠道检查。
+Speaker 1: In the memoir, the nurse described a difficult bowel examination.
+Speaker 2: 场景7：社区活动，社区护士私下解答了有关肠道问题的疑问。
+Speaker 1: The community nurse answered private questions about bowel problems.
+Speaker 2: 社区护士私下解答了有关肠道问题的疑问。
+Speaker 1: The community nurse answered private questions about bowel problems.
+Speaker 1: "breast"
+Speaker 2: 乳房；胸部；禽类胸肉。
+Speaker 2: 场景1：TOEIC 商务应用，诊所确认了周一的乳腺筛查预约。
+Speaker 1: The clinic confirmed its breast screening appointments for Monday.
+Speaker 2: 诊所确认了周一的乳腺筛查预约。
+Speaker 1: The clinic confirmed its breast screening appointments for Monday.
+Speaker 2: 场景2：日常生活，她切了一块熟鸡胸肉准备晚餐。
+Speaker 1: She sliced a cooked chicken breast for dinner.
+Speaker 2: 她切了一块熟鸡胸肉准备晚餐。
+Speaker 1: She sliced a cooked chicken breast for dinner.
+Speaker 2: 场景3：旅行见闻，酒店供应火鸡胸肉配蔬菜。
+Speaker 1: The hotel served turkey breast with vegetables.
+Speaker 2: 酒店供应火鸡胸肉配蔬菜。
+Speaker 1: The hotel served turkey breast with vegetables.
+Speaker 2: 场景4：校园学习，生物课讨论了哺乳动物的乳房组织。
+Speaker 1: The biology class discussed breast tissue in mammals.
+Speaker 2: 生物课讨论了哺乳动物的乳房组织。
+Speaker 1: The biology class discussed breast tissue in mammals.
+Speaker 2: 场景5：科技观察，研究人员查看了乳房组织的影像。
+Speaker 1: The researcher examined images of breast tissue.
+Speaker 2: 研究人员查看了乳房组织的影像。
+Speaker 1: The researcher examined images of breast tissue.
+Speaker 2: 场景6：故事与文化，厨师的回忆录描写了他第一次制作烤鸭胸肉。
+Speaker 1: The chef's memoir described his first roast duck breast.
+Speaker 2: 厨师的回忆录描写了他第一次制作烤鸭胸肉。
+Speaker 1: The chef's memoir described his first roast duck breast.
+Speaker 2: 场景7：社区活动，志愿者介绍了本地的乳腺筛查服务。
+Speaker 1: Volunteers shared information about the local breast screening service.
+Speaker 2: 志愿者介绍了本地的乳腺筛查服务。
+Speaker 1: Volunteers shared information about the local breast screening service.
+Speaker 1: "brow"
+Speaker 2: 额头；眉部。
+Speaker 2: 场景1：TOEIC 商务应用，经理审阅那笔意外支出时皱起了眉头。
+Speaker 1: The manager furrowed her brow while reviewing the unexpected cost.
+Speaker 2: 经理审阅那笔意外支出时皱起了眉头。
+Speaker 1: The manager furrowed her brow while reviewing the unexpected cost.
+Speaker 2: 场景2：日常生活，他把箱子搬上楼后擦了擦额头。
+Speaker 1: He wiped his brow after carrying the boxes upstairs.
+Speaker 2: 他把箱子搬上楼后擦了擦额头。
+Speaker 1: He wiped his brow after carrying the boxes upstairs.
+Speaker 2: 场景3：旅行见闻，导游用手遮住额头，眺望远处的小径。
+Speaker 1: The guide shaded her brow to see the distant trail.
+Speaker 2: 导游用手遮住额头，眺望远处的小径。
+Speaker 1: The guide shaded her brow to see the distant trail.
+Speaker 2: 场景4：校园学习，演员练习用皱眉的表情表现担忧。
+Speaker 1: The actor practiced showing worry with a furrowed brow.
+Speaker 2: 演员练习用皱眉的表情表现担忧。
+Speaker 1: The actor practiced showing worry with a furrowed brow.
+Speaker 2: 场景5：科技观察，相机捕捉到了他眉部的细微动作。
+Speaker 1: The camera captured the tiny movement of his brow.
+Speaker 2: 相机捕捉到了他眉部的细微动作。
+Speaker 1: The camera captured the tiny movement of his brow.
+Speaker 2: 场景6：故事与文化，侦探读信时眉头紧锁。
+Speaker 1: The detective's brow tightened as she read the letter.
+Speaker 2: 侦探读信时眉头紧锁。
+Speaker 1: The detective's brow tightened as she read the letter.
+Speaker 2: 场景7：社区活动，疲惫的志愿者擦去了额头上的汗水。
+Speaker 1: The tired volunteer wiped sweat from his brow.
+Speaker 2: 疲惫的志愿者擦去了额头上的汗水。
+Speaker 1: The tired volunteer wiped sweat from his brow.
+Speaker 1: "chest"
+Speaker 2: 胸部；胸腔；箱子；柜子。
+Speaker 2: 场景1：TOEIC 商务应用，仓库经理打开储物箱，准备检查。
+Speaker 1: The warehouse manager unlocked the storage chest for inspection.
+Speaker 2: 仓库经理打开储物箱，准备检查。
+Speaker 1: The warehouse manager unlocked the storage chest for inspection.
+Speaker 2: 场景2：日常生活，他把家庭照片放在一个旧木箱里。
+Speaker 1: He keeps family photographs in an old wooden chest.
+Speaker 2: 他把家庭照片放在一个旧木箱里。
+Speaker 1: He keeps family photographs in an old wooden chest.
+Speaker 2: 场景3：旅行见闻，旅客向船医报告自己胸痛。
+Speaker 1: The traveler reported chest pain to the ship's doctor.
+Speaker 2: 旅客向船医报告自己胸痛。
+Speaker 1: The traveler reported chest pain to the ship's doctor.
+Speaker 2: 场景4：校园学习，解剖学老师指着图中的胸部。
+Speaker 1: The anatomy teacher pointed to the chest on the diagram.
+Speaker 2: 解剖学老师指着图中的胸部。
+Speaker 1: The anatomy teacher pointed to the chest on the diagram.
+Speaker 2: 场景5：科技观察，技术员测试了佩戴在患者胸部的传感器。
+Speaker 1: The technician tested the sensor worn on the patient's chest.
+Speaker 2: 技术员测试了佩戴在患者胸部的传感器。
+Speaker 1: The technician tested the sensor worn on the patient's chest.
+Speaker 2: 场景6：故事与文化，冒险故事中的孩子们发现了一个藏宝箱。
+Speaker 1: The children discovered a treasure chest in the adventure story.
+Speaker 2: 冒险故事中的孩子们发现了一个藏宝箱。
+Speaker 1: The children discovered a treasure chest in the adventure story.
+Speaker 2: 场景7：社区活动，慈善机构把捐来的毯子放进一个大箱子。
+Speaker 1: The charity stored donated blankets in a large chest.
+Speaker 2: 慈善机构把捐来的毯子放进一个大箱子。
+Speaker 1: The charity stored donated blankets in a large chest.
+Speaker 1: "curl"
+Speaker 2: 卷曲；蜷缩；卷发；卷曲物。
+Speaker 2: 场景1：TOEIC 商务应用，美发店在预约系统中新增了卷发造型服务。
+Speaker 1: The salon added a curl styling service to its booking system.
+Speaker 2: 美发店在预约系统中新增了卷发造型服务。
+Speaker 1: The salon added a curl styling service to its booking system.
+Speaker 2: 场景2：日常生活，小猫蜷缩在温暖的暖气片旁。
+Speaker 1: The kitten curled up beside the warm radiator.
+Speaker 2: 小猫蜷缩在温暖的暖气片旁。
+Speaker 1: The kitten curled up beside the warm radiator.
+Speaker 2: 场景3：旅行见闻，一绺卷发从她的旅行帽下露了出来。
+Speaker 1: A curl of hair escaped from under her travel hat.
+Speaker 2: 一绺卷发从她的旅行帽下露了出来。
+Speaker 1: A curl of hair escaped from under her travel hat.
+Speaker 2: 场景4：校园学习，美术学生画下了模特头发的卷曲形状。
+Speaker 1: The art students drew the curls in the model's hair.
+Speaker 2: 美术学生画下了模特头发的卷曲形状。
+Speaker 1: The art students drew the curls in the model's hair.
+Speaker 2: 场景5：科技观察，那条薄金属片冷却时卷曲了。
+Speaker 1: The thin strip of metal curled as it cooled.
+Speaker 2: 那条薄金属片冷却时卷曲了。
+Speaker 1: The thin strip of metal curled as it cooled.
+Speaker 2: 场景6：故事与文化，故事中的龙把尾巴绕在塔上。
+Speaker 1: The dragon curled its tail around the tower.
+Speaker 2: 故事中的龙把尾巴绕在塔上。
+Speaker 1: The dragon curled its tail around the tower.
+Speaker 2: 场景7：社区活动，孩子们把纸条卷起来装饰大厅。
+Speaker 1: The children curled paper strips to decorate the hall.
+Speaker 2: 孩子们把纸条卷起来装饰大厅。
+Speaker 1: The children curled paper strips to decorate the hall.
+Speaker 1: "elbow"
+Speaker 2: 肘；肘部；用肘推挤。
+Speaker 2: 场景1：TOEIC 商务应用，员工向单位护士报告了肘部受伤的情况。
+Speaker 1: The employee reported an elbow injury to the workplace nurse.
+Speaker 2: 员工向单位护士报告了肘部受伤的情况。
+Speaker 1: The employee reported an elbow injury to the workplace nurse.
+Speaker 2: 场景2：日常生活，请挪开手肘，让我拿到杯子。
+Speaker 1: Please move your elbow so I can reach the cup.
+Speaker 2: 请挪开手肘，让我拿到杯子。
+Speaker 1: Please move your elbow so I can reach the cup.
+Speaker 2: 场景3：旅行见闻，他用肘推挤着穿过拥挤的车站。
+Speaker 1: He elbowed his way through the crowded station.
+Speaker 2: 他用肘推挤着穿过拥挤的车站。
+Speaker 1: He elbowed his way through the crowded station.
+Speaker 2: 场景4：校园学习，教练向我们示范如何弯曲手肘。
+Speaker 1: The coach showed us how to bend the elbow.
+Speaker 2: 教练向我们示范如何弯曲手肘。
+Speaker 1: The coach showed us how to bend the elbow.
+Speaker 2: 场景5：科技观察，测试中，机器人的肘关节活动顺畅。
+Speaker 1: The robot's elbow joint moved smoothly during the test.
+Speaker 2: 测试中，机器人的肘关节活动顺畅。
+Speaker 1: The robot's elbow joint moved smoothly during the test.
+Speaker 2: 场景6：故事与文化，主人公用手肘推了推暗门。
+Speaker 1: The hero used his elbow to nudge the secret door.
+Speaker 2: 主人公用手肘推了推暗门。
+Speaker 1: The hero used his elbow to nudge the secret door.
+Speaker 2: 场景7：社区活动，志愿者把手肘撑在登记台上。
+Speaker 1: The volunteer rested her elbow on the registration desk.
+Speaker 2: 志愿者把手肘撑在登记台上。
+Speaker 1: The volunteer rested her elbow on the registration desk.
+Speaker 1: "eyebrow"
+Speaker 2: 眉毛。
+Speaker 2: 场景1：TOEIC 商务应用，采购员看到供应商的新价格后挑起了眉毛。
+Speaker 1: The buyer raised an eyebrow at the supplier's new price.
+Speaker 2: 采购员看到供应商的新价格后挑起了眉毛。
+Speaker 1: The buyer raised an eyebrow at the supplier's new price.
+Speaker 2: 场景2：日常生活，出门前，她梳理了眉毛。
+Speaker 1: She brushed her eyebrows before leaving home.
+Speaker 2: 出门前，她梳理了眉毛。
+Speaker 1: She brushed her eyebrows before leaving home.
+Speaker 2: 场景3：旅行见闻，我们迟到时，导游挑了挑眉。
+Speaker 1: The guide raised an eyebrow when we arrived late.
+Speaker 2: 我们迟到时，导游挑了挑眉。
+Speaker 1: The guide raised an eyebrow when we arrived late.
+Speaker 2: 场景4：校园学习，肖像课重点练习眼睛和眉毛的画法。
+Speaker 1: The portrait lesson focused on the eyes and eyebrows.
+Speaker 2: 肖像课重点练习眼睛和眉毛的画法。
+Speaker 1: The portrait lesson focused on the eyes and eyebrows.
+Speaker 2: 场景5：科技观察，演示中，应用程序追踪了眉毛的运动。
+Speaker 1: The app tracked eyebrow movements during the demonstration.
+Speaker 2: 演示中，应用程序追踪了眉毛的运动。
+Speaker 1: The app tracked eyebrow movements during the demonstration.
+Speaker 2: 场景6：故事与文化，女王挑起一边眉毛，显出了怀疑。
+Speaker 1: One raised eyebrow revealed the queen's disbelief.
+Speaker 2: 女王挑起一边眉毛，显出了怀疑。
+Speaker 1: One raised eyebrow revealed the queen's disbelief.
+Speaker 2: 场景7：社区活动，孩子在节庆面具上画了鲜艳的眉毛。
+Speaker 1: The child painted bright eyebrows on the festival mask.
+Speaker 2: 孩子在节庆面具上画了鲜艳的眉毛。
+Speaker 1: The child painted bright eyebrows on the festival mask.
+Speaker 1: "flesh"
+Speaker 2: 肉；肌肉组织。
+Speaker 2: 场景1：TOEIC 商务应用，主管提醒大家，员工也是血肉之躯。
+Speaker 1: The supervisor reminded us that employees are flesh and blood.
+Speaker 2: 主管提醒大家，员工也是血肉之躯。
+Speaker 1: The supervisor reminded us that employees are flesh and blood.
+Speaker 2: 场景2：日常生活，我终于见到了最喜欢的歌手本人。
+Speaker 1: I finally met my favorite singer in the flesh.
+Speaker 2: 我终于见到了最喜欢的歌手本人。
+Speaker 1: I finally met my favorite singer in the flesh.
+Speaker 2: 场景3：旅行见闻，旅客见到那位著名演员本人，十分激动。
+Speaker 1: The traveler was excited to see the famous actor in the flesh.
+Speaker 2: 旅客见到那位著名演员本人，十分激动。
+Speaker 1: The traveler was excited to see the famous actor in the flesh.
+Speaker 2: 场景4：校园学习，生物课观察了肌肉和软组织模型。
+Speaker 1: The biology class examined a model of muscle and flesh.
+Speaker 2: 生物课观察了肌肉和软组织模型。
+Speaker 1: The biology class examined a model of muscle and flesh.
+Speaker 2: 场景5：科技观察，外科医生使用了逼真的肤色训练模型。
+Speaker 1: The surgeon used a realistic flesh-colored training model.
+Speaker 2: 外科医生使用了逼真的肤色训练模型。
+Speaker 1: The surgeon used a realistic flesh-colored training model.
+Speaker 2: 场景6：故事与文化，讲故事的人把传奇英雄描绘成了有血有肉的人。
+Speaker 1: The storyteller turned a legendary hero into flesh and blood.
+Speaker 2: 讲故事的人把传奇英雄描绘成了有血有肉的人。
+Speaker 1: The storyteller turned a legendary hero into flesh and blood.
+Speaker 2: 场景7：社区活动，负责人请志愿者充实活动方案的细节。
+Speaker 1: The director asked volunteers to flesh out the event proposal.
+Speaker 2: 负责人请志愿者充实活动方案的细节。
+Speaker 1: The director asked volunteers to flesh out the event proposal.
+Speaker 1: "gut"
+Speaker 2: 肠；内脏。
+Speaker 2: 场景1：TOEIC 商务应用，餐饮团队邀请讲者介绍肠道健康。
+Speaker 1: The catering team invited a speaker to discuss gut health.
+Speaker 2: 餐饮团队邀请讲者介绍肠道健康。
+Speaker 1: The catering team invited a speaker to discuss gut health.
+Speaker 2: 场景2：日常生活，我的直觉是我们应该再等等。
+Speaker 1: My gut feeling is that we should wait.
+Speaker 2: 我的直觉是我们应该再等等。
+Speaker 1: My gut feeling is that we should wait.
+Speaker 2: 场景3：旅行见闻，她凭直觉选了较安静的路线。
+Speaker 1: She trusted her gut and chose the quieter route.
+Speaker 2: 她凭直觉选了较安静的路线。
+Speaker 1: She trusted her gut and chose the quieter route.
+Speaker 2: 场景4：校园学习，学生们对照简图观察了鱼的肠道。
+Speaker 1: The students compared a fish's gut with a simple diagram.
+Speaker 2: 学生们对照简图观察了鱼的肠道。
+Speaker 1: The students compared a fish's gut with a simple diagram.
+Speaker 2: 场景5：科技观察，实验室为肠道细菌研究记录了样本。
+Speaker 1: The laboratory recorded samples for a study of gut bacteria.
+Speaker 2: 实验室为肠道细菌研究记录了样本。
+Speaker 1: The laboratory recorded samples for a study of gut bacteria.
+Speaker 2: 场景6：故事与文化，侦探的直觉让她重新回到那栋老房子。
+Speaker 1: The detective's gut feeling led her back to the old house.
+Speaker 2: 侦探的直觉让她重新回到那栋老房子。
+Speaker 1: The detective's gut feeling led her back to the old house.
+Speaker 2: 场景7：社区活动，在社区会议上坦诚发言需要勇气。
+Speaker 1: It took guts to speak honestly at the community meeting.
+Speaker 2: 在社区会议上坦诚发言需要勇气。
+Speaker 1: It took guts to speak honestly at the community meeting.

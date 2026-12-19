@@ -1,0 +1,1807 @@
+{
+  "id": "list09",
+  "title": "List 09",
+  "description": "CET-4 Vocabulary",
+  "items": [
+    {
+      "word": "gut",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ɡʌt/",
+        "us": "/ɡʌt/"
+      },
+      "meaning": "直觉；本能",
+      "collocation": {
+        "en": "gut feeling",
+        "zh": "直觉"
+      },
+      "example": {
+        "en": "My gut feeling tells me this plan is risky.",
+        "zh": "我的直觉告诉我这个方案有风险。"
+      },
+      "id": "v000401",
+      "images": [
+        {
+          "id": "generated-v000401",
+          "src": "images/list09/v000401.webp",
+          "alt": "My gut feeling tells me this plan is risky.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "bb24791ca59b8d893c7feb93782c17473fb59870dae1b70ae5e44f67db005f53"
+    },
+    {
+      "word": "jaw",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/dʒɔː/",
+        "us": "/dʒɔː/"
+      },
+      "meaning": "下巴；颌骨",
+      "collocation": {
+        "en": "jaw bone",
+        "zh": "颌骨"
+      },
+      "example": {
+        "en": "The accident injured his jaw bone.",
+        "zh": "事故导致他颌骨受伤。"
+      },
+      "id": "v000402",
+      "images": [
+        {
+          "id": "generated-v000402",
+          "src": "images/list09/v000402.webp",
+          "alt": "The accident injured his jaw bone.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "3919eae68ac3819cb9f2c4c73c1008f2d4b4648de3adce8f790f18c3d6b729e2"
+    },
+    {
+      "word": "lame",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/leɪm/",
+        "us": "/leɪm/"
+      },
+      "meaning": "跛的；行走困难的",
+      "collocation": {
+        "en": "go lame",
+        "zh": "变跛；腿瘸"
+      },
+      "example": {
+        "en": "The horse went lame after the injury.",
+        "zh": "那匹马受伤后走路一瘸一拐。"
+      },
+      "id": "v000403",
+      "images": [
+        {
+          "id": "generated-v000403",
+          "src": "images/list09/v000403.webp",
+          "alt": "The horse went lame after the injury.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "3445c1af2b05d46a9fbf1d26a4fd6d4204bbce58c56e6f30ba8832252a00cd49"
+    },
+    {
+      "word": "lame",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/leɪm/",
+        "us": "/leɪm/"
+      },
+      "meaning": "蹩脚的；站不住脚的",
+      "collocation": {
+        "en": "lame excuse",
+        "zh": "蹩脚借口"
+      },
+      "example": {
+        "en": "The explanation sounds like a lame excuse.",
+        "zh": "这个解释听起来像一个蹩脚借口。"
+      },
+      "id": "v000404",
+      "images": [
+        {
+          "id": "generated-v000404",
+          "src": "images/list09/v000404.webp",
+          "alt": "The explanation sounds like a lame excuse.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "7a07bb91c073a43d72049a9124c0ee5f4ca7147396bea357782b27d33c1248e6"
+    },
+    {
+      "word": "lap",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/læp/",
+        "us": "/læp/"
+      },
+      "meaning": "大腿上部（坐姿时）",
+      "collocation": {
+        "en": "sit on someone's lap",
+        "zh": "坐在某人腿上"
+      },
+      "example": {
+        "en": "The child sat on his father's lap and listened to a story.",
+        "zh": "小孩坐在父亲腿上听故事。"
+      },
+      "id": "v000405",
+      "images": [
+        {
+          "id": "generated-v000405",
+          "src": "images/list09/v000405.webp",
+          "alt": "The child sat on his father's lap and listened to a story.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "48566d46b0e95d86e82794cc2f2f96eb073893f3505261684699c1f9715f26f8"
+    },
+    {
+      "word": "lap",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/læp/",
+        "us": "/læp/"
+      },
+      "meaning": "一圈；一段赛程",
+      "collocation": {
+        "en": "complete a lap",
+        "zh": "跑完一圈"
+      },
+      "example": {
+        "en": "She completed a lap in just two minutes.",
+        "zh": "她只用了两分钟就跑完一圈。"
+      },
+      "id": "v000406",
+      "images": [
+        {
+          "id": "generated-v000406",
+          "src": "images/list09/v000406.webp",
+          "alt": "She completed a lap in just two minutes.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "8faf7e4f2d58559bbef2d7004a17ca1e0967f3fbdb45e8bcf12289bae4122eb8"
+    },
+    {
+      "word": "limb",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/lɪm/",
+        "us": "/lɪm/"
+      },
+      "meaning": "肢体；手臂或腿",
+      "collocation": {
+        "en": "artificial limb",
+        "zh": "假肢"
+      },
+      "example": {
+        "en": "The new artificial limb helped the patient regain mobility.",
+        "zh": "新型假肢帮助患者恢复行动能力。"
+      },
+      "id": "v000407",
+      "images": [
+        {
+          "id": "generated-v000407",
+          "src": "images/list09/v000407.webp",
+          "alt": "The new artificial limb helped the patient regain mobility.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "cba190d99e6550c1c6001db53efa7790648ef21747a5b88af7f44fda86013d9d"
+    },
+    {
+      "word": "liver",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈlɪvə(r)/",
+        "us": "/ˈlɪvər/"
+      },
+      "meaning": "肝脏",
+      "collocation": {
+        "en": "liver function",
+        "zh": "肝功能"
+      },
+      "example": {
+        "en": "The doctor ordered a liver function test.",
+        "zh": "医生安排了肝功能检查。"
+      },
+      "id": "v000408",
+      "images": [
+        {
+          "id": "generated-v000408",
+          "src": "images/list09/v000408.webp",
+          "alt": "The doctor ordered a liver function test.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "50bd749b0ad3f2b2445f9eb2c54f9d1ca19422f8204197ee536b01f684927556"
+    },
+    {
+      "word": "palm",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/pɑːm/",
+        "us": "/pɑːm/"
+      },
+      "meaning": "手掌",
+      "collocation": {
+        "en": "palm of one's hand",
+        "zh": "手掌心"
+      },
+      "example": {
+        "en": "He placed the coin in the palm of his hand.",
+        "zh": "他把硬币放在手掌心。"
+      },
+      "id": "v000409",
+      "images": [
+        {
+          "id": "generated-v000409",
+          "src": "images/list09/v000409.webp",
+          "alt": "He placed the coin in the palm of his hand.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "3c66e39f4b43dc6d5c84e42ee4e395dc562752b0c0797e51c779c340ac7a3118"
+    },
+    {
+      "word": "palm",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/pɑːm/",
+        "us": "/pɑːm/"
+      },
+      "meaning": "棕榈树",
+      "collocation": {
+        "en": "palm tree",
+        "zh": "棕榈树"
+      },
+      "example": {
+        "en": "Many palm trees grow beside the beach.",
+        "zh": "海滩旁种着很多棕榈树。"
+      },
+      "id": "v000410",
+      "images": [
+        {
+          "id": "generated-v000410",
+          "src": "images/list09/v000410.webp",
+          "alt": "Many palm trees grow beside the beach.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "26078900e23e6388fa9c3923d1e980fed94fcd61ef102deb298161193e093cc5"
+    },
+    {
+      "word": "rib",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/rɪb/",
+        "us": "/rɪb/"
+      },
+      "meaning": "肋骨",
+      "collocation": {
+        "en": "broken rib",
+        "zh": "肋骨骨折"
+      },
+      "example": {
+        "en": "He suffered a broken rib in the fall.",
+        "zh": "跌倒使他断了一根肋骨。"
+      },
+      "id": "v000411",
+      "images": [
+        {
+          "id": "generated-v000411",
+          "src": "images/list09/v000411-v2.webp",
+          "alt": "He suffered a broken rib in the fall.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "5b5f3874664fd808c81b8bb156bac2a04c50cff168ce632f52b39f1591fa0fee"
+    },
+    {
+      "word": "rib",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/rɪb/",
+        "us": "/rɪb/"
+      },
+      "meaning": "善意地取笑",
+      "collocation": {
+        "en": "rib someone about",
+        "zh": "拿……打趣某人"
+      },
+      "example": {
+        "en": "His colleagues ribbed him about his old phone.",
+        "zh": "同事们拿他的旧手机开玩笑。"
+      },
+      "id": "v000412",
+      "images": [
+        {
+          "id": "generated-v000412",
+          "src": "images/list09/v000412.webp",
+          "alt": "His colleagues ribbed him about his old phone.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "389178c8150aab89ccc569fbca1220bb71e386d6b9582d9982485057d1413e73"
+    },
+    {
+      "word": "wrist",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/rɪst/",
+        "us": "/rɪst/"
+      },
+      "meaning": "手腕",
+      "collocation": {
+        "en": "wrist injury",
+        "zh": "手腕受伤"
+      },
+      "example": {
+        "en": "Long hours of typing caused discomfort in his wrist.",
+        "zh": "长时间打字让他的手腕不舒服。"
+      },
+      "id": "v000413",
+      "images": [
+        {
+          "id": "generated-v000413",
+          "src": "images/list09/v000413.webp",
+          "alt": "Long hours of typing caused discomfort in his wrist.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "52d11cf2c2053486b3315aa9c612538cde2d79018d18986b3b0d9cf4919040bc"
+    },
+    {
+      "word": "buck",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/bʌk/",
+        "us": "/bʌk/"
+      },
+      "meaning": "美元（口语）",
+      "collocation": {
+        "en": "a few bucks",
+        "zh": "几美元"
+      },
+      "example": {
+        "en": "This coffee costs just a few bucks.",
+        "zh": "这杯咖啡只要几美元。"
+      },
+      "id": "v000414",
+      "images": [
+        {
+          "id": "generated-v000414",
+          "src": "images/list09/v000414.webp",
+          "alt": "This coffee costs just a few bucks.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "34f1d9cff4f7d9540261336ae3dc4a47fbd520a146333a1465453edd25278730"
+    },
+    {
+      "word": "buck",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/bʌk/",
+        "us": "/bʌk/"
+      },
+      "meaning": "雄鹿；雄性动物",
+      "collocation": {
+        "en": "a young buck",
+        "zh": "年轻的雄鹿"
+      },
+      "example": {
+        "en": "A young buck crossed the forest clearing.",
+        "zh": "一只年轻的雄鹿走过林间空地。"
+      },
+      "id": "v000415",
+      "images": [
+        {
+          "id": "generated-v000415",
+          "src": "images/list09/v000415.webp",
+          "alt": "A young buck crossed the forest clearing.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "a9241610e78cbb943521d9e45a6b5fda1b4f6e50aab1717c8e80a41a1e4fe110"
+    },
+    {
+      "word": "buck",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/bʌk/",
+        "us": "/bʌk/"
+      },
+      "meaning": "反抗；抵制",
+      "collocation": {
+        "en": "buck the trend",
+        "zh": "逆势而行"
+      },
+      "example": {
+        "en": "The company bucked the trend and grew during the industry downturn.",
+        "zh": "这家公司在行业低迷时逆势增长。"
+      },
+      "id": "v000416",
+      "images": [
+        {
+          "id": "generated-v000416",
+          "src": "images/list09/v000416-v2.webp",
+          "alt": "The company bucked the trend and grew during the industry downturn.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "ec183b52a979c894683028221ff1488a5f4df80192f1bec918fc77befbc4756b"
+    },
+    {
+      "word": "coinage",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈkɔɪnɪdʒ/",
+        "us": "/ˈkɔɪnɪdʒ/"
+      },
+      "meaning": "铸币；硬币总称",
+      "collocation": {
+        "en": "ancient coinage",
+        "zh": "古代钱币"
+      },
+      "example": {
+        "en": "The museum has a large collection of ancient coinage.",
+        "zh": "博物馆收藏了大量古代钱币。"
+      },
+      "id": "v000417",
+      "images": [
+        {
+          "id": "generated-v000417",
+          "src": "images/list09/v000417.webp",
+          "alt": "The museum has a large collection of ancient coinage.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "6629a07c08e0f7ec4361694255f3a654c61b7f37f93ba3e81cbf5c2ab836e937"
+    },
+    {
+      "word": "coinage",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈkɔɪnɪdʒ/",
+        "us": "/ˈkɔɪnɪdʒ/"
+      },
+      "meaning": "新造词；词语创造",
+      "collocation": {
+        "en": "the coinage of a term",
+        "zh": "一个术语的创造"
+      },
+      "example": {
+        "en": "The coinage of the new term reflects technological progress.",
+        "zh": "这个新术语的出现反映了技术进步。"
+      },
+      "id": "v000418",
+      "images": [
+        {
+          "id": "generated-v000418",
+          "src": "images/list09/v000418-v2.webp",
+          "alt": "The coinage of the new term reflects technological progress.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "93b7e57e52711fcca942fe3787d4f5dbdcd63dbf628f51b0992d8a04df4206d0"
+    },
+    {
+      "word": "copper",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈkɒpə(r)/",
+        "us": "/ˈkɑːpər/"
+      },
+      "meaning": "铜",
+      "collocation": {
+        "en": "copper wire",
+        "zh": "铜线"
+      },
+      "example": {
+        "en": "This cable uses copper wire to conduct electricity.",
+        "zh": "这根电缆使用铜线导电。"
+      },
+      "id": "v000419",
+      "images": [
+        {
+          "id": "generated-v000419",
+          "src": "images/list09/v000419.webp",
+          "alt": "This cable uses copper wire to conduct electricity.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "aab78e418d5921ad3419f399cff7c335a89eaa6d949d229b43876dc99f392b71"
+    },
+    {
+      "word": "copper",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈkɒpə(r)/",
+        "us": "/ˈkɑːpər/"
+      },
+      "meaning": "铜币；警察（英式口语）",
+      "collocation": {
+        "en": "a copper coin",
+        "zh": "一枚铜币"
+      },
+      "example": {
+        "en": "He found an old copper coin in the drawer.",
+        "zh": "他在抽屉里找到了一枚旧铜币。"
+      },
+      "id": "v000420",
+      "images": [
+        {
+          "id": "generated-v000420",
+          "src": "images/list09/v000420.webp",
+          "alt": "He found an old copper coin in the drawer.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "87c623e88123127728fad031f3533aa5c92db6b2963114feabf3468ac531f2f2"
+    },
+    {
+      "word": "dime",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/daɪm/",
+        "us": "/daɪm/"
+      },
+      "meaning": "十美分硬币",
+      "collocation": {
+        "en": "a dime a dozen",
+        "zh": "十分常见；不值钱"
+      },
+      "example": {
+        "en": "These phone accessories are a dime a dozen nowadays.",
+        "zh": "这类手机配件现在十分常见。"
+      },
+      "id": "v000421",
+      "images": [
+        {
+          "id": "generated-v000421",
+          "src": "images/list09/v000421-v2.webp",
+          "alt": "These phone accessories are a dime a dozen nowadays.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "ac333416a73f8b5334027b95da6e015a50b91665edd35697c591959ccd13b0d7"
+    },
+    {
+      "word": "nickel",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈnɪkl/",
+        "us": "/ˈnɪkl/"
+      },
+      "meaning": "镍；镍金属",
+      "collocation": {
+        "en": "nickel alloy",
+        "zh": "镍合金"
+      },
+      "example": {
+        "en": "The part is made from a corrosion-resistant nickel alloy.",
+        "zh": "这种零件由耐腐蚀的镍合金制成。"
+      },
+      "id": "v000422",
+      "images": [
+        {
+          "id": "generated-v000422",
+          "src": "images/list09/v000422.webp",
+          "alt": "The part is made from a corrosion-resistant nickel alloy.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "d86f87ed64e3e3bf662fee570b5b7e119856422eb29eb70ad3625351e9d78136"
+    },
+    {
+      "word": "nickel",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈnɪkl/",
+        "us": "/ˈnɪkl/"
+      },
+      "meaning": "五美分硬币",
+      "collocation": {
+        "en": "a nickel and a dime",
+        "zh": "一枚五美分和一枚十美分硬币"
+      },
+      "example": {
+        "en": "He found a nickel in his pocket.",
+        "zh": "他在口袋里找出了一枚五美分硬币。"
+      },
+      "id": "v000423",
+      "images": [
+        {
+          "id": "generated-v000423",
+          "src": "images/list09/v000423-v2.webp",
+          "alt": "He found a nickel in his pocket.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "dfed9bfb50dce966ac2315ebadf1d361e8a12b636dfbb89f69e44e9b0263526a"
+    },
+    {
+      "word": "heartfelt",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ˈhɑːtfelt/",
+        "us": "/ˈhɑːrtfelt/"
+      },
+      "meaning": "衷心的；真诚的",
+      "collocation": {
+        "en": "heartfelt thanks",
+        "zh": "衷心感谢"
+      },
+      "example": {
+        "en": "I offer heartfelt thanks to the colleagues who helped me.",
+        "zh": "我向帮助过我的同事表示衷心感谢。"
+      },
+      "id": "v000424",
+      "images": [
+        {
+          "id": "generated-v000424",
+          "src": "images/list09/v000424.webp",
+          "alt": "I offer heartfelt thanks to the colleagues who helped me.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "e1c970d362272f8222771c46a4cad4750e9271ec83c990ae59fe2abc465512a4"
+    },
+    {
+      "word": "impulse",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈɪmpʌls/",
+        "us": "/ˈɪmpʌls/"
+      },
+      "meaning": "冲动；一时念头",
+      "collocation": {
+        "en": "on impulse",
+        "zh": "一时冲动"
+      },
+      "example": {
+        "en": "I bought the book on impulse.",
+        "zh": "我一时冲动买下了这本书。"
+      },
+      "id": "v000425",
+      "images": [
+        {
+          "id": "generated-v000425",
+          "src": "images/list09/v000425.webp",
+          "alt": "I bought the book on impulse.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "7979c846ce840ecd76e58adc3e26f31cee9c46f6e890309a01bf0ebcbd6c290c"
+    },
+    {
+      "word": "impulse",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈɪmpʌls/",
+        "us": "/ˈɪmpʌls/"
+      },
+      "meaning": "脉冲；神经冲动",
+      "collocation": {
+        "en": "electrical impulse",
+        "zh": "电脉冲"
+      },
+      "example": {
+        "en": "The sensor sends an electrical impulse to the controller.",
+        "zh": "传感器向控制器发送电脉冲。"
+      },
+      "id": "v000426",
+      "images": [
+        {
+          "id": "generated-v000426",
+          "src": "images/list09/v000426.webp",
+          "alt": "The sensor sends an electrical impulse to the controller.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "372d20874c77f43d0a6da05097b6dda4f9cc9b51eccf42f531b540d40a32f981"
+    },
+    {
+      "word": "alphabet",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈælfəbet/",
+        "us": "/ˈælfəbet/"
+      },
+      "meaning": "字母表",
+      "collocation": {
+        "en": "the English alphabet",
+        "zh": "英语字母表"
+      },
+      "example": {
+        "en": "The English alphabet has twenty-six letters.",
+        "zh": "英语字母表有二十六个字母。"
+      },
+      "id": "v000427",
+      "images": [
+        {
+          "id": "generated-v000427",
+          "src": "images/list09/v000427.webp",
+          "alt": "The English alphabet has twenty-six letters.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "a8a628b9a87ed69f9c509a3aff8d370289cb609f994bfbb9be5f14bc4afcd350"
+    },
+    {
+      "word": "colon",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈkəʊlən/",
+        "us": "/ˈkoʊlən/"
+      },
+      "meaning": "冒号（标点）",
+      "collocation": {
+        "en": "use a colon",
+        "zh": "使用冒号"
+      },
+      "example": {
+        "en": "You can use a colon before a list of items.",
+        "zh": "在列举项目之前可以使用冒号。"
+      },
+      "id": "v000428",
+      "images": [
+        {
+          "id": "generated-v000428",
+          "src": "images/list09/v000428.webp",
+          "alt": "You can use a colon before a list of items.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "f28c5c134328d7429e6890e6ba64a069859a4634f8d8419351823f7c6eb2b215"
+    },
+    {
+      "word": "colon",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈkəʊlən/",
+        "us": "/ˈkoʊlən/"
+      },
+      "meaning": "结肠",
+      "collocation": {
+        "en": "colon cancer",
+        "zh": "结肠癌"
+      },
+      "example": {
+        "en": "The doctor explained the importance of colon cancer screening.",
+        "zh": "医生向他解释了结肠癌筛查的重要性。"
+      },
+      "id": "v000429",
+      "images": [
+        {
+          "id": "generated-v000429",
+          "src": "images/list09/v000429.webp",
+          "alt": "The doctor explained the importance of colon cancer screening.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "df2b10eb99805eeedda35b0a54943359394942e3826e58ac0d609ba8e0fe1acd"
+    },
+    {
+      "word": "idiom",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈɪdiəm/",
+        "us": "/ˈɪdiəm/"
+      },
+      "meaning": "习语；惯用语",
+      "collocation": {
+        "en": "common English idiom",
+        "zh": "常见英语习语"
+      },
+      "example": {
+        "en": "This idiom is common in everyday English conversation.",
+        "zh": "这个习语在日常英语会话中很常见。"
+      },
+      "id": "v000430",
+      "images": [
+        {
+          "id": "generated-v000430",
+          "src": "images/list09/v000430.webp",
+          "alt": "This idiom is common in everyday English conversation.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "8db90d00df24ef5ec0c2fa090411ac688c69e9e1056c6a706c666714ad4da608"
+    },
+    {
+      "word": "irony",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈaɪrəni/",
+        "us": "/ˈaɪrəni/"
+      },
+      "meaning": "讽刺；具有讽刺意味的事",
+      "collocation": {
+        "en": "the irony is that",
+        "zh": "讽刺的是……"
+      },
+      "example": {
+        "en": "The irony is that the security system itself failed.",
+        "zh": "讽刺的是，安全系统本身出了故障。"
+      },
+      "id": "v000431",
+      "images": [
+        {
+          "id": "generated-v000431",
+          "src": "images/list09/v000431.webp",
+          "alt": "The irony is that the security system itself failed.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "8af262a29206aa84fa3ec0be39be2474e7732c5f6c92bc5345e5cd1e7b424368"
+    },
+    {
+      "word": "narrate",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/nəˈreɪt/",
+        "us": "/ˈnæreɪt/"
+      },
+      "meaning": "叙述；讲述",
+      "collocation": {
+        "en": "narrate a story",
+        "zh": "讲述故事"
+      },
+      "example": {
+        "en": "The teacher asked the student to narrate the experience in English.",
+        "zh": "老师让学生用英语讲述这段经历。"
+      },
+      "id": "v000432",
+      "images": [
+        {
+          "id": "generated-v000432",
+          "src": "images/list09/v000432.webp",
+          "alt": "The teacher asked the student to narrate the experience in English.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "50f474da3c87918d5bdb511693d4d6f9bf89f61a7a2338ce0fa53f0a158090ca"
+    },
+    {
+      "word": "proverb",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈprɒvɜːb/",
+        "us": "/ˈprɑːvɜːrb/"
+      },
+      "meaning": "谚语",
+      "collocation": {
+        "en": "as the proverb goes",
+        "zh": "正如谚语所说"
+      },
+      "example": {
+        "en": "As the proverb goes, practice makes perfect.",
+        "zh": "正如谚语所说，熟能生巧。"
+      },
+      "id": "v000433",
+      "images": [
+        {
+          "id": "generated-v000433",
+          "src": "images/list09/v000433.webp",
+          "alt": "As the proverb goes, practice makes perfect.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "6efbcfd7d7033e0f88063b5ef976fd71340794aa9ca1c7676189e35cc69b12d4"
+    },
+    {
+      "word": "riddle",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈrɪdl/",
+        "us": "/ˈrɪdl/"
+      },
+      "meaning": "谜语；难题",
+      "collocation": {
+        "en": "solve a riddle",
+        "zh": "解开谜语"
+      },
+      "example": {
+        "en": "The children spent a long time solving the riddle.",
+        "zh": "孩子们花了很久才解开谜语。"
+      },
+      "id": "v000434",
+      "images": [
+        {
+          "id": "generated-v000434",
+          "src": "images/list09/v000434.webp",
+          "alt": "The children spent a long time solving the riddle.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "da7a3fc36bc040d9ab78c33a550d0e5c87b0e1c854e69f86fa1362abd1e90d6d"
+    },
+    {
+      "word": "riddle",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ˈrɪdl/",
+        "us": "/ˈrɪdl/"
+      },
+      "meaning": "使充满（问题、漏洞等）",
+      "collocation": {
+        "en": "be riddled with",
+        "zh": "充满……"
+      },
+      "example": {
+        "en": "The old system is riddled with security vulnerabilities.",
+        "zh": "这个旧系统充满了安全漏洞。"
+      },
+      "id": "v000435",
+      "images": [
+        {
+          "id": "generated-v000435",
+          "src": "images/list09/v000435.webp",
+          "alt": "The old system is riddled with security vulnerabilities.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "0819c9bf934b2219fd6bf2a64ae3ab8d1fec72bb250c691a42af9e33b113dae1"
+    },
+    {
+      "word": "hardship",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈhɑːdʃɪp/",
+        "us": "/ˈhɑːrdʃɪp/"
+      },
+      "meaning": "艰难；困苦",
+      "collocation": {
+        "en": "financial hardship",
+        "zh": "经济困难"
+      },
+      "example": {
+        "en": "Unemployment caused financial hardship for the family.",
+        "zh": "失业给家庭带来了经济困难。"
+      },
+      "id": "v000436",
+      "images": [
+        {
+          "id": "generated-v000436",
+          "src": "images/list09/v000436.webp",
+          "alt": "Unemployment caused financial hardship for the family.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "1634a351755a4aa1b14f7e57de6358056065daef6763fa818acb5eb73010a03f"
+    },
+    {
+      "word": "dignity",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈdɪɡnəti/",
+        "us": "/ˈdɪɡnəti/"
+      },
+      "meaning": "尊严；庄严",
+      "collocation": {
+        "en": "maintain one's dignity",
+        "zh": "保持尊严"
+      },
+      "example": {
+        "en": "He maintained his dignity even in difficult circumstances.",
+        "zh": "即使在困难中，他仍保持尊严。"
+      },
+      "id": "v000437",
+      "images": [
+        {
+          "id": "generated-v000437",
+          "src": "images/list09/v000437.webp",
+          "alt": "He maintained his dignity even in difficult circumstances.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "81990491867d09bb00c1afae01e69572acb145ed0c2cf2d40f6f592f9a658872"
+    },
+    {
+      "word": "ally",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈælaɪ/",
+        "us": "/ˈælaɪ/"
+      },
+      "meaning": "盟友；支持者",
+      "collocation": {
+        "en": "close ally",
+        "zh": "亲密盟友"
+      },
+      "example": {
+        "en": "The two companies became close strategic allies.",
+        "zh": "两家公司成为战略合作盟友。"
+      },
+      "id": "v000438",
+      "images": [
+        {
+          "id": "generated-v000438",
+          "src": "images/list09/v000438.webp",
+          "alt": "The two companies became close strategic allies.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "cffb6e8e556aca690b6e341ab1ce6f4aaa0857b924c1f13b215d5951c4e246a9"
+    },
+    {
+      "word": "ally",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/əˈlaɪ/",
+        "us": "/əˈlaɪ/"
+      },
+      "meaning": "结盟；联合",
+      "collocation": {
+        "en": "ally with",
+        "zh": "与……结盟"
+      },
+      "example": {
+        "en": "The startup decided to ally with a larger company.",
+        "zh": "这家创业公司决定与大型企业合作。"
+      },
+      "id": "v000439",
+      "images": [
+        {
+          "id": "generated-v000439",
+          "src": "images/list09/v000439.webp",
+          "alt": "The startup decided to ally with a larger company.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "314c1106918f862ac32df17ba0a634210a6ef5eeebd038c903cbc37035c7d505"
+    },
+    {
+      "word": "cement",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/sɪˈment/",
+        "us": "/sɪˈment/"
+      },
+      "meaning": "水泥",
+      "collocation": {
+        "en": "cement mixture",
+        "zh": "水泥混合物"
+      },
+      "example": {
+        "en": "The workers are preparing a cement mixture.",
+        "zh": "工人正在搅拌水泥混合物。"
+      },
+      "id": "v000440",
+      "images": [
+        {
+          "id": "generated-v000440",
+          "src": "images/list09/v000440.webp",
+          "alt": "The workers are preparing a cement mixture.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "213df626fc09da24dcb0a1efc37a7498e20d68c098444a7fb86724b94910ce56"
+    },
+    {
+      "word": "cement",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/sɪˈment/",
+        "us": "/sɪˈment/"
+      },
+      "meaning": "巩固；加强",
+      "collocation": {
+        "en": "cement a relationship",
+        "zh": "巩固关系"
+      },
+      "example": {
+        "en": "The joint project helped cement their relationship.",
+        "zh": "联合项目进一步巩固了双方的关系。"
+      },
+      "id": "v000441",
+      "images": [
+        {
+          "id": "generated-v000441",
+          "src": "images/list09/v000441.webp",
+          "alt": "The joint project helped cement their relationship.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "182acc064fea806c8fb28bcea2511f06e512a327188707c7bce954e3a1d8f87a"
+    },
+    {
+      "word": "rally",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈræli/",
+        "us": "/ˈræli/"
+      },
+      "meaning": "集会；群众大会",
+      "collocation": {
+        "en": "hold a rally",
+        "zh": "举行集会"
+      },
+      "example": {
+        "en": "Thousands of people attended a rally in the city center.",
+        "zh": "数千人在市中心参加了集会。"
+      },
+      "id": "v000442",
+      "images": [
+        {
+          "id": "generated-v000442",
+          "src": "images/list09/v000442.webp",
+          "alt": "Thousands of people attended a rally in the city center.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "9a4307d135f4c72f9a706266ea36c6f9c54494f79bd2c96873a879d7944af68f"
+    },
+    {
+      "word": "rally",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈræli/",
+        "us": "/ˈræli/"
+      },
+      "meaning": "（价格、股市）回升",
+      "collocation": {
+        "en": "market rally",
+        "zh": "市场反弹"
+      },
+      "example": {
+        "en": "Technology stocks drove this week's market rally.",
+        "zh": "科技股推动了本周的市场反弹。"
+      },
+      "id": "v000443",
+      "images": [
+        {
+          "id": "generated-v000443",
+          "src": "images/list09/v000443.webp",
+          "alt": "Technology stocks drove this week's market rally.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "2a04b3af76e339095d6ba5ad2a436b18bd74ab5b9e15b49c53ef17ec24a9eb8f"
+    },
+    {
+      "word": "rally",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ˈræli/",
+        "us": "/ˈræli/"
+      },
+      "meaning": "重新振作；反弹",
+      "collocation": {
+        "en": "rally after a decline",
+        "zh": "下跌后反弹"
+      },
+      "example": {
+        "en": "The share price rallied after several days of declines.",
+        "zh": "股价在连续下跌后开始反弹。"
+      },
+      "id": "v000444",
+      "images": [
+        {
+          "id": "generated-v000444",
+          "src": "images/list09/v000444.webp",
+          "alt": "The share price rallied after several days of declines.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "f785fc5a6e8d488b2dd8638d1b3c883d31fc2375c626cb39c3c9dce7cc5b763e"
+    },
+    {
+      "word": "appropriate",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/əˈprəʊpriət/",
+        "us": "/əˈproʊpriət/"
+      },
+      "meaning": "适当的；合适的",
+      "collocation": {
+        "en": "appropriate measures",
+        "zh": "适当措施"
+      },
+      "example": {
+        "en": "We need to take appropriate measures to protect the data.",
+        "zh": "我们需要采取适当措施保护数据。"
+      },
+      "id": "v000445",
+      "images": [
+        {
+          "id": "generated-v000445",
+          "src": "images/list09/v000445.webp",
+          "alt": "We need to take appropriate measures to protect the data.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "4b62d024c991741e3e630ca02f1e9f936cf0ab2c7cfc9df2228cbd4ef13c5b92"
+    },
+    {
+      "word": "appropriate",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/əˈprəʊprieɪt/",
+        "us": "/əˈproʊprieɪt/"
+      },
+      "meaning": "拨款；挪用；占用",
+      "collocation": {
+        "en": "appropriate funds",
+        "zh": "拨款；挪用资金"
+      },
+      "example": {
+        "en": "The legislature appropriated funds for the new hospital.",
+        "zh": "议会批准拨款用于新医院。"
+      },
+      "id": "v000446",
+      "images": [
+        {
+          "id": "generated-v000446",
+          "src": "images/list09/v000446.webp",
+          "alt": "The legislature appropriated funds for the new hospital.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "9b358d9efed31a26b6b7f0afe882f6cd4c3fa11ae4b70b29378d957bcb9b201c"
+    },
+    {
+      "word": "awe",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ɔː/",
+        "us": "/ɔː/"
+      },
+      "meaning": "敬畏；惊叹",
+      "collocation": {
+        "en": "in awe of",
+        "zh": "对……肃然起敬"
+      },
+      "example": {
+        "en": "We were in awe of the magnificent natural scenery.",
+        "zh": "我们对壮丽的自然风景感到敬畏。"
+      },
+      "id": "v000447",
+      "images": [
+        {
+          "id": "generated-v000447",
+          "src": "images/list09/v000447.webp",
+          "alt": "We were in awe of the magnificent natural scenery.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "8fd5ca4dc03a5ebcacc3b1c9a0aa42c47501874b751fb36beb34d36abf1daafb"
+    },
+    {
+      "word": "awe",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ɔː/",
+        "us": "/ɔː/"
+      },
+      "meaning": "使惊叹；使敬畏",
+      "collocation": {
+        "en": "be awed by",
+        "zh": "被……震撼"
+      },
+      "example": {
+        "en": "The audience was awed by her performance.",
+        "zh": "观众被她的演奏深深震撼。"
+      },
+      "id": "v000448",
+      "images": [
+        {
+          "id": "generated-v000448",
+          "src": "images/list09/v000448.webp",
+          "alt": "The audience was awed by her performance.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "a6587755eca64bd6d64bc2bbf668914cc60554906f6edf0b83e8282c391262d7"
+    },
+    {
+      "word": "irrational",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ɪˈræʃənl/",
+        "us": "/ɪˈræʃənl/"
+      },
+      "meaning": "不理性的；无理的",
+      "collocation": {
+        "en": "irrational fear",
+        "zh": "无理的恐惧"
+      },
+      "example": {
+        "en": "He has an irrational fear of flying.",
+        "zh": "他对飞行有一种不理性的恐惧。"
+      },
+      "id": "v000449",
+      "images": [
+        {
+          "id": "generated-v000449",
+          "src": "images/list09/v000449.webp",
+          "alt": "He has an irrational fear of flying.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "33407f6f071742780bc1f21b18e760e88fcf08a250051856803dd5128a75dae5"
+    },
+    {
+      "word": "paradox",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈpærədɒks/",
+        "us": "/ˈpærədɑːks/"
+      },
+      "meaning": "悖论；自相矛盾的情况",
+      "collocation": {
+        "en": "the paradox is that",
+        "zh": "矛盾的是……"
+      },
+      "example": {
+        "en": "The paradox is that more tools do not necessarily mean greater efficiency.",
+        "zh": "矛盾的是，工具越多，效率不一定越高。"
+      },
+      "id": "v000450",
+      "images": [
+        {
+          "id": "generated-v000450",
+          "src": "images/list09/v000450.webp",
+          "alt": "The paradox is that more tools do not necessarily mean greater efficiency.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "91570bc11fd1a8c2b088f29f82c2e50b995eb05c73154e1374fda5660b040d6b"
+    }
+  ]
+}

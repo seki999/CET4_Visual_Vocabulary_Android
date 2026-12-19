@@ -631,6 +631,227 @@
       "synonyms": [],
       "antonyms": [],
       "sources": []
+    },
+    {
+      "wordId": "v000388",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "bowel",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "bowel 指肠道，常用复数 bowels。bowel movement 是排便，医生问诊时常询问 bowel movements。把这个词与肠道模型及问诊场景联系起来。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000389",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "breast",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "breast 可指胸部、乳房，也可指禽类胸肉。breast tissue 是乳房组织，chicken breast 是鸡胸肉。通过医疗问诊与餐桌两个场景区分不同用法。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000390",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "breast",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "禽类胸肉。chicken breast 表示鸡胸肉。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000391",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "brow",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "brow 可指额头或眉部。furrow one's brow 是皱眉，wipe one's brow 是擦额头。联想遇到难题时额头出现皱纹的表情。eyebrow 由 eye 和 brow 组成，表示眉毛。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000392",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "chest",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "chest 既可指胸部，也可指储物箱。chest pain 是胸痛，wooden chest 是木箱，chest of drawers 是抽屉柜。分别联想人体胸部和带盖的大木箱。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000393",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "chest",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "箱子；柜子。wooden chest 表示木箱。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000394",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "curl",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "curl 作动词表示卷曲，curl up 可指蜷缩；作名词表示卷发或卷曲物。curly 是卷曲的，curled 是卷起的。联想蜷成一团的猫和额头上的一绺卷发。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000395",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "curl",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "卷发；卷曲物。a curl of hair 表示一缕卷发。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000396",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "elbow",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "elbow 名词是肘部，bend your elbow 是弯曲手肘。作动词时可表示用肘推挤，elbow one's way through 是用肘在人群中挤过去。通过手臂弯曲与挤过人群的动作记忆。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000397",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "elbow",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "用肘推挤。elbow one's way through 表示用肘挤过。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000398",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "eyebrow",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "由 eye（眼睛）与 brow（眉部）组成，指眉毛。raise an eyebrow 是挑眉，常表达惊讶或怀疑。联想听到意外价格后挑起一边眉毛的表情。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000399",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "flesh",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "flesh 指身体的肉或软组织。flesh and blood 既可强调血肉之躯，也可指骨肉亲人；in the flesh 表示本人、亲自。联想员工需要休息，是因为他们都是有血有肉的人。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000400",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "gut",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "gut 可指肠道，gut health 是肠道健康；也可指直觉，a gut feeling 是直觉。guts 还可表示勇气。身体义联想肠道模型，直觉义联想没有详细推理却产生的判断。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
     }
   ],
   "dialogues": [
@@ -947,6 +1168,144 @@
           "zh": "明天我们会向赞助方发送清楚的书面复盘，包括剩余维修与新的支持安排。",
           "wordIds": [],
           "scene": "An opening worth celebrating / 值得庆祝的开幕"
+        },
+        {
+          "id": "list08-scene08-line00",
+          "speaker": "1",
+          "en": "The arts center will host the clinic's information day. The staff need a private room to discuss bowel concerns.",
+          "zh": "艺术中心将承办诊所的信息日；工作人员需要一间私密房间来交流肠道问题。",
+          "wordIds": [
+            "v000388"
+          ],
+          "scene": "A community health weekend / 社区健康周末"
+        },
+        {
+          "id": "list08-scene08-line01",
+          "speaker": "2",
+          "en": "We will also provide appointment information for breast screening, with no examinations in the public hall.",
+          "zh": "我们还将提供乳腺筛查预约信息，公共大厅内不进行检查。",
+          "wordIds": [
+            "v000389"
+          ],
+          "scene": "A community health weekend / 社区健康周末"
+        },
+        {
+          "id": "list08-scene09-line00",
+          "speaker": "1",
+          "en": "For lunch, the kitchen will prepare chicken breast with vegetables. Please confirm the number of volunteers.",
+          "zh": "厨房将准备鸡胸肉配蔬菜作为午餐，请确认志愿者人数。",
+          "wordIds": [
+            "v000390"
+          ],
+          "scene": "Lunch for the volunteers / 志愿者午餐"
+        },
+        {
+          "id": "list08-scene09-line01",
+          "speaker": "2",
+          "en": "You furrowed your brow at the estimate. Is the cost higher than expected?",
+          "zh": "你看着估价皱起了眉头，费用是否比预期高？",
+          "wordIds": [
+            "v000391"
+          ],
+          "scene": "Lunch for the volunteers / 志愿者午餐"
+        },
+        {
+          "id": "list08-scene10-line00",
+          "speaker": "1",
+          "en": "A visitor reported chest pain to the clinic team, so I asked the nurse to speak with him immediately.",
+          "zh": "一位访客向诊所团队报告胸痛，因此我请护士立即与他沟通。",
+          "wordIds": [
+            "v000392"
+          ],
+          "scene": "Keeping the hall safe / 保持大厅安全"
+        },
+        {
+          "id": "list08-scene10-line01",
+          "speaker": "2",
+          "en": "Good. I have moved the wooden chest away from the entrance so the route remains clear.",
+          "zh": "好的。我已把木箱移离入口，让通道保持畅通。",
+          "wordIds": [
+            "v000393"
+          ],
+          "scene": "Keeping the hall safe / 保持大厅安全"
+        },
+        {
+          "id": "list08-scene11-line00",
+          "speaker": "1",
+          "en": "After the event, the caretaker's cat curled up on the sofa beside the empty reception desk.",
+          "zh": "活动结束后，管理员的猫蜷缩在空接待台旁的沙发上。",
+          "wordIds": [
+            "v000394"
+          ],
+          "scene": "Photographs after the event / 活动后的照片"
+        },
+        {
+          "id": "list08-scene11-line01",
+          "speaker": "2",
+          "en": "In the last photograph, a curl of hair fell across the photographer's forehead as she leaned down.",
+          "zh": "最后一张照片里，摄影师俯身时，一绺卷发垂在了额头上。",
+          "wordIds": [
+            "v000395"
+          ],
+          "scene": "Photographs after the event / 活动后的照片"
+        },
+        {
+          "id": "list08-scene12-line00",
+          "speaker": "1",
+          "en": "The trainer cannot lift the display because his elbow is injured. Could someone help him?",
+          "zh": "教练的肘部受伤，无法搬展示架，能请人帮帮他吗？",
+          "wordIds": [
+            "v000396"
+          ],
+          "scene": "A crowded arrival / 拥挤的入场时段"
+        },
+        {
+          "id": "list08-scene12-line01",
+          "speaker": "2",
+          "en": "Yes. I will also ask late arrivals not to elbow their way through the crowd.",
+          "zh": "可以。我还会请迟到的访客不要用肘推挤着穿过人群。",
+          "wordIds": [
+            "v000397"
+          ],
+          "scene": "A crowded arrival / 拥挤的入场时段"
+        },
+        {
+          "id": "list08-scene13-line00",
+          "speaker": "1",
+          "en": "The coordinator raised an eyebrow when I suggested working through lunch.",
+          "zh": "我建议午餐时间继续工作时，协调员挑起了眉毛。",
+          "wordIds": [
+            "v000398"
+          ],
+          "scene": "Time for a proper break / 适当休息"
+        },
+        {
+          "id": "list08-scene13-line01",
+          "speaker": "2",
+          "en": "She was right. Our volunteers are flesh and blood, so we must give everyone a proper break.",
+          "zh": "她是对的。志愿者也是血肉之躯，我们必须让每个人得到适当休息。",
+          "wordIds": [
+            "v000399"
+          ],
+          "scene": "Time for a proper break / 适当休息"
+        },
+        {
+          "id": "list08-scene14-line00",
+          "speaker": "1",
+          "en": "The final speaker will discuss gut health and answer general questions before the hall closes.",
+          "zh": "最后一位讲者将在闭馆前介绍肠道健康，并回答一般问题。",
+          "wordIds": [
+            "v000400"
+          ],
+          "scene": "The final information session / 最后一场交流"
+        },
+        {
+          "id": "list08-scene14-line01",
+          "speaker": "2",
+          "en": "Please put the appointment leaflets on the reception table, then thank the volunteers for a thoughtful weekend.",
+          "zh": "请把预约资料放在接待桌上，然后感谢志愿者们周末的周到服务。",
+          "wordIds": [],
+          "scene": "The final information session / 最后一场交流"
         }
       ]
     }
@@ -1556,6 +1915,350 @@
           ],
           "answer": 0,
           "explanation": "第三句明确把成功归因于及早交流问题与彼此倾听。"
+        }
+      ]
+    },
+    {
+      "id": "list08-scene08",
+      "title": "A community health weekend / 社区健康周末",
+      "kind": "TOEIC 商务活动安排",
+      "image": "images/list08/v000388.webp",
+      "lines": [
+        {
+          "id": "list08-scene08-line00",
+          "speaker": "1",
+          "en": "The arts center will host the clinic's information day. The staff need a private room to discuss bowel concerns.",
+          "zh": "艺术中心将承办诊所的信息日；工作人员需要一间私密房间来交流肠道问题。",
+          "wordIds": [
+            "v000388"
+          ],
+          "scene": "A community health weekend / 社区健康周末"
+        },
+        {
+          "id": "list08-scene08-line01",
+          "speaker": "2",
+          "en": "We will also provide appointment information for breast screening, with no examinations in the public hall.",
+          "zh": "我们还将提供乳腺筛查预约信息，公共大厅内不进行检查。",
+          "wordIds": [
+            "v000389"
+          ],
+          "scene": "A community health weekend / 社区健康周末"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000388",
+          "text": "肠；肠道。常用搭配 bowel movement，对应 排便。"
+        },
+        {
+          "wordId": "v000389",
+          "text": "乳房；胸部。常用搭配 breast cancer，对应 乳腺癌。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What does the clinic need?",
+          "options": [
+            "A private room.",
+            "A new orchestra.",
+            "A cooking contest."
+          ],
+          "answer": 0,
+          "explanation": "首句明确要求一间私密房间。"
+        }
+      ]
+    },
+    {
+      "id": "list08-scene09",
+      "title": "Lunch for the volunteers / 志愿者午餐",
+      "kind": "日常饮食",
+      "image": "images/list08/v000390.webp",
+      "lines": [
+        {
+          "id": "list08-scene09-line00",
+          "speaker": "1",
+          "en": "For lunch, the kitchen will prepare chicken breast with vegetables. Please confirm the number of volunteers.",
+          "zh": "厨房将准备鸡胸肉配蔬菜作为午餐，请确认志愿者人数。",
+          "wordIds": [
+            "v000390"
+          ],
+          "scene": "Lunch for the volunteers / 志愿者午餐"
+        },
+        {
+          "id": "list08-scene09-line01",
+          "speaker": "2",
+          "en": "You furrowed your brow at the estimate. Is the cost higher than expected?",
+          "zh": "你看着估价皱起了眉头，费用是否比预期高？",
+          "wordIds": [
+            "v000391"
+          ],
+          "scene": "Lunch for the volunteers / 志愿者午餐"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000390",
+          "text": "禽类胸肉。常用搭配 chicken breast，对应 鸡胸肉。"
+        },
+        {
+          "wordId": "v000391",
+          "text": "额头；眉部。常用搭配 furrow one's brow，对应 皱起眉头。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What will the kitchen serve?",
+          "options": [
+            "Chicken breast and vegetables.",
+            "Only biscuits.",
+            "A raw fish dish."
+          ],
+          "answer": 0,
+          "explanation": "第一句说明了午餐内容。"
+        }
+      ]
+    },
+    {
+      "id": "list08-scene10",
+      "title": "Keeping the hall safe / 保持大厅安全",
+      "kind": "活动安全",
+      "image": "images/list08/v000392.webp",
+      "lines": [
+        {
+          "id": "list08-scene10-line00",
+          "speaker": "1",
+          "en": "A visitor reported chest pain to the clinic team, so I asked the nurse to speak with him immediately.",
+          "zh": "一位访客向诊所团队报告胸痛，因此我请护士立即与他沟通。",
+          "wordIds": [
+            "v000392"
+          ],
+          "scene": "Keeping the hall safe / 保持大厅安全"
+        },
+        {
+          "id": "list08-scene10-line01",
+          "speaker": "2",
+          "en": "Good. I have moved the wooden chest away from the entrance so the route remains clear.",
+          "zh": "好的。我已把木箱移离入口，让通道保持畅通。",
+          "wordIds": [
+            "v000393"
+          ],
+          "scene": "Keeping the hall safe / 保持大厅安全"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000392",
+          "text": "胸部；胸腔。常用搭配 chest pain，对应 胸痛。"
+        },
+        {
+          "wordId": "v000393",
+          "text": "箱子；柜子。常用搭配 wooden chest，对应 木箱。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why was the wooden chest moved?",
+          "options": [
+            "To keep the entrance clear.",
+            "To hide the nurse's equipment.",
+            "To close the clinic."
+          ],
+          "answer": 0,
+          "explanation": "第二句明确说移走木箱是为了保持通道畅通。"
+        }
+      ]
+    },
+    {
+      "id": "list08-scene11",
+      "title": "Photographs after the event / 活动后的照片",
+      "kind": "生活与观察",
+      "image": "images/list08/v000394.webp",
+      "lines": [
+        {
+          "id": "list08-scene11-line00",
+          "speaker": "1",
+          "en": "After the event, the caretaker's cat curled up on the sofa beside the empty reception desk.",
+          "zh": "活动结束后，管理员的猫蜷缩在空接待台旁的沙发上。",
+          "wordIds": [
+            "v000394"
+          ],
+          "scene": "Photographs after the event / 活动后的照片"
+        },
+        {
+          "id": "list08-scene11-line01",
+          "speaker": "2",
+          "en": "In the last photograph, a curl of hair fell across the photographer's forehead as she leaned down.",
+          "zh": "最后一张照片里，摄影师俯身时，一绺卷发垂在了额头上。",
+          "wordIds": [
+            "v000395"
+          ],
+          "scene": "Photographs after the event / 活动后的照片"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000394",
+          "text": "卷曲；蜷缩。常用搭配 curl up，对应 蜷缩起来。"
+        },
+        {
+          "wordId": "v000395",
+          "text": "卷发；卷曲物。常用搭配 a curl of hair，对应 一缕卷发。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Where did the cat rest?",
+          "options": [
+            "On the sofa.",
+            "Inside a food box.",
+            "On the stage roof."
+          ],
+          "answer": 0,
+          "explanation": "首句说明猫蜷缩在沙发上。"
+        }
+      ]
+    },
+    {
+      "id": "list08-scene12",
+      "title": "A crowded arrival / 拥挤的入场时段",
+      "kind": "人际与秩序",
+      "image": "images/list08/v000397.webp",
+      "lines": [
+        {
+          "id": "list08-scene12-line00",
+          "speaker": "1",
+          "en": "The trainer cannot lift the display because his elbow is injured. Could someone help him?",
+          "zh": "教练的肘部受伤，无法搬展示架，能请人帮帮他吗？",
+          "wordIds": [
+            "v000396"
+          ],
+          "scene": "A crowded arrival / 拥挤的入场时段"
+        },
+        {
+          "id": "list08-scene12-line01",
+          "speaker": "2",
+          "en": "Yes. I will also ask late arrivals not to elbow their way through the crowd.",
+          "zh": "可以。我还会请迟到的访客不要用肘推挤着穿过人群。",
+          "wordIds": [
+            "v000397"
+          ],
+          "scene": "A crowded arrival / 拥挤的入场时段"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000396",
+          "text": "肘；肘部。常用搭配 elbow joint，对应 肘关节。"
+        },
+        {
+          "wordId": "v000397",
+          "text": "用肘推挤。常用搭配 elbow one's way through，对应 用肘挤过。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why does the trainer need help?",
+          "options": [
+            "His elbow is injured.",
+            "He has lost the invitation.",
+            "He is giving a concert."
+          ],
+          "answer": 0,
+          "explanation": "首句说明了教练需要帮助的原因。"
+        }
+      ]
+    },
+    {
+      "id": "list08-scene13",
+      "title": "Time for a proper break / 适当休息",
+      "kind": "工作与关怀",
+      "image": "images/list08/v000399.webp",
+      "lines": [
+        {
+          "id": "list08-scene13-line00",
+          "speaker": "1",
+          "en": "The coordinator raised an eyebrow when I suggested working through lunch.",
+          "zh": "我建议午餐时间继续工作时，协调员挑起了眉毛。",
+          "wordIds": [
+            "v000398"
+          ],
+          "scene": "Time for a proper break / 适当休息"
+        },
+        {
+          "id": "list08-scene13-line01",
+          "speaker": "2",
+          "en": "She was right. Our volunteers are flesh and blood, so we must give everyone a proper break.",
+          "zh": "她是对的。志愿者也是血肉之躯，我们必须让每个人得到适当休息。",
+          "wordIds": [
+            "v000399"
+          ],
+          "scene": "Time for a proper break / 适当休息"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000398",
+          "text": "眉毛。常用搭配 raise an eyebrow，对应 扬起眉毛；表示惊讶。"
+        },
+        {
+          "wordId": "v000399",
+          "text": "肉；肌肉组织。常用搭配 flesh and blood，对应 有血有肉的人；亲人。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What will the volunteers receive?",
+          "options": [
+            "A proper break.",
+            "An extra night shift.",
+            "A new examination."
+          ],
+          "answer": 0,
+          "explanation": "第二句强调让每个人适当休息。"
+        }
+      ]
+    },
+    {
+      "id": "list08-scene14",
+      "title": "The final information session / 最后一场交流",
+      "kind": "社区学习",
+      "image": "images/list08/v000400.webp",
+      "lines": [
+        {
+          "id": "list08-scene14-line00",
+          "speaker": "1",
+          "en": "The final speaker will discuss gut health and answer general questions before the hall closes.",
+          "zh": "最后一位讲者将在闭馆前介绍肠道健康，并回答一般问题。",
+          "wordIds": [
+            "v000400"
+          ],
+          "scene": "The final information session / 最后一场交流"
+        },
+        {
+          "id": "list08-scene14-line01",
+          "speaker": "2",
+          "en": "Please put the appointment leaflets on the reception table, then thank the volunteers for a thoughtful weekend.",
+          "zh": "请把预约资料放在接待桌上，然后感谢志愿者们周末的周到服务。",
+          "wordIds": [],
+          "scene": "The final information session / 最后一场交流"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000400",
+          "text": "肠；内脏。常用搭配 gut health，对应 肠道健康。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Where should the leaflets go?",
+          "options": [
+            "On the reception table.",
+            "In a locked attic.",
+            "On the concert seats."
+          ],
+          "answer": 0,
+          "explanation": "第二句明确要求把资料放在接待桌上。"
         }
       ]
     }
@@ -2487,6 +3190,331 @@
       "reviewed": false
     },
     {
+      "id": "v000388-p5",
+      "part": 5,
+      "prompt": "The doctor asked about his ____ movements.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "bowel",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "医生询问了他的排便情况。",
+      "explanation": "原句中的 bowel 对应 bowel（n.，肠；肠道）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000388"
+      ],
+      "testedWordIds": [
+        "v000388"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 bowel 对应 bowel（n.，肠；肠道）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000389-p5",
+      "part": 5,
+      "prompt": "Regular screening can help detect ____ cancer early.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "breast"
+      ],
+      "answer": 3,
+      "translation": "定期检查有助于早期发现乳腺癌。",
+      "explanation": "原句中的 breast 对应 breast（n.，乳房；胸部）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000389"
+      ],
+      "testedWordIds": [
+        "v000389"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 breast 对应 breast（n.，乳房；胸部）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000390-p5",
+      "part": 5,
+      "prompt": "I had grilled chicken ____ for lunch.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "breast",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "午饭我吃了烤鸡胸肉。",
+      "explanation": "原句中的 breast 对应 breast（n.，禽类胸肉）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000390"
+      ],
+      "testedWordIds": [
+        "v000390"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 breast 对应 breast（n.，禽类胸肉）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000391-p5",
+      "part": 5,
+      "prompt": "He furrowed his ____ while thinking.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "brow",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "他思考问题时皱起了眉头。",
+      "explanation": "原句中的 brow 对应 brow（n.，额头；眉部）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000391"
+      ],
+      "testedWordIds": [
+        "v000391"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 brow 对应 brow（n.，额头；眉部）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000392-p5",
+      "part": 5,
+      "prompt": "He went to the hospital because of ____ pain.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "chest",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "他因为胸痛去了医院。",
+      "explanation": "原句中的 chest 对应 chest（n.，胸部；胸腔）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000392"
+      ],
+      "testedWordIds": [
+        "v000392"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 chest 对应 chest（n.，胸部；胸腔）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000393-p5",
+      "part": 5,
+      "prompt": "There is an old wooden ____ in the attic.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "chest"
+      ],
+      "answer": 3,
+      "translation": "阁楼里有一个旧木箱。",
+      "explanation": "原句中的 chest 对应 chest（n.，箱子；柜子）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000393"
+      ],
+      "testedWordIds": [
+        "v000393"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 chest 对应 chest（n.，箱子；柜子）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000394-p5",
+      "part": 5,
+      "prompt": "The cat ____ up on the sofa and fell asleep.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "curled",
+        "appointment"
+      ],
+      "answer": 2,
+      "translation": "猫蜷缩在沙发上睡着了。",
+      "explanation": "原句中的 curled 对应 curl（v.，卷曲；蜷缩）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000394"
+      ],
+      "testedWordIds": [
+        "v000394"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 curled 对应 curl（v.，卷曲；蜷缩）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000395-p5",
+      "part": 5,
+      "prompt": "A ____ of hair fell across her forehead.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "curl",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "一缕卷发垂在她的额头上。",
+      "explanation": "原句中的 curl 对应 curl（n.，卷发；卷曲物）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000395"
+      ],
+      "testedWordIds": [
+        "v000395"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 curl 对应 curl（n.，卷发；卷曲物）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000396-p5",
+      "part": 5,
+      "prompt": "He injured his ____ joint during training.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "elbow",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "他在训练中伤到了肘关节。",
+      "explanation": "原句中的 elbow 对应 elbow（n.，肘；肘部）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000396"
+      ],
+      "testedWordIds": [
+        "v000396"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 elbow 对应 elbow（n.，肘；肘部）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000397-p5",
+      "part": 5,
+      "prompt": "He ____ his way through the crowd.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "annual",
+        "carefully",
+        "elbowed"
+      ],
+      "answer": 3,
+      "translation": "他挤过拥挤的人群。",
+      "explanation": "原句中的 elbowed 对应 elbow（v.，用肘推挤）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000397"
+      ],
+      "testedWordIds": [
+        "v000397"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 elbowed 对应 elbow（v.，用肘推挤）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000398-p5",
+      "part": 5,
+      "prompt": "She raised an ____ when she heard the price.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "eyebrow",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "听到这个价格，她惊讶地扬起眉毛。",
+      "explanation": "原句中的 eyebrow 对应 eyebrow（n.，眉毛）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000398"
+      ],
+      "testedWordIds": [
+        "v000398"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 eyebrow 对应 eyebrow（n.，眉毛）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000399-p5",
+      "part": 5,
+      "prompt": "Employees are ____ and blood and need rest.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "flesh",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "员工也是有血有肉的人，需要休息。",
+      "explanation": "原句中的 flesh 对应 flesh（n.，肉；肌肉组织）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000399"
+      ],
+      "testedWordIds": [
+        "v000399"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 flesh 对应 flesh（n.，肉；肌肉组织）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000400-p5",
+      "part": 5,
+      "prompt": "A balanced diet helps maintain ____ health.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "gut",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "均衡饮食有助于维持肠道健康。",
+      "explanation": "原句中的 gut 对应 gut（n.，肠；内脏）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000400"
+      ],
+      "testedWordIds": [
+        "v000400"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 gut 对应 gut（n.，肠；内脏）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
       "id": "list08-p1",
       "part": 1,
       "prompt": "Which statement best describes the photograph?",
@@ -2737,35 +3765,31 @@
     {
       "id": "list08-p7",
       "part": 7,
-      "prompt": "Why did the team overcome the technical challenges?",
+      "prompt": "Where should the leaflets go?",
       "transcript": [],
-      "passage": "Team chat\nMaya: The orchestra played beautifully, and the media heaped praise on the young trumpet player after the workshop.\nEli: Opening safely was a triumph over adversity, not just a successful ticket sale.\nMaya: The team triumphed over the technical challenges because people shared problems early and listened to each other.\nEli: Tomorrow we will send a clear written review to the sponsors, including the remaining repairs and the new support arrangements.",
+      "passage": "Team chat\nMaya: The final speaker will discuss gut health and answer general questions before the hall closes.\nEli: Please put the appointment leaflets on the reception table, then thank the volunteers for a thoughtful weekend.",
       "options": [
-        "They shared problems early and listened.",
-        "They hid every problem from one another.",
-        "They cancelled all safety checks.",
+        "On the reception table.",
+        "In a locked attic.",
+        "On the concert seats.",
         "The message gives no relevant information."
       ],
       "answer": 0,
-      "translation": "管弦乐队演奏得很美，工作坊结束后媒体对年轻小号手大加赞赏。 安全开幕是战胜逆境的胜利，而不只是门票销售成功。 团队战胜技术挑战，是因为大家及早交流问题并彼此倾听。 明天我们会向赞助方发送清楚的书面复盘，包括剩余维修与新的支持安排。",
-      "explanation": "第三句明确把成功归因于及早交流问题与彼此倾听。",
+      "translation": "最后一位讲者将在闭馆前介绍肠道健康，并回答一般问题。 请把预约资料放在接待桌上，然后感谢志愿者们周末的周到服务。",
+      "explanation": "第二句明确要求把资料放在接待桌上。",
       "wordIds": [
-        "v000351",
-        "v000352",
-        "v000372",
-        "v000381",
-        "v000382"
+        "v000400"
       ],
       "testedWordIds": [],
       "difficulty": "B1",
-      "application": "第三句明确把成功归因于及早交流问题与彼此倾听。",
+      "application": "第二句明确要求把资料放在接待桌上。",
       "reviewed": true
     }
   ],
   "notes": [
     "对话、场景及理解题为本项目原创内容，配图复用现有词汇图片。",
     "自动 Part 5 补句题使用原始例句和实际词形，已做结构与覆盖校验，仍需教学编辑校审。",
-    "已核查词源 0/37，其余提供例句联想并明确显示待校审。",
+    "已核查词源 0/50，其余提供例句联想并明确显示待校审。",
     "覆盖以稳定 wordId 关联，词形计数只检查英语正文，TOEIC 实际考查单独统计 testedWordIds。"
   ]
 }

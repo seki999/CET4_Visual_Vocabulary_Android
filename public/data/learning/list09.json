@@ -1,0 +1,3380 @@
+{
+  "schemaVersion": 1,
+  "listId": "list09",
+  "reviewed": true,
+  "roots": [
+    {
+      "wordId": "v000401",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "gut",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "gut 可指肠道，gut health 是肠道健康；也可指直觉，a gut feeling 是直觉。guts 还可表示勇气。身体义联想肠道模型，直觉义联想没有详细推理却产生的判断。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000402",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "jaw",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "jaw 指颌或颌骨，upper jaw 是上颌，lower jaw 是下颌。jaw bone 常写作 jawbone。clench your jaw 表示咬紧牙关，可以联想人在紧张时下颌收紧的样子。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000403",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "lame",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "lame 描述腿部有问题而行走困难；lame excuse 则指蹩脚、缺乏说服力的借口。go lame 表示变跛。通过受伤的马与站不住脚的解释两个语境记忆。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000404",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "lame",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "蹩脚的；站不住脚的。lame excuse 表示蹩脚借口。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000405",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "lap",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "坐姿时腰腹与膝盖之间承托物品的部位叫 lap，sit on someone's lap 是坐在某人大腿上。跑道或泳池的一圈也叫 a lap，complete a lap 是完成一圈。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000406",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "lap",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "一圈；一段赛程。complete a lap 表示跑完一圈。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000407",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "limb",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "limb 可指手臂或腿，也可指树的大枝。upper limbs 是上肢，lower limbs 是下肢，artificial limb 是假肢。联想从躯干伸出的四肢，有助于记住这个词。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000408",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "liver",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "liver 是肝脏，liver function 是肝功能，liver function test 是肝功能检查。把它与医生开检查单的场景联系起来，注意与 live（生活）的拼写和读音分别记忆。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000409",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "palm",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "palm 可指手掌，也可指棕榈树。the palm of your hand 是手掌心，palm tree 是棕榈树。可以联想展开的手掌与向外展开的棕榈叶，作为形状上的记忆联想。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000410",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "palm",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "棕榈树。palm tree 表示棕榈树。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000411",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "rib",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "rib 是肋骨，rib cage 是胸廓。作动词还可指善意取笑，rib someone about something 是拿某事逗某人。ribbed 是带棱纹的，也可为 rib 的过去式和过去分词。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000412",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "rib",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "善意地取笑。rib someone about 表示拿……打趣某人。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000413",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "wrist",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "wrist 是手腕，连接前臂与手。wrist injury 是手腕受伤，wrist support 是护腕，wristwatch 是手表。联想停下打字、活动手腕的动作。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000414",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "buck",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "buck 在口语中可指一美元，也可指雄鹿等雄性动物。作动词可表示反抗，buck the trend 是逆势而行。几美元的咖啡、林间雄鹿和逆势增长的公司分别对应三种用法。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000415",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "buck",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "雄鹿；雄性动物。a young buck 表示年轻的雄鹿。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000416",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "buck",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "反抗；抵制。buck the trend 表示逆势而行。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000417",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "coinage",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "由 coin 与名词后缀 -age 构成。coin 可表示硬币，也可表示创造词语。coinage 因而可指铸币或硬币总称，也可指新造词或造词行为。ancient coinage 是古代硬币，a recent coinage 是近期新造的词。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000418",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "coinage",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "新造词；词语创造。the coinage of a term 表示一个术语的创造。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000419",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "copper",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "copper 是铜，典型颜色为红褐色。copper wire 是铜线，a copper coin 是铜币；copper 也可指铜币本身。copper 在英式口语中还可指警察，通过上下文辨义。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000420",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "copper",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "铜币；警察（英式口语）。a copper coin 表示一枚铜币。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000421",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "dime",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "dime 是美国和加拿大的十分钱硬币。a dime a dozen 是习语，表示非常常见、不稀奇，并非报价。联想摊位上大量同款小配件；save every dime 则强调节省每一分钱。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000422",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "nickel",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "nickel 可指金属镍，也可指美国或加拿大的五分钱硬币。nickel alloy 是镍合金，a nickel 指一枚五分钱硬币。把车间的金属零件与口袋中的硬币分开记忆。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000423",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "nickel",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "五美分硬币。a nickel and a dime 表示一枚五美分和一枚十美分硬币。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000424",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "heartfelt",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "由 heart（心）与 felt（feel 的过去分词）组成，表示发自内心的。heartfelt thanks 是衷心的感谢，a heartfelt apology 是真诚的道歉。联想亲口向帮助过自己的同事致谢。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000425",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "impulse",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "impulse 可指一时冲动，也可指电脉冲或神经冲动。on impulse 是一时冲动地，electrical impulse 是电脉冲。impulsive 是冲动的，impulsively 是冲动地。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000426",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "impulse",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "脉冲；神经冲动。electrical impulse 表示电脉冲。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000427",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "alphabet",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "alphabet 指一种语言的字母表，the English alphabet 是英语字母表。alphabetical 是按字母顺序的，alphabetically 表示按字母顺序地。联想把名单从 A 到 Z 排列。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000428",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "colon",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "colon 可指冒号，也可指结肠。标点中的 colon 是上下两个点，用来引出列表、说明等；semicolon 是分号。人体语境中的 colon 指结肠，colonic 表示结肠的。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000429",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "colon",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "结肠。colon cancer 表示结肠癌。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000430",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "idiom",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "idiom 是习语，整体含义往往不能靠逐词直译得出。idiomatic 是符合语言习惯的、地道的。a common English idiom 是常见英语习语，注意结合完整语境理解。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000431",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "irony",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "irony 可指讽刺，也可指具有讽刺意味的反差。ironic 是讽刺的，ironically 是具有讽刺意味地。the irony is that 引出与预期相反的结果，如安全系统本身失灵。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000432",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "narrate",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "narrate 表示叙述、讲述。narration 是叙述，narrator 是叙述者或旁白。narrate an experience 是讲述一段经历，联想学生按时间顺序向老师讲清事情经过。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000433",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "proverb",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "proverb 是谚语，通常用简短固定的话概括经验。as the proverb goes 是正如谚语所说，proverbial 是谚语中的或众所周知的。可与 practice makes perfect（熟能生巧）联记。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000434",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "riddle",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "riddle 名词指谜语或难题，solve a riddle 是解谜。作动词时常见 be riddled with，表示充满问题或缺陷，如 riddled with errors。通过孩子解谜与检查错误两个情境记忆。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000435",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "riddle",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "使充满（问题、漏洞等）。be riddled with 表示充满……。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000436",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "hardship",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "hard 在这里表示艰难，-ship 构成表示状态的名词。hardship 指困苦、艰难处境。financial hardship 是经济困难，endure hardship 是经受艰苦，常见复数 hardships 指各种磨难。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000437",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "dignity",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "dignity 指尊严，也可指庄严。dignified 是有尊严的、庄重的。maintain your dignity 是保持尊严，treat someone with dignity 是尊重地对待某人。联想人在困境中仍平静自持的姿态。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000438",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "ally",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "ally 名词指盟友，复数是 allies；作动词表示结盟，常与 with 连用。a strategic ally 是战略盟友，ally with another company 是与另一家公司结盟。alliance 是联盟。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000439",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "ally",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "结盟；联合。ally with 表示与……结盟。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000440",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "cement",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "cement 名词是水泥；作动词可指巩固、加强。cement a relationship 是巩固关系。可以用水泥使材料牢固结合的画面，帮助联想合作项目让双方关系更加稳固。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000441",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "cement",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "巩固；加强。cement a relationship 表示巩固关系。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000442",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "rally",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "rally 名词可指集会，也可指行情回升；动词可指重新振作或反弹。hold a rally 是举行集会，a market rally 是行情回升，prices rallied 表示价格反弹。通过人群聚集和价格恢复两种场景记忆。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000443",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "rally",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "（价格、股市）回升。market rally 表示市场反弹。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000444",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "rally",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "重新振作；反弹。rally after a decline 表示下跌后反弹。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000445",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "appropriate",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "appropriate 作形容词表示合适的，美式词尾通常读 /ət/；作动词表示拨款、占用等，词尾读 /eɪt/。appropriate measures 是适当措施，appropriate funds 是拨款。根据词性和句型区分读音与含义。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000446",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "appropriate",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "拨款；挪用；占用。appropriate funds 表示拨款；挪用资金。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000447",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "awe",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "awe 名词表示敬畏或惊叹，in awe of 是对……感到敬畏。作动词表示使惊叹，be awed by 是被……震撼。awed 表示感到惊叹的，awe-inspiring 表示令人敬畏的。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000448",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "awe",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "使惊叹；使敬畏。be awed by 表示被……震撼。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000449",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "irrational",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "ir- 是否定前缀 in- 在 r 前的常见形式，rational 表示理性的。irrational 是不理性的；irrationally 是不理性地，irrationality 是不理性。an irrational fear 是不合乎理性的恐惧。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000450",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "paradox",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "paradox 指看似矛盾的说法或情况，有时细想后却有道理。paradoxical 是看似矛盾的，paradoxically 是看似矛盾地。联想工具增加了，操作负担反而增大、效率未必提高的情形。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "list09-dialogue",
+      "title": "The Learning Clinic Partnership / 学习诊所合作计划",
+      "setting": "社区项目经理 Maya 与技术协调员 Leo 为诊所和博物馆筹备联合开放日，在讨论医疗展示、经费和语言活动时解决合作难题。",
+      "characters": [
+        {
+          "speaker": "1",
+          "name": "Maya",
+          "role": "社区项目经理"
+        },
+        {
+          "speaker": "2",
+          "name": "Leo",
+          "role": "技术协调员"
+        }
+      ],
+      "lines": [
+        {
+          "id": "list09-scene01-line00",
+          "speaker": "1",
+          "en": "My gut feeling is that the opening needs a clear route between the clinic and the museum.",
+          "zh": "我的直觉是，开放日需要一条连接诊所和博物馆的清晰路线。",
+          "wordIds": [
+            "v000401"
+          ],
+          "scene": "Deciding what to display / 决定展示内容"
+        },
+        {
+          "id": "list09-scene01-line01",
+          "speaker": "2",
+          "en": "The clinic will display a jaw model, an artificial limb, and information about a liver function test.",
+          "zh": "诊所将展示颌骨模型、假肢以及肝功能检查的信息。",
+          "wordIds": [
+            "v000402",
+            "v000407",
+            "v000408"
+          ],
+          "scene": "Deciding what to display / 决定展示内容"
+        },
+        {
+          "id": "list09-scene01-line02",
+          "speaker": "1",
+          "en": "The family reading corner can seat a child on a parent's lap, while runners complete a lap outside.",
+          "zh": "家庭阅读角可以让孩子坐在父母腿上，跑者则在室外完成一圈。",
+          "wordIds": [
+            "v000405",
+            "v000406"
+          ],
+          "scene": "Deciding what to display / 决定展示内容"
+        },
+        {
+          "id": "list09-scene01-line03",
+          "speaker": "2",
+          "en": "The riding display is canceled because a horse went lame. A lame excuse for missing the deadline would not help us now.",
+          "zh": "一匹马跛了，所以骑乘展示取消了。现在用蹩脚的借口解释错过期限也无济于事。",
+          "wordIds": [
+            "v000403",
+            "v000404"
+          ],
+          "scene": "Deciding what to display / 决定展示内容"
+        },
+        {
+          "id": "list09-scene02-line00",
+          "speaker": "1",
+          "en": "Visitors can hold a model coin in the palm of a hand, then compare it with a leaf from a palm tree.",
+          "zh": "访客可以把模型硬币放在手掌中，再把手掌与棕榈树叶进行比较。",
+          "wordIds": [
+            "v000409",
+            "v000410"
+          ],
+          "scene": "Hands-on exhibits / 动手观察展品"
+        },
+        {
+          "id": "list09-scene02-line01",
+          "speaker": "2",
+          "en": "The skeleton's broken rib is a model, not a real injury. Please make that clear to children.",
+          "zh": "骨骼模型上断裂的肋骨只是模型，并不是真实伤势，请向孩子们解释清楚。",
+          "wordIds": [
+            "v000411"
+          ],
+          "scene": "Hands-on exhibits / 动手观察展品"
+        },
+        {
+          "id": "list09-scene02-line02",
+          "speaker": "1",
+          "en": "The volunteers may rib me about my old phone, but they should never joke about a visitor's wrist injury.",
+          "zh": "志愿者可以拿我的旧手机打趣，但绝不能拿访客的手腕伤势开玩笑。",
+          "wordIds": [
+            "v000412",
+            "v000413"
+          ],
+          "scene": "Hands-on exhibits / 动手观察展品"
+        },
+        {
+          "id": "list09-scene02-line03",
+          "speaker": "2",
+          "en": "Agreed. We can keep the room welcoming without making anyone uncomfortable.",
+          "zh": "同意。我们可以让气氛轻松，同时不让任何人感到不适。",
+          "wordIds": [],
+          "scene": "Hands-on exhibits / 动手观察展品"
+        },
+        {
+          "id": "list09-scene03-line00",
+          "speaker": "1",
+          "en": "Entry costs a few bucks, and the wildlife room includes a photograph of a young buck.",
+          "zh": "入场费只要几美元，野生动物展室里有一只年轻雄鹿的照片。",
+          "wordIds": [
+            "v000414",
+            "v000415"
+          ],
+          "scene": "The museum's small change / 博物馆的零钱展"
+        },
+        {
+          "id": "list09-scene03-line01",
+          "speaker": "2",
+          "en": "The museum has bucked the trend by growing its visitor numbers, and its ancient coinage display is popular.",
+          "zh": "博物馆的访客人数逆势增长，古代硬币展很受欢迎。",
+          "wordIds": [
+            "v000416",
+            "v000417"
+          ],
+          "scene": "The museum's small change / 博物馆的零钱展"
+        },
+        {
+          "id": "list09-scene03-line02",
+          "speaker": "1",
+          "en": "A recent coinage in the digital guide names the new copper display. The case also holds an old copper coin.",
+          "zh": "数字导览中的一个新造词用来命名新的铜展区；展柜中还放着一枚旧铜币。",
+          "wordIds": [
+            "v000418",
+            "v000419",
+            "v000420"
+          ],
+          "scene": "The museum's small change / 博物馆的零钱展"
+        },
+        {
+          "id": "list09-scene03-line03",
+          "speaker": "2",
+          "en": "We will show a dime, a nickel, and a sample of nickel alloy. Cheap replica coins are a dime a dozen, so label them as replicas.",
+          "zh": "我们将展示十美分硬币、五美分硬币和镍合金样品。廉价复制币很常见，因此要注明它们是复制品。",
+          "wordIds": [
+            "v000421",
+            "v000422",
+            "v000423"
+          ],
+          "scene": "The museum's small change / 博物馆的零钱展"
+        },
+        {
+          "id": "list09-scene04-line00",
+          "speaker": "1",
+          "en": "Please send heartfelt thanks to the donor, but do not buy another display screen on impulse.",
+          "zh": "请向捐赠者表达衷心感谢，但不要冲动购买新的展示屏。",
+          "wordIds": [
+            "v000424",
+            "v000425"
+          ],
+          "scene": "Signals and signs / 信号与标点"
+        },
+        {
+          "id": "list09-scene04-line01",
+          "speaker": "2",
+          "en": "One sensor sends an electrical impulse when a visitor presses a letter from the alphabet.",
+          "zh": "访客按下字母表中的一个字母时，一个传感器就会发送电脉冲。",
+          "wordIds": [
+            "v000426",
+            "v000427"
+          ],
+          "scene": "Signals and signs / 信号与标点"
+        },
+        {
+          "id": "list09-scene04-line02",
+          "speaker": "1",
+          "en": "The information card uses a colon before the list. A separate anatomical colon model belongs in the clinic room.",
+          "zh": "说明卡在清单前使用冒号，另一件结肠解剖模型则放在诊所展室。",
+          "wordIds": [
+            "v000428",
+            "v000429"
+          ],
+          "scene": "Signals and signs / 信号与标点"
+        },
+        {
+          "id": "list09-scene04-line03",
+          "speaker": "2",
+          "en": "That distinction matters. One is punctuation, and the other is part of the human body.",
+          "zh": "这种区分很重要：一个是标点，另一个是人体的一部分。",
+          "wordIds": [],
+          "scene": "Signals and signs / 信号与标点"
+        },
+        {
+          "id": "list09-scene05-line00",
+          "speaker": "1",
+          "en": "The language room will explain an idiom, and the irony is that our first guide used one nobody understood.",
+          "zh": "语言展室会解释一个习语；讽刺的是，我们第一版导览用了一个谁都不懂的习语。",
+          "wordIds": [
+            "v000430",
+            "v000431"
+          ],
+          "scene": "Stories with a purpose / 有意义的讲述"
+        },
+        {
+          "id": "list09-scene05-line01",
+          "speaker": "2",
+          "en": "A student will narrate a story, then quote a proverb before inviting the audience to solve a riddle.",
+          "zh": "一名学生将讲述故事，引用一句谚语，然后邀请观众解一道谜语。",
+          "wordIds": [
+            "v000432",
+            "v000433",
+            "v000434"
+          ],
+          "scene": "Stories with a purpose / 有意义的讲述"
+        },
+        {
+          "id": "list09-scene05-line02",
+          "speaker": "1",
+          "en": "The old guide was riddled with mistakes. We must revise it without ignoring the hardship and dignity of the people described.",
+          "zh": "旧导览错误百出。修订时，我们也不能忽视其中人物的艰难处境与尊严。",
+          "wordIds": [
+            "v000435",
+            "v000436",
+            "v000437"
+          ],
+          "scene": "Stories with a purpose / 有意义的讲述"
+        },
+        {
+          "id": "list09-scene05-line03",
+          "speaker": "2",
+          "en": "I will ask the community editor to read it before we print the final copies.",
+          "zh": "印制最终版本前，我会请社区编辑先审读一遍。",
+          "wordIds": [],
+          "scene": "Stories with a purpose / 有意义的讲述"
+        },
+        {
+          "id": "list09-scene06-line00",
+          "speaker": "1",
+          "en": "The museum is a close ally, and the clinic will ally with it for future events.",
+          "zh": "博物馆是亲密盟友，诊所也将与它结盟，继续举办活动。",
+          "wordIds": [
+            "v000438",
+            "v000439"
+          ],
+          "scene": "An alliance takes shape / 合作逐渐成形"
+        },
+        {
+          "id": "list09-scene06-line01",
+          "speaker": "2",
+          "en": "Workers are mixing cement for the entrance, while this joint project will cement our relationship.",
+          "zh": "工人们正在为入口搅拌水泥，而这个联合项目也将巩固我们的关系。",
+          "wordIds": [
+            "v000440",
+            "v000441"
+          ],
+          "scene": "An alliance takes shape / 合作逐渐成形"
+        },
+        {
+          "id": "list09-scene06-line02",
+          "speaker": "1",
+          "en": "Residents plan a rally to support the clinic. Meanwhile, a market rally has improved the sponsor's confidence.",
+          "zh": "居民准备举行集会支持诊所；与此同时，行情回升增强了赞助方的信心。",
+          "wordIds": [
+            "v000442",
+            "v000443"
+          ],
+          "scene": "An alliance takes shape / 合作逐渐成形"
+        },
+        {
+          "id": "list09-scene06-line03",
+          "speaker": "2",
+          "en": "Its share price rallied yesterday, but our budget should depend on confirmed funding, not daily movements.",
+          "zh": "它的股价昨天反弹了，但我们的预算应以已确认的资金为准，而非每日行情。",
+          "wordIds": [
+            "v000444"
+          ],
+          "scene": "An alliance takes shape / 合作逐渐成形"
+        },
+        {
+          "id": "list09-scene07-line00",
+          "speaker": "1",
+          "en": "The council appropriated funds for access improvements, and we have chosen appropriate measures for visitors.",
+          "zh": "地方议会为无障碍改进拨了款，我们也选择了适合访客的措施。",
+          "wordIds": [
+            "v000445",
+            "v000446"
+          ],
+          "scene": "A thoughtful opening / 周到的开幕"
+        },
+        {
+          "id": "list09-scene07-line01",
+          "speaker": "2",
+          "en": "People stood in awe of the exhibition, and the young musician's performance awed the whole audience.",
+          "zh": "大家为展览惊叹，年轻音乐家的演奏也震撼了全场。",
+          "wordIds": [
+            "v000447",
+            "v000448"
+          ],
+          "scene": "A thoughtful opening / 周到的开幕"
+        },
+        {
+          "id": "list09-scene07-line02",
+          "speaker": "1",
+          "en": "We should answer concerns patiently rather than dismiss every question as irrational.",
+          "zh": "面对疑虑，我们应耐心解答，而不是把每个问题都斥为不理性。",
+          "wordIds": [
+            "v000449"
+          ],
+          "scene": "A thoughtful opening / 周到的开幕"
+        },
+        {
+          "id": "list09-scene07-line03",
+          "speaker": "2",
+          "en": "That is the paradox we learned: adding more tools did not always make the work easier, but clear cooperation did.",
+          "zh": "这就是我们体会到的矛盾：工具更多，工作未必更轻松；清晰的合作却确实带来了帮助。",
+          "wordIds": [
+            "v000450"
+          ],
+          "scene": "A thoughtful opening / 周到的开幕"
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "list09-scene01",
+      "title": "Deciding what to display / 决定展示内容",
+      "kind": "TOEIC 商务项目筹备",
+      "image": "images/list09/v000407.webp",
+      "lines": [
+        {
+          "id": "list09-scene01-line00",
+          "speaker": "1",
+          "en": "My gut feeling is that the opening needs a clear route between the clinic and the museum.",
+          "zh": "我的直觉是，开放日需要一条连接诊所和博物馆的清晰路线。",
+          "wordIds": [
+            "v000401"
+          ],
+          "scene": "Deciding what to display / 决定展示内容"
+        },
+        {
+          "id": "list09-scene01-line01",
+          "speaker": "2",
+          "en": "The clinic will display a jaw model, an artificial limb, and information about a liver function test.",
+          "zh": "诊所将展示颌骨模型、假肢以及肝功能检查的信息。",
+          "wordIds": [
+            "v000402",
+            "v000407",
+            "v000408"
+          ],
+          "scene": "Deciding what to display / 决定展示内容"
+        },
+        {
+          "id": "list09-scene01-line02",
+          "speaker": "1",
+          "en": "The family reading corner can seat a child on a parent's lap, while runners complete a lap outside.",
+          "zh": "家庭阅读角可以让孩子坐在父母腿上，跑者则在室外完成一圈。",
+          "wordIds": [
+            "v000405",
+            "v000406"
+          ],
+          "scene": "Deciding what to display / 决定展示内容"
+        },
+        {
+          "id": "list09-scene01-line03",
+          "speaker": "2",
+          "en": "The riding display is canceled because a horse went lame. A lame excuse for missing the deadline would not help us now.",
+          "zh": "一匹马跛了，所以骑乘展示取消了。现在用蹩脚的借口解释错过期限也无济于事。",
+          "wordIds": [
+            "v000403",
+            "v000404"
+          ],
+          "scene": "Deciding what to display / 决定展示内容"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000401",
+          "text": "直觉；本能。常用搭配 gut feeling，对应 直觉。"
+        },
+        {
+          "wordId": "v000402",
+          "text": "下巴；颌骨。常用搭配 jaw bone，对应 颌骨。"
+        },
+        {
+          "wordId": "v000407",
+          "text": "肢体；手臂或腿。常用搭配 artificial limb，对应 假肢。"
+        },
+        {
+          "wordId": "v000408",
+          "text": "肝脏。常用搭配 liver function，对应 肝功能。"
+        },
+        {
+          "wordId": "v000405",
+          "text": "大腿上部（坐姿时）。常用搭配 sit on someone's lap，对应 坐在某人腿上。"
+        },
+        {
+          "wordId": "v000406",
+          "text": "一圈；一段赛程。常用搭配 complete a lap，对应 跑完一圈。"
+        },
+        {
+          "wordId": "v000403",
+          "text": "跛的；行走困难的。常用搭配 go lame，对应 变跛；腿瘸。"
+        },
+        {
+          "wordId": "v000404",
+          "text": "蹩脚的；站不住脚的。常用搭配 lame excuse，对应 蹩脚借口。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why was the riding display canceled?",
+          "options": [
+            "A horse went lame.",
+            "The library closed.",
+            "The running track flooded."
+          ],
+          "answer": 0,
+          "explanation": "最后一句直接说明马跛了，因此骑乘展示取消。"
+        }
+      ]
+    },
+    {
+      "id": "list09-scene02",
+      "title": "Hands-on exhibits / 动手观察展品",
+      "kind": "学校与科学",
+      "image": "images/list09/v000409.webp",
+      "lines": [
+        {
+          "id": "list09-scene02-line00",
+          "speaker": "1",
+          "en": "Visitors can hold a model coin in the palm of a hand, then compare it with a leaf from a palm tree.",
+          "zh": "访客可以把模型硬币放在手掌中，再把手掌与棕榈树叶进行比较。",
+          "wordIds": [
+            "v000409",
+            "v000410"
+          ],
+          "scene": "Hands-on exhibits / 动手观察展品"
+        },
+        {
+          "id": "list09-scene02-line01",
+          "speaker": "2",
+          "en": "The skeleton's broken rib is a model, not a real injury. Please make that clear to children.",
+          "zh": "骨骼模型上断裂的肋骨只是模型，并不是真实伤势，请向孩子们解释清楚。",
+          "wordIds": [
+            "v000411"
+          ],
+          "scene": "Hands-on exhibits / 动手观察展品"
+        },
+        {
+          "id": "list09-scene02-line02",
+          "speaker": "1",
+          "en": "The volunteers may rib me about my old phone, but they should never joke about a visitor's wrist injury.",
+          "zh": "志愿者可以拿我的旧手机打趣，但绝不能拿访客的手腕伤势开玩笑。",
+          "wordIds": [
+            "v000412",
+            "v000413"
+          ],
+          "scene": "Hands-on exhibits / 动手观察展品"
+        },
+        {
+          "id": "list09-scene02-line03",
+          "speaker": "2",
+          "en": "Agreed. We can keep the room welcoming without making anyone uncomfortable.",
+          "zh": "同意。我们可以让气氛轻松，同时不让任何人感到不适。",
+          "wordIds": [],
+          "scene": "Hands-on exhibits / 动手观察展品"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000409",
+          "text": "手掌。常用搭配 palm of one's hand，对应 手掌心。"
+        },
+        {
+          "wordId": "v000410",
+          "text": "棕榈树。常用搭配 palm tree，对应 棕榈树。"
+        },
+        {
+          "wordId": "v000411",
+          "text": "肋骨。常用搭配 broken rib，对应 肋骨骨折。"
+        },
+        {
+          "wordId": "v000412",
+          "text": "善意地取笑。常用搭配 rib someone about，对应 拿……打趣某人。"
+        },
+        {
+          "wordId": "v000413",
+          "text": "手腕。常用搭配 wrist injury，对应 手腕受伤。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What is the broken rib part of?",
+          "options": [
+            "A skeleton model.",
+            "A damaged phone.",
+            "A tree display."
+          ],
+          "answer": 0,
+          "explanation": "第二句说明断裂肋骨是模型的一部分。"
+        }
+      ]
+    },
+    {
+      "id": "list09-scene03",
+      "title": "The museum's small change / 博物馆的零钱展",
+      "kind": "历史与旅行",
+      "image": "images/list09/v000417.webp",
+      "lines": [
+        {
+          "id": "list09-scene03-line00",
+          "speaker": "1",
+          "en": "Entry costs a few bucks, and the wildlife room includes a photograph of a young buck.",
+          "zh": "入场费只要几美元，野生动物展室里有一只年轻雄鹿的照片。",
+          "wordIds": [
+            "v000414",
+            "v000415"
+          ],
+          "scene": "The museum's small change / 博物馆的零钱展"
+        },
+        {
+          "id": "list09-scene03-line01",
+          "speaker": "2",
+          "en": "The museum has bucked the trend by growing its visitor numbers, and its ancient coinage display is popular.",
+          "zh": "博物馆的访客人数逆势增长，古代硬币展很受欢迎。",
+          "wordIds": [
+            "v000416",
+            "v000417"
+          ],
+          "scene": "The museum's small change / 博物馆的零钱展"
+        },
+        {
+          "id": "list09-scene03-line02",
+          "speaker": "1",
+          "en": "A recent coinage in the digital guide names the new copper display. The case also holds an old copper coin.",
+          "zh": "数字导览中的一个新造词用来命名新的铜展区；展柜中还放着一枚旧铜币。",
+          "wordIds": [
+            "v000418",
+            "v000419",
+            "v000420"
+          ],
+          "scene": "The museum's small change / 博物馆的零钱展"
+        },
+        {
+          "id": "list09-scene03-line03",
+          "speaker": "2",
+          "en": "We will show a dime, a nickel, and a sample of nickel alloy. Cheap replica coins are a dime a dozen, so label them as replicas.",
+          "zh": "我们将展示十美分硬币、五美分硬币和镍合金样品。廉价复制币很常见，因此要注明它们是复制品。",
+          "wordIds": [
+            "v000421",
+            "v000422",
+            "v000423"
+          ],
+          "scene": "The museum's small change / 博物馆的零钱展"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000414",
+          "text": "美元（口语）。常用搭配 a few bucks，对应 几美元。"
+        },
+        {
+          "wordId": "v000415",
+          "text": "雄鹿；雄性动物。常用搭配 a young buck，对应 年轻的雄鹿。"
+        },
+        {
+          "wordId": "v000416",
+          "text": "反抗；抵制。常用搭配 buck the trend，对应 逆势而行。"
+        },
+        {
+          "wordId": "v000417",
+          "text": "铸币；硬币总称。常用搭配 ancient coinage，对应 古代钱币。"
+        },
+        {
+          "wordId": "v000418",
+          "text": "新造词；词语创造。常用搭配 the coinage of a term，对应 一个术语的创造。"
+        },
+        {
+          "wordId": "v000419",
+          "text": "铜。常用搭配 copper wire，对应 铜线。"
+        },
+        {
+          "wordId": "v000420",
+          "text": "铜币；警察（英式口语）。常用搭配 a copper coin，对应 一枚铜币。"
+        },
+        {
+          "wordId": "v000421",
+          "text": "十美分硬币。常用搭配 a dime a dozen，对应 十分常见；不值钱。"
+        },
+        {
+          "wordId": "v000422",
+          "text": "镍；镍金属。常用搭配 nickel alloy，对应 镍合金。"
+        },
+        {
+          "wordId": "v000423",
+          "text": "五美分硬币。常用搭配 a nickel and a dime，对应 一枚五美分和一枚十美分硬币。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "How should replica coins be presented?",
+          "options": [
+            "Clearly labeled as replicas.",
+            "As priceless original coins.",
+            "Hidden from every visitor."
+          ],
+          "answer": 0,
+          "explanation": "最后一句要求把复制币明确标为复制品。"
+        }
+      ]
+    },
+    {
+      "id": "list09-scene04",
+      "title": "Signals and signs / 信号与标点",
+      "kind": "科技与语言",
+      "image": "images/list09/v000426.webp",
+      "lines": [
+        {
+          "id": "list09-scene04-line00",
+          "speaker": "1",
+          "en": "Please send heartfelt thanks to the donor, but do not buy another display screen on impulse.",
+          "zh": "请向捐赠者表达衷心感谢，但不要冲动购买新的展示屏。",
+          "wordIds": [
+            "v000424",
+            "v000425"
+          ],
+          "scene": "Signals and signs / 信号与标点"
+        },
+        {
+          "id": "list09-scene04-line01",
+          "speaker": "2",
+          "en": "One sensor sends an electrical impulse when a visitor presses a letter from the alphabet.",
+          "zh": "访客按下字母表中的一个字母时，一个传感器就会发送电脉冲。",
+          "wordIds": [
+            "v000426",
+            "v000427"
+          ],
+          "scene": "Signals and signs / 信号与标点"
+        },
+        {
+          "id": "list09-scene04-line02",
+          "speaker": "1",
+          "en": "The information card uses a colon before the list. A separate anatomical colon model belongs in the clinic room.",
+          "zh": "说明卡在清单前使用冒号，另一件结肠解剖模型则放在诊所展室。",
+          "wordIds": [
+            "v000428",
+            "v000429"
+          ],
+          "scene": "Signals and signs / 信号与标点"
+        },
+        {
+          "id": "list09-scene04-line03",
+          "speaker": "2",
+          "en": "That distinction matters. One is punctuation, and the other is part of the human body.",
+          "zh": "这种区分很重要：一个是标点，另一个是人体的一部分。",
+          "wordIds": [],
+          "scene": "Signals and signs / 信号与标点"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000424",
+          "text": "衷心的；真诚的。常用搭配 heartfelt thanks，对应 衷心感谢。"
+        },
+        {
+          "wordId": "v000425",
+          "text": "冲动；一时念头。常用搭配 on impulse，对应 一时冲动。"
+        },
+        {
+          "wordId": "v000426",
+          "text": "脉冲；神经冲动。常用搭配 electrical impulse，对应 电脉冲。"
+        },
+        {
+          "wordId": "v000427",
+          "text": "字母表。常用搭配 the English alphabet，对应 英语字母表。"
+        },
+        {
+          "wordId": "v000428",
+          "text": "冒号（标点）。常用搭配 use a colon，对应 使用冒号。"
+        },
+        {
+          "wordId": "v000429",
+          "text": "结肠。常用搭配 colon cancer，对应 结肠癌。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What triggers the electrical impulse?",
+          "options": [
+            "Pressing a letter.",
+            "Opening the museum door.",
+            "Buying a screen."
+          ],
+          "answer": 0,
+          "explanation": "第二句说明按下字母时传感器发送电脉冲。"
+        }
+      ]
+    },
+    {
+      "id": "list09-scene05",
+      "title": "Stories with a purpose / 有意义的讲述",
+      "kind": "文化与校园",
+      "image": "images/list09/v000432.webp",
+      "lines": [
+        {
+          "id": "list09-scene05-line00",
+          "speaker": "1",
+          "en": "The language room will explain an idiom, and the irony is that our first guide used one nobody understood.",
+          "zh": "语言展室会解释一个习语；讽刺的是，我们第一版导览用了一个谁都不懂的习语。",
+          "wordIds": [
+            "v000430",
+            "v000431"
+          ],
+          "scene": "Stories with a purpose / 有意义的讲述"
+        },
+        {
+          "id": "list09-scene05-line01",
+          "speaker": "2",
+          "en": "A student will narrate a story, then quote a proverb before inviting the audience to solve a riddle.",
+          "zh": "一名学生将讲述故事，引用一句谚语，然后邀请观众解一道谜语。",
+          "wordIds": [
+            "v000432",
+            "v000433",
+            "v000434"
+          ],
+          "scene": "Stories with a purpose / 有意义的讲述"
+        },
+        {
+          "id": "list09-scene05-line02",
+          "speaker": "1",
+          "en": "The old guide was riddled with mistakes. We must revise it without ignoring the hardship and dignity of the people described.",
+          "zh": "旧导览错误百出。修订时，我们也不能忽视其中人物的艰难处境与尊严。",
+          "wordIds": [
+            "v000435",
+            "v000436",
+            "v000437"
+          ],
+          "scene": "Stories with a purpose / 有意义的讲述"
+        },
+        {
+          "id": "list09-scene05-line03",
+          "speaker": "2",
+          "en": "I will ask the community editor to read it before we print the final copies.",
+          "zh": "印制最终版本前，我会请社区编辑先审读一遍。",
+          "wordIds": [],
+          "scene": "Stories with a purpose / 有意义的讲述"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000430",
+          "text": "习语；惯用语。常用搭配 common English idiom，对应 常见英语习语。"
+        },
+        {
+          "wordId": "v000431",
+          "text": "讽刺；具有讽刺意味的事。常用搭配 the irony is that，对应 讽刺的是……。"
+        },
+        {
+          "wordId": "v000432",
+          "text": "叙述；讲述。常用搭配 narrate a story，对应 讲述故事。"
+        },
+        {
+          "wordId": "v000433",
+          "text": "谚语。常用搭配 as the proverb goes，对应 正如谚语所说。"
+        },
+        {
+          "wordId": "v000434",
+          "text": "谜语；难题。常用搭配 solve a riddle，对应 解开谜语。"
+        },
+        {
+          "wordId": "v000435",
+          "text": "使充满（问题、漏洞等）。常用搭配 be riddled with，对应 充满……。"
+        },
+        {
+          "wordId": "v000436",
+          "text": "艰难；困苦。常用搭配 financial hardship，对应 经济困难。"
+        },
+        {
+          "wordId": "v000437",
+          "text": "尊严；庄严。常用搭配 maintain one's dignity，对应 保持尊严。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Who will review the guide before printing?",
+          "options": [
+            "The community editor.",
+            "Only the audience.",
+            "The coin supplier."
+          ],
+          "answer": 0,
+          "explanation": "最后一句说明印刷前由社区编辑审读。"
+        }
+      ]
+    },
+    {
+      "id": "list09-scene06",
+      "title": "An alliance takes shape / 合作逐渐成形",
+      "kind": "商务与公共活动",
+      "image": "images/list09/v000438.webp",
+      "lines": [
+        {
+          "id": "list09-scene06-line00",
+          "speaker": "1",
+          "en": "The museum is a close ally, and the clinic will ally with it for future events.",
+          "zh": "博物馆是亲密盟友，诊所也将与它结盟，继续举办活动。",
+          "wordIds": [
+            "v000438",
+            "v000439"
+          ],
+          "scene": "An alliance takes shape / 合作逐渐成形"
+        },
+        {
+          "id": "list09-scene06-line01",
+          "speaker": "2",
+          "en": "Workers are mixing cement for the entrance, while this joint project will cement our relationship.",
+          "zh": "工人们正在为入口搅拌水泥，而这个联合项目也将巩固我们的关系。",
+          "wordIds": [
+            "v000440",
+            "v000441"
+          ],
+          "scene": "An alliance takes shape / 合作逐渐成形"
+        },
+        {
+          "id": "list09-scene06-line02",
+          "speaker": "1",
+          "en": "Residents plan a rally to support the clinic. Meanwhile, a market rally has improved the sponsor's confidence.",
+          "zh": "居民准备举行集会支持诊所；与此同时，行情回升增强了赞助方的信心。",
+          "wordIds": [
+            "v000442",
+            "v000443"
+          ],
+          "scene": "An alliance takes shape / 合作逐渐成形"
+        },
+        {
+          "id": "list09-scene06-line03",
+          "speaker": "2",
+          "en": "Its share price rallied yesterday, but our budget should depend on confirmed funding, not daily movements.",
+          "zh": "它的股价昨天反弹了，但我们的预算应以已确认的资金为准，而非每日行情。",
+          "wordIds": [
+            "v000444"
+          ],
+          "scene": "An alliance takes shape / 合作逐渐成形"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000438",
+          "text": "盟友；支持者。常用搭配 close ally，对应 亲密盟友。"
+        },
+        {
+          "wordId": "v000439",
+          "text": "结盟；联合。常用搭配 ally with，对应 与……结盟。"
+        },
+        {
+          "wordId": "v000440",
+          "text": "水泥。常用搭配 cement mixture，对应 水泥混合物。"
+        },
+        {
+          "wordId": "v000441",
+          "text": "巩固；加强。常用搭配 cement a relationship，对应 巩固关系。"
+        },
+        {
+          "wordId": "v000442",
+          "text": "集会；群众大会。常用搭配 hold a rally，对应 举行集会。"
+        },
+        {
+          "wordId": "v000443",
+          "text": "（价格、股市）回升。常用搭配 market rally，对应 市场反弹。"
+        },
+        {
+          "wordId": "v000444",
+          "text": "重新振作；反弹。常用搭配 rally after a decline，对应 下跌后反弹。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What should determine the event budget?",
+          "options": [
+            "Confirmed funding.",
+            "One day's share-price change.",
+            "The number of replica coins."
+          ],
+          "answer": 0,
+          "explanation": "最后一句强调预算要以已经确认的资金为准。"
+        }
+      ]
+    },
+    {
+      "id": "list09-scene07",
+      "title": "A thoughtful opening / 周到的开幕",
+      "kind": "社区与反思",
+      "image": "images/list09/v000447.webp",
+      "lines": [
+        {
+          "id": "list09-scene07-line00",
+          "speaker": "1",
+          "en": "The council appropriated funds for access improvements, and we have chosen appropriate measures for visitors.",
+          "zh": "地方议会为无障碍改进拨了款，我们也选择了适合访客的措施。",
+          "wordIds": [
+            "v000445",
+            "v000446"
+          ],
+          "scene": "A thoughtful opening / 周到的开幕"
+        },
+        {
+          "id": "list09-scene07-line01",
+          "speaker": "2",
+          "en": "People stood in awe of the exhibition, and the young musician's performance awed the whole audience.",
+          "zh": "大家为展览惊叹，年轻音乐家的演奏也震撼了全场。",
+          "wordIds": [
+            "v000447",
+            "v000448"
+          ],
+          "scene": "A thoughtful opening / 周到的开幕"
+        },
+        {
+          "id": "list09-scene07-line02",
+          "speaker": "1",
+          "en": "We should answer concerns patiently rather than dismiss every question as irrational.",
+          "zh": "面对疑虑，我们应耐心解答，而不是把每个问题都斥为不理性。",
+          "wordIds": [
+            "v000449"
+          ],
+          "scene": "A thoughtful opening / 周到的开幕"
+        },
+        {
+          "id": "list09-scene07-line03",
+          "speaker": "2",
+          "en": "That is the paradox we learned: adding more tools did not always make the work easier, but clear cooperation did.",
+          "zh": "这就是我们体会到的矛盾：工具更多，工作未必更轻松；清晰的合作却确实带来了帮助。",
+          "wordIds": [
+            "v000450"
+          ],
+          "scene": "A thoughtful opening / 周到的开幕"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000445",
+          "text": "适当的；合适的。常用搭配 appropriate measures，对应 适当措施。"
+        },
+        {
+          "wordId": "v000446",
+          "text": "拨款；挪用；占用。常用搭配 appropriate funds，对应 拨款；挪用资金。"
+        },
+        {
+          "wordId": "v000447",
+          "text": "敬畏；惊叹。常用搭配 in awe of，对应 对……肃然起敬。"
+        },
+        {
+          "wordId": "v000448",
+          "text": "使惊叹；使敬畏。常用搭配 be awed by，对应 被……震撼。"
+        },
+        {
+          "wordId": "v000449",
+          "text": "不理性的；无理的。常用搭配 irrational fear，对应 无理的恐惧。"
+        },
+        {
+          "wordId": "v000450",
+          "text": "悖论；自相矛盾的情况。常用搭配 the paradox is that，对应 矛盾的是……。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What actually made the work easier?",
+          "options": [
+            "Clear cooperation.",
+            "Adding tools without a plan.",
+            "Dismissing every question."
+          ],
+          "answer": 0,
+          "explanation": "末句将清晰合作与单纯增加工具作了比较。"
+        }
+      ]
+    }
+  ],
+  "toeic": [
+    {
+      "id": "v000401-p5",
+      "part": 5,
+      "prompt": "My ____ feeling tells me this plan is risky.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "gut"
+      ],
+      "answer": 3,
+      "translation": "我的直觉告诉我这个方案有风险。",
+      "explanation": "原句中的 gut 对应 gut（n.，直觉；本能）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000401"
+      ],
+      "testedWordIds": [
+        "v000401"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 gut 对应 gut（n.，直觉；本能）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000402-p5",
+      "part": 5,
+      "prompt": "The accident injured his ____ bone.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "jaw",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "事故导致他颌骨受伤。",
+      "explanation": "原句中的 jaw 对应 jaw（n.，下巴；颌骨）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000402"
+      ],
+      "testedWordIds": [
+        "v000402"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 jaw 对应 jaw（n.，下巴；颌骨）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000403-p5",
+      "part": 5,
+      "prompt": "The horse went ____ after the injury.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "lame",
+        "appointment",
+        "negotiate"
+      ],
+      "answer": 1,
+      "translation": "那匹马受伤后走路一瘸一拐。",
+      "explanation": "原句中的 lame 对应 lame（adj.，跛的；行走困难的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000403"
+      ],
+      "testedWordIds": [
+        "v000403"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 lame 对应 lame（adj.，跛的；行走困难的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000404-p5",
+      "part": 5,
+      "prompt": "The explanation sounds like a ____ excuse.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "lame",
+        "appointment",
+        "negotiate",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "这个解释听起来像一个蹩脚借口。",
+      "explanation": "原句中的 lame 对应 lame（adj.，蹩脚的；站不住脚的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000404"
+      ],
+      "testedWordIds": [
+        "v000404"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 lame 对应 lame（adj.，蹩脚的；站不住脚的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000405-p5",
+      "part": 5,
+      "prompt": "The child sat on his father's ____ and listened to a story.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "lap"
+      ],
+      "answer": 3,
+      "translation": "小孩坐在父亲腿上听故事。",
+      "explanation": "原句中的 lap 对应 lap（n.，大腿上部（坐姿时））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000405"
+      ],
+      "testedWordIds": [
+        "v000405"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 lap 对应 lap（n.，大腿上部（坐姿时））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000406-p5",
+      "part": 5,
+      "prompt": "She completed a ____ in just two minutes.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "lap",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "她只用了两分钟就跑完一圈。",
+      "explanation": "原句中的 lap 对应 lap（n.，一圈；一段赛程）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000406"
+      ],
+      "testedWordIds": [
+        "v000406"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 lap 对应 lap（n.，一圈；一段赛程）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000407-p5",
+      "part": 5,
+      "prompt": "The new artificial ____ helped the patient regain mobility.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "limb",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "新型假肢帮助患者恢复行动能力。",
+      "explanation": "原句中的 limb 对应 limb（n.，肢体；手臂或腿）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000407"
+      ],
+      "testedWordIds": [
+        "v000407"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 limb 对应 limb（n.，肢体；手臂或腿）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000408-p5",
+      "part": 5,
+      "prompt": "The doctor ordered a ____ function test.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "liver",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "医生安排了肝功能检查。",
+      "explanation": "原句中的 liver 对应 liver（n.，肝脏）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000408"
+      ],
+      "testedWordIds": [
+        "v000408"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 liver 对应 liver（n.，肝脏）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000409-p5",
+      "part": 5,
+      "prompt": "He placed the coin in the ____ of his hand.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "palm"
+      ],
+      "answer": 3,
+      "translation": "他把硬币放在手掌心。",
+      "explanation": "原句中的 palm 对应 palm（n.，手掌）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000409"
+      ],
+      "testedWordIds": [
+        "v000409"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 palm 对应 palm（n.，手掌）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000410-p5",
+      "part": 5,
+      "prompt": "Many ____ trees grow beside the beach.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "palm",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "海滩旁种着很多棕榈树。",
+      "explanation": "原句中的 palm 对应 palm（n.，棕榈树）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000410"
+      ],
+      "testedWordIds": [
+        "v000410"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 palm 对应 palm（n.，棕榈树）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000411-p5",
+      "part": 5,
+      "prompt": "He suffered a broken ____ in the fall.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "rib",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "跌倒使他断了一根肋骨。",
+      "explanation": "原句中的 rib 对应 rib（n.，肋骨）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000411"
+      ],
+      "testedWordIds": [
+        "v000411"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 rib 对应 rib（n.，肋骨）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000412-p5",
+      "part": 5,
+      "prompt": "His colleagues ____ him about his old phone.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "ribbed",
+        "appointment",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "同事们拿他的旧手机开玩笑。",
+      "explanation": "原句中的 ribbed 对应 rib（v.，善意地取笑）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000412"
+      ],
+      "testedWordIds": [
+        "v000412"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 ribbed 对应 rib（v.，善意地取笑）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000413-p5",
+      "part": 5,
+      "prompt": "Long hours of typing caused discomfort in his ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "wrist"
+      ],
+      "answer": 3,
+      "translation": "长时间打字让他的手腕不舒服。",
+      "explanation": "原句中的 wrist 对应 wrist（n.，手腕）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000413"
+      ],
+      "testedWordIds": [
+        "v000413"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 wrist 对应 wrist（n.，手腕）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000414-p5",
+      "part": 5,
+      "prompt": "This coffee costs just a few ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "bucks",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "这杯咖啡只要几美元。",
+      "explanation": "原句中的 bucks 对应 buck（n.，美元（口语））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000414"
+      ],
+      "testedWordIds": [
+        "v000414"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 bucks 对应 buck（n.，美元（口语））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000415-p5",
+      "part": 5,
+      "prompt": "A young ____ crossed the forest clearing.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "buck",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "一只年轻的雄鹿走过林间空地。",
+      "explanation": "原句中的 buck 对应 buck（n.，雄鹿；雄性动物）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000415"
+      ],
+      "testedWordIds": [
+        "v000415"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 buck 对应 buck（n.，雄鹿；雄性动物）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000416-p5",
+      "part": 5,
+      "prompt": "The company ____ the trend and grew during the industry downturn.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "bucked",
+        "appointment",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "这家公司在行业低迷时逆势增长。",
+      "explanation": "原句中的 bucked 对应 buck（v.，反抗；抵制）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000416"
+      ],
+      "testedWordIds": [
+        "v000416"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 bucked 对应 buck（v.，反抗；抵制）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000417-p5",
+      "part": 5,
+      "prompt": "The museum has a large collection of ancient ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "coinage"
+      ],
+      "answer": 3,
+      "translation": "博物馆收藏了大量古代钱币。",
+      "explanation": "原句中的 coinage 对应 coinage（n.，铸币；硬币总称）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000417"
+      ],
+      "testedWordIds": [
+        "v000417"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 coinage 对应 coinage（n.，铸币；硬币总称）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000418-p5",
+      "part": 5,
+      "prompt": "The ____ of the new term reflects technological progress.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "coinage",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "这个新术语的出现反映了技术进步。",
+      "explanation": "原句中的 coinage 对应 coinage（n.，新造词；词语创造）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000418"
+      ],
+      "testedWordIds": [
+        "v000418"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 coinage 对应 coinage（n.，新造词；词语创造）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000419-p5",
+      "part": 5,
+      "prompt": "This cable uses ____ wire to conduct electricity.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "copper",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "这根电缆使用铜线导电。",
+      "explanation": "原句中的 copper 对应 copper（n.，铜）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000419"
+      ],
+      "testedWordIds": [
+        "v000419"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 copper 对应 copper（n.，铜）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000420-p5",
+      "part": 5,
+      "prompt": "He found an old ____ coin in the drawer.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "copper",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "他在抽屉里找到了一枚旧铜币。",
+      "explanation": "原句中的 copper 对应 copper（n.，铜币；警察（英式口语））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000420"
+      ],
+      "testedWordIds": [
+        "v000420"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 copper 对应 copper（n.，铜币；警察（英式口语））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000421-p5",
+      "part": 5,
+      "prompt": "These phone accessories are a ____ a dozen nowadays.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "dime"
+      ],
+      "answer": 3,
+      "translation": "这类手机配件现在十分常见。",
+      "explanation": "原句中的 dime 对应 dime（n.，十美分硬币）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000421"
+      ],
+      "testedWordIds": [
+        "v000421"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 dime 对应 dime（n.，十美分硬币）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000422-p5",
+      "part": 5,
+      "prompt": "The part is made from a corrosion-resistant ____ alloy.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "nickel",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "这种零件由耐腐蚀的镍合金制成。",
+      "explanation": "原句中的 nickel 对应 nickel（n.，镍；镍金属）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000422"
+      ],
+      "testedWordIds": [
+        "v000422"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 nickel 对应 nickel（n.，镍；镍金属）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000423-p5",
+      "part": 5,
+      "prompt": "He found a ____ in his pocket.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "nickel",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "他在口袋里找出了一枚五美分硬币。",
+      "explanation": "原句中的 nickel 对应 nickel（n.，五美分硬币）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000423"
+      ],
+      "testedWordIds": [
+        "v000423"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 nickel 对应 nickel（n.，五美分硬币）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000424-p5",
+      "part": 5,
+      "prompt": "I offer ____ thanks to the colleagues who helped me.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "heartfelt",
+        "appointment",
+        "negotiate",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "我向帮助过我的同事表示衷心感谢。",
+      "explanation": "原句中的 heartfelt 对应 heartfelt（adj.，衷心的；真诚的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000424"
+      ],
+      "testedWordIds": [
+        "v000424"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 heartfelt 对应 heartfelt（adj.，衷心的；真诚的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000425-p5",
+      "part": 5,
+      "prompt": "I bought the book on ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "impulse"
+      ],
+      "answer": 3,
+      "translation": "我一时冲动买下了这本书。",
+      "explanation": "原句中的 impulse 对应 impulse（n.，冲动；一时念头）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000425"
+      ],
+      "testedWordIds": [
+        "v000425"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 impulse 对应 impulse（n.，冲动；一时念头）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000426-p5",
+      "part": 5,
+      "prompt": "The sensor sends an electrical ____ to the controller.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "impulse",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "传感器向控制器发送电脉冲。",
+      "explanation": "原句中的 impulse 对应 impulse（n.，脉冲；神经冲动）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000426"
+      ],
+      "testedWordIds": [
+        "v000426"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 impulse 对应 impulse（n.，脉冲；神经冲动）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000427-p5",
+      "part": 5,
+      "prompt": "The English ____ has twenty-six letters.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "alphabet",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "英语字母表有二十六个字母。",
+      "explanation": "原句中的 alphabet 对应 alphabet（n.，字母表）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000427"
+      ],
+      "testedWordIds": [
+        "v000427"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 alphabet 对应 alphabet（n.，字母表）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000428-p5",
+      "part": 5,
+      "prompt": "You can use a ____ before a list of items.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "colon",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "在列举项目之前可以使用冒号。",
+      "explanation": "原句中的 colon 对应 colon（n.，冒号（标点））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000428"
+      ],
+      "testedWordIds": [
+        "v000428"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 colon 对应 colon（n.，冒号（标点））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000429-p5",
+      "part": 5,
+      "prompt": "The doctor explained the importance of ____ cancer screening.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "colon"
+      ],
+      "answer": 3,
+      "translation": "医生向他解释了结肠癌筛查的重要性。",
+      "explanation": "原句中的 colon 对应 colon（n.，结肠）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000429"
+      ],
+      "testedWordIds": [
+        "v000429"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 colon 对应 colon（n.，结肠）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000430-p5",
+      "part": 5,
+      "prompt": "This ____ is common in everyday English conversation.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "idiom",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "这个习语在日常英语会话中很常见。",
+      "explanation": "原句中的 idiom 对应 idiom（n.，习语；惯用语）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000430"
+      ],
+      "testedWordIds": [
+        "v000430"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 idiom 对应 idiom（n.，习语；惯用语）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000431-p5",
+      "part": 5,
+      "prompt": "The ____ is that the security system itself failed.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "irony",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "讽刺的是，安全系统本身出了故障。",
+      "explanation": "原句中的 irony 对应 irony（n.，讽刺；具有讽刺意味的事）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000431"
+      ],
+      "testedWordIds": [
+        "v000431"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 irony 对应 irony（n.，讽刺；具有讽刺意味的事）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000432-p5",
+      "part": 5,
+      "prompt": "The teacher asked the student to ____ the experience in English.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "narrate",
+        "appointment",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "老师让学生用英语讲述这段经历。",
+      "explanation": "原句中的 narrate 对应 narrate（v.，叙述；讲述）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000432"
+      ],
+      "testedWordIds": [
+        "v000432"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 narrate 对应 narrate（v.，叙述；讲述）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000433-p5",
+      "part": 5,
+      "prompt": "As the ____ goes, practice makes perfect.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "proverb"
+      ],
+      "answer": 3,
+      "translation": "正如谚语所说，熟能生巧。",
+      "explanation": "原句中的 proverb 对应 proverb（n.，谚语）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000433"
+      ],
+      "testedWordIds": [
+        "v000433"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 proverb 对应 proverb（n.，谚语）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000434-p5",
+      "part": 5,
+      "prompt": "The children spent a long time solving the ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "riddle",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "孩子们花了很久才解开谜语。",
+      "explanation": "原句中的 riddle 对应 riddle（n.，谜语；难题）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000434"
+      ],
+      "testedWordIds": [
+        "v000434"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 riddle 对应 riddle（n.，谜语；难题）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000435-p5",
+      "part": 5,
+      "prompt": "The old system is ____ with security vulnerabilities.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "riddled",
+        "appointment",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "这个旧系统充满了安全漏洞。",
+      "explanation": "原句中的 riddled 对应 riddle（v.，使充满（问题、漏洞等））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000435"
+      ],
+      "testedWordIds": [
+        "v000435"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 riddled 对应 riddle（v.，使充满（问题、漏洞等））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000436-p5",
+      "part": 5,
+      "prompt": "Unemployment caused financial ____ for the family.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "hardship",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "失业给家庭带来了经济困难。",
+      "explanation": "原句中的 hardship 对应 hardship（n.，艰难；困苦）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000436"
+      ],
+      "testedWordIds": [
+        "v000436"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 hardship 对应 hardship（n.，艰难；困苦）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000437-p5",
+      "part": 5,
+      "prompt": "He maintained his ____ even in difficult circumstances.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "dignity"
+      ],
+      "answer": 3,
+      "translation": "即使在困难中，他仍保持尊严。",
+      "explanation": "原句中的 dignity 对应 dignity（n.，尊严；庄严）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000437"
+      ],
+      "testedWordIds": [
+        "v000437"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 dignity 对应 dignity（n.，尊严；庄严）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000438-p5",
+      "part": 5,
+      "prompt": "The two companies became close strategic ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "allies",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "两家公司成为战略合作盟友。",
+      "explanation": "原句中的 allies 对应 ally（n.，盟友；支持者）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000438"
+      ],
+      "testedWordIds": [
+        "v000438"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 allies 对应 ally（n.，盟友；支持者）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000439-p5",
+      "part": 5,
+      "prompt": "The startup decided to ____ with a larger company.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "ally",
+        "appointment",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "这家创业公司决定与大型企业合作。",
+      "explanation": "原句中的 ally 对应 ally（v.，结盟；联合）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000439"
+      ],
+      "testedWordIds": [
+        "v000439"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 ally 对应 ally（v.，结盟；联合）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000440-p5",
+      "part": 5,
+      "prompt": "The workers are preparing a ____ mixture.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "cement",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "工人正在搅拌水泥混合物。",
+      "explanation": "原句中的 cement 对应 cement（n.，水泥）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000440"
+      ],
+      "testedWordIds": [
+        "v000440"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 cement 对应 cement（n.，水泥）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000441-p5",
+      "part": 5,
+      "prompt": "The joint project helped ____ their relationship.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "annual",
+        "carefully",
+        "cement"
+      ],
+      "answer": 3,
+      "translation": "联合项目进一步巩固了双方的关系。",
+      "explanation": "原句中的 cement 对应 cement（v.，巩固；加强）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000441"
+      ],
+      "testedWordIds": [
+        "v000441"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 cement 对应 cement（v.，巩固；加强）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000442-p5",
+      "part": 5,
+      "prompt": "Thousands of people attended a ____ in the city center.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "rally",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "数千人在市中心参加了集会。",
+      "explanation": "原句中的 rally 对应 rally（n.，集会；群众大会）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000442"
+      ],
+      "testedWordIds": [
+        "v000442"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 rally 对应 rally（n.，集会；群众大会）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000443-p5",
+      "part": 5,
+      "prompt": "Technology stocks drove this week's market ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "rally",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "科技股推动了本周的市场反弹。",
+      "explanation": "原句中的 rally 对应 rally（n.，（价格、股市）回升）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000443"
+      ],
+      "testedWordIds": [
+        "v000443"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 rally 对应 rally（n.，（价格、股市）回升）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000444-p5",
+      "part": 5,
+      "prompt": "The share price ____ after several days of declines.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "rallied",
+        "appointment",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "股价在连续下跌后开始反弹。",
+      "explanation": "原句中的 rallied 对应 rally（v.，重新振作；反弹）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000444"
+      ],
+      "testedWordIds": [
+        "v000444"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 rallied 对应 rally（v.，重新振作；反弹）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000445-p5",
+      "part": 5,
+      "prompt": "We need to take ____ measures to protect the data.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "negotiate",
+        "carefully",
+        "appropriate"
+      ],
+      "answer": 3,
+      "translation": "我们需要采取适当措施保护数据。",
+      "explanation": "原句中的 appropriate 对应 appropriate（adj.，适当的；合适的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000445"
+      ],
+      "testedWordIds": [
+        "v000445"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 appropriate 对应 appropriate（adj.，适当的；合适的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000446-p5",
+      "part": 5,
+      "prompt": "The legislature ____ funds for the new hospital.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "appropriated",
+        "appointment"
+      ],
+      "answer": 2,
+      "translation": "议会批准拨款用于新医院。",
+      "explanation": "原句中的 appropriated 对应 appropriate（v.，拨款；挪用；占用）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000446"
+      ],
+      "testedWordIds": [
+        "v000446"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 appropriated 对应 appropriate（v.，拨款；挪用；占用）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000447-p5",
+      "part": 5,
+      "prompt": "We were in ____ of the magnificent natural scenery.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "awe",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "我们对壮丽的自然风景感到敬畏。",
+      "explanation": "原句中的 awe 对应 awe（n.，敬畏；惊叹）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000447"
+      ],
+      "testedWordIds": [
+        "v000447"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 awe 对应 awe（n.，敬畏；惊叹）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000448-p5",
+      "part": 5,
+      "prompt": "The audience was ____ by her performance.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "awed",
+        "appointment",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "观众被她的演奏深深震撼。",
+      "explanation": "原句中的 awed 对应 awe（v.，使惊叹；使敬畏）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000448"
+      ],
+      "testedWordIds": [
+        "v000448"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 awed 对应 awe（v.，使惊叹；使敬畏）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000449-p5",
+      "part": 5,
+      "prompt": "He has an ____ fear of flying.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "negotiate",
+        "carefully",
+        "irrational"
+      ],
+      "answer": 3,
+      "translation": "他对飞行有一种不理性的恐惧。",
+      "explanation": "原句中的 irrational 对应 irrational（adj.，不理性的；无理的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000449"
+      ],
+      "testedWordIds": [
+        "v000449"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 irrational 对应 irrational（adj.，不理性的；无理的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000450-p5",
+      "part": 5,
+      "prompt": "The ____ is that more tools do not necessarily mean greater efficiency.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "paradox",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "矛盾的是，工具越多，效率不一定越高。",
+      "explanation": "原句中的 paradox 对应 paradox（n.，悖论；自相矛盾的情况）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000450"
+      ],
+      "testedWordIds": [
+        "v000450"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 paradox 对应 paradox（n.，悖论；自相矛盾的情况）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "list09-p1",
+      "part": 1,
+      "prompt": "Which statement best describes the photograph?",
+      "transcript": [
+        {
+          "id": "list09-photo-audio-0",
+          "speaker": "1",
+          "en": "A. A clinician is discussing a jaw injury.",
+          "zh": "",
+          "wordIds": [
+            "v000402"
+          ]
+        },
+        {
+          "id": "list09-photo-audio-1",
+          "speaker": "1",
+          "en": "B. A passenger is boarding a train.",
+          "zh": "",
+          "wordIds": []
+        },
+        {
+          "id": "list09-photo-audio-2",
+          "speaker": "1",
+          "en": "C. A chef is slicing vegetables.",
+          "zh": "",
+          "wordIds": []
+        },
+        {
+          "id": "list09-photo-audio-3",
+          "speaker": "1",
+          "en": "D. A horse is crossing a field.",
+          "zh": "",
+          "wordIds": []
+        }
+      ],
+      "passage": "",
+      "options": [
+        "A clinician is discussing a jaw injury.",
+        "A passenger is boarding a train.",
+        "A chef is slicing vegetables.",
+        "A horse is crossing a field."
+      ],
+      "answer": 0,
+      "translation": "选择最符合照片的陈述。",
+      "explanation": "照片中的活动与 jaw（下巴；颌骨）相符。其他选项描述了画面中没有的主要活动。",
+      "wordIds": [
+        "v000402"
+      ],
+      "testedWordIds": [
+        "v000402"
+      ],
+      "difficulty": "B1",
+      "application": "照片中的活动与 jaw（下巴；颌骨）相符。其他选项描述了画面中没有的主要活动。",
+      "reviewed": true,
+      "image": "images/list09/v000402.webp"
+    },
+    {
+      "id": "list09-p2",
+      "part": 2,
+      "prompt": "Choose the best response to the spoken question.",
+      "transcript": [
+        {
+          "id": "list09-response-question",
+          "speaker": "1",
+          "en": "How can we express our heartfelt thanks?",
+          "zh": "我们怎样表达衷心的感谢？",
+          "wordIds": [
+            "v000424"
+          ]
+        },
+        {
+          "id": "list09-response-0",
+          "speaker": "2",
+          "en": "A. Send the volunteers a personal note.",
+          "zh": "",
+          "wordIds": []
+        },
+        {
+          "id": "list09-response-1",
+          "speaker": "2",
+          "en": "B. It is made of copper.",
+          "zh": "",
+          "wordIds": []
+        },
+        {
+          "id": "list09-response-2",
+          "speaker": "2",
+          "en": "C. The next flight leaves tomorrow.",
+          "zh": "",
+          "wordIds": []
+        },
+        {
+          "id": "list09-response-3",
+          "speaker": "2",
+          "en": "D. There are five coins.",
+          "zh": "",
+          "wordIds": []
+        }
+      ],
+      "passage": "",
+      "options": [
+        "Send the volunteers a personal note.",
+        "It is made of copper.",
+        "The next flight leaves tomorrow.",
+        "There are five coins."
+      ],
+      "answer": 0,
+      "translation": "我们怎样表达衷心的感谢？",
+      "explanation": "问句在征求表达感谢的方法，给志愿者写私人感谢便条最贴合。",
+      "wordIds": [
+        "v000424"
+      ],
+      "testedWordIds": [
+        "v000424"
+      ],
+      "difficulty": "B1",
+      "application": "问句在征求表达感谢的方法，给志愿者写私人感谢便条最贴合。",
+      "reviewed": true
+    },
+    {
+      "id": "list09-p3",
+      "part": 3,
+      "prompt": "Why was the riding display canceled?",
+      "transcript": [
+        {
+          "id": "list09-scene01-line00",
+          "speaker": "1",
+          "en": "My gut feeling is that the opening needs a clear route between the clinic and the museum.",
+          "zh": "我的直觉是，开放日需要一条连接诊所和博物馆的清晰路线。",
+          "wordIds": [
+            "v000401"
+          ],
+          "scene": "Deciding what to display / 决定展示内容"
+        },
+        {
+          "id": "list09-scene01-line01",
+          "speaker": "2",
+          "en": "The clinic will display a jaw model, an artificial limb, and information about a liver function test.",
+          "zh": "诊所将展示颌骨模型、假肢以及肝功能检查的信息。",
+          "wordIds": [
+            "v000402",
+            "v000407",
+            "v000408"
+          ],
+          "scene": "Deciding what to display / 决定展示内容"
+        },
+        {
+          "id": "list09-scene01-line02",
+          "speaker": "1",
+          "en": "The family reading corner can seat a child on a parent's lap, while runners complete a lap outside.",
+          "zh": "家庭阅读角可以让孩子坐在父母腿上，跑者则在室外完成一圈。",
+          "wordIds": [
+            "v000405",
+            "v000406"
+          ],
+          "scene": "Deciding what to display / 决定展示内容"
+        },
+        {
+          "id": "list09-scene01-line03",
+          "speaker": "2",
+          "en": "The riding display is canceled because a horse went lame. A lame excuse for missing the deadline would not help us now.",
+          "zh": "一匹马跛了，所以骑乘展示取消了。现在用蹩脚的借口解释错过期限也无济于事。",
+          "wordIds": [
+            "v000403",
+            "v000404"
+          ],
+          "scene": "Deciding what to display / 决定展示内容"
+        }
+      ],
+      "passage": "",
+      "options": [
+        "A horse went lame.",
+        "The library closed.",
+        "The running track flooded.",
+        "None of these arrangements is mentioned."
+      ],
+      "answer": 0,
+      "translation": "我的直觉是，开放日需要一条连接诊所和博物馆的清晰路线。 诊所将展示颌骨模型、假肢以及肝功能检查的信息。 家庭阅读角可以让孩子坐在父母腿上，跑者则在室外完成一圈。 一匹马跛了，所以骑乘展示取消了。现在用蹩脚的借口解释错过期限也无济于事。",
+      "explanation": "最后一句直接说明马跛了，因此骑乘展示取消。",
+      "wordIds": [
+        "v000401",
+        "v000402",
+        "v000407",
+        "v000408",
+        "v000405",
+        "v000406",
+        "v000403",
+        "v000404"
+      ],
+      "testedWordIds": [],
+      "difficulty": "B1",
+      "application": "最后一句直接说明马跛了，因此骑乘展示取消。",
+      "reviewed": true
+    },
+    {
+      "id": "list09-p4",
+      "part": 4,
+      "prompt": "When will the components arrive?",
+      "transcript": [
+        {
+          "id": "list09-announcement",
+          "speaker": "1",
+          "en": "Production update. The nickel alloy components will arrive on Thursday. Please leave the inspection bench clear and report any damage before accepting the delivery.",
+          "zh": "生产通知：镍合金部件将在星期四抵达。请清空检查工作台，并在收货前报告任何损坏。",
+          "wordIds": [
+            "v000422"
+          ]
+        }
+      ],
+      "passage": "",
+      "options": [
+        "On Thursday.",
+        "Next month.",
+        "On Monday morning.",
+        "After the museum closes permanently."
+      ],
+      "answer": 0,
+      "translation": "生产通知：镍合金部件将在星期四抵达。请清空检查工作台，并在收货前报告任何损坏。",
+      "explanation": "根据通知中的明确说明选择，注意所给词汇在实际安排中的含义。",
+      "wordIds": [
+        "v000422"
+      ],
+      "testedWordIds": [
+        "v000422"
+      ],
+      "difficulty": "B1",
+      "application": "根据通知中的明确说明选择，注意所给词汇在实际安排中的含义。",
+      "reviewed": true
+    },
+    {
+      "id": "list09-p6",
+      "part": 6,
+      "prompt": "Choose the word that completes this meeting record.",
+      "transcript": [],
+      "passage": "Internal meeting record\nMaya: My ____ feeling is that the opening needs a clear route between the clinic and the museum.\nLeo: The clinic will display a jaw model, an artificial limb, and information about a liver function test.\nMaya: The family reading corner can seat a child on a parent's lap, while runners complete a lap outside.\nLeo: The riding display is canceled because a horse went lame. A lame excuse for missing the deadline would not help us now.",
+      "options": [
+        "gut",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "我的直觉是，开放日需要一条连接诊所和博物馆的清晰路线。 诊所将展示颌骨模型、假肢以及肝功能检查的信息。 家庭阅读角可以让孩子坐在父母腿上，跑者则在室外完成一圈。 一匹马跛了，所以骑乘展示取消了。现在用蹩脚的借口解释错过期限也无济于事。",
+      "explanation": "此处需要 gut，结合上下文理解 直觉；本能。",
+      "wordIds": [
+        "v000401",
+        "v000402",
+        "v000407",
+        "v000408",
+        "v000405",
+        "v000406",
+        "v000403",
+        "v000404"
+      ],
+      "testedWordIds": [
+        "v000401"
+      ],
+      "difficulty": "B1",
+      "application": "此处需要 gut，结合上下文理解 直觉；本能。",
+      "reviewed": true
+    },
+    {
+      "id": "list09-p7",
+      "part": 7,
+      "prompt": "What actually made the work easier?",
+      "transcript": [],
+      "passage": "Team chat\nMaya: The council appropriated funds for access improvements, and we have chosen appropriate measures for visitors.\nLeo: People stood in awe of the exhibition, and the young musician's performance awed the whole audience.\nMaya: We should answer concerns patiently rather than dismiss every question as irrational.\nLeo: That is the paradox we learned: adding more tools did not always make the work easier, but clear cooperation did.",
+      "options": [
+        "Clear cooperation.",
+        "Adding tools without a plan.",
+        "Dismissing every question.",
+        "The message gives no relevant information."
+      ],
+      "answer": 0,
+      "translation": "地方议会为无障碍改进拨了款，我们也选择了适合访客的措施。 大家为展览惊叹，年轻音乐家的演奏也震撼了全场。 面对疑虑，我们应耐心解答，而不是把每个问题都斥为不理性。 这就是我们体会到的矛盾：工具更多，工作未必更轻松；清晰的合作却确实带来了帮助。",
+      "explanation": "末句将清晰合作与单纯增加工具作了比较。",
+      "wordIds": [
+        "v000445",
+        "v000446",
+        "v000447",
+        "v000448",
+        "v000449",
+        "v000450"
+      ],
+      "testedWordIds": [],
+      "difficulty": "B1",
+      "application": "末句将清晰合作与单纯增加工具作了比较。",
+      "reviewed": true
+    }
+  ],
+  "notes": [
+    "对话、场景及理解题为本项目原创内容，配图复用现有词汇图片。",
+    "自动 Part 5 补句题使用原始例句和实际词形，已做结构与覆盖校验，仍需教学编辑校审。",
+    "已核查词源 0/50，其余提供例句联想并明确显示待校审。",
+    "覆盖以稳定 wordId 关联，词形计数只检查英语正文，TOEIC 实际考查单独统计 testedWordIds。"
+  ]
+}

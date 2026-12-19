@@ -1,0 +1,250 @@
+Speaker 1: /ɡʌt/ ,/ɡʌt/
+Speaker 1: "gut","gut","gut"
+Speaker 2: 直觉；本能。常见搭配：gut feeling，直觉。
+Speaker 2: 我的直觉告诉我这个方案有风险。
+Speaker 1: My gut feeling tells me this plan is risky.
+Speaker 1: /dʒɔː/ ,/dʒɔː/
+Speaker 1: "jaw","jaw","jaw"
+Speaker 2: 下巴；颌骨。常见搭配：jaw bone，颌骨。
+Speaker 2: 事故导致他颌骨受伤。
+Speaker 1: The accident injured his jaw bone.
+Speaker 1: /leɪm/ ,/leɪm/
+Speaker 1: "lame","lame","lame"
+Speaker 2: 跛的；行走困难的。常见搭配：go lame，变跛；腿瘸。
+Speaker 2: 那匹马受伤后走路一瘸一拐。
+Speaker 1: The horse went lame after the injury.
+Speaker 1: /leɪm/ ,/leɪm/
+Speaker 1: "lame","lame","lame"
+Speaker 2: 蹩脚的；站不住脚的。常见搭配：lame excuse，蹩脚借口。
+Speaker 2: 这个解释听起来像一个蹩脚借口。
+Speaker 1: The explanation sounds like a lame excuse.
+Speaker 1: /læp/ ,/læp/
+Speaker 1: "lap","lap","lap"
+Speaker 2: 大腿上部（坐姿时）。常见搭配：sit on someone's lap，坐在某人腿上。
+Speaker 2: 小孩坐在父亲腿上听故事。
+Speaker 1: The child sat on his father's lap and listened to a story.
+Speaker 1: /læp/ ,/læp/
+Speaker 1: "lap","lap","lap"
+Speaker 2: 一圈；一段赛程。常见搭配：complete a lap，跑完一圈。
+Speaker 2: 她只用了两分钟就跑完一圈。
+Speaker 1: She completed a lap in just two minutes.
+Speaker 1: /lɪm/ ,/lɪm/
+Speaker 1: "limb","limb","limb"
+Speaker 2: 肢体；手臂或腿。常见搭配：artificial limb，假肢。
+Speaker 2: 新型假肢帮助患者恢复行动能力。
+Speaker 1: The new artificial limb helped the patient regain mobility.
+Speaker 1: /ˈlɪvə(r)/ ,/ˈlɪvər/
+Speaker 1: "liver","liver","liver"
+Speaker 2: 肝脏。常见搭配：liver function，肝功能。
+Speaker 2: 医生安排了肝功能检查。
+Speaker 1: The doctor ordered a liver function test.
+Speaker 1: /pɑːm/ ,/pɑːm/
+Speaker 1: "palm","palm","palm"
+Speaker 2: 手掌。常见搭配：palm of one's hand，手掌心。
+Speaker 2: 他把硬币放在手掌心。
+Speaker 1: He placed the coin in the palm of his hand.
+Speaker 1: /pɑːm/ ,/pɑːm/
+Speaker 1: "palm","palm","palm"
+Speaker 2: 棕榈树。常见搭配：palm tree，棕榈树。
+Speaker 2: 海滩旁种着很多棕榈树。
+Speaker 1: Many palm trees grow beside the beach.
+Speaker 1: /rɪb/ ,/rɪb/
+Speaker 1: "rib","rib","rib"
+Speaker 2: 肋骨。常见搭配：broken rib，肋骨骨折。
+Speaker 2: 跌倒使他断了一根肋骨。
+Speaker 1: He suffered a broken rib in the fall.
+Speaker 1: /rɪb/ ,/rɪb/
+Speaker 1: "rib","rib","rib"
+Speaker 2: 善意地取笑。常见搭配：rib someone about，拿……打趣某人。
+Speaker 2: 同事们拿他的旧手机开玩笑。
+Speaker 1: His colleagues ribbed him about his old phone.
+Speaker 1: /rɪst/ ,/rɪst/
+Speaker 1: "wrist","wrist","wrist"
+Speaker 2: 手腕。常见搭配：wrist injury，手腕受伤。
+Speaker 2: 长时间打字让他的手腕不舒服。
+Speaker 1: Long hours of typing caused discomfort in his wrist.
+Speaker 1: /bʌk/ ,/bʌk/
+Speaker 1: "buck","buck","buck"
+Speaker 2: 美元（口语）。常见搭配：a few bucks，几美元。
+Speaker 2: 这杯咖啡只要几美元。
+Speaker 1: This coffee costs just a few bucks.
+Speaker 1: /bʌk/ ,/bʌk/
+Speaker 1: "buck","buck","buck"
+Speaker 2: 雄鹿；雄性动物。常见搭配：a young buck，年轻的雄鹿。
+Speaker 2: 一只年轻的雄鹿走过林间空地。
+Speaker 1: A young buck crossed the forest clearing.
+Speaker 1: /bʌk/ ,/bʌk/
+Speaker 1: "buck","buck","buck"
+Speaker 2: 反抗；抵制。常见搭配：buck the trend，逆势而行。
+Speaker 2: 这家公司在行业低迷时逆势增长。
+Speaker 1: The company bucked the trend and grew during the industry downturn.
+Speaker 1: /ˈkɔɪnɪdʒ/ ,/ˈkɔɪnɪdʒ/
+Speaker 1: "coinage","coinage","coinage"
+Speaker 2: 铸币；硬币总称。常见搭配：ancient coinage，古代钱币。
+Speaker 2: 博物馆收藏了大量古代钱币。
+Speaker 1: The museum has a large collection of ancient coinage.
+Speaker 1: /ˈkɔɪnɪdʒ/ ,/ˈkɔɪnɪdʒ/
+Speaker 1: "coinage","coinage","coinage"
+Speaker 2: 新造词；词语创造。常见搭配：the coinage of a term，一个术语的创造。
+Speaker 2: 这个新术语的出现反映了技术进步。
+Speaker 1: The coinage of the new term reflects technological progress.
+Speaker 1: /ˈkɒpə(r)/ ,/ˈkɑːpər/
+Speaker 1: "copper","copper","copper"
+Speaker 2: 铜。常见搭配：copper wire，铜线。
+Speaker 2: 这根电缆使用铜线导电。
+Speaker 1: This cable uses copper wire to conduct electricity.
+Speaker 1: /ˈkɒpə(r)/ ,/ˈkɑːpər/
+Speaker 1: "copper","copper","copper"
+Speaker 2: 铜币；警察（英式口语）。常见搭配：a copper coin，一枚铜币。
+Speaker 2: 他在抽屉里找到了一枚旧铜币。
+Speaker 1: He found an old copper coin in the drawer.
+Speaker 1: /daɪm/ ,/daɪm/
+Speaker 1: "dime","dime","dime"
+Speaker 2: 十美分硬币。常见搭配：a dime a dozen，十分常见；不值钱。
+Speaker 2: 这类手机配件现在十分常见。
+Speaker 1: These phone accessories are a dime a dozen nowadays.
+Speaker 1: /ˈnɪkl/ ,/ˈnɪkl/
+Speaker 1: "nickel","nickel","nickel"
+Speaker 2: 镍；镍金属。常见搭配：nickel alloy，镍合金。
+Speaker 2: 这种零件由耐腐蚀的镍合金制成。
+Speaker 1: The part is made from a corrosion-resistant nickel alloy.
+Speaker 1: /ˈnɪkl/ ,/ˈnɪkl/
+Speaker 1: "nickel","nickel","nickel"
+Speaker 2: 五美分硬币。常见搭配：a nickel and a dime，一枚五美分和一枚十美分硬币。
+Speaker 2: 他在口袋里找出了一枚五美分硬币。
+Speaker 1: He found a nickel in his pocket.
+Speaker 1: /ˈhɑːtfelt/ ,/ˈhɑːrtfelt/
+Speaker 1: "heartfelt","heartfelt","heartfelt"
+Speaker 2: 衷心的；真诚的。常见搭配：heartfelt thanks，衷心感谢。
+Speaker 2: 我向帮助过我的同事表示衷心感谢。
+Speaker 1: I offer heartfelt thanks to the colleagues who helped me.
+Speaker 1: /ˈɪmpʌls/ ,/ˈɪmpʌls/
+Speaker 1: "impulse","impulse","impulse"
+Speaker 2: 冲动；一时念头。常见搭配：on impulse，一时冲动。
+Speaker 2: 我一时冲动买下了这本书。
+Speaker 1: I bought the book on impulse.
+Speaker 1: /ˈɪmpʌls/ ,/ˈɪmpʌls/
+Speaker 1: "impulse","impulse","impulse"
+Speaker 2: 脉冲；神经冲动。常见搭配：electrical impulse，电脉冲。
+Speaker 2: 传感器向控制器发送电脉冲。
+Speaker 1: The sensor sends an electrical impulse to the controller.
+Speaker 1: /ˈælfəbet/ ,/ˈælfəbet/
+Speaker 1: "alphabet","alphabet","alphabet"
+Speaker 2: 字母表。常见搭配：the English alphabet，英语字母表。
+Speaker 2: 英语字母表有二十六个字母。
+Speaker 1: The English alphabet has twenty-six letters.
+Speaker 1: /ˈkəʊlən/ ,/ˈkoʊlən/
+Speaker 1: "colon","colon","colon"
+Speaker 2: 冒号（标点）。常见搭配：use a colon，使用冒号。
+Speaker 2: 在列举项目之前可以使用冒号。
+Speaker 1: You can use a colon before a list of items.
+Speaker 1: /ˈkəʊlən/ ,/ˈkoʊlən/
+Speaker 1: "colon","colon","colon"
+Speaker 2: 结肠。常见搭配：colon cancer，结肠癌。
+Speaker 2: 医生向他解释了结肠癌筛查的重要性。
+Speaker 1: The doctor explained the importance of colon cancer screening.
+Speaker 1: /ˈɪdiəm/ ,/ˈɪdiəm/
+Speaker 1: "idiom","idiom","idiom"
+Speaker 2: 习语；惯用语。常见搭配：common English idiom，常见英语习语。
+Speaker 2: 这个习语在日常英语会话中很常见。
+Speaker 1: This idiom is common in everyday English conversation.
+Speaker 1: /ˈaɪrəni/ ,/ˈaɪrəni/
+Speaker 1: "irony","irony","irony"
+Speaker 2: 讽刺；具有讽刺意味的事。常见搭配：the irony is that，讽刺的是……。
+Speaker 2: 讽刺的是，安全系统本身出了故障。
+Speaker 1: The irony is that the security system itself failed.
+Speaker 1: /nəˈreɪt/ ,/ˈnæreɪt/
+Speaker 1: "narrate","narrate","narrate"
+Speaker 2: 叙述；讲述。常见搭配：narrate a story，讲述故事。
+Speaker 2: 老师让学生用英语讲述这段经历。
+Speaker 1: The teacher asked the student to narrate the experience in English.
+Speaker 1: /ˈprɒvɜːb/ ,/ˈprɑːvɜːrb/
+Speaker 1: "proverb","proverb","proverb"
+Speaker 2: 谚语。常见搭配：as the proverb goes，正如谚语所说。
+Speaker 2: 正如谚语所说，熟能生巧。
+Speaker 1: As the proverb goes, practice makes perfect.
+Speaker 1: /ˈrɪdl/ ,/ˈrɪdl/
+Speaker 1: "riddle","riddle","riddle"
+Speaker 2: 谜语；难题。常见搭配：solve a riddle，解开谜语。
+Speaker 2: 孩子们花了很久才解开谜语。
+Speaker 1: The children spent a long time solving the riddle.
+Speaker 1: /ˈrɪdl/ ,/ˈrɪdl/
+Speaker 1: "riddle","riddle","riddle"
+Speaker 2: 使充满（问题、漏洞等）。常见搭配：be riddled with，充满……。
+Speaker 2: 这个旧系统充满了安全漏洞。
+Speaker 1: The old system is riddled with security vulnerabilities.
+Speaker 1: /ˈhɑːdʃɪp/ ,/ˈhɑːrdʃɪp/
+Speaker 1: "hardship","hardship","hardship"
+Speaker 2: 艰难；困苦。常见搭配：financial hardship，经济困难。
+Speaker 2: 失业给家庭带来了经济困难。
+Speaker 1: Unemployment caused financial hardship for the family.
+Speaker 1: /ˈdɪɡnəti/ ,/ˈdɪɡnəti/
+Speaker 1: "dignity","dignity","dignity"
+Speaker 2: 尊严；庄严。常见搭配：maintain one's dignity，保持尊严。
+Speaker 2: 即使在困难中，他仍保持尊严。
+Speaker 1: He maintained his dignity even in difficult circumstances.
+Speaker 1: /ˈælaɪ/ ,/ˈælaɪ/
+Speaker 1: "ally","ally","ally"
+Speaker 2: 盟友；支持者。常见搭配：close ally，亲密盟友。
+Speaker 2: 两家公司成为战略合作盟友。
+Speaker 1: The two companies became close strategic allies.
+Speaker 1: /əˈlaɪ/ ,/əˈlaɪ/
+Speaker 1: "ally","ally","ally"
+Speaker 2: 结盟；联合。常见搭配：ally with，与……结盟。
+Speaker 2: 这家创业公司决定与大型企业合作。
+Speaker 1: The startup decided to ally with a larger company.
+Speaker 1: /sɪˈment/ ,/sɪˈment/
+Speaker 1: "cement","cement","cement"
+Speaker 2: 水泥。常见搭配：cement mixture，水泥混合物。
+Speaker 2: 工人正在搅拌水泥混合物。
+Speaker 1: The workers are preparing a cement mixture.
+Speaker 1: /sɪˈment/ ,/sɪˈment/
+Speaker 1: "cement","cement","cement"
+Speaker 2: 巩固；加强。常见搭配：cement a relationship，巩固关系。
+Speaker 2: 联合项目进一步巩固了双方的关系。
+Speaker 1: The joint project helped cement their relationship.
+Speaker 1: /ˈræli/ ,/ˈræli/
+Speaker 1: "rally","rally","rally"
+Speaker 2: 集会；群众大会。常见搭配：hold a rally，举行集会。
+Speaker 2: 数千人在市中心参加了集会。
+Speaker 1: Thousands of people attended a rally in the city center.
+Speaker 1: /ˈræli/ ,/ˈræli/
+Speaker 1: "rally","rally","rally"
+Speaker 2: （价格、股市）回升。常见搭配：market rally，市场反弹。
+Speaker 2: 科技股推动了本周的市场反弹。
+Speaker 1: Technology stocks drove this week's market rally.
+Speaker 1: /ˈræli/ ,/ˈræli/
+Speaker 1: "rally","rally","rally"
+Speaker 2: 重新振作；反弹。常见搭配：rally after a decline，下跌后反弹。
+Speaker 2: 股价在连续下跌后开始反弹。
+Speaker 1: The share price rallied after several days of declines.
+Speaker 1: /əˈprəʊpriət/ ,/əˈproʊpriət/
+Speaker 1: "appropriate","appropriate","appropriate"
+Speaker 2: 适当的；合适的。常见搭配：appropriate measures，适当措施。
+Speaker 2: 我们需要采取适当措施保护数据。
+Speaker 1: We need to take appropriate measures to protect the data.
+Speaker 1: /əˈprəʊprieɪt/ ,/əˈproʊprieɪt/
+Speaker 1: "appropriate","appropriate","appropriate"
+Speaker 2: 拨款；挪用；占用。常见搭配：appropriate funds，拨款；挪用资金。
+Speaker 2: 议会批准拨款用于新医院。
+Speaker 1: The legislature appropriated funds for the new hospital.
+Speaker 1: /ɔː/ ,/ɔː/
+Speaker 1: "awe","awe","awe"
+Speaker 2: 敬畏；惊叹。常见搭配：in awe of，对……肃然起敬。
+Speaker 2: 我们对壮丽的自然风景感到敬畏。
+Speaker 1: We were in awe of the magnificent natural scenery.
+Speaker 1: /ɔː/ ,/ɔː/
+Speaker 1: "awe","awe","awe"
+Speaker 2: 使惊叹；使敬畏。常见搭配：be awed by，被……震撼。
+Speaker 2: 观众被她的演奏深深震撼。
+Speaker 1: The audience was awed by her performance.
+Speaker 1: /ɪˈræʃənl/ ,/ɪˈræʃənl/
+Speaker 1: "irrational","irrational","irrational"
+Speaker 2: 不理性的；无理的。常见搭配：irrational fear，无理的恐惧。
+Speaker 2: 他对飞行有一种不理性的恐惧。
+Speaker 1: He has an irrational fear of flying.
+Speaker 1: /ˈpærədɒks/ ,/ˈpærədɑːks/
+Speaker 1: "paradox","paradox","paradox"
+Speaker 2: 悖论；自相矛盾的情况。常见搭配：the paradox is that，矛盾的是……。
+Speaker 2: 矛盾的是，工具越多，效率不一定越高。
+Speaker 1: The paradox is that more tools do not necessarily mean greater efficiency.

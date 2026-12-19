@@ -1,13 +1,13 @@
 # 测试记录与真机验收清单
 
-更新日期：2026-12-15（日本时间）。自动化验证与真机实测严格区分，本机无已连接 Android 设备或模拟器，所有真机项明确标注为「未验证（待真机）」。
+更新日期：2026-12-19（日本时间）。自动化验证与真机实测严格区分，本机无已连接 Android 设备或模拟器，所有真机项明确标注为「未验证（待真机）」。
 
 ## 1. 已执行的自动化检查与构建验证
 
 | 检查项 | 命令 / 工具 | 结果 | 详情 |
 |---|---|---|---|
-| Web -> Android 同步 | `node scripts/sync-from-web.mjs` | **通过** | 源仓库 `cet4-visual-vocabulary` `main` commit `e5436a2afbcaa31db1bc8976c13931c4b3c2937e`，记录至 `public/data/sync-meta.json` |
-| 离线资源完整性校验 | `npm run validate` | **通过** | `0` 错误、`0` 警告；共 `8` 个 List、`387` 个词条、`387` 张单词图片引用、`8` 份 `learning` JSON、`32` 份 `memory` 脚本、`8` 份 `visual` 3D JSON |
+| Web -> Android 同步 | `.\sync-from-web.ps1` | **通过** | 源仓库 `cet4-visual-vocabulary` `main` commit `501d1360b968f84b0a7ff9bafecac3fdc2463d00`，记录至 `public/data/sync-meta.json` |
+| 离线资源完整性校验 | `npm run validate` | **通过** | `0` 错误、`0` 警告；共 `10` 个 List、`463` 个词条、`463` 张单词图片引用、`10` 份 `learning` JSON、`40` 份 `memory` 脚本、`10` 份 `visual` 3D JSON |
 | TypeScript 类型检查 | `npm run typecheck` | **通过** | `tsc --noEmit` 0 错误 |
 | ESLint 静态检查 | `npm run lint` | **通过** | 0 错误（仅 1 条原上游 `src/visual/registry.ts` `no-explicit-any` 警告） |
 | 前端单元测试 | `npm test` (Vitest) | **通过** | 4 个测试文件、13 项全部通过（覆盖资源校验、存储命名空间隔离、默认语速 `EN=0.8/ZH=1.2`、六字段默认顺序、括号/音标过滤、六维解析、原生队列映射与 3D 场景构建） |
@@ -16,14 +16,14 @@
 | Kotlin 原生单元测试 | `gradlew testDebugUnitTest` | **通过** | 13 项全部通过（`OfflineVoicePolicyTest`、`SpeechTextFilterTest`、`QueueCursorTest`、`CustomQueueCursorTest`、`PlaylistOrderTest`） |
 | Android Lint | `gradlew lintDebug` | **通过** | 0 阻断错误，报告生成至 `android/app/build/reports/lint-results-debug.html` |
 | Debug APK & 仪器测试包 | `gradlew assembleDebug assembleDebugAndroidTest` | **通过** | 应用 APK 与 `PlaybackLifecycleTest` 仪器测试 APK 均编译成功 |
-| APK 内置资源逐文件验证 | `scripts/verify-apk.ps1` | **通过** | `445` 个离线文件（`manifest`、`sync-meta`、8 个 List、图片、`learning`、`memory`、`visual`）逐文件 SHA-256 与源码 100% 一致 |
-| APK 清单与签名验证 | `aapt2 dump badging` + `apksigner verify` | **通过** | `package='com.seki999.cet4visualvocabulary'`、`versionCode=1`、`versionName=1.0.0`、`minSdk=26`、`targetSdk=35`、**无 `INTERNET` 权限**、Debug v2 签名有效 |
+| APK 内置资源逐文件验证 | `scripts/verify-apk.ps1` | **通过** | `535` 个离线文件（`manifest`、`sync-meta`、10 个 List、图片、`learning`、`memory`、`visual`）逐文件 SHA-256 与源码 100% 一致 |
+| APK 清单与签名验证 | `aapt2 dump badging` + `apksigner verify` | **通过** | `package='com.seki999.cet4visualvocabulary'`、`versionCode=8`、`versionName=1.1.0`、`minSdk=26`、`targetSdk=35`、**无 `INTERNET` 权限**、Debug v2 签名有效 |
 
 ### 构建产物信息
 
-- **最新版本**：`1.0.6`（`versionCode=7`）— 启用 Android 彻底沉浸全屏（隐藏顶部状态栏与底部导航栏、适配刘海屏并在恢复焦点时自动重隐），新增独立常驻全屏纯图片舞台（切词零闪烁、不露左边栏、预加载相邻图片、文字直接叠加在图片上、提供「铺满全屏 / 完整显示」「隐藏按钮」「退出全屏」）。
+- **最新版本**：`1.1.0`（`versionCode=8`）— 同步上游第 19 组全部 76 个新增词条与配图（补全 List 08 至 50 词，新增 List 09 50 词与 List 10 13 词，共 10 List / 463 词 / 463 配图及对应六维记忆与 3D 动态可视化内容）。
 - **Debug APK 路径**：`release/cet4-visual-vocabulary-Android-debug.apk`
-- **APK SHA-256**：`B6A4F3B03C8FD87BBE04C8C66E8D5683903BF0CC78B341038FD42A86898EF23B`（同步记录于 `release/SHA256.txt`）
+- **APK SHA-256**：`0C4AE7CCCAAAC13EAAC738BEE1E0F265EC721F2388BCF5ED851C279A9AB1DAF9`（同步记录于 `release/SHA256.txt`）
 - **调试签名证书 SHA-256**：`3da6d225c23c9f41ea2ca5dc4a18e41a07fc8142e872db07b69edfdbaa3dce49`
 
 ## 2. 未执行的真机验证（明确列为未验证）

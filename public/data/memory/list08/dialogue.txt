@@ -294,3 +294,107 @@ Speaker 1: personal tragedy; prevent a tragedy
 Speaker 2: 事故对这个家庭有何影响？ / 对他们来说，那是巨大的悲剧。
 Speaker 1: How did the accident affect the family?
 Speaker 1: It was a terrible tragedy for them.
+Speaker 1: /ˈbaʊəl/
+Speaker 1: "bowel"
+Speaker 2: 肠；肠道
+Speaker 2: 排便；肠道问题
+Speaker 1: bowel movement; bowel problems
+Speaker 2: 医生问了什么？ / 他询问了我的排便情况。
+Speaker 1: What did the doctor ask about?
+Speaker 1: He asked about my bowel movements.
+Speaker 1: /brest/
+Speaker 1: "breast"
+Speaker 2: 乳房；胸部
+Speaker 2: 乳腺筛查；乳房组织
+Speaker 1: breast screening; breast tissue
+Speaker 2: 她预约了什么？ / 她预约了乳腺筛查。
+Speaker 1: What appointment did she book?
+Speaker 1: She booked a breast screening appointment.
+Speaker 1: /brest/
+Speaker 1: "breast"
+Speaker 2: 禽类胸肉
+Speaker 2: 鸡胸肉；切片胸肉
+Speaker 1: chicken breast; sliced breast meat
+Speaker 2: 你午饭吃了什么？ / 我吃了烤鸡胸肉。
+Speaker 1: What did you have for lunch?
+Speaker 1: I had grilled chicken breast.
+Speaker 1: /braʊ/
+Speaker 1: "brow"
+Speaker 2: 额头；眉部
+Speaker 2: 皱眉；擦额头
+Speaker 1: furrow one's brow; wipe one's brow
+Speaker 2: 他思考时是什么样子？ / 他皱起了眉头。
+Speaker 1: How did he look while thinking?
+Speaker 1: He furrowed his brow.
+Speaker 1: /tʃest/
+Speaker 1: "chest"
+Speaker 2: 胸部；胸腔
+Speaker 2: 胸痛；胸部检查
+Speaker 1: chest pain; a chest examination
+Speaker 2: 他为什么去就医？ / 他胸部疼痛。
+Speaker 1: Why did he seek medical help?
+Speaker 1: He had chest pain.
+Speaker 1: /tʃest/
+Speaker 1: "chest"
+Speaker 2: 箱子；柜子
+Speaker 2: 木箱；藏宝箱
+Speaker 1: a wooden chest; a treasure chest
+Speaker 2: 你在楼上发现了什么？ / 我发现了一个旧木箱。
+Speaker 1: What did you find upstairs?
+Speaker 1: I found an old wooden chest.
+Speaker 1: /kɜːrl/
+Speaker 1: "curl"
+Speaker 2: 卷曲；蜷缩
+Speaker 2: 蜷缩；卷绕在……周围
+Speaker 1: curl up; curl around
+Speaker 2: 猫在哪里睡着了？ / 它蜷缩在沙发上睡着了。
+Speaker 1: Where did the cat fall asleep?
+Speaker 1: It curled up on the sofa.
+Speaker 1: /kɜːrl/
+Speaker 1: "curl"
+Speaker 2: 卷发；卷曲物
+Speaker 2: 一绺卷发；松散的卷发
+Speaker 1: a curl of hair; loose curls
+Speaker 2: 什么垂在了她的额头上？ / 一绺卷发垂在那里。
+Speaker 1: What fell across her forehead?
+Speaker 1: A curl of hair fell there.
+Speaker 1: /ˈelboʊ/
+Speaker 1: "elbow"
+Speaker 2: 肘；肘部
+Speaker 2: 肘关节；弯曲手肘
+Speaker 1: elbow joint; bend your elbow
+Speaker 2: 他训练时哪里受伤了？ / 他的手肘受伤了。
+Speaker 1: What did he injure during training?
+Speaker 1: He injured his elbow.
+Speaker 1: /ˈelboʊ/
+Speaker 1: "elbow"
+Speaker 2: 用肘推挤
+Speaker 2: 用肘挤过去；用肘把某人挤到一边
+Speaker 1: elbow one's way through; elbow someone aside
+Speaker 2: 他怎么挤过人群的？ / 他用肘挤了过去。
+Speaker 1: How did he get through the crowd?
+Speaker 1: He elbowed his way through.
+Speaker 1: /ˈaɪbraʊ/
+Speaker 1: "eyebrow"
+Speaker 2: 眉毛
+Speaker 2: 挑眉；浓眉
+Speaker 1: raise an eyebrow; thick eyebrows
+Speaker 2: 她听到价格后作何反应？ / 她挑起了一边眉毛。
+Speaker 1: How did she react to the price?
+Speaker 1: She raised an eyebrow.
+Speaker 1: /fleʃ/
+Speaker 1: "flesh"
+Speaker 2: 肉；肌肉组织
+Speaker 2: 血肉之躯；亲自、本人
+Speaker 1: flesh and blood; in the flesh
+Speaker 2: 员工为什么需要适当休息？ / 他们和所有人一样都是血肉之躯。
+Speaker 1: Why do employees need proper breaks?
+Speaker 1: They're flesh and blood, like everyone.
+Speaker 1: /ɡʌt/
+Speaker 1: "gut"
+Speaker 2: 肠；内脏
+Speaker 2: 肠道健康；肠道细菌
+Speaker 1: gut health; gut bacteria
+Speaker 2: 营养师谈了什么话题？ / 她谈了肠道健康。
+Speaker 1: What topic did the nutritionist discuss?
+Speaker 1: She discussed gut health.

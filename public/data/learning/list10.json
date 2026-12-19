@@ -1,0 +1,1313 @@
+{
+  "schemaVersion": 1,
+  "listId": "list10",
+  "reviewed": true,
+  "roots": [
+    {
+      "wordId": "v000451",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "rigid",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "rigid 可指材料坚硬、不易弯曲，也可指规则僵化、不灵活。rigidity 是僵硬或僵化，rigidly 是严格不变地。rigid frame 是坚固框架，rigid rules 是死板规则。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000452",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "rigid",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "僵化的；死板的。rigid rules 表示僵硬的规则。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000453",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "aisle",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "aisle 是座位排、货架等之间的过道，s 不发音，读音与 I'll 相同。an aisle seat 是靠过道的座位，walk down the aisle 是沿过道走。联想飞机中间供人通行的空间。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000454",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "alley",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "alley 是小巷或狭窄通道，a narrow alley 是狭窄小巷，a back alley 是后巷。读音与表示室内过道的 aisle 不同，联想两栋建筑夹着的小街。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000455",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "lavatory",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "lavatory 是厕所、洗手间，常见于飞机等场所。aircraft lavatory 是飞机洗手间，lavatories 是复数。联想机舱尾部的小洗手间；日常也常用 toilet 或 restroom。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000456",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "Celsius",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "Celsius 表示摄氏温标，首字母通常大写。twenty-five degrees Celsius 是摄氏二十五度，零度是 zero degrees Celsius。联想温度计上标有 °C 的刻度，并与 Fahrenheit（华氏）区分。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000457",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "damp",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "damp 形容词指微湿、潮湿。作动词可指减弱或抑制，damp enthusiasm 是削弱热情；dampen 也常用于这一意思。dampness 是潮湿，联想未晾干的衣服与热情减弱两个情境。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000458",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "damp",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "抑制；减弱。damp enthusiasm 表示打击热情。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000459",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "dew",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "dew 是露水，通常为不可数名词。drops of dew 是露珠，morning dew 是晨露，dewy 是带露水的。联想清晨草叶表面的小水珠，注意它们与悬在空气中的雾不同。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000460",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "haze",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "haze 名词可指薄雾或霾，hazy 是朦胧的。作动词还可指对新人进行欺凌式戏弄，hazing 是这种行为。通过模糊的城市天际线和学校反欺凌规定分别记忆。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000461",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "haze",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "戏弄；欺凌（新人等）。haze new recruits 表示欺凌新成员。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000462",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "rainbow",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "由 rain（雨）与 bow（弓形）组成，指彩虹。a rainbow appears 是彩虹出现，see a rainbow 是看见彩虹。可以联想雨后天空中弯成弓形的彩色光带。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    },
+    {
+      "wordId": "v000463",
+      "reviewed": false,
+      "parts": [
+        {
+          "text": "thermometer",
+          "kind": "whole",
+          "meaning": "完整词形"
+        }
+      ],
+      "etymology": "",
+      "mnemonic": "thermo- 表示热或温度，-meter 表示测量仪器。thermometer 是温度计，digital thermometer 是数字温度计或体温计。联想读取仪器显示的温度数值；temperature 是温度。",
+      "relatives": [],
+      "synonyms": [],
+      "antonyms": [],
+      "sources": []
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "list10-dialogue",
+      "title": "The Rainy-Day Welcome / 雨天迎新",
+      "setting": "旅行协调员 Nina 与社区志愿者 Omar 接待国际学生，在雨天调整交通、参观与校园迎新安排。",
+      "characters": [
+        {
+          "speaker": "1",
+          "name": "Nina",
+          "role": "旅行协调员"
+        },
+        {
+          "speaker": "2",
+          "name": "Omar",
+          "role": "社区志愿者"
+        }
+      ],
+      "lines": [
+        {
+          "id": "list10-scene01-line00",
+          "speaker": "1",
+          "en": "The display has a rigid frame, but our schedule need not be rigid when the flight is delayed.",
+          "zh": "展示架有坚固的框架，但航班延误时，我们的日程不必死板不变。",
+          "wordIds": [
+            "v000451",
+            "v000452"
+          ],
+          "scene": "Changing the arrival plan / 调整抵达安排"
+        },
+        {
+          "id": "list10-scene01-line01",
+          "speaker": "2",
+          "en": "I have confirmed an aisle seat for the visiting lecturer, so she can leave the aircraft comfortably.",
+          "zh": "我已为来访讲师确认了靠过道的座位，方便她离开机舱。",
+          "wordIds": [
+            "v000453"
+          ],
+          "scene": "Changing the arrival plan / 调整抵达安排"
+        },
+        {
+          "id": "list10-scene02-line00",
+          "speaker": "1",
+          "en": "The restaurant is in a narrow alley beside the hotel, so I will meet the group at the entrance.",
+          "zh": "餐馆在酒店旁的一条窄巷里，所以我会在入口接大家。",
+          "wordIds": [
+            "v000454"
+          ],
+          "scene": "Finding the restaurant / 找到餐馆"
+        },
+        {
+          "id": "list10-scene02-line01",
+          "speaker": "2",
+          "en": "Please also tell them that the rear aircraft lavatory is temporarily out of service.",
+          "zh": "也请告诉大家，飞机后部洗手间暂时无法使用。",
+          "wordIds": [
+            "v000455"
+          ],
+          "scene": "Finding the restaurant / 找到餐馆"
+        },
+        {
+          "id": "list10-scene03-line00",
+          "speaker": "1",
+          "en": "The forecast gives a high of twenty-five degrees Celsius, but the rain has left everyone's coats damp.",
+          "zh": "预报的最高气温是摄氏二十五度，不过雨水让大家的外套都有些潮湿。",
+          "wordIds": [
+            "v000456",
+            "v000457"
+          ],
+          "scene": "Checking the weather / 查看天气"
+        },
+        {
+          "id": "list10-scene03-line01",
+          "speaker": "2",
+          "en": "We will put the coats on the drying rack and start with an indoor activity.",
+          "zh": "我们会把外套放到晾衣架上，先开展室内活动。",
+          "wordIds": [],
+          "scene": "Checking the weather / 查看天气"
+        },
+        {
+          "id": "list10-scene04-line00",
+          "speaker": "1",
+          "en": "Frequent last-minute changes can damp the team's enthusiasm, so let's explain the new plan clearly.",
+          "zh": "频繁的临时变更会削弱团队热情，因此我们要把新计划解释清楚。",
+          "wordIds": [
+            "v000458"
+          ],
+          "scene": "Keeping enthusiasm alive / 保持热情"
+        },
+        {
+          "id": "list10-scene04-line01",
+          "speaker": "2",
+          "en": "Agreed. Clear reasons will help everyone understand why we are waiting for the rain to stop.",
+          "zh": "同意。解释清楚原因，大家就能理解为什么要等雨停。",
+          "wordIds": [],
+          "scene": "Keeping enthusiasm alive / 保持热情"
+        },
+        {
+          "id": "list10-scene05-line00",
+          "speaker": "1",
+          "en": "The grass still has morning dew on it, and a layer of haze hides the distant hills.",
+          "zh": "草地上还有晨露，远处山丘被一层薄雾遮住了。",
+          "wordIds": [
+            "v000459",
+            "v000460"
+          ],
+          "scene": "A morning walk / 清晨散步"
+        },
+        {
+          "id": "list10-scene05-line01",
+          "speaker": "2",
+          "en": "We can stay on the paved path and photograph the garden from here.",
+          "zh": "我们可以留在铺好的路上，从这里拍摄花园。",
+          "wordIds": [],
+          "scene": "A morning walk / 清晨散步"
+        },
+        {
+          "id": "list10-scene06-line00",
+          "speaker": "1",
+          "en": "The school prohibits anyone from hazing new students. The welcome games must be respectful and voluntary.",
+          "zh": "学校禁止任何人对新生进行欺凌式戏弄；迎新游戏必须尊重参与者，并允许自愿参加。",
+          "wordIds": [
+            "v000461"
+          ],
+          "scene": "A respectful welcome / 尊重每位新生"
+        },
+        {
+          "id": "list10-scene06-line01",
+          "speaker": "2",
+          "en": "I will remind every team leader before the activities begin.",
+          "zh": "活动开始前，我会提醒每位组长。",
+          "wordIds": [],
+          "scene": "A respectful welcome / 尊重每位新生"
+        },
+        {
+          "id": "list10-scene07-line00",
+          "speaker": "1",
+          "en": "The rain has stopped, and a rainbow is visible above the new garden.",
+          "zh": "雨停了，新花园上方出现了彩虹。",
+          "wordIds": [
+            "v000462"
+          ],
+          "scene": "A brighter ending / 明亮的结尾"
+        },
+        {
+          "id": "list10-scene07-line01",
+          "speaker": "2",
+          "en": "The outdoor thermometer reads twenty-five degrees now. We can finish the visit with a short garden tour.",
+          "zh": "室外温度计现在显示二十五度，我们可以用一次短暂的花园参观结束今天的行程。",
+          "wordIds": [
+            "v000463"
+          ],
+          "scene": "A brighter ending / 明亮的结尾"
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "list10-scene01",
+      "title": "Changing the arrival plan / 调整抵达安排",
+      "kind": "TOEIC 商务旅行安排",
+      "image": "images/list10/v000453.webp",
+      "lines": [
+        {
+          "id": "list10-scene01-line00",
+          "speaker": "1",
+          "en": "The display has a rigid frame, but our schedule need not be rigid when the flight is delayed.",
+          "zh": "展示架有坚固的框架，但航班延误时，我们的日程不必死板不变。",
+          "wordIds": [
+            "v000451",
+            "v000452"
+          ],
+          "scene": "Changing the arrival plan / 调整抵达安排"
+        },
+        {
+          "id": "list10-scene01-line01",
+          "speaker": "2",
+          "en": "I have confirmed an aisle seat for the visiting lecturer, so she can leave the aircraft comfortably.",
+          "zh": "我已为来访讲师确认了靠过道的座位，方便她离开机舱。",
+          "wordIds": [
+            "v000453"
+          ],
+          "scene": "Changing the arrival plan / 调整抵达安排"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000451",
+          "text": "坚硬的；不易弯曲的。常用搭配 rigid frame，对应 刚性框架。"
+        },
+        {
+          "wordId": "v000452",
+          "text": "僵化的；死板的。常用搭配 rigid rules，对应 僵硬的规则。"
+        },
+        {
+          "wordId": "v000453",
+          "text": "（商店、飞机等）过道。常用搭配 aisle seat，对应 靠过道的座位。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Which seat has been confirmed?",
+          "options": [
+            "An aisle seat.",
+            "A window seat only.",
+            "A seat in the concert hall."
+          ],
+          "answer": 0,
+          "explanation": "第二句明确说确认了靠过道的座位。"
+        }
+      ]
+    },
+    {
+      "id": "list10-scene02",
+      "title": "Finding the restaurant / 找到餐馆",
+      "kind": "旅行与生活",
+      "image": "images/list10/v000454.webp",
+      "lines": [
+        {
+          "id": "list10-scene02-line00",
+          "speaker": "1",
+          "en": "The restaurant is in a narrow alley beside the hotel, so I will meet the group at the entrance.",
+          "zh": "餐馆在酒店旁的一条窄巷里，所以我会在入口接大家。",
+          "wordIds": [
+            "v000454"
+          ],
+          "scene": "Finding the restaurant / 找到餐馆"
+        },
+        {
+          "id": "list10-scene02-line01",
+          "speaker": "2",
+          "en": "Please also tell them that the rear aircraft lavatory is temporarily out of service.",
+          "zh": "也请告诉大家，飞机后部洗手间暂时无法使用。",
+          "wordIds": [
+            "v000455"
+          ],
+          "scene": "Finding the restaurant / 找到餐馆"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000454",
+          "text": "小巷；胡同。常用搭配 narrow alley，对应 狭窄的小巷。"
+        },
+        {
+          "wordId": "v000455",
+          "text": "卫生间；厕所。常用搭配 aircraft lavatory，对应 飞机卫生间。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Where will the coordinator meet the group?",
+          "options": [
+            "At the entrance.",
+            "Inside the aircraft lavatory.",
+            "On the hotel roof."
+          ],
+          "answer": 0,
+          "explanation": "首句说明在入口接大家。"
+        }
+      ]
+    },
+    {
+      "id": "list10-scene03",
+      "title": "Checking the weather / 查看天气",
+      "kind": "科学与日常",
+      "image": "images/list10/v000456.webp",
+      "lines": [
+        {
+          "id": "list10-scene03-line00",
+          "speaker": "1",
+          "en": "The forecast gives a high of twenty-five degrees Celsius, but the rain has left everyone's coats damp.",
+          "zh": "预报的最高气温是摄氏二十五度，不过雨水让大家的外套都有些潮湿。",
+          "wordIds": [
+            "v000456",
+            "v000457"
+          ],
+          "scene": "Checking the weather / 查看天气"
+        },
+        {
+          "id": "list10-scene03-line01",
+          "speaker": "2",
+          "en": "We will put the coats on the drying rack and start with an indoor activity.",
+          "zh": "我们会把外套放到晾衣架上，先开展室内活动。",
+          "wordIds": [],
+          "scene": "Checking the weather / 查看天气"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000456",
+          "text": "摄氏的。常用搭配 degrees Celsius，对应 摄氏度。"
+        },
+        {
+          "wordId": "v000457",
+          "text": "潮湿的；微湿的。常用搭配 damp clothes，对应 潮湿的衣服。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What will happen first?",
+          "options": [
+            "An indoor activity.",
+            "An outdoor race.",
+            "A long flight."
+          ],
+          "answer": 0,
+          "explanation": "第二句说明先开展室内活动。"
+        }
+      ]
+    },
+    {
+      "id": "list10-scene04",
+      "title": "Keeping enthusiasm alive / 保持热情",
+      "kind": "工作与沟通",
+      "image": "images/list10/v000458.webp",
+      "lines": [
+        {
+          "id": "list10-scene04-line00",
+          "speaker": "1",
+          "en": "Frequent last-minute changes can damp the team's enthusiasm, so let's explain the new plan clearly.",
+          "zh": "频繁的临时变更会削弱团队热情，因此我们要把新计划解释清楚。",
+          "wordIds": [
+            "v000458"
+          ],
+          "scene": "Keeping enthusiasm alive / 保持热情"
+        },
+        {
+          "id": "list10-scene04-line01",
+          "speaker": "2",
+          "en": "Agreed. Clear reasons will help everyone understand why we are waiting for the rain to stop.",
+          "zh": "同意。解释清楚原因，大家就能理解为什么要等雨停。",
+          "wordIds": [],
+          "scene": "Keeping enthusiasm alive / 保持热情"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000458",
+          "text": "抑制；减弱。常用搭配 damp enthusiasm，对应 打击热情。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What might reduce the team's enthusiasm?",
+          "options": [
+            "Frequent last-minute changes.",
+            "A clear explanation.",
+            "An indoor welcome."
+          ],
+          "answer": 0,
+          "explanation": "首句直接说明频繁的临时变更会削弱热情。"
+        }
+      ]
+    },
+    {
+      "id": "list10-scene05",
+      "title": "A morning walk / 清晨散步",
+      "kind": "自然与观察",
+      "image": "images/list10/v000459.webp",
+      "lines": [
+        {
+          "id": "list10-scene05-line00",
+          "speaker": "1",
+          "en": "The grass still has morning dew on it, and a layer of haze hides the distant hills.",
+          "zh": "草地上还有晨露，远处山丘被一层薄雾遮住了。",
+          "wordIds": [
+            "v000459",
+            "v000460"
+          ],
+          "scene": "A morning walk / 清晨散步"
+        },
+        {
+          "id": "list10-scene05-line01",
+          "speaker": "2",
+          "en": "We can stay on the paved path and photograph the garden from here.",
+          "zh": "我们可以留在铺好的路上，从这里拍摄花园。",
+          "wordIds": [],
+          "scene": "A morning walk / 清晨散步"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000459",
+          "text": "露水。常用搭配 morning dew，对应 晨露。"
+        },
+        {
+          "wordId": "v000460",
+          "text": "薄雾；霾。常用搭配 a layer of haze，对应 一层薄雾。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What hides the hills?",
+          "options": [
+            "A layer of haze.",
+            "A metal frame.",
+            "The drying rack."
+          ],
+          "answer": 0,
+          "explanation": "首句说明薄雾遮住了远处山丘。"
+        }
+      ]
+    },
+    {
+      "id": "list10-scene06",
+      "title": "A respectful welcome / 尊重每位新生",
+      "kind": "校园与人际",
+      "image": "images/list10/v000461.webp",
+      "lines": [
+        {
+          "id": "list10-scene06-line00",
+          "speaker": "1",
+          "en": "The school prohibits anyone from hazing new students. The welcome games must be respectful and voluntary.",
+          "zh": "学校禁止任何人对新生进行欺凌式戏弄；迎新游戏必须尊重参与者，并允许自愿参加。",
+          "wordIds": [
+            "v000461"
+          ],
+          "scene": "A respectful welcome / 尊重每位新生"
+        },
+        {
+          "id": "list10-scene06-line01",
+          "speaker": "2",
+          "en": "I will remind every team leader before the activities begin.",
+          "zh": "活动开始前，我会提醒每位组长。",
+          "wordIds": [],
+          "scene": "A respectful welcome / 尊重每位新生"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000461",
+          "text": "戏弄；欺凌（新人等）。常用搭配 haze new recruits，对应 欺凌新成员。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "How should the welcome games be run?",
+          "options": [
+            "Respectfully and voluntarily.",
+            "By forcing every student to join.",
+            "Without telling the team leaders."
+          ],
+          "answer": 0,
+          "explanation": "首句要求游戏尊重参与者并自愿参加。"
+        }
+      ]
+    },
+    {
+      "id": "list10-scene07",
+      "title": "A brighter ending / 明亮的结尾",
+      "kind": "社区与旅行",
+      "image": "images/list10/v000462.webp",
+      "lines": [
+        {
+          "id": "list10-scene07-line00",
+          "speaker": "1",
+          "en": "The rain has stopped, and a rainbow is visible above the new garden.",
+          "zh": "雨停了，新花园上方出现了彩虹。",
+          "wordIds": [
+            "v000462"
+          ],
+          "scene": "A brighter ending / 明亮的结尾"
+        },
+        {
+          "id": "list10-scene07-line01",
+          "speaker": "2",
+          "en": "The outdoor thermometer reads twenty-five degrees now. We can finish the visit with a short garden tour.",
+          "zh": "室外温度计现在显示二十五度，我们可以用一次短暂的花园参观结束今天的行程。",
+          "wordIds": [
+            "v000463"
+          ],
+          "scene": "A brighter ending / 明亮的结尾"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000462",
+          "text": "彩虹。常用搭配 see a rainbow，对应 看到彩虹。"
+        },
+        {
+          "wordId": "v000463",
+          "text": "温度计；体温计。常用搭配 digital thermometer，对应 电子温度计。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "How will the visit end?",
+          "options": [
+            "With a short garden tour.",
+            "With another flight.",
+            "With a canceled welcome."
+          ],
+          "answer": 0,
+          "explanation": "最后一句提议以短暂的花园参观结束行程。"
+        }
+      ]
+    }
+  ],
+  "toeic": [
+    {
+      "id": "v000451-p5",
+      "part": 5,
+      "prompt": "The device uses a ____ metal frame.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "rigid",
+        "appointment",
+        "negotiate"
+      ],
+      "answer": 1,
+      "translation": "设备采用刚性金属框架。",
+      "explanation": "原句中的 rigid 对应 rigid（adj.，坚硬的；不易弯曲的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000451"
+      ],
+      "testedWordIds": [
+        "v000451"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 rigid 对应 rigid（adj.，坚硬的；不易弯曲的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000452-p5",
+      "part": 5,
+      "prompt": "Overly ____ rules can reduce productivity.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "rigid",
+        "appointment",
+        "negotiate",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "过于僵化的规则会降低工作效率。",
+      "explanation": "原句中的 rigid 对应 rigid（adj.，僵化的；死板的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000452"
+      ],
+      "testedWordIds": [
+        "v000452"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 rigid 对应 rigid（adj.，僵化的；死板的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000453-p5",
+      "part": 5,
+      "prompt": "I chose an ____ seat on the plane.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "annual",
+        "carefully",
+        "aisle"
+      ],
+      "answer": 3,
+      "translation": "我在飞机上选了靠过道的座位。",
+      "explanation": "原句中的 aisle 对应 aisle（n.，（商店、飞机等）过道）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000453"
+      ],
+      "testedWordIds": [
+        "v000453"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 aisle 对应 aisle（n.，（商店、飞机等）过道）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000454-p5",
+      "part": 5,
+      "prompt": "The restaurant is tucked away in a narrow ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "alley",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "餐馆藏在一条狭窄的小巷里。",
+      "explanation": "原句中的 alley 对应 alley（n.，小巷；胡同）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000454"
+      ],
+      "testedWordIds": [
+        "v000454"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 alley 对应 alley（n.，小巷；胡同）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000455-p5",
+      "part": 5,
+      "prompt": "The aircraft ____ is temporarily out of service.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "lavatory",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "飞机上的卫生间暂时不能使用。",
+      "explanation": "原句中的 lavatory 对应 lavatory（n.，卫生间；厕所）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000455"
+      ],
+      "testedWordIds": [
+        "v000455"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 lavatory 对应 lavatory（n.，卫生间；厕所）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000456-p5",
+      "part": 5,
+      "prompt": "Today's high temperature is twenty-five degrees ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "Celsius",
+        "appointment",
+        "negotiate",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "今天的最高气温是二十五摄氏度。",
+      "explanation": "原句中的 Celsius 对应 Celsius（adj.，摄氏的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000456"
+      ],
+      "testedWordIds": [
+        "v000456"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 Celsius 对应 Celsius（adj.，摄氏的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000457-p5",
+      "part": 5,
+      "prompt": "Please do not put ____ clothes in the wardrobe.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "negotiate",
+        "carefully",
+        "damp"
+      ],
+      "answer": 3,
+      "translation": "请不要把潮湿的衣服放进衣柜。",
+      "explanation": "原句中的 damp 对应 damp（adj.，潮湿的；微湿的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000457"
+      ],
+      "testedWordIds": [
+        "v000457"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 damp 对应 damp（adj.，潮湿的；微湿的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000458-p5",
+      "part": 5,
+      "prompt": "Frequent requirement changes ____ the team's enthusiasm.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "damped",
+        "appointment"
+      ],
+      "answer": 2,
+      "translation": "频繁修改需求打击了团队的积极性。",
+      "explanation": "原句中的 damped 对应 damp（v.，抑制；减弱）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000458"
+      ],
+      "testedWordIds": [
+        "v000458"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 damped 对应 damp（v.，抑制；减弱）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000459-p5",
+      "part": 5,
+      "prompt": "The grass was covered in morning ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "dew",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "清晨草地上挂满了露珠。",
+      "explanation": "原句中的 dew 对应 dew（n.，露水）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000459"
+      ],
+      "testedWordIds": [
+        "v000459"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 dew 对应 dew（n.，露水）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000460-p5",
+      "part": 5,
+      "prompt": "A layer of ____ hung over the city.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "haze",
+        "negotiate",
+        "annual",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "城市上空笼罩着一层薄雾。",
+      "explanation": "原句中的 haze 对应 haze（n.，薄雾；霾）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000460"
+      ],
+      "testedWordIds": [
+        "v000460"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 haze 对应 haze（n.，薄雾；霾）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000461-p5",
+      "part": 5,
+      "prompt": "The school strictly prohibits ____ new students.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "annual",
+        "carefully",
+        "hazing"
+      ],
+      "answer": 3,
+      "translation": "学校明令禁止欺凌新生。",
+      "explanation": "原句中的 hazing 对应 haze（v.，戏弄；欺凌（新人等））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000461"
+      ],
+      "testedWordIds": [
+        "v000461"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 hazing 对应 haze（v.，戏弄；欺凌（新人等））。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000462-p5",
+      "part": 5,
+      "prompt": "We saw a beautiful ____ after the rain.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "annual",
+        "carefully",
+        "rainbow",
+        "negotiate"
+      ],
+      "answer": 2,
+      "translation": "雨后我们看见了美丽的彩虹。",
+      "explanation": "原句中的 rainbow 对应 rainbow（n.，彩虹）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000462"
+      ],
+      "testedWordIds": [
+        "v000462"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 rainbow 对应 rainbow（n.，彩虹）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "v000463-p5",
+      "part": 5,
+      "prompt": "I measured my temperature with a digital ____.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "thermometer",
+        "negotiate",
+        "annual"
+      ],
+      "answer": 1,
+      "translation": "我用电子体温计测量了体温。",
+      "explanation": "原句中的 thermometer 对应 thermometer（n.，温度计；体温计）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000463"
+      ],
+      "testedWordIds": [
+        "v000463"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 thermometer 对应 thermometer（n.，温度计；体温计）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": false
+    },
+    {
+      "id": "list10-p1",
+      "part": 1,
+      "prompt": "Which statement best describes the photograph?",
+      "transcript": [
+        {
+          "id": "list10-photo-audio-0",
+          "speaker": "1",
+          "en": "A. A passenger is sitting in an aisle seat.",
+          "zh": "一名乘客坐在靠过道的座位上。",
+          "wordIds": [
+            "v000453"
+          ]
+        },
+        {
+          "id": "list10-photo-audio-1",
+          "speaker": "1",
+          "en": "B. A worker is mixing cement outdoors.",
+          "zh": "一名工人在户外搅拌水泥。",
+          "wordIds": []
+        },
+        {
+          "id": "list10-photo-audio-2",
+          "speaker": "1",
+          "en": "C. A cyclist is repairing a wheel.",
+          "zh": "一名骑行者正在修理车轮。",
+          "wordIds": []
+        },
+        {
+          "id": "list10-photo-audio-3",
+          "speaker": "1",
+          "en": "D. A crowd is attending a rally.",
+          "zh": "一群人正在参加集会。",
+          "wordIds": []
+        }
+      ],
+      "passage": "",
+      "options": [
+        "A passenger is sitting in an aisle seat.",
+        "A worker is mixing cement outdoors.",
+        "A cyclist is repairing a wheel.",
+        "A crowd is attending a rally."
+      ],
+      "answer": 0,
+      "translation": "哪一句最符合照片？A：一名乘客坐在靠过道的座位上。B：一名工人在户外搅拌水泥。C：一名骑行者正在修理车轮。D：一群人正在参加集会。",
+      "explanation": "照片中乘客坐在座位排靠过道的一侧，因此 A 正确。aisle seat 指靠过道的座位。其余选项分别描述搅拌水泥、修理车轮和参加集会，均未出现在照片中。",
+      "wordIds": [
+        "v000453"
+      ],
+      "testedWordIds": [
+        "v000453"
+      ],
+      "difficulty": "B1",
+      "application": "照片中乘客坐在座位排靠过道的一侧，因此 A 正确。aisle seat 指靠过道的座位。其余选项分别描述搅拌水泥、修理车轮和参加集会，均未出现在照片中。",
+      "reviewed": true,
+      "image": "images/list10/v000453.webp"
+    },
+    {
+      "id": "list10-p2",
+      "part": 2,
+      "prompt": "Choose the best response to the spoken question.",
+      "transcript": [
+        {
+          "id": "list10-response-question",
+          "speaker": "1",
+          "en": "Is the aircraft lavatory available?",
+          "zh": "飞机洗手间可以用吗？",
+          "wordIds": [
+            "v000455"
+          ]
+        },
+        {
+          "id": "list10-response-0",
+          "speaker": "2",
+          "en": "A. No, it is temporarily out of service.",
+          "zh": "",
+          "wordIds": []
+        },
+        {
+          "id": "list10-response-1",
+          "speaker": "2",
+          "en": "B. The alley is very narrow.",
+          "zh": "",
+          "wordIds": []
+        },
+        {
+          "id": "list10-response-2",
+          "speaker": "2",
+          "en": "C. The meeting begins at noon.",
+          "zh": "",
+          "wordIds": []
+        },
+        {
+          "id": "list10-response-3",
+          "speaker": "2",
+          "en": "D. I prefer the blue one.",
+          "zh": "",
+          "wordIds": []
+        }
+      ],
+      "passage": "",
+      "options": [
+        "No, it is temporarily out of service.",
+        "The alley is very narrow.",
+        "The meeting begins at noon.",
+        "I prefer the blue one."
+      ],
+      "answer": 0,
+      "translation": "飞机洗手间可以用吗？",
+      "explanation": "问句询问设施是否可用，第一项直接说明暂时无法使用。",
+      "wordIds": [
+        "v000455"
+      ],
+      "testedWordIds": [
+        "v000455"
+      ],
+      "difficulty": "B1",
+      "application": "问句询问设施是否可用，第一项直接说明暂时无法使用。",
+      "reviewed": true
+    },
+    {
+      "id": "list10-p3",
+      "part": 3,
+      "prompt": "Which seat has been confirmed?",
+      "transcript": [
+        {
+          "id": "list10-scene01-line00",
+          "speaker": "1",
+          "en": "The display has a rigid frame, but our schedule need not be rigid when the flight is delayed.",
+          "zh": "展示架有坚固的框架，但航班延误时，我们的日程不必死板不变。",
+          "wordIds": [
+            "v000451",
+            "v000452"
+          ],
+          "scene": "Changing the arrival plan / 调整抵达安排"
+        },
+        {
+          "id": "list10-scene01-line01",
+          "speaker": "2",
+          "en": "I have confirmed an aisle seat for the visiting lecturer, so she can leave the aircraft comfortably.",
+          "zh": "我已为来访讲师确认了靠过道的座位，方便她离开机舱。",
+          "wordIds": [
+            "v000453"
+          ],
+          "scene": "Changing the arrival plan / 调整抵达安排"
+        }
+      ],
+      "passage": "",
+      "options": [
+        "An aisle seat.",
+        "A window seat only.",
+        "A seat in the concert hall.",
+        "None of these arrangements is mentioned."
+      ],
+      "answer": 0,
+      "translation": "展示架有坚固的框架，但航班延误时，我们的日程不必死板不变。 我已为来访讲师确认了靠过道的座位，方便她离开机舱。",
+      "explanation": "第二句明确说确认了靠过道的座位。",
+      "wordIds": [
+        "v000451",
+        "v000452",
+        "v000453"
+      ],
+      "testedWordIds": [],
+      "difficulty": "B1",
+      "application": "第二句明确说确认了靠过道的座位。",
+      "reviewed": true
+    },
+    {
+      "id": "list10-p4",
+      "part": 4,
+      "prompt": "Where should visitors put their damp coats?",
+      "transcript": [
+        {
+          "id": "list10-announcement",
+          "speaker": "1",
+          "en": "Visitor notice. Please leave damp coats on the drying rack near reception. The first welcome activity will take place indoors while we wait for the rain to stop.",
+          "zh": "访客通知：请把潮湿外套放到接待区附近的晾衣架上。等雨停期间，第一项迎新活动将在室内举行。",
+          "wordIds": [
+            "v000457"
+          ]
+        }
+      ],
+      "passage": "",
+      "options": [
+        "On the drying rack near reception.",
+        "Inside the display cabinet.",
+        "On the airplane aisle.",
+        "Beside the wet garden path."
+      ],
+      "answer": 0,
+      "translation": "访客通知：请把潮湿外套放到接待区附近的晾衣架上。等雨停期间，第一项迎新活动将在室内举行。",
+      "explanation": "根据通知中的明确说明选择，注意所给词汇在实际安排中的含义。",
+      "wordIds": [
+        "v000457"
+      ],
+      "testedWordIds": [
+        "v000457"
+      ],
+      "difficulty": "B1",
+      "application": "根据通知中的明确说明选择，注意所给词汇在实际安排中的含义。",
+      "reviewed": true
+    },
+    {
+      "id": "list10-p6",
+      "part": 6,
+      "prompt": "Choose the word that completes this meeting record.",
+      "transcript": [],
+      "passage": "Internal meeting record\nNina: The display has a ____ frame, but our schedule need not be rigid when the flight is delayed.\nOmar: I have confirmed an aisle seat for the visiting lecturer, so she can leave the aircraft comfortably.",
+      "options": [
+        "rigid",
+        "appointment",
+        "negotiate",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "展示架有坚固的框架，但航班延误时，我们的日程不必死板不变。 我已为来访讲师确认了靠过道的座位，方便她离开机舱。",
+      "explanation": "此处需要 rigid，结合上下文理解 坚硬的；不易弯曲的。",
+      "wordIds": [
+        "v000451",
+        "v000452",
+        "v000453"
+      ],
+      "testedWordIds": [
+        "v000451"
+      ],
+      "difficulty": "B1",
+      "application": "此处需要 rigid，结合上下文理解 坚硬的；不易弯曲的。",
+      "reviewed": true
+    },
+    {
+      "id": "list10-p7",
+      "part": 7,
+      "prompt": "How will the visit end?",
+      "transcript": [],
+      "passage": "Team chat\nNina: The rain has stopped, and a rainbow is visible above the new garden.\nOmar: The outdoor thermometer reads twenty-five degrees now. We can finish the visit with a short garden tour.",
+      "options": [
+        "With a short garden tour.",
+        "With another flight.",
+        "With a canceled welcome.",
+        "The message gives no relevant information."
+      ],
+      "answer": 0,
+      "translation": "雨停了，新花园上方出现了彩虹。 室外温度计现在显示二十五度，我们可以用一次短暂的花园参观结束今天的行程。",
+      "explanation": "最后一句提议以短暂的花园参观结束行程。",
+      "wordIds": [
+        "v000462",
+        "v000463"
+      ],
+      "testedWordIds": [],
+      "difficulty": "B1",
+      "application": "最后一句提议以短暂的花园参观结束行程。",
+      "reviewed": true
+    }
+  ],
+  "notes": [
+    "对话、场景及理解题为本项目原创内容，配图复用现有词汇图片。",
+    "自动 Part 5 补句题使用原始例句和实际词形，已做结构与覆盖校验，仍需教学编辑校审。",
+    "已核查词源 0/13，其余提供例句联想并明确显示待校审。",
+    "覆盖以稳定 wordId 关联，词形计数只检查英语正文，TOEIC 实际考查单独统计 testedWordIds。"
+  ]
+}

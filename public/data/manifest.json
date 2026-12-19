@@ -1,5 +1,5 @@
 {
-  "total": 387,
+  "total": 463,
   "lists": [
     {
       "id": "list01",
@@ -46,8 +46,20 @@
     {
       "id": "list08",
       "title": "List 08",
-      "count": 37,
+      "count": 50,
       "file": "data/list08.json"
+    },
+    {
+      "id": "list09",
+      "title": "List 09",
+      "count": 50,
+      "file": "data/list09.json"
+    },
+    {
+      "id": "list10",
+      "title": "List 10",
+      "count": 13,
+      "file": "data/list10.json"
     }
   ]
 }

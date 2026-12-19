@@ -1,0 +1,475 @@
+{
+  "id": "list10",
+  "title": "List 10",
+  "description": "CET-4 Vocabulary",
+  "items": [
+    {
+      "word": "rigid",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ˈrɪdʒɪd/",
+        "us": "/ˈrɪdʒɪd/"
+      },
+      "meaning": "坚硬的；不易弯曲的",
+      "collocation": {
+        "en": "rigid frame",
+        "zh": "刚性框架"
+      },
+      "example": {
+        "en": "The device uses a rigid metal frame.",
+        "zh": "设备采用刚性金属框架。"
+      },
+      "id": "v000451",
+      "images": [
+        {
+          "id": "generated-v000451",
+          "src": "images/list10/v000451.webp",
+          "alt": "The device uses a rigid metal frame.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "2d794b11668092cfd62439f2ce3fe6294fbd63658ee074483a46b3b4c4991d88"
+    },
+    {
+      "word": "rigid",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ˈrɪdʒɪd/",
+        "us": "/ˈrɪdʒɪd/"
+      },
+      "meaning": "僵化的；死板的",
+      "collocation": {
+        "en": "rigid rules",
+        "zh": "僵硬的规则"
+      },
+      "example": {
+        "en": "Overly rigid rules can reduce productivity.",
+        "zh": "过于僵化的规则会降低工作效率。"
+      },
+      "id": "v000452",
+      "images": [
+        {
+          "id": "generated-v000452",
+          "src": "images/list10/v000452.webp",
+          "alt": "Overly rigid rules can reduce productivity.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "a708b403366d13e31fe5d180f90ab8a92704306b624888068544464883a6c655"
+    },
+    {
+      "word": "aisle",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/aɪl/",
+        "us": "/aɪl/"
+      },
+      "meaning": "（商店、飞机等）过道",
+      "collocation": {
+        "en": "aisle seat",
+        "zh": "靠过道的座位"
+      },
+      "example": {
+        "en": "I chose an aisle seat on the plane.",
+        "zh": "我在飞机上选了靠过道的座位。"
+      },
+      "id": "v000453",
+      "images": [
+        {
+          "id": "generated-v000453",
+          "src": "images/list10/v000453.webp",
+          "alt": "I chose an aisle seat on the plane.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "7dd8ff3062ed8fb80a5c200c16b41d45e249190eaf17e9d95e471d11f915b9a8"
+    },
+    {
+      "word": "alley",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈæli/",
+        "us": "/ˈæli/"
+      },
+      "meaning": "小巷；胡同",
+      "collocation": {
+        "en": "narrow alley",
+        "zh": "狭窄的小巷"
+      },
+      "example": {
+        "en": "The restaurant is tucked away in a narrow alley.",
+        "zh": "餐馆藏在一条狭窄的小巷里。"
+      },
+      "id": "v000454",
+      "images": [
+        {
+          "id": "generated-v000454",
+          "src": "images/list10/v000454.webp",
+          "alt": "The restaurant is tucked away in a narrow alley.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "a49e20703530353aece9372a8a233ceb9ae4d7b59bdb43a60eec8d20fc428de5"
+    },
+    {
+      "word": "lavatory",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈlævətri/",
+        "us": "/ˈlævətɔːri/"
+      },
+      "meaning": "卫生间；厕所",
+      "collocation": {
+        "en": "aircraft lavatory",
+        "zh": "飞机卫生间"
+      },
+      "example": {
+        "en": "The aircraft lavatory is temporarily out of service.",
+        "zh": "飞机上的卫生间暂时不能使用。"
+      },
+      "id": "v000455",
+      "images": [
+        {
+          "id": "generated-v000455",
+          "src": "images/list10/v000455.webp",
+          "alt": "The aircraft lavatory is temporarily out of service.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "18bf87fe3c14414fa777c7e6e1d4f8f52e2e10f3ed8a2d8bb7a7a456fa4343c9"
+    },
+    {
+      "word": "Celsius",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ˈselsiəs/",
+        "us": "/ˈselsiəs/"
+      },
+      "meaning": "摄氏的",
+      "collocation": {
+        "en": "degrees Celsius",
+        "zh": "摄氏度"
+      },
+      "example": {
+        "en": "Today's high temperature is twenty-five degrees Celsius.",
+        "zh": "今天的最高气温是二十五摄氏度。"
+      },
+      "id": "v000456",
+      "images": [
+        {
+          "id": "generated-v000456",
+          "src": "images/list10/v000456.webp",
+          "alt": "Today's high temperature is twenty-five degrees Celsius.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "8b27b8617331c14ebdc66fcd0bfb4793cf49dc3916f793a1ac28a0df10f54e9f"
+    },
+    {
+      "word": "damp",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/dæmp/",
+        "us": "/dæmp/"
+      },
+      "meaning": "潮湿的；微湿的",
+      "collocation": {
+        "en": "damp clothes",
+        "zh": "潮湿的衣服"
+      },
+      "example": {
+        "en": "Please do not put damp clothes in the wardrobe.",
+        "zh": "请不要把潮湿的衣服放进衣柜。"
+      },
+      "id": "v000457",
+      "images": [
+        {
+          "id": "generated-v000457",
+          "src": "images/list10/v000457.webp",
+          "alt": "Please do not put damp clothes in the wardrobe.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "2f25495351f6d7d9980e6b125573b5423917f162bffa9ab75509842bd4aacf2c"
+    },
+    {
+      "word": "damp",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/dæmp/",
+        "us": "/dæmp/"
+      },
+      "meaning": "抑制；减弱",
+      "collocation": {
+        "en": "damp enthusiasm",
+        "zh": "打击热情"
+      },
+      "example": {
+        "en": "Frequent requirement changes damped the team's enthusiasm.",
+        "zh": "频繁修改需求打击了团队的积极性。"
+      },
+      "id": "v000458",
+      "images": [
+        {
+          "id": "generated-v000458",
+          "src": "images/list10/v000458.webp",
+          "alt": "Frequent requirement changes damped the team's enthusiasm.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "2d4aee8b36be16bf9e8a063316f44c51c8f3e1294bd676b346c37531ac63d1c3"
+    },
+    {
+      "word": "dew",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/djuː/",
+        "us": "/duː/"
+      },
+      "meaning": "露水",
+      "collocation": {
+        "en": "morning dew",
+        "zh": "晨露"
+      },
+      "example": {
+        "en": "The grass was covered in morning dew.",
+        "zh": "清晨草地上挂满了露珠。"
+      },
+      "id": "v000459",
+      "images": [
+        {
+          "id": "generated-v000459",
+          "src": "images/list10/v000459.webp",
+          "alt": "The grass was covered in morning dew.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "d42f71cf4793f583278ce833f10922af79645a3cee0f310f29d00e8c6f75c642"
+    },
+    {
+      "word": "haze",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/heɪz/",
+        "us": "/heɪz/"
+      },
+      "meaning": "薄雾；霾",
+      "collocation": {
+        "en": "a layer of haze",
+        "zh": "一层薄雾"
+      },
+      "example": {
+        "en": "A layer of haze hung over the city.",
+        "zh": "城市上空笼罩着一层薄雾。"
+      },
+      "id": "v000460",
+      "images": [
+        {
+          "id": "generated-v000460",
+          "src": "images/list10/v000460.webp",
+          "alt": "A layer of haze hung over the city.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "5c58b39106d488dc8e5a6eb27154e847895c03459f056b68ebbd6cf7c3bb0411"
+    },
+    {
+      "word": "haze",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/heɪz/",
+        "us": "/heɪz/"
+      },
+      "meaning": "戏弄；欺凌（新人等）",
+      "collocation": {
+        "en": "haze new recruits",
+        "zh": "欺凌新成员"
+      },
+      "example": {
+        "en": "The school strictly prohibits hazing new students.",
+        "zh": "学校明令禁止欺凌新生。"
+      },
+      "id": "v000461",
+      "images": [
+        {
+          "id": "generated-v000461",
+          "src": "images/list10/v000461.webp",
+          "alt": "The school strictly prohibits hazing new students.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "680302df5f4aa79dcd4f0b53aba1f54a6e1c7365a045c6981981da6e111a885c"
+    },
+    {
+      "word": "rainbow",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈreɪnbəʊ/",
+        "us": "/ˈreɪnboʊ/"
+      },
+      "meaning": "彩虹",
+      "collocation": {
+        "en": "see a rainbow",
+        "zh": "看到彩虹"
+      },
+      "example": {
+        "en": "We saw a beautiful rainbow after the rain.",
+        "zh": "雨后我们看见了美丽的彩虹。"
+      },
+      "id": "v000462",
+      "images": [
+        {
+          "id": "generated-v000462",
+          "src": "images/list10/v000462.webp",
+          "alt": "We saw a beautiful rainbow after the rain.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "78cca9c985cb9a24911a97d265e00ed6ea4cacdce987542c53366343bdcff022"
+    },
+    {
+      "word": "thermometer",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/θəˈmɒmɪtə(r)/",
+        "us": "/θərˈmɑːmɪtər/"
+      },
+      "meaning": "温度计；体温计",
+      "collocation": {
+        "en": "digital thermometer",
+        "zh": "电子温度计"
+      },
+      "example": {
+        "en": "I measured my temperature with a digital thermometer.",
+        "zh": "我用电子体温计测量了体温。"
+      },
+      "id": "v000463",
+      "images": [
+        {
+          "id": "generated-v000463",
+          "src": "images/list10/v000463.webp",
+          "alt": "I measured my temperature with a digital thermometer.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "ff490c340576a57a28a652bcbc46800380b690d1242e215bceb0017d1b1c9e73"
+    }
+  ]
+}

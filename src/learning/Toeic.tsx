@@ -349,6 +349,11 @@ export function ToeicPractice({
         原创 TOEIC 题型练习。练习正确率不换算为官方 TOEIC 分数。标注待校审的
         Part 5 题由原例句自动补句生成。考试优先覆盖已选题型，剩余名额再补齐。
       </p>
+      {!!data.pendingParts?.length && (
+        <p role="status" className="missing-content">
+          Part 1 图片题待配图后补齐；当前 Part 2–7 可正常练习。
+        </p>
+      )}
       <div className="part-counts">
         {[1, 2, 3, 4, 5, 6, 7].map((part) => (
           <span key={part}>
@@ -365,6 +370,7 @@ export function ToeicPractice({
                 <input
                   type="checkbox"
                   checked={parts.includes(part)}
+                  disabled={!data.toeic.some((question) => question.part === part)}
                   onChange={(e) =>
                     setParts(
                       e.target.checked

@@ -2,7 +2,7 @@
 
 ## 1. 上游来源与参考基线
 
-- **CET-4 Web 源仓库**：`https://github.com/seki999/cet4-visual-vocabulary`（`main` 分支，基线 commit：`e5436a2afbcaa31db1bc8976c13931c4b3c2937e`）
+- **CET-4 Web 源仓库**：`https://github.com/seki999/cet4-visual-vocabulary`（`main` 分支，基线 commit：`e5436a2afbcaa31db1bc8976c13931c4b3c2937e`；2026-12-19 词库同步至 commit：`501d1360b968f84b0a7ff9bafecac3fdc2463d00`，新增 76 词条与配图，总计 10 个 List / 463 词 / 463 张配图 / 10 份 learning / 40 份 memory / 10 份 visual）
 - **TOEIC Android 参考仓库**：`https://github.com/seki999/TOEIC_Visual_Vocabulary_Android`（参考 commit：`f2be1ff`）
 - **TOEIC Web 参考仓库**：`https://github.com/seki999/toeic-visual-vocabulary`
 - 所有原仓库均保持只读未修改；当前项目在独立仓库 `CET4_Visual_Vocabulary_Android`（`main` 分支）中开发。

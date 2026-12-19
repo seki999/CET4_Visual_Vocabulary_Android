@@ -1,0 +1,65 @@
+Speaker 1: /ˈrɪdʒɪd/ ,/ˈrɪdʒɪd/
+Speaker 1: "rigid","rigid","rigid"
+Speaker 2: 坚硬的；不易弯曲的。常见搭配：rigid frame，刚性框架。
+Speaker 2: 设备采用刚性金属框架。
+Speaker 1: The device uses a rigid metal frame.
+Speaker 1: /ˈrɪdʒɪd/ ,/ˈrɪdʒɪd/
+Speaker 1: "rigid","rigid","rigid"
+Speaker 2: 僵化的；死板的。常见搭配：rigid rules，僵硬的规则。
+Speaker 2: 过于僵化的规则会降低工作效率。
+Speaker 1: Overly rigid rules can reduce productivity.
+Speaker 1: /aɪl/ ,/aɪl/
+Speaker 1: "aisle","aisle","aisle"
+Speaker 2: （商店、飞机等）过道。常见搭配：aisle seat，靠过道的座位。
+Speaker 2: 我在飞机上选了靠过道的座位。
+Speaker 1: I chose an aisle seat on the plane.
+Speaker 1: /ˈæli/ ,/ˈæli/
+Speaker 1: "alley","alley","alley"
+Speaker 2: 小巷；胡同。常见搭配：narrow alley，狭窄的小巷。
+Speaker 2: 餐馆藏在一条狭窄的小巷里。
+Speaker 1: The restaurant is tucked away in a narrow alley.
+Speaker 1: /ˈlævətri/ ,/ˈlævətɔːri/
+Speaker 1: "lavatory","lavatory","lavatory"
+Speaker 2: 卫生间；厕所。常见搭配：aircraft lavatory，飞机卫生间。
+Speaker 2: 飞机上的卫生间暂时不能使用。
+Speaker 1: The aircraft lavatory is temporarily out of service.
+Speaker 1: /ˈselsiəs/ ,/ˈselsiəs/
+Speaker 1: "Celsius","Celsius","Celsius"
+Speaker 2: 摄氏的。常见搭配：degrees Celsius，摄氏度。
+Speaker 2: 今天的最高气温是二十五摄氏度。
+Speaker 1: Today's high temperature is twenty-five degrees Celsius.
+Speaker 1: /dæmp/ ,/dæmp/
+Speaker 1: "damp","damp","damp"
+Speaker 2: 潮湿的；微湿的。常见搭配：damp clothes，潮湿的衣服。
+Speaker 2: 请不要把潮湿的衣服放进衣柜。
+Speaker 1: Please do not put damp clothes in the wardrobe.
+Speaker 1: /dæmp/ ,/dæmp/
+Speaker 1: "damp","damp","damp"
+Speaker 2: 抑制；减弱。常见搭配：damp enthusiasm，打击热情。
+Speaker 2: 频繁修改需求打击了团队的积极性。
+Speaker 1: Frequent requirement changes damped the team's enthusiasm.
+Speaker 1: /djuː/ ,/duː/
+Speaker 1: "dew","dew","dew"
+Speaker 2: 露水。常见搭配：morning dew，晨露。
+Speaker 2: 清晨草地上挂满了露珠。
+Speaker 1: The grass was covered in morning dew.
+Speaker 1: /heɪz/ ,/heɪz/
+Speaker 1: "haze","haze","haze"
+Speaker 2: 薄雾；霾。常见搭配：a layer of haze，一层薄雾。
+Speaker 2: 城市上空笼罩着一层薄雾。
+Speaker 1: A layer of haze hung over the city.
+Speaker 1: /heɪz/ ,/heɪz/
+Speaker 1: "haze","haze","haze"
+Speaker 2: 戏弄；欺凌（新人等）。常见搭配：haze new recruits，欺凌新成员。
+Speaker 2: 学校明令禁止欺凌新生。
+Speaker 1: The school strictly prohibits hazing new students.
+Speaker 1: /ˈreɪnbəʊ/ ,/ˈreɪnboʊ/
+Speaker 1: "rainbow","rainbow","rainbow"
+Speaker 2: 彩虹。常见搭配：see a rainbow，看到彩虹。
+Speaker 2: 雨后我们看见了美丽的彩虹。
+Speaker 1: We saw a beautiful rainbow after the rain.
+Speaker 1: /θəˈmɒmɪtə(r)/ ,/θərˈmɑːmɪtər/
+Speaker 1: "thermometer","thermometer","thermometer"
+Speaker 2: 温度计；体温计。常见搭配：digital thermometer，电子温度计。
+Speaker 2: 我用电子体温计测量了体温。
+Speaker 1: I measured my temperature with a digital thermometer.
